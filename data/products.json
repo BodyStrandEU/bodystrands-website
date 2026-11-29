@@ -1209,7 +1209,7 @@
   {
     "id": "diamond-initial-layered-bracelet",
     "name": "Diamond Initial Layered Bracelet",
-    "price": 35,
+    "price": 30,
     "currency": "EUR",
     "category": "Bracelets",
     "description": "Your initial, catching the light with every move. This layered bracelet pairs a fine 1.5mm cable chain with a 2.0mm mirror link chain, finished with a sparkling diamond rhinestone initial charm — handcrafted from tarnish-resistant stainless steel.",
@@ -1299,19 +1299,20 @@
     ],
     "featured": false,
     "images": [
-      "/images/products/website-thumbnail.png"
+      "/images/products/29096744-4d6f-4af3-8438-cfb3f6429d3c.png"
     ],
     "active": true,
     "altText": "Gold-tone stainless steel layered initial bracelet with diamond rhinestone letter charm",
     "dateAdded": "2026-10-10T09:08:34-04:00",
-    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/84def28226242eefa84581f4a22c41b2/downloads/default.mp4",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/9c1c248e03f2d2a8e1507b9330811d38/downloads/default.mp4",
     "gallery": [
-      "/images/products/website-thumbnail.png",
-      "/images/products/460eb187-8482-4df0-b190-56a94c92c239.png",
-      "/images/products/3cbda98a-8eef-4017-a019-ee14429a4f05.png",
-      "/images/products/8dc3f1a7-ca44-45c5-b23d-e958f4b5ceca-2.jpeg",
+      "/images/products/29096744-4d6f-4af3-8438-cfb3f6429d3c.png",
+      "/images/products/1aa43210-60ea-447a-8186-6ad9cf316425.png",
+      "/images/products/IMG_5655.jpeg",
+      "/images/products/fb331334-bdc6-4605-869e-6cc4bc34933d.png",
       "/images/products/53165426-64d8-4bb3-b7a6-f685893d381f.png",
-      "/images/products/fb331334-bdc6-4605-869e-6cc4bc34933d.png"
+      "/images/products/8dc3f1a7-ca44-45c5-b23d-e958f4b5ceca-2.jpeg",
+      "/images/products/website-thumbnail.png"
     ],
     "giftTags": [
       "personalized"

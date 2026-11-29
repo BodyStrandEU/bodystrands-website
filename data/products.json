@@ -3387,7 +3387,7 @@
   {
     "id": "pearl-heart-initial-bracelet",
     "name": "Pearl Heart Initial Bracelet",
-    "price": 35,
+    "price": 30,
     "currency": "EUR",
     "category": "Bracelets",
     "description": "Not just a bracelet — a little monogram for your wrist. A dainty pearl chain layered over a fine gold cable link chain, finished with a heart charm engraved with your initial — personalized, layered, and effortlessly yours.",
@@ -3431,7 +3431,7 @@
       }
     ],
     "images": [
-      "/images/products/81c42c09-7e3d-4bab-ad14-bbf68af14404.png"
+      "/images/products/9dcab1c0-6acc-4b61-8097-32c4973122f6.png"
     ],
     "variantGroups": [
       {
@@ -3473,13 +3473,13 @@
       "personalized"
     ],
     "dateAdded": "2026-08-28T09:00:00-04:00",
-    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/b69d656281327765128292a07d4575b4/downloads/default.mp4",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/8f370ea0f90f85ad74aa6e1a2b416398/downloads/default.mp4",
     "gallery": [
-      "/images/products/81c42c09-7e3d-4bab-ad14-bbf68af14404.png",
-      "/images/products/1b0246c7-46c2-4906-ad65-8143ea9b4c68.png",
+      "/images/products/9dcab1c0-6acc-4b61-8097-32c4973122f6.png",
+      "/images/products/6f718e33-0261-4e2a-bbd6-1ccccb09b8e5.png",
+      "/images/products/14c77742-4633-4ed2-b46c-0aad3d1545ac.png",
       "/images/products/3c456e1e-1abf-497c-94d7-49de4a3670d5.png",
-      "/images/products/0351d2a0-9e2d-4016-8492-a473e29379d3.png",
-      "/images/products/84cd0cb4-ba1b-4720-a643-320d032707d4.png"
+      "/images/products/0351d2a0-9e2d-4016-8492-a473e29379d3.png"
     ],
     "sizeGuideImage": "/images/products/84cd0cb4-ba1b-4720-a643-320d032707d4.png"
   },

@@ -1,5 +1,316 @@
 [
   {
+    "date": "2026-11-30",
+    "researchModel": "claude-opus-5",
+    "trends": [
+      {
+        "name": "Aqua Splash turquoise colour story",
+        "what": "Pantone's leaked 2027 Colour of the Year, Aqua Splash, is pushing aqua and turquoise jewellery to the front of 2027 trend lists.",
+        "searches": [
+          "pantone color of the year 2027",
+          "aqua splash pantone",
+          "turquoise jewellery trend 2027",
+          "aqua blue beaded necklace",
+          "turquoise beaded choker"
+        ],
+        "evidence": "PhoneArena (29 Nov 2026) reports Pantone's 2027 Colour of the Year leaked as Aqua Splash. Udaipur Times (29 Nov 2026) names the exact code PANTONE 14-4812 Aqua Splash, leaked by tipster Evan Blass, with official announcement scheduled 3 December 2026. Artizan Joyeria's 'Top 10 Predicted Women's Jewelry Trends for 2027' lists colorful jewelry as the #1 predicted 2027 trend. Corelune Jewellery names ocean motifs among six defining 2027 directions and puts the sweet-spot price at EUR 20-60.",
+        "sources": [
+          {
+            "name": "PhoneArena",
+            "url": "https://www.phonearena.com/news/forget-boring-black-phones-motorola-could-be-embracing-this-shade-in-2027_id185169"
+          },
+          {
+            "name": "Udaipur Times",
+            "url": "https://udaipurtimes.com/technology/motorola-aqua-splash-colour-leak/cid19597333.htm"
+          },
+          {
+            "name": "Artizan Joyeria",
+            "url": "https://artizanjoyeria.com/blogs/trends/jewelry-trends"
+          },
+          {
+            "name": "Corelune Jewellery",
+            "url": "https://corelunejewellery.de/en/blogs/news/schmuck-trends-2027-vorschau"
+          }
+        ],
+        "missing": [
+          "aqua or blue enamel pieces",
+          "larimar stone jewellery",
+          "amazonite stone jewellery",
+          "apatite stone jewellery",
+          "aqua crystal anklet"
+        ],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "turquoise-beaded-choker",
+          "turquoise-beaded-belly-chain",
+          "layered-turquoise-bead-bracelet",
+          "beaded-glasses-chain",
+          "turquoise-beaded-cable-chain-necklace",
+          "turquoise-zodiac-necklace-stack"
+        ],
+        "idea": "Publish an Aqua Splash styling guide on 3-5 December pushing the existing turquoise bead range as the ready-to-wear version of the 2027 colour."
+      },
+      {
+        "name": "Upper-arm cuffs and bicep bangles",
+        "what": "Rigid cuffs and chain armlets worn high on the bicep are moving from runway to mainstream body jewellery.",
+        "searches": [
+          "upper arm cuff",
+          "bicep bracelet gold",
+          "arm cuff bracelet outfit",
+          "how to wear an arm cuff"
+        ],
+        "evidence": "Artizan Joyeria ranks upper arm cuffs ('bicep bracelets') #5 for 2027 and frames them as part of a bigger shift toward body jewelry beyond neck, wrists and ears. Who What Wear (28 Jul 2026) documents the arm bangle on Zoe Kravitz, a Balenciaga couture model and Vittoria Ceretti. Who What Wear's spring/summer 2027 trends piece notes sculptural cuffs perched high on the arm on SS27 runways. Grazia USA calls cuffs the defining 2026 jewellery trend, with the key development being moving the cuff up the arm entirely.",
+        "sources": [
+          {
+            "name": "Artizan Joyeria",
+            "url": "https://artizanjoyeria.com/blogs/trends/jewelry-trends"
+          },
+          {
+            "name": "Who What Wear",
+            "url": "https://www.whowhatwear.com/fashion/jewelry/arm-cuff-jewelry-trend"
+          },
+          {
+            "name": "Who What Wear",
+            "url": "https://www.whowhatwear.com/fashion/jewelry/spring-summer-jewelry-trends-2027"
+          },
+          {
+            "name": "Grazia USA",
+            "url": "https://graziamagazine.com/us/articles/cuff-bracelets-trend-2026/"
+          }
+        ],
+        "missing": [
+          "rigid bicep cuffs",
+          "chain arm bands / armlets",
+          "sculptural wide cuffs"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Add a bicep cuff and chain armlet to the body-jewellery line ahead of spring/summer 2027 rather than claiming the keyword with hand chains."
+      },
+      {
+        "name": "Ocean and shell motifs",
+        "what": "Shells, cowries and ocean-inspired forms are a named 2027 stocking priority, pairing naturally with the aqua colour story.",
+        "searches": [
+          "shell jewellery trend 2027",
+          "cowrie shell anklet",
+          "shell necklace outfit",
+          "ocean inspired jewellery"
+        ],
+        "evidence": "Gifts & Decorative Accessories' 'Small Footprint, Big Sales: Jewelry Trends to Stock for 2027' (Oct 2026) states that ocean and shell motifs that evoke calm and whimsy will be especially popular for 2027, and cites a McKinsey & Company 2025 report that jewellery is the fastest-growing fashion category by unit sales, growing four times faster than the rest of fashion. Corelune Jewellery lists ocean/shell motifs first of six 2027 directions. Coveteur covers shell jewellery as a centrepiece trend, citing Chloe's Spring/Summer runway shell motifs under Chemena Kamali.",
+        "sources": [
+          {
+            "name": "Gifts & Decorative Accessories",
+            "url": "https://www.giftsanddec.com/trending-gifts/product-trends/small-footprint-big-sales-jewelry-trends-to-stock-for-2027/"
+          },
+          {
+            "name": "Corelune Jewellery",
+            "url": "https://corelunejewellery.de/en/blogs/news/schmuck-trends-2027-vorschau"
+          },
+          {
+            "name": "Coveteur",
+            "url": "https://coveteur.com/shell-girl-summer-trend"
+          }
+        ],
+        "missing": [
+          "starfish charms",
+          "scallop charms",
+          "seahorse charms",
+          "mother-of-pearl pieces",
+          "puka shell strands"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "cowrie-shell-anklet",
+          "cowrie-shell-belly-chain",
+          "boho-shell-choker-necklace"
+        ],
+        "idea": "Run a cowrie shell meaning and styling post now and widen the shell range with starfish and mother-of-pearl before spring."
+      },
+      {
+        "name": "Body chains and hand chains",
+        "what": "Non-piercing body chains and hand chains are the fastest-growing accessory sub-category, with little competition from Western brands.",
+        "searches": [
+          "body chain outfit",
+          "hand chain jewellery",
+          "non piercing body jewellery",
+          "belly chain over dress"
+        ],
+        "evidence": "QuickAds' TikTok & Meta Ad Creative Trends Report states permanent jewelry, hand chains and body chains are growing faster than any other accessories sub-category in 2025-2026, that 68% of viral permanent-jewellery content originates on TikTok, and that most Western brands have zero presence (ad-tech vendor report, directional not audited). Artizan Joyeria independently names the shift toward body jewelry beyond neck, wrists and ears. Fitiny (Nov 2026) notes the 2026 viral TikTok looks are all non-piercing, including magnetic studs and coquette pearl-hearts.",
+        "sources": [
+          {
+            "name": "QuickAds",
+            "url": "https://www.quickads.ai/tiktok-meta-trends-industry-update-report"
+          },
+          {
+            "name": "Artizan Joyeria",
+            "url": "https://artizanjoyeria.com/blogs/trends/jewelry-trends"
+          },
+          {
+            "name": "Fitiny",
+            "url": "https://fitiny.com/blogs/tiktok-trends/viral-tiktok-jewelry-looks"
+          }
+        ],
+        "missing": [
+          "permanent-jewellery-look welded fixed chains",
+          "magnetic or clip-on pieces"
+        ],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "layered-body-chain",
+          "gold-hand-chain",
+          "pearl-hand-chain",
+          "dainty-gold-body-chain"
+        ],
+        "idea": "Lean hard into non-piercing body and hand chain content on short video, where the category is growing and competition is thin."
+      },
+      {
+        "name": "Sculptural single statement necklaces",
+        "what": "Bold sculptural and chunky bead necklaces worn one at a time are rising as layering cools.",
+        "searches": [
+          "chunky bead necklace",
+          "sculptural necklace",
+          "statement choker necklace",
+          "big bead necklace outfit"
+        ],
+        "evidence": "Professional Jeweller, reporting PRYA's annual Jewellery Search Insights Report, gives search data: sculptural jewellery +320% over 3 months and +200% year-on-year, Art Deco jewellery +90%, heritage jewellery +55% YoY, charm cluster necklaces +67%. Gurhan's '8 Designer Jewelry Trends to Know in 2027' predicts sculptural beaded necklaces worn one at a time rather than layered by the handful, plus 'jewelry in motion'. Mark Schneider Design's holiday fall/winter 2026 report says necklaces are moving toward more substantial pieces: chunky collars, big pendants, chokers.",
+        "sources": [
+          {
+            "name": "Professional Jeweller",
+            "url": "https://www.professionaljeweller.com/jewellery-trends-define-2026/"
+          },
+          {
+            "name": "Gurhan",
+            "url": "https://gurhan.com/blogs/style/8-designer-jewelry-trends-to-know-in-2027-what-endures-what-returns-whats-next"
+          },
+          {
+            "name": "Mark Schneider Design",
+            "url": "https://www.markschneiderdesign.com/blogs/jewelry-blog/holiday-jewelry-trends-for-fall-and-winter-2026-whats-worth-wearing-this-season"
+          }
+        ],
+        "missing": [
+          "chunky large-bead metal necklaces",
+          "wide collar necklaces",
+          "sculptural cast pendants"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "turquoise-beaded-cable-chain-necklace",
+          "colorful-crystal-bead-choker",
+          "beaded-star-choker",
+          "boho-shell-choker-necklace"
+        ],
+        "idea": "Write a 'one bold piece instead of a stack' guide around existing beaded chokers and add a chunky collar to the range."
+      },
+      {
+        "name": "Bows, ribbons and Year of the Goat gifting",
+        "what": "Bow and ribbon motifs stay on 2027 stocking lists while Lunar New Year 2027 drives red-cord goat charm bracelet demand.",
+        "searches": [
+          "bow necklace gold",
+          "ribbon choker",
+          "year of the goat 2027 bracelet",
+          "lunar new year gift jewellery"
+        ],
+        "evidence": "Gifts & Decorative Accessories (Oct 2026) names bows explicitly among the playful motifs retailers should stock for 2027. Cate & Chloe covers bow/ribbon-inspired designs as a continuing 2026 trend. Etsy has a live 'Year of the Goat 2027' market with red-string goat-charm bracelets, one listing showing 55 reviews at ~$24.95 on sale from $31.19. Amazon lists 2027 goat zodiac bracelets flagged 'New on Amazon in past month', ahead of Lunar New Year on 17 Feb 2027.",
+        "sources": [
+          {
+            "name": "Gifts & Decorative Accessories",
+            "url": "https://www.giftsanddec.com/trending-gifts/product-trends/small-footprint-big-sales-jewelry-trends-to-stock-for-2027/"
+          },
+          {
+            "name": "Cate & Chloe",
+            "url": "https://cateandchloe.com/blogs/bling-buzz/bow-jewelry-trend-style-guide"
+          },
+          {
+            "name": "Etsy",
+            "url": "https://www.etsy.com/market/year_of_the_goat_2027"
+          },
+          {
+            "name": "Amazon",
+            "url": "https://www.amazon.com/Bracelet-Chinese-Accents-Blessing-Stretch/dp/B0HNBR1MD1"
+          }
+        ],
+        "missing": [
+          "bow pendant necklace",
+          "bow charm bracelet",
+          "ribbon choker",
+          "red-string adjustable cord bracelet",
+          "goat or ram charm",
+          "Chinese zodiac charms"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Prototype a bow pendant and a red-cord adjustable charm bracelet so the shop can serve both bow styling and Lunar New Year gifting next cycle."
+      }
+    ],
+    "gaps": [],
+    "blogIdeas": [
+      {
+        "query": "turquoise jewellery trend 2027",
+        "why": "Pantone's 2027 Colour of the Year leaked as Aqua Splash (PANTONE 14-4812) with official reveal 3 Dec 2026 per PhoneArena and Udaipur Times, and Artizan Joyeria ranks colorful jewellery the top 2027 trend.",
+        "productIds": [
+          "turquoise-beaded-choker",
+          "turquoise-beaded-belly-chain",
+          "layered-turquoise-bead-bracelet",
+          "beaded-glasses-chain"
+        ]
+      },
+      {
+        "query": "cowrie shell meaning in jewellery",
+        "why": "Gifts & Decorative Accessories' 2027 buying guide says ocean and shell motifs will be especially popular, in a category McKinsey calls the fastest-growing in fashion by unit sales.",
+        "productIds": [
+          "cowrie-shell-anklet",
+          "cowrie-shell-belly-chain",
+          "boho-shell-choker-necklace"
+        ]
+      },
+      {
+        "query": "what jewellery to wear to an engagement party",
+        "why": "Branvas, citing WeddingWire, reports ~40% of proposals fall between Thanksgiving and Valentine's Day with December alone at 16% of annual proposals, and QuickAds puts 25 December as the single most popular proposal day.",
+        "productIds": [
+          "minimalist-pearl-back-necklace",
+          "pearl-hand-chain",
+          "layered-pearl-choker",
+          "cz-tennis-choker-necklace"
+        ]
+      },
+      {
+        "query": "what jewellery to wear with a halter neck dress",
+        "why": "Mark Schneider Design's fall/winter 2026 report says holiday necklaces are going more substantial with chunky collars and chokers, and Who What Wear names refined chokers a defining 2026 trend.",
+        "productIds": [
+          "dainty-backdrop-back-necklace",
+          "minimalist-pearl-back-necklace",
+          "satellite-link-choker",
+          "mirror-link-hand-chain"
+        ]
+      },
+      {
+        "query": "how to measure your ring size at home",
+        "why": "Ring demand is forecast up by Artizan Joyeria (ring stacks), Corelune (adjustable statement rings) and Who What Wear, while theo grace's 2026 report finds 72.8% of consumers buy jewellery as a gift, often sizing blind.",
+        "productIds": [
+          "birthstone-ring",
+          "evil-eye-ring",
+          "rhodochrosite-ring"
+        ]
+      },
+      {
+        "query": "gifts for a pisces woman",
+        "why": "Pisces runs 19 Feb to 20 Mar so searches build from mid-January, and Artizan Joyeria lists personalised jewellery a top-10 2027 trend while theo grace reports 54% of buyers plan to purchase a necklace.",
+        "productIds": [
+          "zodiac-slip-on-necklace",
+          "gemstone-zodiac-anklet",
+          "turquoise-zodiac-necklace-stack",
+          "zodiac-charm-bracelet"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-23",
     "researchModel": "claude-opus-5",
     "trends": [

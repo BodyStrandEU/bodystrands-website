@@ -1,5 +1,215 @@
 [
   {
+    "query": "turquoise jewellery trend 2027",
+    "keywords": [
+      "pantone colour of the year 2027 aqua splash",
+      "how to wear turquoise jewellery",
+      "turquoise beaded choker necklace",
+      "aqua blue jewellery outfit ideas",
+      "turquoise beaded belly chain"
+    ],
+    "productIds": [
+      "turquoise-beaded-choker",
+      "turquoise-beaded-belly-chain",
+      "layered-turquoise-bead-bracelet",
+      "beaded-glasses-chain"
+    ],
+    "category": "Style Guide",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Belly Chains",
+      "Bracelets",
+      "Eyeglasses Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-11-30",
+    "why": "Pantone's 2027 Colour of the Year leaked as Aqua Splash (PANTONE 14-4812) with official reveal 3 Dec 2026 per PhoneArena and Udaipur Times, and Artizan Joyeria ranks colorful jewellery the top 2027 trend."
+  },
+  {
+    "query": "cowrie shell meaning in jewellery",
+    "keywords": [
+      "what does a cowrie shell symbolise",
+      "cowrie shell anklet meaning",
+      "are cowrie shells good luck",
+      "shell jewellery trend 2027",
+      "cowrie shell belly chain"
+    ],
+    "productIds": [
+      "cowrie-shell-anklet",
+      "cowrie-shell-belly-chain",
+      "boho-shell-choker-necklace"
+    ],
+    "category": "Inspiration",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "productCategories": [
+      "Anklets",
+      "Belly Chains",
+      "Necklaces"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-11-30",
+    "why": "Gifts & Decorative Accessories' 2027 buying guide says ocean and shell motifs will be especially popular, in a category McKinsey calls the fastest-growing in fashion by unit sales."
+  },
+  {
+    "query": "what jewellery to wear to an engagement party",
+    "keywords": [
+      "what to wear to your own engagement party",
+      "pearl jewellery for an engagement party",
+      "back necklace for an open back party dress",
+      "bride to be jewellery for the engagement party",
+      "hand chain for an engagement party"
+    ],
+    "productIds": [
+      "minimalist-pearl-back-necklace",
+      "pearl-hand-chain",
+      "layered-pearl-choker",
+      "cz-tennis-choker-necklace"
+    ],
+    "category": "Style Guide",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Back Chains",
+      "Hand Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-11-30",
+    "why": "Branvas, citing WeddingWire, reports ~40% of proposals fall between Thanksgiving and Valentine's Day with December alone at 16% of annual proposals, and QuickAds puts 25 December as the single most popular proposal day."
+  },
+  {
+    "query": "what jewellery to wear with a halter neck dress",
+    "keywords": [
+      "halter neck dress necklace or no necklace",
+      "back necklace for a halter dress",
+      "jewellery for a halter neck wedding dress",
+      "how to style an open back halter top",
+      "halter neckline jewellery mistakes"
+    ],
+    "productIds": [
+      "dainty-backdrop-back-necklace",
+      "minimalist-pearl-back-necklace",
+      "satellite-link-choker",
+      "mirror-link-hand-chain"
+    ],
+    "category": "Style Guide",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+    ],
+    "productCategories": [
+      "Back Chains",
+      "Necklaces",
+      "Hand Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-11-30",
+    "why": "Mark Schneider Design's fall/winter 2026 report says holiday necklaces are going more substantial with chunky collars and chokers, and Who What Wear names refined chokers a defining 2026 trend."
+  },
+  {
+    "query": "how to measure your ring size at home",
+    "keywords": [
+      "ring size chart europe mm",
+      "how to measure ring size with string",
+      "average ring size for a woman uk eu",
+      "how to buy a ring as a surprise gift",
+      "what ring size should i order online"
+    ],
+    "productIds": [
+      "birthstone-ring",
+      "evil-eye-ring",
+      "rhodochrosite-ring"
+    ],
+    "category": "Care & Quality",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "productCategories": [
+      "Rings"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-11-30",
+    "why": "Ring demand is forecast up by Artizan Joyeria (ring stacks), Corelune (adjustable statement rings) and Who What Wear, while theo grace's 2026 report finds 72.8% of consumers buy jewellery as a gift, often sizing blind."
+  },
+  {
+    "query": "gifts for a pisces woman",
+    "keywords": [
+      "pisces birthday gift ideas jewellery",
+      "pisces zodiac necklace gift",
+      "what jewellery suits a pisces",
+      "pisces birthstone jewellery",
+      "zodiac gift for a february birthday"
+    ],
+    "productIds": [
+      "zodiac-slip-on-necklace",
+      "gemstone-zodiac-anklet",
+      "turquoise-zodiac-necklace-stack",
+      "zodiac-charm-bracelet"
+    ],
+    "category": "Gift Guide",
+    "months": [
+      1,
+      2,
+      3
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Anklets",
+      "Bracelets"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-11-30",
+    "why": "Pisces runs 19 Feb to 20 Mar so searches build from mid-January, and Artizan Joyeria lists personalised jewellery a top-10 2027 trend while theo grace reports 54% of buyers plan to purchase a necklace."
+  },
+  {
     "query": "green jewellery trend 2027",
     "keywords": [
       "pantone colour of the year 2027 jewellery",

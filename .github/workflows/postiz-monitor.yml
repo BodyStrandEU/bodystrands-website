@@ -1,8 +1,7 @@
 name: Postiz Post Monitor
 
 on:
-  schedule:
-    - cron: '0 */3 * * *'
+  # Postiz ended Nov 30, 2026 (user posts by hand now): no automatic runs. Manual only.
   workflow_dispatch:
 
 jobs:

@@ -1,8 +1,7 @@
 name: Social Duplicate Post Check
 
 on:
-  schedule:
-    - cron: '0 6 * * *'
+  # Postiz ended Nov 30, 2026 (user posts by hand now): no automatic runs. Manual only.
   workflow_dispatch:
 
 jobs:

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
 import { Resend } from "resend";
-import { addToAudience } from "@/lib/audience";
+import { addToAudience, SEGMENTS } from "@/lib/audience";
 import { getShippingRate } from "@/lib/shipping";
 import { sendGa4Purchase } from "@/lib/ga4-purchase";
 import { socialRowHtml } from "@/lib/emailSocial";
@@ -38,6 +38,9 @@ export async function POST(req: NextRequest) {
     const productName   = session.metadata?.productName;
     const productId     = session.metadata?.productId;
     const FROM          = process.env.RESEND_FROM_EMAIL;
+
+    // Abandoned checkout: they typed their address into Stripe, so keep it on file (General segment).
+    if (customerEmail) await addToAudience(SEGMENTS.general, customerEmail, session.customer_details?.name ?? undefined);
 
     if (customerEmail && productName && FROM) {
       const productUrl = productId
@@ -91,6 +94,11 @@ export async function POST(req: NextRequest) {
     const measurementNote = session.metadata?.measurementNote ?? "";
     const customerEmail = session.customer_details?.email ?? "—";
     const customerName  = session.customer_details?.name ?? "—";
+
+    // Save the buyer's address FIRST, before any lookup or email that could fail and skip it.
+    if (customerEmail !== "—") {
+      await addToAudience(SEGMENTS.customers, customerEmail, session.collected_information?.shipping_details?.name || customerName);
+    }
     // Owner email shows where the parcel goes: the shipping address the buyer entered, not the
     // card-holder's billing address (they differ on gift orders). Falls back to billing.
     const address       = session.collected_information?.shipping_details?.address || session.customer_details?.address;
@@ -191,10 +199,6 @@ export async function POST(req: NextRequest) {
           </div>
         `,
       }).catch(e => console.error("Customer confirmation email failed:", e));
-    }
-
-    if (customerEmail !== "—") {
-      await addToAudience(process.env.RESEND_CUSTOMER_SEGMENT_ID, customerEmail, shippingName);
     }
 
     // Owner notification

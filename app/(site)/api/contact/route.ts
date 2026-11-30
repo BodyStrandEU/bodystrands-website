@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
+import { addToAudience, SEGMENTS } from "@/lib/audience";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -32,6 +33,11 @@ export async function POST(request: NextRequest) {
   if (!emailRegex.test(email)) {
     return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
   }
+
+  // Keep every real sender's address on file (General segment, separate from the marketing
+  // segments). Saved BEFORE the owner email is sent so a send failure never loses the address.
+  // Bots (honeypot above) are never stored.
+  await addToAudience(SEGMENTS.general, email, name);
 
   const safeName    = escapeHtml(name);
   const safeEmail   = escapeHtml(email);

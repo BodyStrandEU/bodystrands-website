@@ -44,8 +44,29 @@ function checkAuth(req: NextRequest) {
 export async function GET(req: NextRequest) {
   if (!checkAuth(req)) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
-  const sessions = await stripe.checkout.sessions.list({ limit: 50 });
-  const paid = sessions.data.filter(s => s.payment_status === "paid");
+  // Stripe lists EVERY checkout session (abandoned carts and expired ones too), so a fixed
+  // "latest 50" showed only ~8-10 paid orders. Page through until we have enough paid ones;
+  // `after` (a session id) continues from where the last page stopped. (Nov 28, 2026)
+  const url = new URL(req.url);
+  const want = Math.min(Math.max(Number(url.searchParams.get("count")) || 25, 1), 50);
+  let cursor: string | undefined = url.searchParams.get("after") || undefined;
+  const paid: Stripe.Checkout.Session[] = [];
+  let more = true;
+  for (let pages = 0; more && paid.length < want && pages < 6; pages++) {
+    const res: Stripe.ApiList<Stripe.Checkout.Session> = await stripe.checkout.sessions.list({
+      limit: 100,
+      ...(cursor ? { starting_after: cursor } : {}),
+    });
+    let consumed = 0;
+    for (const s of res.data) {
+      if (paid.length >= want) break;
+      consumed++;
+      cursor = s.id;
+      if (s.payment_status === "paid") paid.push(s);
+    }
+    more = consumed < res.data.length || res.has_more;
+  }
+  const nextCursor = more ? cursor ?? null : null;
 
   const orders = await Promise.all(paid.map(async (s) => {
     const cd   = s.customer_details;
@@ -57,10 +78,12 @@ export async function GET(req: NextRequest) {
     let trackingSentAt: string | null = null;
     let trackingCarrier: string | null = null;
     let reviewRequestedAt: string | null = null;
+    let refundedAmount = 0;
 
     if (typeof s.payment_intent === "string") {
       try {
-        const pi = await stripe.paymentIntents.retrieve(s.payment_intent);
+        const pi = await stripe.paymentIntents.retrieve(s.payment_intent, { expand: ["latest_charge"] });
+        if (pi.latest_charge && typeof pi.latest_charge === "object") refundedAmount = pi.latest_charge.amount_refunded / 100;
         trackingNumber    = pi.metadata?.tracking_number ?? null;
         trackingSentAt    = pi.metadata?.tracking_sent_at ?? null;
         trackingCarrier   = pi.metadata?.tracking_carrier ?? null;
@@ -97,10 +120,11 @@ export async function GET(req: NextRequest) {
       trackingSentAt,
       trackingCarrier,
       reviewRequestedAt,
+      refundedAmount,
     };
   }));
 
-  return NextResponse.json({ orders });
+  return NextResponse.json({ orders, nextCursor });
 }
 
 export async function POST(req: NextRequest) {

@@ -10745,7 +10745,7 @@
     "featured": false,
     "active": true,
     "images": [
-      "/images/products/94f0c528-f0bb-485b-8a2d-ea11da99e1f3.png"
+      "/images/products/953fef1e-e9e0-44ec-bafc-4ea0dd0e9ba6.png"
     ],
     "variants": [
       "Gold Tone",
@@ -10754,19 +10754,21 @@
     "altText": "Gold and silver stainless steel mirror link barefoot sandal, adjustable ankle to toe foot chain",
     "dateAdded": "2026-08-26T09:00:00-04:00",
     "gallery": [
-      "/images/products/94f0c528-f0bb-485b-8a2d-ea11da99e1f3.png",
+      "/images/products/953fef1e-e9e0-44ec-bafc-4ea0dd0e9ba6.png",
+      "/images/products/8c2dbdd7-0ceb-4132-8d8b-3c932e19f22f.png",
+      "/images/products/6873d90f-a64e-45c5-97c2-ccbfa09c432d.png",
       "/images/products/c4633294-11a2-4344-b2c1-ab7754b9773d.png",
       "/images/products/watermarked_img_5216291070479054344.jpg",
-      "/images/products/6873d90f-a64e-45c5-97c2-ccbfa09c432d.png",
-      "/images/products/be89b88a-4550-4ad4-ba5b-3275a6414c91.png"
+      "/images/products/be89b88a-4550-4ad4-ba5b-3275a6414c91.png",
+      "/images/products/IMG_5739.jpeg"
     ],
     "variantHeroes": {
-      "Gold Tone": "/images/products/94f0c528-f0bb-485b-8a2d-ea11da99e1f3.png",
+      "Gold Tone": "/images/products/6873d90f-a64e-45c5-97c2-ccbfa09c432d.png",
       "Silver Tone": "/images/products/c4633294-11a2-4344-b2c1-ab7754b9773d.png"
     },
     "variantVideos": {
-      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/98444c0ee9bbab872e540cc432c1f3f2/downloads/default.mp4",
-      "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/98444c0ee9bbab872e540cc432c1f3f2/downloads/default.mp4"
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c552816930d12574172b55e5848ebb1a/downloads/default.mp4",
+      "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c552816930d12574172b55e5848ebb1a/downloads/default.mp4"
     },
     "sizeGuideImage": "/images/products/be89b88a-4550-4ad4-ba5b-3275a6414c91.png"
   },

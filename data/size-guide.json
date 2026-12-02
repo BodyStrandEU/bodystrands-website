@@ -240,16 +240,23 @@
   {
     "productId": "pearl-hand-chain",
     "category": "Hand Chains",
-    "region": "finger",
-    "minCm": 5.2,
-    "maxCm": 5.8
+    "region": "wrist",
+    "minCm": 13.0,
+    "maxCm": 21.0
   },
   {
     "productId": "silver-finger-hand-chain",
     "category": "Hand Chains",
-    "region": "finger",
-    "minCm": 5.2,
-    "maxCm": 5.8
+    "region": "wrist",
+    "minCm": 13.0,
+    "maxCm": 21.0
+  },
+  {
+    "productId": "mirror-link-hand-chain",
+    "category": "Hand Chains",
+    "region": "wrist",
+    "minCm": 13.0,
+    "maxCm": 21.0
   },
   {
     "productId": "bridal-forehead-chain",

@@ -13088,5 +13088,83 @@
       "Gold Tone": "/images/products/01f29dde-d54f-429e-a7a3-d54bb9090540.png"
     },
     "sizeGuideImage": "/images/products/e3633156-6fdc-4575-ac77-f86e0c84af9c.png"
+  },
+  {
+    "id": "cz-tennis-hand-chain",
+    "name": "CZ Tennis Hand Chain",
+    "price": 40,
+    "currency": "EUR",
+    "category": "Hand Chains",
+    "description": "A dainty gold hand chain with a sparkling cubic zirconia tennis-style strand that runs from a finger ring across the back of your hand to a fine wrist chain. Wedding hand jewelry, a bridal accessory, or an everyday sparkle, in three wrist sizes.",
+    "fullDescription": "CZ hand chain for women in gold: a sparkling cubic zirconia hand bracelet linking a ring to your wrist. Wedding hand jewelry and a bridal finger bracelet gift.\n\nThis handmade gold hand chain has a delicate cubic zirconia tennis-style strand that runs across the back of your hand, from a dainty finger ring to a fine wrist chain. Wear it as wedding hand jewelry, with a boho festival outfit, at prom, or for a romantic touch every day. It's a lovely bridal accessory, bridesmaid gift or treat for yourself.\n\nHandcrafted from nickel-free stainless steel with an 18K PVD gold plated finish. Lightweight and comfortable, with an adjustable extension chain so it stays secure all day.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds.\n\nMaterials: 18K PVD gold plated stainless steel, nickel-free\nStones: Cubic zirconia (CZ), 2 mm tennis-style strand\nFinish: Gold\n\nSizing\nRing: 6 cm (2.4\")\nMiddle strand: 9 cm (3.5\") — the CZ strand across the back of your hand, from the ring to the wrist chain\nWrist chain: Small 15 cm · Medium 17 cm · Large 19 cm (5.9\" · 6.7\" · 7.5\"), each with a 4 cm (1.6\") adjustable extension\nFits wrists of about 13–17 cm (Small), 15–19 cm (Medium), 17–21 cm (Large)\n\nNeed a different size? Message us your wrist and ring finger measurements and we'll custom tailor it to your size, free of charge. If you're happy with a standard size, that's completely fine too — all three sizes fit most wrists comfortably.\n\nHow to choose your wrist size: measure your wrist with a soft tape measure, or wrap a strip of paper around it and measure the strip. A hand chain sits a little closer to the wrist than a bracelet, so pick the size whose range includes your wrist measurement. If you're between two sizes, choose the larger one. The extension chain lets you tighten it, but a chain that's too short can't be made longer.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nKeep it away from water, perfume and lotions.\nStore in an airtight container when not in use.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "18K PVD gold plated stainless steel, nickel-free"
+      },
+      {
+        "label": "Stones",
+        "value": "Cubic zirconia (CZ), 2 mm tennis-style strand"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Ring",
+        "value": "6 cm (2.4\")"
+      },
+      {
+        "label": "Middle Strand",
+        "value": "9 cm (3.5\") (the CZ strand across the back of the hand, ring to wrist chain)"
+      },
+      {
+        "label": "Wrist Sizes",
+        "value": "Small 15 cm (5.9\") · Medium 17 cm (6.7\") · Large 19 cm (7.5\") — each with a 4 cm (1.6\") extension"
+      },
+      {
+        "label": "Extension Chain",
+        "value": "+4 cm (1.6\") adjustable, included with every size"
+      },
+      {
+        "label": "Custom Sizing",
+        "value": "Message us your wrist and ring finger measurements — we'll tailor it to your size, free of charge"
+      },
+      {
+        "label": "Occasion",
+        "value": "Bridal, wedding, bridesmaid, prom, everyday"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth after each wear. Keep away from water, perfume and lotions. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "featured": false,
+    "active": false,
+    "images": [],
+    "gallery": [],
+    "variants": [
+      "Gold Tone"
+    ],
+    "variantGroups": [
+      {
+        "label": "Wrist Size",
+        "type": "options",
+        "options": [
+          "Small · 15 cm + 4 cm (wrist 13–17 cm)",
+          "Medium · 17 cm + 4 cm (wrist 15–19 cm)",
+          "Large · 19 cm + 4 cm (wrist 17–21 cm)"
+        ]
+      }
+    ],
+    "altText": "Gold CZ tennis hand chain with cubic zirconia strand linking a finger ring to a wrist chain, wedding hand jewelry",
+    "dateAdded": "2026-12-02T15:28:19.724Z",
+    "giftTags": [
+      "bridal"
+    ]
   }
 ]

@@ -4798,7 +4798,7 @@
     "currency": "EUR",
     "category": "Hand Chains",
     "description": "Your bridal hand detail, in pearl. This dainty gold pearl hand chain drapes from wrist to finger — a delicate, luminous accessory for weddings, boho occasions, and any look that deserves a finishing touch.",
-    "fullDescription": "Pearl accents trace the chain from bracelet to ring, creating a luminous hand harness that sits beautifully in wedding photos and feels completely effortless to wear.\n\nHandcrafted in gold-tone stainless steel with pearl detailing. Durable and tarnish-resistant — built to keep its shine. A unique bridal accessory that adds something genuinely special to a wedding look.\n\nSizing\nRing: 6 cm (2.4\")\nMiddle strand: 9 cm (3.5\") — runs across the back of your hand\nWrist chain: Small 15 cm · Medium 17 cm · Large 19 cm (5.9\" · 6.7\" · 7.5\"), each with a 4 cm (1.6\") adjustable extension\nFits wrists of about 13–17 cm (Small), 15–19 cm (Medium), 17–21 cm (Large)\n\nNeed a different size? Message us your wrist and ring finger measurements and we'll custom tailor it to your size, free of charge. If you're happy with a standard size, that's completely fine too — all three sizes fit most wrists comfortably.",
+    "fullDescription": "Pearl accents trace the chain from bracelet to ring, creating a luminous hand harness that sits beautifully in wedding photos and feels completely effortless to wear.\n\nHandcrafted in gold-tone stainless steel with pearl detailing. Durable and tarnish-resistant — built to keep its shine. A unique bridal accessory that adds something genuinely special to a wedding look.\n\nNeed a different ring size? Message us after checkout — we'll custom make it to your exact fit for free.",
     "specs": [
       {
         "label": "Material",
@@ -4809,24 +4809,20 @@
         "value": "Pearl hand chain / slave bracelet"
       },
       {
-        "label": "Ring",
-        "value": "6 cm (2.4\")"
-      },
-      {
-        "label": "Middle Strand",
-        "value": "9 cm (3.5\") (runs across the back of the hand, ring to wrist chain)"
-      },
-      {
-        "label": "Wrist Sizes",
-        "value": "Small 15 cm (5.9\") · Medium 17 cm (6.7\") · Large 19 cm (7.5\") — each with a 4 cm (1.6\") extension"
-      },
-      {
-        "label": "Extension Chain",
-        "value": "+4 cm (1.6\") adjustable, included with every size"
+        "label": "Ring Size",
+        "value": "US 6 / EU 52 (5.18 cm (2\")) · US 7 / EU 54 (5.40 cm (2.1\")) · US 8 / EU 57 (5.61 cm (2.2\")) · US 9 / EU 59 (5.82 cm (2.3\"))"
       },
       {
         "label": "Custom Sizing",
-        "value": "Message us your wrist and ring finger measurements — we'll tailor it to your size, free of charge"
+        "value": "Message us after checkout — we'll make your exact size for free"
+      },
+      {
+        "label": "Bracelet Length",
+        "value": "16.5 cm (6.5\") + 4 cm (1.6\") extender (16.5–20.5 cm (6.5\"–8.1\") total)"
+      },
+      {
+        "label": "Connector Chain",
+        "value": "9 cm (3.5\") (wrist to finger)"
       },
       {
         "label": "Occasion",
@@ -4850,12 +4846,13 @@
     "sizeGuideImage": "/images/products/e74618f9-4a4e-46b3-ae01-de8fac43112e.jpeg",
     "variantGroups": [
       {
-        "label": "Wrist Size",
+        "label": "Ring Size",
         "type": "options",
         "options": [
-          "Small · 15 cm + 4 cm (wrist 13–17 cm)",
-          "Medium · 17 cm + 4 cm (wrist 15–19 cm)",
-          "Large · 19 cm + 4 cm (wrist 17–21 cm)"
+          "US 6 / EU 52 · 5.18 cm / 2\"",
+          "US 7 / EU 54 · 5.40 cm / 2.1\"",
+          "US 8 / EU 57 · 5.61 cm / 2.2\"",
+          "US 9 / EU 59 · 5.82 cm / 2.3\""
         ]
       }
     ],
@@ -6876,7 +6873,7 @@
     "currency": "EUR",
     "category": "Hand Chains",
     "description": "This delicate stainless steel hand chain is the kind of detail that does the talking for you — a dainty rolo chain that drapes gracefully from wrist to finger for a barely-there feel that's impossible to ignore.",
-    "fullDescription": "Whether you're finishing a boho festival look, searching for unique bridal jewelry, or just want something romantic for everyday wear, this piece sits effortlessly on the back of your hand and elevates everything.\n\nHandcrafted from durable, tarnish-resistant stainless steel so your new favourite accessory keeps its shine — no fading, no tarnishing, no fuss. Available in Gold Tone and Silver Tone.\n\nSizing\nRing: 6 cm (2.4\")\nMiddle strand: 9 cm (3.5\") — runs across the back of your hand\nWrist chain: Small 15 cm · Medium 17 cm · Large 19 cm (5.9\" · 6.7\" · 7.5\"), each with a 4 cm (1.6\") adjustable extension\nFits wrists of about 13–17 cm (Small), 15–19 cm (Medium), 17–21 cm (Large)\n\nNeed a different size? Message us your wrist and ring finger measurements and we'll custom tailor it to your size, free of charge. If you're happy with a standard size, that's completely fine too — all three sizes fit most wrists comfortably.",
+    "fullDescription": "Whether you're finishing a boho festival look, searching for unique bridal jewelry, or just want something romantic for everyday wear, this piece sits effortlessly on the back of your hand and elevates everything.\n\nHandcrafted from durable, tarnish-resistant stainless steel so your new favourite accessory keeps its shine — no fading, no tarnishing, no fuss. Available in Gold Tone and Silver Tone.\n\nNeed a different size? Message us after checkout — we'll custom make it to your exact fit for free.",
     "specs": [
       {
         "label": "Material",
@@ -6887,24 +6884,20 @@
         "value": "Gold Tone / Silver Tone"
       },
       {
-        "label": "Ring",
-        "value": "6 cm (2.4\")"
-      },
-      {
-        "label": "Middle Strand",
-        "value": "9 cm (3.5\") (runs across the back of the hand, ring to wrist chain)"
-      },
-      {
-        "label": "Wrist Sizes",
-        "value": "Small 15 cm (5.9\") · Medium 17 cm (6.7\") · Large 19 cm (7.5\") — each with a 4 cm (1.6\") extension"
-      },
-      {
-        "label": "Extension Chain",
-        "value": "+4 cm (1.6\") adjustable, included with every size"
+        "label": "Ring Size",
+        "value": "US 6 / EU 52 (5.18 cm (2\")) · US 7 / EU 54 (5.40 cm (2.1\")) · US 8 / EU 57 (5.61 cm (2.2\")) · US 9 / EU 59 (5.82 cm (2.3\"))"
       },
       {
         "label": "Custom Sizing",
-        "value": "Message us your wrist and ring finger measurements — we'll tailor it to your size, free of charge"
+        "value": "Message us after checkout — we'll make your exact size for free"
+      },
+      {
+        "label": "Bracelet Length",
+        "value": "16.5 cm (6.5\") + 4 cm (1.6\") extender (16.5–20.5 cm (6.5\"–8.1\") total)"
+      },
+      {
+        "label": "Connector Chain",
+        "value": "9 cm (3.5\") (wrist to finger)"
       },
       {
         "label": "Waterproof",
@@ -6948,12 +6941,13 @@
     "sizeGuideImage": "/images/products/e74618f9-4a4e-46b3-ae01-de8fac43112e.jpeg",
     "variantGroups": [
       {
-        "label": "Wrist Size",
+        "label": "Ring Size",
         "type": "options",
         "options": [
-          "Small · 15 cm + 4 cm (wrist 13–17 cm)",
-          "Medium · 17 cm + 4 cm (wrist 15–19 cm)",
-          "Large · 19 cm + 4 cm (wrist 17–21 cm)"
+          "US 6 / EU 52 · 5.18 cm / 2\"",
+          "US 7 / EU 54 · 5.40 cm / 2.1\"",
+          "US 8 / EU 57 · 5.61 cm / 2.2\"",
+          "US 9 / EU 59 · 5.82 cm / 2.3\""
         ]
       }
     ],
@@ -10651,7 +10645,7 @@
     "currency": "EUR",
     "category": "Hand Chains",
     "description": "A delicate mirror-link hand chain that wraps from finger to wrist — dainty, minimalist, and adjustable, in gold-tone or silver-tone stainless steel.",
-    "fullDescription": "Add a touch of elegant boho charm to your everyday look with this handmade stainless steel hand chain. Perfect for layering with your favorite rings, dressing up a night out, or wearing solo for effortless everyday elegance, this delicate hand jewelry gracefully wraps from your finger to your wrist for a stunning, minimalist look. Crafted to be lightweight and comfortable, it features an easily adjustable chain to ensure a secure, custom fit for all-day wear. Whether you choose the sleek silver-tone or warm gold-tone finish, this versatile piece brings effortless, dainty style to any outfit, year-round.\n\nMaterials: Stainless steel (gold-tone or silver-tone)\nChain Width: 2mm — delicate, lightweight, and comfortable\nExtension Chain: +4cm (1.6\") adjustable\nFit: Adjustable design to suit various hand sizes securely\n\nSizing\nRing: 6 cm (2.4\")\nMiddle strand: 9 cm (3.5\") — runs across the back of your hand\nWrist chain: Small 15 cm · Medium 17 cm · Large 19 cm (5.9\" · 6.7\" · 7.5\"), each with a 4 cm (1.6\") adjustable extension\nFits wrists of about 13–17 cm (Small), 15–19 cm (Medium), 17–21 cm (Large)\n\nNeed a different size? Message us your wrist and ring finger measurements and we'll custom tailor it to your size, free of charge. If you're happy with a standard size, that's completely fine too — all three sizes fit most wrists comfortably.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
+    "fullDescription": "Add a touch of elegant boho charm to your everyday look with this handmade stainless steel hand chain. Perfect for layering with your favorite rings, dressing up a night out, or wearing solo for effortless everyday elegance, this delicate hand jewelry gracefully wraps from your finger to your wrist for a stunning, minimalist look. Crafted to be lightweight and comfortable, it features an easily adjustable chain to ensure a secure, custom fit for all-day wear. Whether you choose the sleek silver-tone or warm gold-tone finish, this versatile piece brings effortless, dainty style to any outfit, year-round.\n\nMaterials: Stainless steel (gold-tone or silver-tone)\nChain Width: 2mm — delicate, lightweight, and comfortable\nExtension Chain: +4cm (1.6\") adjustable\nFit: Adjustable design to suit various hand sizes securely\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
     "specs": [
       {
         "label": "Material",
@@ -10664,26 +10658,6 @@
       {
         "label": "Chain Width",
         "value": "2mm"
-      },
-      {
-        "label": "Ring",
-        "value": "6 cm (2.4\")"
-      },
-      {
-        "label": "Middle Strand",
-        "value": "9 cm (3.5\") (runs across the back of the hand, ring to wrist chain)"
-      },
-      {
-        "label": "Wrist Sizes",
-        "value": "Small 15 cm (5.9\") · Medium 17 cm (6.7\") · Large 19 cm (7.5\") — each with a 4 cm (1.6\") extension"
-      },
-      {
-        "label": "Extension Chain",
-        "value": "+4 cm (1.6\") adjustable, included with every size"
-      },
-      {
-        "label": "Custom Sizing",
-        "value": "Message us your wrist and ring finger measurements — we'll tailor it to your size, free of charge"
       },
       {
         "label": "Care",
@@ -10705,12 +10679,11 @@
     ],
     "variantGroups": [
       {
-        "label": "Wrist Size",
-        "type": "options",
+        "label": "Size",
         "options": [
-          "Small · 15 cm + 4 cm (wrist 13–17 cm)",
-          "Medium · 17 cm + 4 cm (wrist 15–19 cm)",
-          "Large · 19 cm + 4 cm (wrist 17–21 cm)"
+          "16.5 CM (6.5\")",
+          "17.8 CM (7\")",
+          "19.1 CM (7.5\")"
         ]
       }
     ],
@@ -10723,14 +10696,14 @@
       "/images/products/de94cff0-7a21-4601-9b96-4bc8d73c9980.png",
       "/images/products/ff07b108-6785-46bf-8252-d6d6cc4c3fa2.png",
       "/images/products/40ad8d0e-77df-49c4-9411-274f9ecea4c2.png",
-      "/images/products/ae323020-4940-43e5-a25b-6d57f6f3f868.png",
-      "/images/products/IMG_4783.jpeg"
+      "/images/products/IMG_4783.jpeg",
+      "/images/products/e74618f9-4a4e-46b3-ae01-de8fac43112e.jpeg"
     ],
     "variantHeroes": {
       "Gold Tone": "/images/products/f4e410d2-9b9b-4d85-8f25-b6cc04cf3c89.png",
       "Silver Tone": "/images/products/5298a683-1c98-40b2-afa9-d9cc626339ee.png"
     },
-    "sizeGuideImage": "/images/products/ae323020-4940-43e5-a25b-6d57f6f3f868.png",
+    "sizeGuideImage": "/images/products/e74618f9-4a4e-46b3-ae01-de8fac43112e.jpeg",
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/08336c221fb6c43b66b11cce15ec1e9c/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/08336c221fb6c43b66b11cce15ec1e9c/downloads/default.mp4"

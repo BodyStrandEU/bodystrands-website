@@ -13091,7 +13091,7 @@
   },
   {
     "id": "bridal-cz-hand-chain",
-    "name": "Bridal CZ Hand Chain",
+    "name": "Cubic Zirconia Hand Chain",
     "price": 40,
     "currency": "EUR",
     "category": "Hand Chains",
@@ -13148,9 +13148,18 @@
       }
     ],
     "featured": false,
-    "active": false,
-    "images": [],
-    "gallery": [],
+    "active": true,
+    "images": [
+      "/images/products/c5202686-4b68-4aca-a140-7240bdee6b18.png"
+    ],
+    "gallery": [
+      "/images/products/c5202686-4b68-4aca-a140-7240bdee6b18.png",
+      "/images/products/7f6a5c12-c425-4376-8f8b-4b4ce9a86903.png",
+      "/images/products/IMG_5889.jpeg",
+      "/images/products/746e02c9-eec0-40a0-90dd-14d6ccbf2f5b.png",
+      "/images/products/IMG_5884.jpeg",
+      "/images/products/e74618f9-4a4e-46b3-ae01-de8fac43112e.jpeg"
+    ],
     "variants": [
       "Gold Tone"
     ],
@@ -13169,6 +13178,10 @@
     "dateAdded": "2026-12-02T15:28:19.724Z",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "variantVideos": {
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2436e4ea4f4d207dd01165e20d651f2e/downloads/default.mp4"
+    },
+    "sizeGuideImage": "/images/products/e74618f9-4a4e-46b3-ae01-de8fac43112e.jpeg"
   }
 ]

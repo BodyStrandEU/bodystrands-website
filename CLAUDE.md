@@ -454,6 +454,7 @@ User agreed after comparing with Google's own guidance ("i think they have a poi
 5. **Never touch** pages ranking #1–2 or bringing clicks/sales.
 6. **Factual fixes any time:** prices, renamed/discontinued products, wrong claims.
 Every change still gets a date + reason (`seo-overrides.json` keeps `was` + `updated`).
+**Standing instruction (user, Dec 3, 2026): don't ask permission.** Whenever SEO is being reviewed (every ~3 months, or any time traffic/Search Console is looked at), check each page against the rules above and apply the rewrite yourself when it qualifies: page 1, lots of impressions, few clicks, and the current title has aged past the wait. Winners (pages with clicks or sales, or ranking #1–2) stay untouched. Use customer wording from the page's real Search Console queries, no filler words, and only true claims. "Never automatic" means no scheduled job rewriting on its own, not "ask first". Dec 3, 2026: Back Chains category + Y-Drop Back Necklace rewritten this way.
 
 ## SEO refresh rule — 3 months, never automatic (user decision, Oct 8, 2026)
 User, verbatim: "we will not change seo monthly automatically.. seo usually needs time so monitor whats not getting clicks or sales after 3 months then refresh those."

@@ -13186,7 +13186,7 @@
   },
   {
     "id": "bridal-cz-tennis-anklet",
-    "name": "Bridal CZ Tennis Anklet",
+    "name": "CZ Tennis Anklet",
     "price": 35,
     "currency": "EUR",
     "category": "Anklets",
@@ -13231,10 +13231,17 @@
       }
     ],
     "featured": false,
-    "active": false,
+    "active": true,
     "tailoredFitAvailable": true,
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/847dc517-0478-4aa5-9886-279d199b8962.png"
+    ],
+    "gallery": [
+      "/images/products/847dc517-0478-4aa5-9886-279d199b8962.png",
+      "/images/products/e4970562-be97-4fdf-862e-555de01ba65e.png",
+      "/images/products/95950474-36bc-4321-b7b5-461f2e7d9a5d.png",
+      "/images/products/33305a9d-9d79-4df3-8612-456dcccfa88f.png"
+    ],
     "variants": [
       "Gold Tone"
     ],
@@ -13251,6 +13258,10 @@
     "dateAdded": "2026-12-03T13:05:54.000Z",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "variantVideos": {
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c6eb56e9c410730c8fdbeb30568d7e52/downloads/default.mp4"
+    },
+    "sizeGuideImage": "/images/products/09f91e22-8b9d-440f-a634-ef5456199521.png"
   }
 ]

@@ -7,6 +7,7 @@ import BestSellersCarousel from "@/components/BestSellersCarousel";
 import InfoPillars from "@/components/InfoPillars";
 import StatCounter from "@/components/StatCounter";
 import ScrollReveal from "@/components/ScrollReveal";
+import SaleGate from "@/components/SaleGate";
 import HeroCarousel from "@/components/HeroCarousel";
 import StatementReveal from "@/components/StatementReveal";
 import ReviewsMarquee from "@/components/ReviewsMarquee";
@@ -127,9 +128,13 @@ export default function HomePage() {
 
         <ScrollReveal delay={100}>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-3">
-            {allTiles.map((tile, i) => (
-              <CategoryTile key={tile.label} tile={tile} priority={i < 4} />
-            ))}
+            {allTiles.map((tile, i) =>
+              tile.label === "Sale" ? (
+                <SaleGate key={tile.label}><CategoryTile tile={tile} priority={i < 4} /></SaleGate>
+              ) : (
+                <CategoryTile key={tile.label} tile={tile} priority={i < 4} />
+              )
+            )}
           </div>
         </ScrollReveal>
       </section>

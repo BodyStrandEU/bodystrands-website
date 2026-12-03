@@ -10,6 +10,7 @@ import Image from "next/image";
 import Link from "next/link";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { INSTAGRAM_URL, FACEBOOK_URL } from "@/lib/social";
+import SaleGate from "@/components/SaleGate";
 
 type NavLink = { href: string; label: string };
 
@@ -128,7 +129,7 @@ export default function MobileMenu({ open, onClose, categories }: { open: boolea
         <Row href="/men" onNavigate={onClose}>Men&apos;s Pieces</Row>
         <Section title="Collections" links={COLLECTIONS} onNavigate={onClose} />
         <Section title="Gifts" links={GIFTS} onNavigate={onClose} />
-        <Row href="/sales" onNavigate={onClose} accent>Sale</Row>
+        <SaleGate><Row href="/sales" onNavigate={onClose} accent>Sale</Row></SaleGate>
         <Row href="/blog" onNavigate={onClose}>Journal</Row>
 
         <div className="mt-8">

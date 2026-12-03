@@ -11,6 +11,7 @@ import { useCurrency } from "@/lib/currency-context";
 import MobileMenu from "@/components/MobileMenu";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { activeSale } from "@/lib/sale";
+import { useSalesLive } from "@/components/SaleGate";
 
 function WishlistIcon({ light }: { light?: boolean }) {
   const { ids } = useWishlist();
@@ -59,6 +60,7 @@ export default function Navbar() {
   const shippingLineFull  = shippingLine?.full  ?? `Free Shipping in Europe & North America Over ${format(50)}`;
   const shippingLineShort = shippingLine?.short ?? `Free Shipping Over ${format(50)}`;
 
+  const saleLive = useSalesLive();
   const [scrolled,    setScrolled]    = useState(false);
   const [menuOpen,    setMenuOpen]    = useState(false);
   const [shopOpen,    setShopOpen]    = useState(false);
@@ -293,7 +295,7 @@ export default function Navbar() {
               </div>
             </div>
 
-            {pages.map((link) => (
+            {pages.filter((link) => link.label !== "Sale" || saleLive).map((link) => (
               <Link
                 key={link.href}
                 href={link.href}

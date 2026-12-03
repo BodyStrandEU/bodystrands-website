@@ -55,5 +55,40 @@
     ],
     "impressions": 219,
     "updated": "2026-10-23"
+  },
+  "/shop?category=Back%20Chains": {
+    "title": "Back Necklaces & Back Chains from €30 | Bodystrands",
+    "description": "Back necklaces and back chains for backless dresses and wedding gowns. Pearl, dainty and bridal styles in gold or silver tone stainless steel, from €30.",
+    "was": {
+      "title": "Back Necklaces & Back Chain Jewelry for Backless Dresses | Bodystrands",
+      "description": "Dainty back chain necklaces and backdrop jewelry for backless dresses and wedding gowns. Tarnish-resistant stainless steel, handmade in Portugal and Canada."
+    },
+    "searches": [
+      "back chain",
+      "back chain necklace",
+      "back jewelry",
+      "back body chain",
+      "back jewelry for backless dress",
+      "back necklace silver"
+    ],
+    "impressions": 4014,
+    "updated": "2026-12-03"
+  },
+  "/shop/dainty-backdrop-back-necklace": {
+    "title": "Dainty Back Necklace, Gold or Silver, €45 | Bodystrands",
+    "description": "A dainty back necklace that drapes down your spine, for backless dresses, wedding gowns and bikinis. Gold or silver tone, three lengths, free resizing. €45.",
+    "was": {
+      "title": "Y-Drop Back Necklace | Backless Dress Chain | Bodystrands",
+      "description": "Gold tone stainless steel dainty backdrop back necklace for open-back outfits and beach wear"
+    },
+    "searches": [
+      "back necklace",
+      "back necklace gold",
+      "back chain necklace",
+      "back necklaces",
+      "backwards necklace"
+    ],
+    "impressions": 613,
+    "updated": "2026-12-03"
   }
 }

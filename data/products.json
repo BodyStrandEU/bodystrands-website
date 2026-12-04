@@ -13266,7 +13266,7 @@
   },
   {
     "id": "bridal-cz-barefoot-sandal",
-    "name": "Bridal CZ Barefoot Sandal",
+    "name": "CZ Barefoot Sandal",
     "price": 45,
     "currency": "EUR",
     "category": "Foot Chains",
@@ -13307,7 +13307,7 @@
       },
       {
         "label": "Care",
-        "value": "Wipe gently with a soft cloth. Remove before swimming. Store dry in an airtight container."
+        "value": "Wipe gently with a soft cloth. Store dry in an airtight container."
       },
       {
         "label": "Shipping",
@@ -13315,10 +13315,17 @@
       }
     ],
     "featured": false,
-    "active": false,
+    "active": true,
     "tailoredFitAvailable": true,
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/f448b6d4-2d63-4d86-81ce-430b1f7979d2.png"
+    ],
+    "gallery": [
+      "/images/products/f448b6d4-2d63-4d86-81ce-430b1f7979d2.png",
+      "/images/products/c49a53d8-f18c-45db-a16b-e82118455e47.png",
+      "/images/products/IMG_5853.jpeg",
+      "/images/products/595917b8-e3e4-4e8b-9a80-05d127e87a66.png"
+    ],
     "variants": [
       "Gold Tone"
     ],
@@ -13335,6 +13342,10 @@
     "dateAdded": "2026-12-04T13:28:08.551Z",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "variantVideos": {
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/11fec6bb48455e719b354436fb87bfda/downloads/default.mp4"
+    },
+    "sizeGuideImage": "/images/products/595917b8-e3e4-4e8b-9a80-05d127e87a66.png"
   }
 ]

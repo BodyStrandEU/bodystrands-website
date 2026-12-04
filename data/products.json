@@ -13263,5 +13263,78 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c6eb56e9c410730c8fdbeb30568d7e52/downloads/default.mp4"
     },
     "sizeGuideImage": "/images/products/09f91e22-8b9d-440f-a634-ef5456199521.png"
+  },
+  {
+    "id": "bridal-cz-barefoot-sandal",
+    "name": "Bridal CZ Barefoot Sandal",
+    "price": 45,
+    "currency": "EUR",
+    "category": "Foot Chains",
+    "description": "A dainty gold barefoot sandal with a sparkling cubic zirconia strand running from the ankle to a toe loop. A bridal foot chain for beach and destination weddings, and boho summer days.",
+    "fullDescription": "Gold barefoot sandal with a line of sparkling cubic zirconia running from ankle to toe. A fine gold chain circles the ankle, a CZ strand runs down the top of the foot, and a small loop sits around the second toe. Wear it barefoot on the beach, by the pool, or as a bridal foot chain for a beach or destination wedding.\n\nHandcrafted from nickel-free stainless steel with an 18K PVD gold plated finish. Lightweight and comfortable, with an adjustable extender chain so it stays secure all day.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds.\n\nProduct Details\nMaterial: 18K PVD gold plated stainless steel, nickel-free\nStones: Cubic zirconia (CZ), 2 mm tennis-style strand\nFinish: Gold (this piece is made in gold only)\n\nSizing\nAnklet chain: 21 cm (8.3\") plus a 6 cm (2.4\") adjustable extender tail\nMiddle strand: 12 cm (4.7\") — the CZ strand across the top of the foot, from the ankle chain to the toe loop\nToe loop: 8 cm (3.1\") circumference\nFit: Adjustable, suits most ankle and foot sizes\n\nNeed a different size? Message us your ankle measurement and we'll tailor it for you, free of charge.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nRemove before swimming in chlorinated or salt water to keep the shine.\nStore dry in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "18K PVD gold plated stainless steel, nickel-free"
+      },
+      {
+        "label": "Stones",
+        "value": "Cubic zirconia (CZ), 2 mm tennis-style strand"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Anklet Chain",
+        "value": "21 cm (8.3\") + 6 cm (2.4\") adjustable extender tail"
+      },
+      {
+        "label": "Middle Strand",
+        "value": "12 cm (4.7\") (the CZ strand across the top of the foot, ankle chain to toe loop)"
+      },
+      {
+        "label": "Toe Loop",
+        "value": "8 cm (3.1\") circumference"
+      },
+      {
+        "label": "Custom Sizing",
+        "value": "Message us your ankle measurement — we'll tailor it to your size, free of charge"
+      },
+      {
+        "label": "Occasion",
+        "value": "Bridal, beach wedding, destination wedding, boho, summer"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Remove before swimming. Store dry in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "featured": false,
+    "active": false,
+    "tailoredFitAvailable": true,
+    "images": [],
+    "gallery": [],
+    "variants": [
+      "Gold Tone"
+    ],
+    "variantGroups": [
+      {
+        "label": "Size",
+        "options": [
+          "Standard — 21 cm + 6 cm extension",
+          "Custom Size (add your ankle measurement below)"
+        ]
+      }
+    ],
+    "altText": "Dainty gold barefoot sandal with a cubic zirconia strand, a bridal foot chain and toe anklet for beach weddings",
+    "dateAdded": "2026-12-04T13:28:08.551Z",
+    "giftTags": [
+      "bridal"
+    ]
   }
 ]

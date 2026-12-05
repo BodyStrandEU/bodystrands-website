@@ -13395,10 +13395,18 @@
       }
     ],
     "featured": false,
-    "active": false,
+    "active": true,
     "tailoredFitAvailable": true,
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/e3b1ba43-a039-4c54-b887-75267742c763.png"
+    ],
+    "gallery": [
+      "/images/products/e3b1ba43-a039-4c54-b887-75267742c763.png",
+      "/images/products/8559d14e-daae-4e3d-aa08-2160c0bc645b.png",
+      "/images/products/50ff49e8-8263-49f7-b25b-ff78f7eb45dd.png",
+      "/images/products/IMG_5502.jpeg",
+      "/images/products/3227609d-752a-4838-86b1-7cff1ac16419.png"
+    ],
     "variants": [
       "Gold Tone"
     ],
@@ -13418,6 +13426,9 @@
     "dateAdded": "2026-12-05T15:16:54.883Z",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "variantVideos": {
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/22306aba8d1f5690e79834a14d39739b/downloads/default.mp4"
+    }
   }
 ]

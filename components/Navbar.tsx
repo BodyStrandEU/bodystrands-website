@@ -130,7 +130,7 @@ export default function Navbar() {
                   {sale.name}&nbsp;&nbsp;·&nbsp;&nbsp;{sale.percent}% off storewide
                 </span>
                 <span className="block text-[0.5rem] sm:text-[0.55rem] tracking-[0.2em] uppercase text-[#FDF9F7]/80 mt-0.5">
-                  Ends {sale.endLabel}&nbsp;&nbsp;·&nbsp;&nbsp;Shop the sale
+                  {sale.endLabel ? <>Ends {sale.endLabel}&nbsp;&nbsp;·&nbsp;&nbsp;</> : null}Shop the sale
                 </span>
               </Link>
             ) : (

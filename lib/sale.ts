@@ -18,7 +18,7 @@ export const SALE_PHASES: SalePhase[] = [
   { name: "Cyber Monday", percent: 25, start: "2026-11-30T00:00:00Z", end: "2026-11-30T23:59:59Z", endLabel: "Monday midnight" },
   // Dec 5 2026 (user): 20% storewide, no end date for now, no email campaign. To stop it,
   // remove this line (or set `end` to a past date) and push to main.
-  { name: "Limited Time Sale", percent: 20, start: "2026-12-05T00:00:00Z", end: "2099-12-31T23:59:59Z" },
+  { name: "Limited Sale", percent: 20, start: "2026-12-05T00:00:00Z", end: "2099-12-31T23:59:59Z" },
 ];
 
 export function activeSale(now: number = Date.now()): SalePhase | null {

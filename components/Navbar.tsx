@@ -127,11 +127,13 @@ export default function Navbar() {
             {sale ? (
               <Link href="/sales" className="block text-center py-3 px-4 text-[#FDF9F7]">
                 <span className="block text-[0.7rem] sm:text-[0.8rem] font-medium tracking-[0.18em] sm:tracking-[0.28em] uppercase">
-                  {sale.name}&nbsp;&nbsp;·&nbsp;&nbsp;{sale.percent}% off storewide
+                  {sale.name}&nbsp;&nbsp;·&nbsp;&nbsp;{sale.percent}% off{sale.endLabel ? " storewide" : ""}
                 </span>
-                <span className="block text-[0.5rem] sm:text-[0.55rem] tracking-[0.2em] uppercase text-[#FDF9F7]/80 mt-0.5">
-                  {sale.endLabel ? <>Ends {sale.endLabel}&nbsp;&nbsp;·&nbsp;&nbsp;</> : null}Shop the sale
-                </span>
+                {sale.endLabel && (
+                  <span className="block text-[0.5rem] sm:text-[0.55rem] tracking-[0.2em] uppercase text-[#FDF9F7]/80 mt-0.5">
+                    Ends {sale.endLabel}&nbsp;&nbsp;·&nbsp;&nbsp;Shop the sale
+                  </span>
+                )}
               </Link>
             ) : (
               <p className="text-[0.52rem] tracking-[0.14em] sm:tracking-[0.22em] whitespace-nowrap uppercase text-[#E8B4A8]/70 text-center py-2.5 px-4">

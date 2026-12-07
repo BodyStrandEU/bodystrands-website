@@ -16,6 +16,8 @@ const SWATCH_COLORS: Record<string, string> = {
   "Silver Tone": "#A8A8A8",
   "White":       "#EFEAE4",
   "Purple":      "#B79BD1",
+  "Pink":        "#E7A3BD",
+  "Red":         "#C23A4A",
 };
 
 export default function ProductCard({ product, priority = false, heroImageOverride }: { product: Product; priority?: boolean; heroImageOverride?: string }) {

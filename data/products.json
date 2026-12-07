@@ -13481,10 +13481,18 @@
         "value": "Dispatches within 1–2 business days"
       }
     ],
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/IMG_6036.jpg"
+    ],
+    "gallery": [
+      "/images/products/IMG_6036.jpg",
+      "/images/products/feb6d021-6607-4e31-b138-f28320f23e17.png",
+      "/images/products/7c08f785-7dcc-4e33-b9c8-ce324857f7b2.png",
+      "/images/products/7b915984-1ddd-41e4-b385-16a0c4d06b16.png",
+      "/images/products/1e234fa3-a71c-4aaa-9db3-3ea34d8e30d8.png"
+    ],
     "featured": false,
-    "active": false,
+    "active": true,
     "variants": [
       "Clear",
       "Lilac Pink"
@@ -13493,6 +13501,15 @@
     "dateAdded": "2026-12-07T14:00:00.000Z",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "variantHeroes": {
+      "Lilac Pink": "/images/products/IMG_6036.jpg",
+      "Clear": "/images/products/feb6d021-6607-4e31-b138-f28320f23e17.png"
+    },
+    "variantVideos": {
+      "Clear": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/aaef9f18dea080d157d9b78c5eb350b3/downloads/default.mp4",
+      "Lilac Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/aaef9f18dea080d157d9b78c5eb350b3/downloads/default.mp4"
+    },
+    "sizeGuideImage": "/images/products/135890d8-d3e2-4102-b4c9-7e973f94c4db.png"
   }
 ]

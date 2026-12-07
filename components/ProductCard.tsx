@@ -14,6 +14,8 @@ import { useCart } from "@/lib/cart";
 const SWATCH_COLORS: Record<string, string> = {
   "Gold Tone":   "#C8A84B",
   "Silver Tone": "#A8A8A8",
+  "White":       "#EFEAE4",
+  "Purple":      "#B79BD1",
 };
 
 export default function ProductCard({ product, priority = false, heroImageOverride }: { product: Product; priority?: boolean; heroImageOverride?: string }) {

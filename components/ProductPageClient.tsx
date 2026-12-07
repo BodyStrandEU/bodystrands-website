@@ -136,6 +136,8 @@ function StickyShippingLine({ price }: { price: number }) {
 const SWATCH_COLORS: Record<string, string> = {
   "Gold Tone": "#C8A84B",
   "Silver Tone": "#A8A8A8",
+  "White":       "#EFEAE4",
+  "Purple":      "#B79BD1",
 };
 
 export default function ProductPageClient({ product, setSlot }: { product: Product; setSlot?: ReactNode }) {

@@ -1,5 +1,326 @@
 [
   {
+    "date": "2026-12-07",
+    "researchModel": "claude-opus-5",
+    "trends": [
+      {
+        "name": "Tennis / CZ sparkle, shorter lengths",
+        "what": "Cubic zirconia and diamond-look tennis styles are rising, with shorter choker-length tennis necklaces growing fastest.",
+        "searches": [
+          "tennis necklace",
+          "tennis choker necklace",
+          "cubic zirconia tennis necklace",
+          "cz tennis bracelet",
+          "tennis anklet"
+        ],
+        "evidence": "PRYA's 2027 Jewellery Search Insights Report puts 'tennis necklace' at 9,900 UK searches/month, +22% year-on-year and +22% Aug→Oct, with 'tennis choker necklace' up 24% in both comparisons and shorter lengths named a 2027 watch item. Brilliant Earth's Jewelry Trends 2027 (updated 4 Dec 2026, by SVP of Merchandising Annie Chen) lists 'Timeless Diamonds' as trend #1 of 10. Caveat: PRYA is a retailer publishing its own keyword report.",
+        "sources": [
+          {
+            "name": "PRYA",
+            "url": "prya.co.uk/blogs/prya-blog/2027-jewellery-search-insights"
+          },
+          {
+            "name": "Brilliant Earth",
+            "url": "brilliantearth.com/guides/jewelry-trends/"
+          }
+        ],
+        "missing": [],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "cz-tennis-choker-necklace",
+          "cz-star-tennis-choker-necklace",
+          "cz-tennis-bracelet",
+          "bridal-cz-tennis-anklet",
+          "crystal-cz-belly-chain",
+          "bridal-cz-hand-chain",
+          "bridal-cz-barefoot-sandal"
+        ],
+        "idea": "Push the existing CZ tennis line hard — it's the best-matched rising trend in the catalog and has never been written about."
+      },
+      {
+        "name": "Pinky rings and fashion rings",
+        "what": "Small, discreet pinky rings and bolder fashion rings are trending into 2027.",
+        "searches": [
+          "pinky ring",
+          "pinky ring meaning",
+          "how to wear a pinky ring",
+          "birthstone ring"
+        ],
+        "evidence": "Who What Wear's Winter 2026 Jewellery Trends (published ~5 Dec 2026) lists 'Pinky Up' as trend #2, describing pinky rings as discreet but by no means shy. WWD reports the diamond pinky ring taking over in 2026. Brilliant Earth's 2027 list ends with 'Fashion Rings'. PRYA reports 'birthstone ring' averaging more than 6,000 searches/month and more than doubling year-on-year.",
+        "sources": [
+          {
+            "name": "Who What Wear",
+            "url": "whowhatwear.com/fashion/jewelry/winter-jewellery-trends-2026"
+          },
+          {
+            "name": "WWD",
+            "url": "wwd.com/fashion-news/fashion-scoops/diamond-pinky-ring-trend-1238934304/"
+          },
+          {
+            "name": "Brilliant Earth",
+            "url": "brilliantearth.com/guides/jewelry-trends/"
+          },
+          {
+            "name": "PRYA",
+            "url": "prya.co.uk/blogs/prya-blog/2027-jewellery-search-insights"
+          }
+        ],
+        "missing": [
+          "signet rings",
+          "chunky/wide bands",
+          "adjustable or small-size (pinky) sizing option",
+          "ring stacking sets"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "birthstone-ring",
+          "evil-eye-ring",
+          "rhodochrosite-ring"
+        ],
+        "idea": "Write the pinky ring guide around the three existing rings and use demand to test adjustable small-size bands."
+      },
+      {
+        "name": "Loud colour",
+        "what": "Electric pink, vivid blues and jewel tones are driving the 2027 jewellery palette.",
+        "searches": [
+          "pink jewelry",
+          "colourful beaded bracelet",
+          "jewel tone jewellery",
+          "colorful crystal necklace"
+        ],
+        "evidence": "eRank's Etsy Trends 2027 (~24 Nov 2026) describes a palette running from mossy green to electric pink with vivid blues, pinks and greens, and names 'colorful beaded bracelets with pearls' as a 2027 Etsy jewelry trend. Who What Wear's winter list has vibrancy as trend #5, noting colour is trickling into jewellery. Shipwreck Beads reports jewel tones for winter into spring 2027.",
+        "sources": [
+          {
+            "name": "eRank",
+            "url": "help.erank.com/blog/etsy-trends-2027/"
+          },
+          {
+            "name": "Who What Wear",
+            "url": "whowhatwear.com/fashion/jewelry/winter-jewellery-trends-2026"
+          },
+          {
+            "name": "Shipwreck Beads",
+            "url": "shipwreckbeads.com/blogs/news/bead-trends-winter-into-spring-2027"
+          }
+        ],
+        "missing": [
+          "enamel pieces",
+          "saturated red/cobalt/fuchsia statement pieces",
+          "bead-plus-pearl mixed bracelets"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "colorful-crystal-bead-choker",
+          "colorful-crystal-bead-bracelet",
+          "colorful-crystal-bead-anklet",
+          "pink-cross-choker"
+        ],
+        "idea": "Lead with pink for Valentine's and add a bead-and-pearl mixed bracelet to match the exact Etsy trend phrasing."
+      },
+      {
+        "name": "Earring stacks and sculptural earrings",
+        "what": "Stacked, dangling, mismatched and chandelier earrings are a high-volume rising category.",
+        "searches": [
+          "earring stack",
+          "dangling earrings",
+          "mixed metal earrings",
+          "chandelier earrings"
+        ],
+        "evidence": "PRYA: 'earring stack' averages 9,900 searches/month; 'dangling earrings' 5,400/month, +50% Aug→Oct; 'mixed metal earrings' +39% in both comparisons. Who What Wear's winter 2026 list opens with Sculptural Chandelier Earrings. eRank names mismatched silver and gemstone earrings for 2027.",
+        "sources": [
+          {
+            "name": "PRYA",
+            "url": "prya.co.uk/blogs/prya-blog/2027-jewellery-search-insights"
+          },
+          {
+            "name": "Who What Wear",
+            "url": "whowhatwear.com/fashion/jewelry/winter-jewellery-trends-2026"
+          },
+          {
+            "name": "eRank",
+            "url": "help.erank.com/blog/etsy-trends-2027/"
+          }
+        ],
+        "missing": [
+          "long drop/chandelier earrings",
+          "mismatched pairs",
+          "huggie/stacking sets",
+          "clip-on earrings",
+          "ear cuffs"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Enter earrings via clip-ons or ear cuffs, which fit the shop's non-piercing positioning."
+      },
+      {
+        "name": "Playful maximalism",
+        "what": "Bolder, chunkier statement jewellery is replacing quiet luxury for 2027.",
+        "searches": [
+          "maximalist jewelry",
+          "chunky silver chain necklace",
+          "statement jewelry 2027"
+        ],
+        "evidence": "Brilliant Earth's 2027 report lists 'Playful Maximalism' (#9 of 10). StyleCaster (~16 Nov 2026) says 2027 trends confirm we may be done with quiet luxury. eRank says jewellery is becoming more daring in 2027, often the main role in a look, and names a chunky silver chain necklace; eRank puts the Etsy keyword 'silver jewelry' at ~5,510 searches/month.",
+        "sources": [
+          {
+            "name": "Brilliant Earth",
+            "url": "brilliantearth.com/guides/jewelry-trends/"
+          },
+          {
+            "name": "StyleCaster",
+            "url": "stylecaster.com/fashion/fashion-trends/1234972832/2027-jewelry-trends/"
+          },
+          {
+            "name": "eRank",
+            "url": "help.erank.com/blog/etsy-trends-2027/"
+          }
+        ],
+        "missing": [
+          "chunky cuffs/bangles",
+          "heavy curb or chunky silver chain necklaces",
+          "oversized statement rings"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "maximalist-layered-necklace-stack",
+          "double-shoulder-chest-chain",
+          "double-thigh-belly-chain",
+          "curated-layered-necklace-stack"
+        ],
+        "idea": "Merchandise the maximalist stacks as a 2027 story and add weight to the range with a chunky chain piece."
+      },
+      {
+        "name": "Permanent-jewellery look chains",
+        "what": "Shoppers want welded-looking everyday chains, including waist chains and body chains worn over dresses.",
+        "searches": [
+          "permanent jewelry waist chain",
+          "body chain over dress",
+          "crystal body chain"
+        ],
+        "evidence": "TikTok carries dedicated topic/discovery pages for each phrase. This is the weakest evidence in the set — TikTok publishes no view counts on these pages, so treat as directional only.",
+        "sources": [
+          {
+            "name": "TikTok",
+            "url": "tiktok.com/discover/permanent-jewelry-waist-chain"
+          },
+          {
+            "name": "TikTok",
+            "url": "tiktok.com/discover/body-chain-over-dress"
+          },
+          {
+            "name": "TikTok",
+            "url": "tiktok.com/discover/crystal-body-chain"
+          }
+        ],
+        "missing": [
+          "welded permanent jewellery service"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "dainty-chain-bracelet",
+          "dainty-summer-belly-chain",
+          "silver-waterproof-belly-chain",
+          "pearl-chain-anklet"
+        ],
+        "idea": "Position the stainless and waterproof dainty chains as permanent-look pieces that still come off."
+      },
+      {
+        "name": "Geometric shapes",
+        "what": "Rigid, geometric forms — discs, mirror links, satellite chain — are returning after organic fluid shapes.",
+        "searches": [
+          "geometric jewellery trend 2027",
+          "geometric chain necklace",
+          "flat mirror link chain",
+          "disc coin choker"
+        ],
+        "evidence": "Who What Wear's Winter 2026 Jewellery Trends (5 Dec 2026) names Geometric Shapes as trend #4, explaining rigid shapes are returning after the era of organic, fluid, undulating forms.",
+        "sources": [
+          {
+            "name": "Who What Wear",
+            "url": "whowhatwear.com/fashion/jewelry/winter-jewellery-trends-2026"
+          }
+        ],
+        "missing": [],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "coin-disc-chain-choker",
+          "mirror-link-hand-chain",
+          "satellite-link-choker",
+          "mirror-link-waist-chain"
+        ],
+        "idea": "Reframe the disc, mirror-link and satellite pieces under a 2027 geometric trend post."
+      }
+    ],
+    "gaps": [],
+    "blogIdeas": [
+      {
+        "query": "how to wear a tennis necklace",
+        "why": "PRYA's 2027 search report has 'tennis necklace' at 9,900/mo and +22% YoY with the shorter tennis choker up 24%, and Brilliant Earth's 4 Dec 2026 report leads with Timeless Diamonds.",
+        "productIds": [
+          "cz-tennis-choker-necklace",
+          "cz-star-tennis-choker-necklace",
+          "cz-tennis-bracelet",
+          "bridal-cz-tennis-anklet"
+        ]
+      },
+      {
+        "query": "cubic zirconia vs diamond",
+        "why": "Brilliant Earth's 2027 report (updated 4 Dec 2026) puts diamonds and sparkle at #1 while PRYA shows CZ-led tennis searches climbing, so buyers want the look on January-sale budgets.",
+        "productIds": [
+          "crystal-cz-belly-chain",
+          "bridal-cz-hand-chain",
+          "bridal-cz-barefoot-sandal",
+          "cz-tennis-bracelet"
+        ]
+      },
+      {
+        "query": "pinky ring meaning",
+        "why": "Who What Wear named 'Pinky Up' one of six winter 2026 jewellery trends and WWD called the diamond pinky ring a takeover trend.",
+        "productIds": [
+          "evil-eye-ring",
+          "birthstone-ring",
+          "rhodochrosite-ring"
+        ]
+      },
+      {
+        "query": "february birth flower violet and primrose meaning",
+        "why": "It's the last gap in the monthly birth-flower series and must be live by mid-January, with Brilliant Earth naming 'Sentimental and Symbolic' a top-ten 2027 trend and eRank reporting personal-meaning pieces selling on Etsy.",
+        "productIds": [
+          "birth-flower-charm-necklace",
+          "birth-flower-anklet",
+          "birth-flower-charm-bracelet",
+          "script-initial-bracelet"
+        ]
+      },
+      {
+        "query": "pink jewelry trend",
+        "why": "eRank's Etsy Trends 2027 report (24 Nov 2026) builds its palette around electric pink and vivid colour, and Who What Wear says colour is now trickling into jewellery.",
+        "productIds": [
+          "pink-cross-choker",
+          "pink-cross-charm-bracelet",
+          "colorful-crystal-bead-choker",
+          "colorful-crystal-bead-bracelet"
+        ]
+      },
+      {
+        "query": "t bar necklace",
+        "why": "PRYA's report shows 't bar necklace' averaging more than 6,000 searches/month and more than doubling year-on-year — a higher-volume UK/EU term the existing toggle post can't rank for.",
+        "productIds": [
+          "chunky-toggle-cross-necklace",
+          "pearl-heart-toggle-necklace",
+          "coin-link-chain-belt"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "researchModel": "claude-opus-5",
     "trends": [

@@ -1,5 +1,202 @@
 [
   {
+    "query": "how to wear a tennis necklace",
+    "keywords": [
+      "tennis choker necklace gold",
+      "cubic zirconia tennis necklace layered",
+      "how to layer a tennis necklace with a pendant",
+      "tennis necklace with a scoop neckline",
+      "cz tennis anklet for a wedding"
+    ],
+    "productIds": [
+      "cz-tennis-choker-necklace",
+      "cz-star-tennis-choker-necklace",
+      "cz-tennis-bracelet",
+      "bridal-cz-tennis-anklet"
+    ],
+    "category": "Style Guide",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Bracelets",
+      "Anklets"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-07",
+    "why": "PRYA's 2027 search report has 'tennis necklace' at 9,900/mo and +22% YoY with the shorter tennis choker up 24%, and Brilliant Earth's 4 Dec 2026 report leads with Timeless Diamonds."
+  },
+  {
+    "query": "cubic zirconia vs diamond",
+    "keywords": [
+      "does cubic zirconia jewellery last",
+      "cz jewellery that doesn't tarnish",
+      "is cubic zirconia worth buying",
+      "cz hand chain for a bride",
+      "cubic zirconia belly chain"
+    ],
+    "productIds": [
+      "crystal-cz-belly-chain",
+      "bridal-cz-hand-chain",
+      "bridal-cz-barefoot-sandal",
+      "cz-tennis-bracelet"
+    ],
+    "category": "Care & Quality",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "productCategories": [
+      "Belly Chains",
+      "Hand Chains",
+      "Foot Chains",
+      "Bracelets"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-07",
+    "why": "Brilliant Earth's 2027 report (updated 4 Dec 2026) puts diamonds and sparkle at #1 while PRYA shows CZ-led tennis searches climbing, so buyers want the look on January-sale budgets."
+  },
+  {
+    "query": "pinky ring meaning",
+    "keywords": [
+      "how to wear a pinky ring woman",
+      "which hand pinky ring",
+      "pinky ring for small fingers",
+      "birthstone pinky ring",
+      "evil eye pinky ring"
+    ],
+    "productIds": [
+      "evil-eye-ring",
+      "birthstone-ring",
+      "rhodochrosite-ring"
+    ],
+    "category": "Style Guide",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "productCategories": [
+      "Rings"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-07",
+    "why": "Who What Wear named 'Pinky Up' one of six winter 2026 jewellery trends and WWD called the diamond pinky ring a takeover trend."
+  },
+  {
+    "query": "february birth flower violet and primrose meaning",
+    "keywords": [
+      "february birth flower necklace",
+      "violet flower meaning jewellery",
+      "primrose flower meaning",
+      "birth flower bracelet for a february birthday",
+      "personalised birth flower anklet"
+    ],
+    "productIds": [
+      "birth-flower-charm-necklace",
+      "birth-flower-anklet",
+      "birth-flower-charm-bracelet",
+      "script-initial-bracelet"
+    ],
+    "category": "Personalized Jewelry",
+    "months": [
+      1,
+      2
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Anklets",
+      "Bracelets"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-07",
+    "why": "It's the last gap in the monthly birth-flower series and must be live by mid-January, with Brilliant Earth naming 'Sentimental and Symbolic' a top-ten 2027 trend and eRank reporting personal-meaning pieces selling on Etsy."
+  },
+  {
+    "query": "pink jewelry trend",
+    "keywords": [
+      "pink cross necklace outfit",
+      "electric pink accessories 2027",
+      "pink and gold jewellery for valentines",
+      "colourful crystal bead choker",
+      "pink jewellery for spring"
+    ],
+    "productIds": [
+      "pink-cross-choker",
+      "pink-cross-charm-bracelet",
+      "colorful-crystal-bead-choker",
+      "colorful-crystal-bead-bracelet"
+    ],
+    "category": "Inspiration",
+    "months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Bracelets"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-07",
+    "why": "eRank's Etsy Trends 2027 report (24 Nov 2026) builds its palette around electric pink and vivid colour, and Who What Wear says colour is now trickling into jewellery."
+  },
+  {
+    "query": "t bar necklace",
+    "keywords": [
+      "t bar necklace meaning",
+      "gold t bar necklace with pendant",
+      "pearl t bar necklace",
+      "t bar toggle necklace outfit",
+      "how to layer a t bar necklace"
+    ],
+    "productIds": [
+      "chunky-toggle-cross-necklace",
+      "pearl-heart-toggle-necklace",
+      "coin-link-chain-belt"
+    ],
+    "category": "Style Guide",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "productCategories": [
+      "Necklaces"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-07",
+    "why": "PRYA's report shows 't bar necklace' averaging more than 6,000 searches/month and more than doubling year-on-year — a higher-volume UK/EU term the existing toggle post can't rank for."
+  },
+  {
     "query": "turquoise jewellery trend 2027",
     "keywords": [
       "pantone colour of the year 2027 aqua splash",

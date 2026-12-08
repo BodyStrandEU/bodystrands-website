@@ -12559,8 +12559,8 @@
     "price": 40,
     "currency": "EUR",
     "category": "Necklaces",
-    "description": "A slim 2mm line of round, diamond-look cubic zirconia stones that sits right at the collarbone. No pendant, no fuss, just sparkle you can wear every day.",
-    "fullDescription": "This tennis choker is for the girl who likes her sparkle simple. A slim 2mm line of round, diamond-look cubic zirconia stones sits right at the collarbone, with no pendant and no fuss. Handmade from stainless steel with an 18k gold PVD finish, it’s built to wear solo, layer, or stack every day, in the shower, at the gym, or at the wedding, without tarnishing or asking for attention it didn’t earn.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds. That’s why we call the style “diamond”, and why it can stay this affordable.\n\nMaterials: Stainless steel with 18k gold PVD plating\nStones: Cubic zirconia (CZ), round cut, prong set\nStyle: Tennis chain (continuous stone & cup chain)\nWidth: 2mm\nSize: Chain 35cm + 6cm extender, lobster clasp (Need a different size? Message us after purchase and we’ll adjust it for free)\nWaterproof: Yes\nTarnish-resistant: Yes\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
+    "description": "A slim 2mm line of round, diamond-look cubic zirconia stones that sits right at the collarbone. No pendant, no fuss, just sparkle you can wear every day, in white, pink or red.",
+    "fullDescription": "This tennis choker is for the girl who likes her sparkle simple. A slim 2mm line of round, diamond-look cubic zirconia stones sits right at the collarbone, with no pendant and no fuss. Choose clear white for classic diamond-look sparkle, soft pink for a romantic touch of colour, or red for a bold statement. Handmade from stainless steel with an 18k gold PVD finish, it’s built to wear solo, layer, or stack every day, in the shower, at the gym, or at the wedding, without tarnishing or asking for attention it didn’t earn.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds. That’s why we call the style “diamond”, and why it can stay this affordable.\n\nMaterials: Stainless steel with 18k gold PVD plating\nStones: Cubic zirconia (CZ), round cut, prong set\nStyle: Tennis chain (continuous stone & cup chain)\nColours: White / Pink / Red\nWidth: 2mm\nSize: Chain 35cm + 6cm extender, lobster clasp (Need a different size? Message us after purchase and we’ll adjust it for free)\nWaterproof & Sweat-Proof: Yes — safe for water, sun, and everyday wear\nTarnish-resistant: Yes\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.\n\nPhoto note: Some images are AI-generated to show the piece styled and worn. Every piece is 100% handmade by us.",
     "specs": [
       {
         "label": "Material",
@@ -12577,6 +12577,10 @@
       {
         "label": "Width",
         "value": "2mm"
+      },
+      {
+        "label": "Colours",
+        "value": "White / Pink / Red"
       },
       {
         "label": "Size",
@@ -12614,13 +12618,23 @@
     ],
     "featured": false,
     "active": true,
-    "altText": "Gold cubic zirconia tennis choker necklace, 2mm diamond-look CZ stone chain in waterproof stainless steel with 18k gold PVD plating, dainty bridal and everyday choker",
+    "altText": "Gold cubic zirconia tennis choker necklace, 2mm diamond-look CZ stone chain in white, pink or red, waterproof stainless steel with 18k gold PVD plating, dainty everyday and bridal choker",
     "dateAdded": "2026-11-25T12:46:04.050Z",
     "giftTags": [
       "bridal"
     ],
-    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/8cf537f84f247cb68fe3d8a08f592d16/downloads/default.mp4",
-    "sizeGuideImage": "/images/products/4574c545-521f-44c6-a97f-b1dc4b23e08a.png"
+    "sizeGuideImage": "/images/products/4574c545-521f-44c6-a97f-b1dc4b23e08a.png",
+    "variants": [
+      "White",
+      "Pink",
+      "Red"
+    ],
+    "variantHeroes": {
+      "White": "/images/products/9b6de681-2f78-4772-9a6b-1c0d8ba10185.png"
+    },
+    "variantVideos": {
+      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/8cf537f84f247cb68fe3d8a08f592d16/downloads/default.mp4"
+    }
   },
   {
     "id": "diamond-initial-necklace-stack-set",

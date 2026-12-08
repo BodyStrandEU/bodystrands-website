@@ -13569,10 +13569,17 @@
       }
     ],
     "featured": false,
-    "active": false,
+    "active": true,
     "tailoredFitAvailable": true,
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/ebe3601a-f2a0-4885-b62c-407b623607fe.png"
+    ],
+    "gallery": [
+      "/images/products/ebe3601a-f2a0-4885-b62c-407b623607fe.png",
+      "/images/products/ffff64d9-3e4f-46f0-a4b6-1b5b9da56e33.png",
+      "/images/products/7188acc8-ce3c-44da-a9cf-6fbcd9998b7d.png",
+      "/images/products/d9a9c033-4c04-4ba3-9fb1-3d82e7bcef96.png"
+    ],
     "variants": [
       "Purple",
       "White"
@@ -13587,6 +13594,15 @@
       }
     ],
     "altText": "Gold star charm anklet with purple or clear cubic zirconia tennis chain, waterproof stainless steel crystal star ankle bracelet for everyday, beach and gifts",
-    "dateAdded": "2026-12-08T12:00:00.000Z"
+    "dateAdded": "2026-12-08T12:00:00.000Z",
+    "variantHeroes": {
+      "Purple": "/images/products/ebe3601a-f2a0-4885-b62c-407b623607fe.png",
+      "White": "/images/products/ffff64d9-3e4f-46f0-a4b6-1b5b9da56e33.png"
+    },
+    "variantVideos": {
+      "Purple": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2d6882eebdc3d743c0240c842ea9b1d9/downloads/default.mp4",
+      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2d6882eebdc3d743c0240c842ea9b1d9/downloads/default.mp4"
+    },
+    "sizeGuideImage": "/images/products/d9a9c033-4c04-4ba3-9fb1-3d82e7bcef96.png"
   }
 ]

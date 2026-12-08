@@ -13513,5 +13513,80 @@
       "Purple": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/aaef9f18dea080d157d9b78c5eb350b3/downloads/default.mp4"
     },
     "sizeGuideImage": "/images/products/135890d8-d3e2-4102-b4c9-7e973f94c4db.png"
+  },
+  {
+    "id": "cz-star-tennis-anklet",
+    "name": "CZ Star Tennis Anklet",
+    "price": 40,
+    "currency": "EUR",
+    "category": "Anklets",
+    "description": "A gold-tone tennis anklet with a crystal star charm in the centre. Sparkling cubic zirconia chain, waterproof stainless steel, 21 cm + 5 cm extender, in lilac purple or clear white.",
+    "fullDescription": "A tiny crystal star on a sparkling tennis anklet, in lilac purple or clear white.\n\nI made this star anklet to be the one you put on and forget about. A slim line of round cubic zirconia stones runs around the ankle like a diamond tennis bracelet, and a faceted crystal star sits right at the centre, set in a gold twisted-rope frame. Choose lilac purple for a soft, dreamy pop of colour, or clear white for classic sparkle that goes with everything. Wear it with sandals, barefoot, with trainers and socks or a summer dress. It makes an easy gift for a birthday, a best friend, a sister or a daughter. The gold-tone stainless steel is waterproof and tarnish-resistant, so it goes with you to the pool, the sea, the shower and the gym, and the extender chain gets the fit exactly right.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds.\n\nProduct Details\nMaterial: Gold-tone stainless steel with cubic zirconia stones\nStones: Round cubic zirconia (CZ) chain with a faceted CZ star charm\nColours: Lilac Purple / Clear White\nWidth: 2 mm\nClosure: Lobster clasp with extender chain\nWaterproof & Sweat-Proof: Yes — safe for water, sun, and everyday wear\nTarnish-Resistant: Yes\n\nSize Guide\nLength: 21 cm (8.3\")\nExtension: 5 cm (2\")\nTotal adjustable length: 26 cm (10.2\")\n\nFit Note: Measure around your ankle bone with a soft tape measure, or wrap a strip of paper around it and measure the strip, then add about 1 cm so it sits comfortably. The extender chain lets you adjust the length between 21 and 26 cm.\n\nCustom Sizing: Need a specific measurement? Select Custom Size in the dropdown, then add your ankle measurement in the optional measurements box and I'll make it to your exact size at no extra cost.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur. Colours may look slightly different on different screens.\n\nPhoto note: Some images are AI-generated to show the piece styled and worn. Every piece is 100% handmade by us.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Gold-tone stainless steel (waterproof)"
+      },
+      {
+        "label": "Stones",
+        "value": "Round cubic zirconia (CZ) chain with a faceted CZ star charm"
+      },
+      {
+        "label": "Colours",
+        "value": "Lilac Purple / Clear White"
+      },
+      {
+        "label": "Width",
+        "value": "2 mm"
+      },
+      {
+        "label": "Length",
+        "value": "21 cm (8.3\") + 5 cm (2\") extension = 26 cm (10.2\") total"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp with extender chain"
+      },
+      {
+        "label": "Waterproof",
+        "value": "Yes"
+      },
+      {
+        "label": "Tarnish-Resistant",
+        "value": "Yes"
+      },
+      {
+        "label": "Custom Sizing",
+        "value": "Add your ankle measurement at checkout — made to your size at no extra cost"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "featured": false,
+    "active": false,
+    "tailoredFitAvailable": true,
+    "images": [],
+    "gallery": [],
+    "variants": [
+      "Purple",
+      "White"
+    ],
+    "variantGroups": [
+      {
+        "label": "Size",
+        "options": [
+          "Standard — 21 cm + 5 cm extension (26 cm total)",
+          "Custom Size (add your ankle measurement below)"
+        ]
+      }
+    ],
+    "altText": "Gold star charm anklet with purple or clear cubic zirconia tennis chain, waterproof stainless steel crystal star ankle bracelet for everyday, beach and gifts",
+    "dateAdded": "2026-12-08T12:00:00.000Z"
   }
 ]

@@ -12608,11 +12608,12 @@
     ],
     "gallery": [
       "/images/products/9b6de681-2f78-4772-9a6b-1c0d8ba10185.png",
+      "/images/products/IMG_6158.jpg",
+      "/images/products/IMG_6168.jpg",
+      "/images/products/e61b423b-7787-4353-a4ec-60850e4085ab.png",
       "/images/products/IMG_5502.jpeg",
       "/images/products/8559d14e-daae-4e3d-aa08-2160c0bc645b.png",
       "/images/products/50ff49e8-8263-49f7-b25b-ff78f7eb45dd.png",
-      "/images/products/b89bdf7f-5e84-4163-967f-8cbbb239b940.png",
-      "/images/products/dbc7f952-ba6d-492a-983b-b5e087d3e810.png",
       "/images/products/4574c545-521f-44c6-a97f-b1dc4b23e08a.png",
       "/images/products/IMG_1857-copy.jpeg"
     ],
@@ -12630,10 +12631,14 @@
       "Red"
     ],
     "variantHeroes": {
-      "White": "/images/products/9b6de681-2f78-4772-9a6b-1c0d8ba10185.png"
+      "White": "/images/products/9b6de681-2f78-4772-9a6b-1c0d8ba10185.png",
+      "Pink": "/images/products/IMG_6158.jpg",
+      "Red": "/images/products/IMG_6168.jpg"
     },
     "variantVideos": {
-      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/8cf537f84f247cb68fe3d8a08f592d16/downloads/default.mp4"
+      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/970b8b1158db02f3ccc41bc15bfda691/downloads/default.mp4",
+      "Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/970b8b1158db02f3ccc41bc15bfda691/downloads/default.mp4",
+      "Red": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/970b8b1158db02f3ccc41bc15bfda691/downloads/default.mp4"
     }
   },
   {

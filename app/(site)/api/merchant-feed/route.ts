@@ -25,6 +25,15 @@ const GOOGLE_CATEGORY: Record<string, number> = {
   Rings: 200,
   "Eyeglasses Chains": 2521, // Health & Beauty > Vision Care > Eyewear Accessories
 };
+// Google Ads test campaign (started Dec 9, 2026): the 12 products with proven search demand and a
+// price of EUR 30+ (Search Console, 90 days). The Ads campaign includes only items labeled "ads".
+// Edit this list to change what gets advertised, no change needed inside Google Ads.
+const ADS_TEST_PRODUCTS = new Set([
+  "plus-size-body-chain", "plus-size-belly-chain", "dainty-backdrop-back-necklace",
+  "pearl-backdrop-necklace", "boho-back-chain", "gold-body-necklace", "pearl-body-harness",
+  "pearl-shoulder-necklace", "bridal-shoulder-chain", "barefoot-toe-chain-anklet",
+  "plus-size-toe-chain-anklet", "off-shoulder-chain-necklace",
+]);
 const BODY_JEWELRY = 190; // belly, back, body, shoulder/arm, leg, hand, head, bikini chains
 
 // Variant names are usually finishes ("Gold Tone", "Silver Plated") but can be sizes.
@@ -131,6 +140,7 @@ export async function GET() {
       ${colorAttr}
       ${sizeAttr}
       ${groupAttr}
+      ${ADS_TEST_PRODUCTS.has(product.id) ? "<g:custom_label_0>ads</g:custom_label_0>" : ""}
       <g:identifier_exists>false</g:identifier_exists>
     </item>`;
     }).filter(Boolean);

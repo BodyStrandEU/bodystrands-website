@@ -13623,5 +13623,92 @@
       "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2d6882eebdc3d743c0240c842ea9b1d9/downloads/default.mp4"
     },
     "sizeGuideImage": "/images/products/d9a9c033-4c04-4ba3-9fb1-3d82e7bcef96.png"
+  },
+  {
+    "id": "cz-star-tennis-bracelet",
+    "name": "CZ Star Tennis Bracelet",
+    "price": 40,
+    "currency": "EUR",
+    "category": "Bracelets",
+    "description": "A gold-tone cubic zirconia tennis bracelet with a faceted crystal star at the centre. Waterproof stainless steel, 2mm stones, sizes 14 to 23 cm with a 4 cm extender, in clear white or pink.",
+    "fullDescription": "A sparkling cubic zirconia tennis bracelet with a faceted crystal star at the centre, in clear white or soft pink.\n\nThis is our tennis bracelet with a little something extra: a faceted crystal star sitting right at the centre of the wrist, set in a gold beaded frame. A slim 2mm line of round cubic zirconia stones runs on both sides, so it sparkles all the way around. Choose clear white for classic, go-with-everything shine, or soft pink for a gentle pop of colour. Wear it solo, stack it with your other bracelets, or never take it off. It makes an easy gift for a birthday, a best friend, a sister or a daughter. The gold-tone stainless steel is waterproof and tarnish-resistant, so it goes with you to the pool, the sea, the shower and the gym.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds.\n\nProduct Details\nMaterial: Stainless steel with 18k gold PVD plating\nStones: Round cubic zirconia (CZ) chain with a faceted CZ star charm\nColours: Clear White / Pink\nWidth: 2mm\nClosure: Lobster clasp with extender chain\nWaterproof & Sweat-Proof: Yes — safe for water, sun, and everyday wear\nTarnish-Resistant: Yes\n\nSize Guide\nSizes: 14 cm, 15 cm, 16 cm, 17 cm, 18 cm, 19 cm, 20 cm, 21 cm, 22 cm, 23 cm, each with a 4 cm extender (14 cm adjusts from 14 to 18 cm, 23 cm from 23 to 27 cm). Need a different size? Message us after purchase and we’ll adjust it for free\n\nFit Note: Measure your wrist with a soft tape and choose the size closest to your wrist measurement plus 1 cm for a close, comfortable fit. The 4 cm extender gives you room to loosen it for a relaxed fit or to stack it with other bracelets.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur. Colours may look slightly different on different screens.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel with 18k gold PVD plating"
+      },
+      {
+        "label": "Stones",
+        "value": "Round cubic zirconia (CZ) chain with a faceted CZ star charm"
+      },
+      {
+        "label": "Colours",
+        "value": "Clear White / Pink"
+      },
+      {
+        "label": "Style",
+        "value": "Tennis chain (continuous stone & cup chain) with centre star charm"
+      },
+      {
+        "label": "Width",
+        "value": "2mm"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp with extender chain"
+      },
+      {
+        "label": "Extender",
+        "value": "4 cm on every size (14 cm adjusts to 18 cm, 23 cm to 27 cm)"
+      },
+      {
+        "label": "Sizes",
+        "value": "14 cm to 23 cm base length (1 cm steps)"
+      },
+      {
+        "label": "Waterproof",
+        "value": "Yes"
+      },
+      {
+        "label": "Tarnish-Resistant",
+        "value": "Yes"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe with a soft cloth after wear. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "featured": false,
+    "active": false,
+    "images": [],
+    "gallery": [],
+    "variants": [
+      "White",
+      "Pink"
+    ],
+    "variantGroups": [
+      {
+        "label": "Size",
+        "type": "options",
+        "options": [
+          "14 cm (adjusts to 18 cm)",
+          "15 cm (adjusts to 19 cm)",
+          "16 cm (adjusts to 20 cm)",
+          "17 cm (adjusts to 21 cm)",
+          "18 cm (adjusts to 22 cm)",
+          "19 cm (adjusts to 23 cm)",
+          "20 cm (adjusts to 24 cm)",
+          "21 cm (adjusts to 25 cm)",
+          "22 cm (adjusts to 26 cm)",
+          "23 cm (adjusts to 27 cm)"
+        ]
+      }
+    ],
+    "altText": "Gold star charm tennis bracelet with white or pink cubic zirconia stones, waterproof stainless steel crystal star wrist chain with 4cm extender in sizes 14 to 23 cm",
+    "dateAdded": "2026-12-09T12:00:00.000Z"
   }
 ]

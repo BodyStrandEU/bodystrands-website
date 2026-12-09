@@ -13684,8 +13684,15 @@
     ],
     "featured": false,
     "active": false,
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/20d35a7a-b975-4083-999c-7bfe2fb71436.png"
+    ],
+    "gallery": [
+      "/images/products/20d35a7a-b975-4083-999c-7bfe2fb71436.png",
+      "/images/products/872cd860-f44f-4ba9-b28e-e9961f1a9630.png",
+      "/images/products/8d8c213d-686b-4bd7-859c-56f58c82b786.png",
+      "/images/products/7b915984-1ddd-41e4-b385-16a0c4d06b16.png"
+    ],
     "variants": [
       "White",
       "Pink"
@@ -13709,6 +13716,15 @@
       }
     ],
     "altText": "Gold star charm tennis bracelet with white or pink cubic zirconia stones, waterproof stainless steel crystal star wrist chain with 4cm extender in sizes 14 to 23 cm",
-    "dateAdded": "2026-12-09T12:00:00.000Z"
+    "dateAdded": "2026-12-09T12:00:00.000Z",
+    "variantHeroes": {
+      "Pink": "/images/products/20d35a7a-b975-4083-999c-7bfe2fb71436.png",
+      "White": "/images/products/872cd860-f44f-4ba9-b28e-e9961f1a9630.png"
+    },
+    "variantVideos": {
+      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/5fe431bbfe3f45d7fa4e07d34ebc6bb5/downloads/default.mp4",
+      "Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/5fe431bbfe3f45d7fa4e07d34ebc6bb5/downloads/default.mp4"
+    },
+    "sizeGuideImage": "/images/products/8d8c213d-686b-4bd7-859c-56f58c82b786.png"
   }
 ]

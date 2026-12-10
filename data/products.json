@@ -13726,5 +13726,100 @@
       "Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/5fe431bbfe3f45d7fa4e07d34ebc6bb5/downloads/default.mp4"
     },
     "sizeGuideImage": "/images/products/8d8c213d-686b-4bd7-859c-56f58c82b786.png"
+  },
+  {
+    "id": "cz-drop-body-chain",
+    "name": "CZ Drop Body Chain",
+    "price": 45,
+    "currency": "EUR",
+    "category": "Body Chains",
+    "description": "A dainty gold-tone body chain with a slim strand of cubic zirconia that drops down the centre of your torso and meets the chain at your waist. Choose white, red or pink stones. Waterproof stainless steel with an adjustable waist.",
+    "fullDescription": "A slim strand of cubic zirconia drops down the centre of your body and meets the chain at your waist.\n\nWe make this dainty body chain with a delicate line of cubic zirconia stones running from the neck chain to the waist. Choose white for classic sparkle, red for a bold pop of colour, or pink for something softer. Wear it over a bikini, with a bridal outfit, or with a crop top for a festival. The gold-tone stainless steel chain is waterproof, tarnish-resistant and hypoallergenic, so it goes with you to the beach, the pool and the shower.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of gemstones. They are not real diamonds.\n\nProduct Details\nMaterial: 1.5 mm stainless steel chain with a cubic zirconia center drop\nStone Colours: White, Red or Pink\nWaterproof & Tarnish-Resistant: Yes, hypoallergenic stainless steel chain\n\nSize & Dimensions\nNeck Fit: 64 cm, easy slip-on\nWaist/Hip Fit: Adjustable from 79 to 102 cm, depending on the extension you choose\nExtension Options: Small (+7 cm), Medium (+14 cm) or Large (+23 cm)\n\nPro Tip: If you are between sizes or want a custom length, send us a message after purchase. We are happy to adjust the chain to your measurements at no extra cost.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur. Colours may look slightly different on different screens.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "1.5 mm stainless steel chain, gold-tone (waterproof & tarnish-resistant)"
+      },
+      {
+        "label": "Stones",
+        "value": "Cubic zirconia (CZ) center drop"
+      },
+      {
+        "label": "Stone Colours",
+        "value": "White, Red or Pink"
+      },
+      {
+        "label": "Neck Fit",
+        "value": "64 cm, easy slip-on"
+      },
+      {
+        "label": "Waist / Hip Fit",
+        "value": "Adjustable 79–102 cm depending on extension"
+      },
+      {
+        "label": "Extension Options",
+        "value": "Small +7 cm, Medium +14 cm, Large +23 cm"
+      },
+      {
+        "label": "Waterproof",
+        "value": "Yes"
+      },
+      {
+        "label": "Hypoallergenic",
+        "value": "Yes"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "featured": false,
+    "active": true,
+    "variants": [
+      "Pink",
+      "Red",
+      "White"
+    ],
+    "variantGroups": [
+      {
+        "label": "Stone Color",
+        "type": "options",
+        "options": [
+          "Pink",
+          "Red",
+          "White"
+        ]
+      },
+      {
+        "label": "Size",
+        "type": "options",
+        "options": [
+          "Small · +7 cm extender",
+          "Medium · +14 cm extender",
+          "Large · +23 cm extender"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/cz-drop-body-chain-pink.jpg"
+    ],
+    "gallery": [
+      "/images/products/cz-drop-body-chain-pink.jpg",
+      "/images/products/cz-drop-body-chain-red.jpg",
+      "/images/products/cz-drop-body-chain-white.jpg",
+      "/images/products/cz-drop-body-chain-size-guide.jpg"
+    ],
+    "variantHeroes": {
+      "Pink": "/images/products/cz-drop-body-chain-pink.jpg",
+      "Red": "/images/products/cz-drop-body-chain-red.jpg",
+      "White": "/images/products/cz-drop-body-chain-white.jpg"
+    },
+    "sizeGuideImage": "/images/products/cz-drop-body-chain-size-guide.jpg",
+    "altText": "Gold-tone stainless steel body chain with a white, red or pink cubic zirconia center drop, waterproof torso chain with adjustable waist for bikini, bridal and festival outfits",
+    "dateAdded": "2026-12-10T12:00:00.000Z"
   }
 ]

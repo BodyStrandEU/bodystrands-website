@@ -8,6 +8,7 @@ import { products } from "@/lib/products";
 import { getSalePrice } from "@/lib/pricing";
 import { useCurrency } from "@/lib/currency-context";
 import { COUNTRY_GROUPS, getShippingRate } from "@/lib/shipping";
+import ChristmasArrivalBadge from "@/components/ChristmasArrivalBadge";
 import { TrustBadgesInline } from "@/components/TrustBadges";
 
 const SWATCH_COLORS: Record<string, string> = {
@@ -526,6 +527,8 @@ export default function CartDrawer() {
                   </span>
                 </div>
               )}
+
+              {shippingCountry && <ChristmasArrivalBadge country={shippingCountry} />}
 
               {shippingCountry && shippingRate && shippingRate.amount > 0 && shippingRate.freeThreshold != null && remaining > 0 && (
                 <p className="text-[0.52rem] tracking-[0.08em] uppercase text-[#8C7B6E] leading-relaxed">

@@ -13805,21 +13805,31 @@
       }
     ],
     "images": [
-      "/images/products/cz-drop-body-chain-pink.jpg"
+      "/images/products/65d2fdf5-3114-4523-9c4e-ec74be3d3e4e.png"
     ],
     "gallery": [
-      "/images/products/cz-drop-body-chain-pink.jpg",
-      "/images/products/cz-drop-body-chain-red.jpg",
-      "/images/products/cz-drop-body-chain-white.jpg",
-      "/images/products/cz-drop-body-chain-size-guide.jpg"
+      "/images/products/65d2fdf5-3114-4523-9c4e-ec74be3d3e4e.png",
+      "/images/products/56fef07a-fdd8-48d0-9112-1bfee54854a3.png",
+      "/images/products/7f7d197a-0d78-467f-a545-f7dc78409664.png",
+      "/images/products/IMG_5979.jpeg",
+      "/images/products/Untitled-design--1--copy-2.png",
+      "/images/products/17a96d93-fb91-4d81-aace-abd7e3037ca7.png"
     ],
     "variantHeroes": {
-      "Pink": "/images/products/cz-drop-body-chain-pink.jpg",
-      "Red": "/images/products/cz-drop-body-chain-red.jpg",
-      "White": "/images/products/cz-drop-body-chain-white.jpg"
+      "Pink": "/images/products/7f7d197a-0d78-467f-a545-f7dc78409664.png",
+      "Red": "/images/products/56fef07a-fdd8-48d0-9112-1bfee54854a3.png",
+      "White": "/images/products/65d2fdf5-3114-4523-9c4e-ec74be3d3e4e.png"
     },
-    "sizeGuideImage": "/images/products/cz-drop-body-chain-size-guide.jpg",
+    "sizeGuideImage": "/images/products/17a96d93-fb91-4d81-aace-abd7e3037ca7.png",
     "altText": "Gold-tone stainless steel body chain with a white, red or pink cubic zirconia center drop, waterproof torso chain with adjustable waist for bikini, bridal and festival outfits",
-    "dateAdded": "2026-12-10T12:00:00.000Z"
+    "dateAdded": "2026-12-10T12:00:00.000Z",
+    "variantVideos": {
+      "Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/812af371d91ab6439a075fc80a18cc91/downloads/default.mp4",
+      "Red": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/812af371d91ab6439a075fc80a18cc91/downloads/default.mp4",
+      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/812af371d91ab6439a075fc80a18cc91/downloads/default.mp4"
+    },
+    "giftTags": [
+      "bridal"
+    ]
   }
 ]

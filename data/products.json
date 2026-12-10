@@ -13261,6 +13261,8 @@
     ],
     "gallery": [
       "/images/products/847dc517-0478-4aa5-9886-279d199b8962.png",
+      "/images/products/67d5a52b-7f08-450c-990a-61a1ca180861.png",
+      "/images/products/745ce085-1097-4f19-bc36-131d580085ee.png",
       "/images/products/e4970562-be97-4fdf-862e-555de01ba65e.png",
       "/images/products/95950474-36bc-4321-b7b5-461f2e7d9a5d.png",
       "/images/products/33305a9d-9d79-4df3-8612-456dcccfa88f.png"
@@ -13294,13 +13296,15 @@
       "bridal"
     ],
     "variantVideos": {
-      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c6eb56e9c410730c8fdbeb30568d7e52/downloads/default.mp4",
-      "Red": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c6eb56e9c410730c8fdbeb30568d7e52/downloads/default.mp4",
-      "Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c6eb56e9c410730c8fdbeb30568d7e52/downloads/default.mp4"
+      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/9257e138459747ebcbdb828fd7745865/downloads/default.mp4",
+      "Red": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/9257e138459747ebcbdb828fd7745865/downloads/default.mp4",
+      "Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/9257e138459747ebcbdb828fd7745865/downloads/default.mp4"
     },
     "sizeGuideImage": "/images/products/09f91e22-8b9d-440f-a634-ef5456199521.png",
     "variantHeroes": {
-      "White": "/images/products/847dc517-0478-4aa5-9886-279d199b8962.png"
+      "White": "/images/products/847dc517-0478-4aa5-9886-279d199b8962.png",
+      "Pink": "/images/products/67d5a52b-7f08-450c-990a-61a1ca180861.png",
+      "Red": "/images/products/745ce085-1097-4f19-bc36-131d580085ee.png"
     }
   },
   {

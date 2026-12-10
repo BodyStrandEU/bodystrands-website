@@ -40,6 +40,15 @@ function computeValidatedPriceAdd(product: Product, groupSelections: unknown): n
   }, 0);
 }
 
+// Stripe metadata values are strings, max 500 chars; skip empty ones.
+function lineMetadata(productId: string, variant?: string, note?: string): Record<string, string> {
+  return {
+    productId,
+    ...(variant ? { variant: variant.slice(0, 500) } : {}),
+    ...(note ? { note: note.slice(0, 500) } : {}),
+  };
+}
+
 function giftWrapLineItem(): Stripe.Checkout.SessionCreateParams.LineItem {
   return {
     price_data: {
@@ -151,9 +160,12 @@ export async function POST(req: NextRequest) {
         productNames.push(name);
         const note = sanitizeNote(item.measurementNote);
         if (note) measurementNotes.push(`${product.name}: ${note}`);
+        // productId/variant/note ride along on the Stripe Product so the owner email and the
+        // production "make sheet" know exactly which piece, finish and size each line is.
         const product_data = {
           description: product.description,
           images: product.images[0] ? [resolveImage(product.images[0])] : [],
+          metadata: lineMetadata(product.id, item.variant, note),
         };
         if (setQty > 0) {
           lineItems.push({
@@ -249,6 +261,7 @@ export async function POST(req: NextRequest) {
             name: productName,
             description: product.description,
             images: product.images[0] ? [resolveImage(product.images[0])] : [],
+            metadata: lineMetadata(product.id, variant, measurementNote),
           },
           unit_amount: Math.round(totalAmount * 100),
         },

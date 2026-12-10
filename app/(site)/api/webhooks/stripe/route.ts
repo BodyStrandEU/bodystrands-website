@@ -5,18 +5,13 @@ import { addToAudience, SEGMENTS } from "@/lib/audience";
 import { getShippingRate } from "@/lib/shipping";
 import { sendGa4Purchase } from "@/lib/ga4-purchase";
 import { socialRowHtml } from "@/lib/emailSocial";
+import { buildOwnerOrderEmail } from "@/lib/ownerOrderEmail";
 
 // Explicit fetch-based HTTP client — required for Stripe's SDK under the Cloudflare Workers runtime.
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
   httpClient: Stripe.createFetchHttpClient(),
 });
 const resend = new Resend(process.env.RESEND_API_KEY);
-
-// Customer-entered free text (measurement notes etc.) goes straight into an HTML email —
-// escape it so it can't break the markup or inject content.
-function escapeHtml(s: string): string {
-  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
 
 export async function POST(req: NextRequest) {
   const body = await req.text();
@@ -83,15 +78,10 @@ export async function POST(req: NextRequest) {
     }
 
     const productName   = session.metadata?.productName ?? "Unknown product";
-    const productId     = session.metadata?.productId;
-    const productUrl    = productId
-      ? `https://www.bodystrands.com/shop/${productId}`
-      : "https://www.bodystrands.com/shop";
     const amountTotal   = ((session.amount_total ?? 0) / 100).toFixed(2);
     const currency      = (session.currency ?? "eur").toUpperCase();
     const giftWrap      = session.metadata?.giftWrap === "yes";
     const giftNote      = session.metadata?.giftNote ?? "";
-    const measurementNote = session.metadata?.measurementNote ?? "";
     const customerEmail = session.customer_details?.email ?? "—";
     const customerName  = session.customer_details?.name ?? "—";
 
@@ -99,20 +89,6 @@ export async function POST(req: NextRequest) {
     if (customerEmail !== "—") {
       await addToAudience(SEGMENTS.customers, customerEmail, session.collected_information?.shipping_details?.name || customerName);
     }
-    // Owner email shows where the parcel goes: the shipping address the buyer entered, not the
-    // card-holder's billing address (they differ on gift orders). Falls back to billing.
-    const address       = session.collected_information?.shipping_details?.address || session.customer_details?.address;
-    const recipientName = session.collected_information?.shipping_details?.name;
-    const addressLine   = address
-      ? [recipientName, address.line1, address.line2, address.city, address.postal_code, address.country].filter(Boolean).join(", ")
-      : "—";
-
-    const orderDate = new Date(session.created * 1000).toLocaleString("en-GB", {
-      dateStyle: "medium",
-      timeStyle: "short",
-      timeZone: "Europe/Lisbon",
-    });
-
     // Product images were attached at checkout (see product_data.images in /api/checkout) and
     // persist on the ephemeral Stripe Product tied to each line item's price.
     const lineItems = await stripe.checkout.sessions.listLineItems(session.id, {
@@ -201,75 +177,13 @@ export async function POST(req: NextRequest) {
       }).catch(e => console.error("Customer confirmation email failed:", e));
     }
 
-    // Owner notification
+    // Owner notification — includes the "Open Make Sheet" link (all pieces, finish, size, specs)
+    const ownerEmail = await buildOwnerOrderEmail(stripe, session);
     await resend.emails.send({
       from:    "Bodystrands <info@bodystrands.com>",
       to:      "info@bodystrands.com",
-      subject: `${giftWrap ? "🎁 " : ""}Cha-Ching! 💰 ${productName} (${currency} ${amountTotal})`,
-      html: `
-        <div style="font-family:Georgia,serif;max-width:560px;margin:0 auto;color:#2C2220;">
-          <h2 style="font-weight:300;letter-spacing:0.05em;border-bottom:1px solid #E8B4A8;padding-bottom:12px;">
-            New Order Received
-          </h2>
-          ${productImages.length > 0 ? `
-          <div style="text-align:center;margin:16px 0;">
-            ${productImages.map((img) => `<img src="${img}" alt="${productName}" width="140" height="140" style="width:140px;height:140px;object-fit:cover;border:1px solid #E8B4A8;margin:0 4px;" />`).join("")}
-          </div>
-          ` : ""}
-          <p style="text-align:center;margin:0 0 16px;">
-            <a href="${productUrl}" style="display:inline-block;background:#2C2220;color:#FDF9F7;padding:10px 24px;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;">View Product</a>
-          </p>
-          ${giftWrap ? `
-          <div style="border:2px solid #A0622A;background:#FBF2EC;padding:16px 20px;margin:16px 0;">
-            <p style="font-size:13px;font-weight:bold;color:#A0622A;margin:0 0 6px;">🎁 GIFT WRAP REQUESTED</p>
-            ${giftNote ? `<p style="font-size:13px;color:#2C2220;margin:0;white-space:pre-wrap;">Note: "${escapeHtml(giftNote)}"</p>` : `<p style="font-size:13px;color:#8C7B6E;margin:0;">No note left.</p>`}
-          </div>
-          ` : ""}
-          ${measurementNote ? `
-          <div style="border:2px solid #A0622A;background:#FBF2EC;padding:16px 20px;margin:16px 0;">
-            <p style="font-size:13px;font-weight:bold;color:#A0622A;margin:0 0 6px;">📏 TAILORED FIT REQUESTED</p>
-            <p style="font-size:13px;color:#2C2220;margin:0;white-space:pre-wrap;">${escapeHtml(measurementNote)}</p>
-          </div>
-          ` : ""}
-          <table style="width:100%;border-collapse:collapse;margin:20px 0;">
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;width:120px;">Product</td>
-              <td style="padding:8px 0;font-size:14px;">${productName}</td>
-            </tr>
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;">Amount</td>
-              <td style="padding:8px 0;font-size:14px;font-weight:bold;color:#A0622A;">${currency} ${amountTotal}</td>
-            </tr>
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;">Customer</td>
-              <td style="padding:8px 0;font-size:14px;">${customerName}</td>
-            </tr>
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;">Email</td>
-              <td style="padding:8px 0;font-size:14px;"><a href="mailto:${customerEmail}" style="color:#A0622A;">${customerEmail}</a></td>
-            </tr>
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;">Ship to</td>
-              <td style="padding:8px 0;font-size:14px;">${addressLine}</td>
-            </tr>
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;">Date</td>
-              <td style="padding:8px 0;font-size:14px;">${orderDate}</td>
-            </tr>
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;">Order #</td>
-              <td style="padding:8px 0;font-size:14px;font-weight:bold;">${orderRef}</td>
-            </tr>
-            <tr>
-              <td style="padding:8px 0;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8C7B6E;">Session ID</td>
-              <td style="padding:8px 0;font-size:11px;color:#8C7B6E;">${session.id}</td>
-            </tr>
-          </table>
-          <p style="font-size:12px;color:#8C7B6E;margin-top:24px;border-top:1px solid #E8B4A8;padding-top:16px;">
-            View in Stripe: <a href="https://dashboard.stripe.com/payments/${session.payment_intent}" style="color:#A0622A;">Open dashboard</a>
-          </p>
-        </div>
-      `,
+      subject: ownerEmail.subject,
+      html:    ownerEmail.html,
     });
   }
 

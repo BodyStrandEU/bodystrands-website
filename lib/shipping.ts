@@ -22,6 +22,17 @@ export function getShippingRate(
   // Defaults to the static fallback rates for call sites that only need deliveryMin/Max.
   rates: Record<CurrencyCode, number> = FALLBACK_RATES,
 ): ShippingRate {
+  // Germany is faster than the rest of the EU (user, Dec 11 2026: 2–3 business days after the
+  // 1–2 day processing). Same price and free-shipping threshold as the EU tier.
+  if (countryCode === "DE") {
+    const free = cartTotal >= 50;
+    return {
+      displayName: free ? "Free Shipping — Germany" : "Standard Shipping — Germany",
+      amount:      free ? 0 : 500,
+      deliveryMin: 2, deliveryMax: 3,
+      freeThreshold: 50,
+    };
+  }
   if (EU.has(countryCode)) {
     const free = cartTotal >= 50;
     return {

@@ -7,11 +7,6 @@ import { getShippingRate } from "@/lib/shipping";
 // Keep in sync by hand with app/(site)/shipping/page.tsx.
 const PROCESSING_MAX = 2;
 
-// Countries where real delivery is faster than the checkout estimate (user, Dec 10 2026:
-// Germany arrives in 2–3 business days). Used ONLY for this badge; the checkout estimate in
-// lib/shipping.ts is unchanged.
-const FASTER_DELIVERY_MAX: Record<string, number> = { DE: 3 };
-
 // Last day a parcel can land and still count as "before Christmas" (Dec 24, inclusive).
 const DEADLINE_MONTH = 11; // December (0-indexed)
 const DEADLINE_DAY = 24;
@@ -40,7 +35,7 @@ function addBusinessDays(from: Date, n: number): Date {
 export function arrivesBeforeChristmas(countryCode: string, today: Date = new Date()): boolean {
   const deadline = new Date(today.getFullYear(), DEADLINE_MONTH, DEADLINE_DAY, 23, 59, 59);
   if (today > deadline) return false;
-  const deliveryMax = FASTER_DELIVERY_MAX[countryCode] ?? getShippingRate(countryCode, 0).deliveryMax;
+  const deliveryMax = getShippingRate(countryCode, 0).deliveryMax;
   return addBusinessDays(today, PROCESSING_MAX + deliveryMax) <= deadline;
 }
 

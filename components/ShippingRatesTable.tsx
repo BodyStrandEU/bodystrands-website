@@ -13,11 +13,18 @@ type Zone = {
 
 const SHIPPING_ZONES: Zone[] = [
   {
+    zone: "Germany",
+    rate: 5,
+    freeOver: 50,
+    delivery: "2–3 business days",
+    countries: "Germany",
+  },
+  {
     zone: "European Union",
     rate: 5,
     freeOver: 50,
     delivery: "4–7 business days",
-    countries: "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
+    countries: "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
   },
   {
     zone: "United Kingdom & Switzerland",

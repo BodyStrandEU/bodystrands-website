@@ -14,6 +14,17 @@ const EU = new Set([
   "PL","PT","RO","SK","SI","ES","SE",
 ]);
 
+// Per-country transit times (business days after dispatch) for Warenpost International
+// Premium from Germany, from the Deutsche Post / DHL ranges the user supplied Dec 11 2026.
+// Germany itself is handled separately below (2–3 days). Peak-season delays are not added.
+const EU_DELIVERY_DAYS: Record<string, [number, number]> = {
+  LU: [2, 3], NL: [2, 3],
+  AT: [2, 4], BE: [2, 4], CZ: [2, 4], DK: [2, 4],
+  FR: [3, 5], HU: [3, 5], IT: [3, 5], PL: [3, 5], SK: [3, 5], SI: [3, 5], ES: [3, 5],
+  BG: [4, 6], HR: [4, 6], EE: [4, 6], FI: [4, 6], IE: [4, 6], LV: [4, 6], LT: [4, 6], PT: [4, 6], RO: [4, 6], SE: [4, 6],
+  CY: [5, 7], GR: [5, 7], MT: [5, 7],
+};
+
 export function getShippingRate(
   countryCode: string,
   cartTotal: number,
@@ -35,10 +46,11 @@ export function getShippingRate(
   }
   if (EU.has(countryCode)) {
     const free = cartTotal >= 50;
+    const [min, max] = EU_DELIVERY_DAYS[countryCode] ?? [4, 7];
     return {
       displayName: free ? "Free Shipping — European Union" : "Standard Shipping — European Union",
       amount:      free ? 0 : 500,
-      deliveryMin: 4, deliveryMax: 7,
+      deliveryMin: min, deliveryMax: max,
       freeThreshold: 50,
     };
   }

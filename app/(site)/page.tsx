@@ -11,7 +11,6 @@ import SaleGate from "@/components/SaleGate";
 import HeroCarousel from "@/components/HeroCarousel";
 import StatementReveal from "@/components/StatementReveal";
 import ReviewsMarquee from "@/components/ReviewsMarquee";
-import LifestyleSlider from "@/components/LifestyleSlider";
 import BrandVideo from "@/components/BrandVideo";
 import UGCGallery from "@/components/UGCGallery";
 import InstagramSection from "@/components/InstagramSection";
@@ -81,15 +80,6 @@ function CategoryTile({ tile, priority }: { tile: Tile; priority?: boolean }) {
 }
 
 export default function HomePage() {
-  const lifestyleDir = path.join(process.cwd(), "public/images/lifestyle");
-  const lifestyleImages: string[] = fs.existsSync(lifestyleDir)
-    ? fs
-        .readdirSync(lifestyleDir)
-        .filter((f) => /\.(jpg|jpeg|png|webp)$/i.test(f) && !f.startsWith("."))
-        .sort()
-        .map((f) => `/images/lifestyle/${f}`)
-    : [];
-
   const instagramDir = path.join(process.cwd(), "public/images/instagram");
   const instagramImages: string[] = fs.existsSync(instagramDir)
     ? fs
@@ -208,11 +198,6 @@ export default function HomePage() {
           </div>
         </ScrollReveal>
       </section>
-
-      {/* ── LIFESTYLE SLIDER ── */}
-      <ScrollReveal>
-        <LifestyleSlider images={lifestyleImages} />
-      </ScrollReveal>
 
       {/* ── BRAND STORY ── */}
       <section className="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">

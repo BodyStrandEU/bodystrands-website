@@ -43,21 +43,8 @@ const SECTIONS: Section[] = [
     ],
   },
   {
-    title: "Homepage — Lifestyle Slider",
-    description: "Scrolling photo gallery on the homepage, between Category Tiles and Brand Story. Photos display in filename order (01, 02, 03…)",
-    slots: [
-      { label: "Slide 1", path: "images/lifestyle/01-elvan-back-full.jpg" },
-      { label: "Slide 2", path: "images/lifestyle/02-elvan-back-medium.jpg" },
-      { label: "Slide 3", path: "images/lifestyle/03-elvan-choker-front.jpg" },
-      { label: "Slide 4", path: "images/lifestyle/04-elvan-choker-side.jpg" },
-      { label: "Slide 5", path: "images/lifestyle/05-butterfly.jpg" },
-      { label: "Slide 6", path: "images/lifestyle/06-headchain.jpg" },
-      { label: "Slide 7", path: "images/lifestyle/07-anklet.jpg" },
-    ],
-  },
-  {
     title: "Homepage — Brand Story",
-    description: "Square photo in the 'Jewelry that moves with you' section, below the lifestyle slider",
+    description: "Square photo in the 'Jewelry that moves with you' section, below the stats strip",
     slots: [
       { label: "Brand Story Photo", path: "images/elvan-back-cross.jpg" },
     ],

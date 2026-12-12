@@ -2617,9 +2617,7 @@
       "https://i.etsystatic.com/55122258/r/il/08b032/8040985024/il_fullxfull.8040985024_q40e.jpg",
       "https://i.etsystatic.com/55122258/r/il/1d1947/8088863881/il_fullxfull.8088863881_ib30.jpg",
       "https://i.etsystatic.com/55122258/r/il/0278b6/8040974884/il_fullxfull.8040974884_n1vj.jpg",
-      "https://i.etsystatic.com/55122258/r/il/5734ae/8092750057/il_fullxfull.8092750057_kycr.jpg",
-      "/images/products/4844a113-f32d-458f-a88c-4edea2ff7c35.webp",
-      "/images/products/55110011-2bba-4572-8dcb-5f9d06f99c32.webp"
+      "https://i.etsystatic.com/55122258/r/il/5734ae/8092750057/il_fullxfull.8092750057_kycr.jpg"
     ],
     "variantGroups": [
       {
@@ -2659,7 +2657,8 @@
     "giftTags": [
       "personalized"
     ],
-    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png"
+    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/9206a9eb15a559994991b21a667d26a5/downloads/default.mp4"
   },
   {
     "id": "zodiac-yoga-belly-chain",

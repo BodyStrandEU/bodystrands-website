@@ -11252,7 +11252,7 @@
   {
     "id": "bridal-shoulder-necklace",
     "name": "Double Shoulder Choker Chain",
-    "price": 65,
+    "price": 60,
     "currency": "EUR",
     "category": "Shoulder Chains",
     "description": "A dainty three-layer shoulder chain that drapes from a delicate choker across your upper arm — the finishing detail for any strapless wedding dress or top.",
@@ -11308,7 +11308,7 @@
       }
     ],
     "images": [
-      "/images/products/be995fac-45ce-4912-bdff-de53bd8be270.png"
+      "/images/products/72cbe21f-e056-40f8-a3d2-206010b0bf90.png"
     ],
     "featured": true,
     "variants": [
@@ -11333,19 +11333,24 @@
     ],
     "altText": "Delicate gold-tone stainless steel bridal shoulder chain for wedding dresses, waterproof shoulder jewelry design",
     "gallery": [
-      "/images/products/be995fac-45ce-4912-bdff-de53bd8be270.png",
+      "/images/products/72cbe21f-e056-40f8-a3d2-206010b0bf90.png",
+      "/images/products/IMG_6257.jpeg",
+      "/images/products/IMG_6258.jpeg",
+      "/images/products/IMG_6256.jpeg",
+      "/images/products/IMG_6270.jpeg",
       "/images/products/7790b960-fae7-483e-9d6b-a85cf916ec4a.png",
-      "/images/products/c5062f52-b2de-4104-bbe6-c5a0938b1e0f.png",
-      "/images/products/53dfa5e2-edda-4990-85ed-aa8cf90d41ed.png",
       "/images/products/1eae86bc-f39d-4406-9622-b4c784421685.png",
-      "/images/products/55110011-2bba-4572-8dcb-5f9d06f99c32.png",
-      "/images/products/4844a113-f32d-458f-a88c-4edea2ff7c35.jpg"
+      "/images/products/55110011-2bba-4572-8dcb-5f9d06f99c32.png"
     ],
     "variantHeroes": {
-      "Silver Tone": "/images/products/01f32250-0f15-492d-b2c3-39bba7cb97c7.png",
+      "Silver Tone": "/images/products/72cbe21f-e056-40f8-a3d2-206010b0bf90.png",
       "Gold Tone": "/images/products/7790b960-fae7-483e-9d6b-a85cf916ec4a.png"
     },
-    "sizeGuideImage": "/images/products/1eae86bc-f39d-4406-9622-b4c784421685.png"
+    "sizeGuideImage": "/images/products/1eae86bc-f39d-4406-9622-b4c784421685.png",
+    "variantVideos": {
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7f0ca617854a0b2fa0b608b39674fe30/downloads/default.mp4",
+      "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7f0ca617854a0b2fa0b608b39674fe30/downloads/default.mp4"
+    }
   },
   {
     "id": "double-thigh-belly-chain",

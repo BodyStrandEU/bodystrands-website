@@ -13868,7 +13868,7 @@
     "currency": "EUR",
     "category": "Hand Chains",
     "description": "A gold CZ tennis hand chain with an adjustable ring: a sparkling finger bracelet that links ring to wrist, waterproof and made to fit.",
-    "fullDescription": "Gold CZ tennis hand chain with an adjustable ring: a sparkling finger bracelet that links your ring to your wrist, made to fit your hand.\n\nThis handmade gold hand chain has a delicate cubic zirconia tennis-style strand that runs across the back of your hand, from an adjustable ring to a fine wrist chain. Because the ring adjusts, it sits comfortably on the finger you choose. Wear it for a night out, a wedding, a boho festival look or everyday, as a slave bracelet, ring bracelet or hand jewelry that catches the light with every movement.\n\nHandcrafted from nickel-free stainless steel with a gold-tone finish. Lightweight and comfortable, with an adjustable wrist chain so it stays secure all day.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds.\n\nMaterials: Gold-tone stainless steel, nickel-free\nStones: Cubic zirconia (CZ), tennis-style strand\nFinish: Gold\nRing: Adjustable\nClosure: Adjustable wrist chain\nWaterproof & Sweat-Proof: Yes — safe for water, sun, and everyday wear\n\nNeed a specific size? Message us your wrist and ring finger measurements and we'll custom tailor it to your size, free of charge.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
+    "fullDescription": "Gold CZ tennis hand chain with an adjustable ring: a sparkling finger bracelet that links your ring to your wrist, made to fit your hand.\n\nThis handmade gold hand chain has a delicate cubic zirconia tennis-style strand that runs across the back of your hand, from an adjustable ring to a fine wrist chain. Because the ring adjusts, it sits comfortably on the finger you choose. Wear it for a night out, a wedding, a boho festival look or everyday, as a slave bracelet, ring bracelet or hand jewelry that catches the light with every movement.\n\nHandcrafted from nickel-free stainless steel with a gold-tone finish. Lightweight and comfortable, with an adjustable wrist chain so it stays secure all day.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds.\n\nMaterials: Gold-tone stainless steel, nickel-free\nStones: Cubic zirconia (CZ), 2 mm tennis-style strand\nFinish: Gold\nRing: Adjustable\nClosure: Adjustable wrist chain\nWaterproof & Sweat-Proof: Yes — safe for water, sun, and everyday wear\n\nSizing\nRing: Adjustable — pull apart to loosen, squeeze to tighten\nMiddle strand: 9 cm (3.5\") — the CZ strand across the back of your hand, from the ring to the wrist chain\nWrist chain: Small 15 cm · Medium 17 cm · Large 19 cm (5.9\" · 6.7\" · 7.5\"), each with a 4 cm (1.6\") adjustable extension\nFits wrists of about 13–17 cm (Small), 15–19 cm (Medium), 17–21 cm (Large)\n\nNeed a different size? Message us your wrist and ring finger measurements and we'll custom tailor it to your size, free of charge. If you're happy with a standard size, that's completely fine too — all three sizes fit most wrists comfortably.\n\nHow to choose your wrist size: measure your wrist with a soft tape measure, or wrap a strip of paper around it and measure the strip. If you're between two sizes, choose the larger one. The extension chain lets you tighten it.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
     "specs": [
       {
         "label": "Material",
@@ -13876,7 +13876,7 @@
       },
       {
         "label": "Stones",
-        "value": "Cubic zirconia (CZ), tennis-style strand"
+        "value": "Cubic zirconia (CZ), 2 mm tennis-style strand"
       },
       {
         "label": "Finish",
@@ -13888,7 +13888,19 @@
       },
       {
         "label": "Ring",
-        "value": "Adjustable"
+        "value": "Adjustable — pull apart to loosen, squeeze to tighten"
+      },
+      {
+        "label": "Middle Strand",
+        "value": "9 cm (3.5\") (the CZ strand across the back of the hand, ring to wrist chain)"
+      },
+      {
+        "label": "Wrist Sizes",
+        "value": "Small 15 cm (5.9\") · Medium 17 cm (6.7\") · Large 19 cm (7.5\") — each with a 4 cm (1.6\") extension"
+      },
+      {
+        "label": "Extension Chain",
+        "value": "+4 cm (1.6\") adjustable, included with every size"
       },
       {
         "label": "Closure",
@@ -13922,6 +13934,17 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/7a68b827-729b-41af-9dcc-8aa9e6ebc003.png"
+    "sizeGuideImage": "/images/products/7a68b827-729b-41af-9dcc-8aa9e6ebc003.png",
+    "variantGroups": [
+      {
+        "label": "Wrist Size",
+        "type": "options",
+        "options": [
+          "Small · 15 cm + 4 cm (wrist 13–17 cm)",
+          "Medium · 17 cm + 4 cm (wrist 15–19 cm)",
+          "Large · 19 cm + 4 cm (wrist 17–21 cm)"
+        ]
+      }
+    ]
   }
 ]

@@ -11,6 +11,7 @@ import { useCurrency } from "@/lib/currency-context";
 import MobileMenu from "@/components/MobileMenu";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { activeSale } from "@/lib/sale";
+import { holidayShippingActive } from "@/lib/holiday-shipping";
 import { useSalesLive } from "@/components/SaleGate";
 
 function WishlistIcon({ light }: { light?: boolean }) {
@@ -134,10 +135,15 @@ export default function Navbar() {
                     Ends {sale.endLabel}&nbsp;&nbsp;·&nbsp;&nbsp;Shop the sale
                   </span>
                 )}
+                {holidayShippingActive() && (
+                  <span className="block text-[0.5rem] sm:text-[0.55rem] tracking-[0.2em] uppercase text-[#FDF9F7]/90 mt-0.5">
+                    Holiday shipping&nbsp;&nbsp;·&nbsp;&nbsp;Orders ship in 1 business day
+                  </span>
+                )}
               </Link>
             ) : (
               <p className="text-[0.52rem] tracking-[0.14em] sm:tracking-[0.22em] whitespace-nowrap uppercase text-[#E8B4A8]/70 text-center py-2.5 px-4">
-                Handmade&nbsp;&nbsp;·&nbsp;&nbsp;Ships in 1–2 Days&nbsp;&nbsp;·&nbsp;&nbsp;
+                Handmade&nbsp;&nbsp;·&nbsp;&nbsp;{holidayShippingActive() ? "Ships in 1 Business Day" : "Ships in 1–2 Days"}&nbsp;&nbsp;·&nbsp;&nbsp;
                 <span className="hidden sm:inline">{shippingLineFull}</span>
                 <span className="sm:hidden">{shippingLineShort}</span>
               </p>

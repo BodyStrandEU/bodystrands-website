@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { getShippingRate } from "@/lib/shipping";
+import { processingDaysMax } from "@/lib/holiday-shipping";
 
-// Processing time published on /shipping and the FAQ: 1–2 business days before it ships.
-// Keep in sync by hand with app/(site)/shipping/page.tsx.
-const PROCESSING_MAX = 2;
+// Processing time comes from lib/holiday-shipping.ts: 1 business day over the holidays,
+// otherwise the 1–2 business days published on /shipping and the FAQ (so 2 as the worst case).
 
 // Last day a parcel can land and still count as "before Christmas" (Dec 24, inclusive).
 const DEADLINE_MONTH = 11; // December (0-indexed)
@@ -30,13 +30,13 @@ function addBusinessDays(from: Date, n: number): Date {
   return d;
 }
 
-// Only true when even the slowest case (2 days to make it + the longest delivery estimate) lands
+// Only true when even the slowest case (the longest processing time + the longest delivery estimate) lands
 // by Dec 24. Anything uncertain returns false and the box is simply not shown.
 export function arrivesBeforeChristmas(countryCode: string, today: Date = new Date()): boolean {
   const deadline = new Date(today.getFullYear(), DEADLINE_MONTH, DEADLINE_DAY, 23, 59, 59);
   if (today > deadline) return false;
   const deliveryMax = getShippingRate(countryCode, 0).deliveryMax;
-  return addBusinessDays(today, PROCESSING_MAX + deliveryMax) <= deadline;
+  return addBusinessDays(today, processingDaysMax(today.getTime()) + deliveryMax) <= deadline;
 }
 
 export default function ChristmasArrivalBadge({ country, className = "" }: { country: string; className?: string }) {

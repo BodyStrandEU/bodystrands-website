@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
 import { getShippingRate } from "@/lib/shipping";
+import { processingDaysMax } from "@/lib/holiday-shipping";
 
 // Explicit fetch-based HTTP client — required for Stripe's SDK under the Cloudflare Workers runtime.
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
@@ -10,12 +11,10 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
 // Conservative (upper-bound) delivery estimate for the Google Customer Reviews opt-in —
 // same "state the realistic worst case, not the optimistic best case" approach used
 // elsewhere for this program, so the estimate is rarely exceeded in practice.
-const PROCESSING_DAYS_MAX = 2;
-
 function estimatedDeliveryDate(countryCode: string): string {
   const { deliveryMax } = getShippingRate(countryCode, 0);
   const date = new Date();
-  date.setDate(date.getDate() + PROCESSING_DAYS_MAX + deliveryMax);
+  date.setDate(date.getDate() + processingDaysMax() + deliveryMax);
   return date.toISOString().slice(0, 10); // YYYY-MM-DD
 }
 

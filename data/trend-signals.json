@@ -1,5 +1,375 @@
 [
   {
+    "date": "2026-12-14",
+    "researchModel": "claude-opus-5",
+    "trends": [
+      {
+        "name": "Bird and wing motifs (Wing Woman)",
+        "what": "Gen Z is embracing bird-inspired jewellery — swallows, feathers, wings — as a headline Pinterest Predicts 2027 trend.",
+        "searches": [
+          "bird necklace gold",
+          "bird motif jewellery",
+          "swallow pendant necklace",
+          "feather charm bracelet",
+          "wing woman trend"
+        ],
+        "evidence": "Pinterest Predicts 2027 (published 8 Dec 2026) reports outbound clicks on bird motif jewellery up 75%; nss magazine adds pigeon nails +100%, pigeon hair +65%, pigeon makeup saves +270%. JCK repeats the 75% bird-jewellery figure as a jewellery-specific data point. ppc.land notes the report has 21 trends backed by 189 growth figures and claims 90% accuracy over seven years, but gives no time frame for any figure.",
+        "sources": [
+          {
+            "name": "FashionUnited",
+            "url": "https://fashionunited.com/news/fashion/pinterest-predicts-2027-from-extradressed-to-plaidstruck-what-fashion-retailers-should-plan-for/2026120876192"
+          },
+          {
+            "name": "nss magazine",
+            "url": "https://www.nssmag.com/en/lifestyle/47981/the-aesthetics-that-will-define-2027-according-to-pinterest"
+          },
+          {
+            "name": "JCK",
+            "url": "https://www.jckonline.com/editorial-article/pinterest-predicts-2027/"
+          },
+          {
+            "name": "ppc.land",
+            "url": "https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/"
+          }
+        ],
+        "missing": [
+          "bird/swallow pendant",
+          "feather charm",
+          "wing charm for bracelets",
+          "bird-motif anklet"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Publish a whimsical-motif post now to capture bird searches with our butterfly and dragonfly pieces, then commission a swallow or feather charm if traffic holds."
+      },
+      {
+        "name": "Bow and ribbon motifs",
+        "what": "Bow-topped jewellery, carried over from coquette styling, is set to continue through 2027.",
+        "searches": [
+          "bow necklace gold",
+          "ribbon bow bracelet",
+          "bow charm",
+          "coquette bow jewellery"
+        ],
+        "evidence": "Elite Traveler reports the bow silhouette's popularity is set to continue in 2027, with designers from Valentino to Chloé showing bow-topped jewellery on the runway. Gifts & Decorative Accessories lists pearls, bows, charms, nostalgic icons and nature details as resonating for 2027. Shopify's jewelry trends guide quotes forecaster James on bows done with graduated crystals and Miu Miu returning to them.",
+        "sources": [
+          {
+            "name": "Elite Traveler",
+            "url": "https://elitetraveler.com/style/jewelry/bow-jewelry-trend"
+          },
+          {
+            "name": "Gifts & Decorative Accessories",
+            "url": "https://www.giftsanddec.com/trending-gifts/product-trends/small-footprint-big-sales-jewelry-trends-to-stock-for-2027/"
+          },
+          {
+            "name": "Shopify",
+            "url": "https://www.shopify.com/in/blog/jewelry-trends"
+          }
+        ],
+        "missing": [
+          "bow pendant/choker",
+          "bow charm bracelet",
+          "ribbon-tie choker",
+          "bow-topped anklet"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Prototype a bow charm bracelet before Valentine's — it's the cheapest gap to close and the most multi-sourced."
+      },
+      {
+        "name": "Sculptural cuffs and chunky structure",
+        "what": "Heavier links, sculptural cuffs and stacked bangles are replacing barely-there chains.",
+        "searches": [
+          "sculptural cuff bracelet",
+          "chunky silver cuff",
+          "stacked bangles",
+          "open cuff bracelet gold"
+        ],
+        "evidence": "Gabriel & Co (7 Dec 2026) calls sculptural and chunky gold one of the defining jewelry trends for 2027, with heavier links and bold profiles taking over from barely-there pieces. Artizan Joyeria names charm bracelets, sculptural cuffs, stacked bangles and tennis bracelets as the biggest 2027 bracelet trends, with gold and silver on the same wrist, and says 'Fewer delicate chains, more structure.' Girl Shares Tips lists statement cuff bracelets plus mixed metals and a silver renaissance.",
+        "sources": [
+          {
+            "name": "Gabriel & Co",
+            "url": "https://www.gabrielny.com/blog/jewelry-trends-2027/"
+          },
+          {
+            "name": "Artizan Joyeria",
+            "url": "https://artizanjoyeria.com/blogs/trends/bracelet-trends"
+          },
+          {
+            "name": "Artizan Joyeria",
+            "url": "https://artizanjoyeria.com/blogs/trends/jewelry-trends"
+          },
+          {
+            "name": "Girl Shares Tips",
+            "url": "https://www.girlsharestips.com/2027-jewelry-trends/"
+          }
+        ],
+        "missing": [
+          "solid cuff",
+          "dome cuff",
+          "open/knot cuff",
+          "bangle",
+          "chunky link bracelet"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [
+          "cuban-chain-bracelet"
+        ],
+        "idea": "Add a single sculptural cuff to hedge against our dainty-only bracelet range, and push the Cuban chain bracelet as our chunky-link option meanwhile."
+      },
+      {
+        "name": "Charm collecting",
+        "what": "Shoppers are building charm collections over time, adding pieces to commemorate moments rather than making one big purchase.",
+        "searches": [
+          "charm bracelet with meaning",
+          "build your own charm bracelet",
+          "zodiac charm bracelet",
+          "charm necklace gold"
+        ],
+        "evidence": "StyleCaster reports 2027 continues brooches, beaded necklaces, personalised styles, tennis bracelets and charms, quoting the industry view that clients build collections over time, adding charms to commemorate moments. Gabriel & Co lists charm collecting and customization as trend #2 for 2027. Tyla (Oct 2026) says charm jewellery is back as a Y2K-inspired trend, with Love Island contestants wearing Nomination charm bracelets.",
+        "sources": [
+          {
+            "name": "StyleCaster",
+            "url": "https://stylecaster.com/fashion/fashion-trends/1234972832/2027-jewelry-trends/"
+          },
+          {
+            "name": "Gabriel & Co",
+            "url": "https://www.gabrielny.com/blog/jewelry-trends-2027/"
+          },
+          {
+            "name": "Tyla",
+            "url": "https://www.tyla.com/style/shopping/charm-jewellery-bracelet-gifts-715049-20261014"
+          }
+        ],
+        "missing": [
+          "add-on charms sold separately",
+          "clip-on charm system"
+        ],
+        "momentum": "peaking",
+        "fit": "we sell it",
+        "productIds": [
+          "zodiac-charm-bracelet",
+          "birth-flower-charm-bracelet",
+          "pearl-charm-bracelet",
+          "star-charm-crystal-bracelet"
+        ],
+        "idea": "Merchandise our charm bracelets as a collection-building story and test selling individual add-on charms."
+      },
+      {
+        "name": "Maximalism and the 2010s revival",
+        "what": "Quiet luxury is giving way to statement jewellery, arm parties and baroque layering.",
+        "searches": [
+          "statement jewellery outfit",
+          "2010s fashion",
+          "arm party bracelets",
+          "maximalist jewelry"
+        ],
+        "evidence": "FASHION Magazine reports Pinterest Predicts 2027 found '2010s fashion' searches rose 125%, with statement jewellery and arm parties called out and 'jewellery for your jeans' among the seven trends worth stealing. Magzoid says the report is about bringing sequins, beading, beaded accessories and statement jewellery back into the everyday wardrobe. StyleCaster's headline position is that we're done with quiet luxury, moving toward unique and baroque designs. Corelune Jewellery (Düsseldorf) frames winter 2027 as dark, opulent and meaningful — layering, statement necklaces, art deco, spiritual — for Christmas parties and New Year's Eve.",
+        "sources": [
+          {
+            "name": "FASHION Magazine",
+            "url": "https://fashionmagazine.com/style/pinterest-predicts-2027-is-here-these-are-the-7-trends-were-saving/"
+          },
+          {
+            "name": "Magzoid",
+            "url": "https://magzoid.com/pinterest-predicts-2027-reveals-21-trends-shaping-fashion-design-and-lifestyle/"
+          },
+          {
+            "name": "StyleCaster",
+            "url": "https://stylecaster.com/fashion/fashion-trends/1234972832/2027-jewelry-trends/"
+          },
+          {
+            "name": "Corelune Jewellery",
+            "url": "https://corelunejewellery.de/en/blogs/news/schmuck-trends-winter-2027-dunkel-opulent"
+          }
+        ],
+        "missing": [],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "maximalist-layered-necklace-stack",
+          "double-shoulder-chest-chain",
+          "pearl-body-harness",
+          "cz-star-tennis-choker-necklace"
+        ],
+        "idea": "Lead site-wide content with our body chains and maximal layered stacks — this is the trend our range is best placed for."
+      },
+      {
+        "name": "Ocean, shell and sea-creature motifs",
+        "what": "Shell and sea-creature jewellery evoking calm and whimsy is forecast to be especially popular in 2027.",
+        "searches": [
+          "shell necklace gold",
+          "cowrie shell anklet",
+          "fish charm bracelet",
+          "starfish pendant"
+        ],
+        "evidence": "Gifts & Decorative Accessories says ocean and shell motifs evoking calm and whimsy will be especially popular for 2027, and cites a McKinsey & Company 2025 report that jewellery is expected to be the fastest-growing fashion category by unit sales, growing four times faster than clothing. StyleCaster names Pandora's Articulated Fish Dangle Charm and Brilliant Earth's Puffer Fish Pendant as combining the pearl and fish trends.",
+        "sources": [
+          {
+            "name": "Gifts & Decorative Accessories",
+            "url": "https://www.giftsanddec.com/trending-gifts/product-trends/small-footprint-big-sales-jewelry-trends-to-stock-for-2027/"
+          },
+          {
+            "name": "McKinsey & Company",
+            "url": ""
+          },
+          {
+            "name": "StyleCaster",
+            "url": "https://stylecaster.com/fashion/fashion-trends/1234972832/2027-jewelry-trends/"
+          }
+        ],
+        "missing": [
+          "sea-creature charms (fish, starfish, seahorse)",
+          "wave/shell pendants",
+          "puka-style shell chokers"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "cowrie-shell-anklet",
+          "cowrie-shell-belly-chain",
+          "boho-shell-choker-necklace",
+          "pearl-barefoot-sandal"
+        ],
+        "idea": "Build a spring ocean-motif edit around our shell and pearl pieces and add a fish or starfish charm to catch the sea-creature searches."
+      },
+      {
+        "name": "Bold single-strand statement necklaces",
+        "what": "Long necklaces with tiny relic pendants and bold sculptural bead strands worn alone are being called the It pieces of AW26/27.",
+        "searches": [
+          "long pendant necklace trend",
+          "statement bead necklace",
+          "relic pendant necklace",
+          "single strand necklace"
+        ],
+        "evidence": "Vogue Adria calls long necklaces with tiny relic pendants the It piece of AW26/27. Gurhan predicts bold single-strand sculptural bead necklaces worn one at a time rather than layered — the opposite of our layering-led range.",
+        "sources": [
+          {
+            "name": "Vogue Adria",
+            "url": "https://vogueadria.com/jewellery-trends/"
+          },
+          {
+            "name": "Gurhan",
+            "url": "https://gurhan.com/blogs/style/8-designer-jewelry-trends-to-know-in-2027-what-endures-what-returns-whats-next"
+          }
+        ],
+        "missing": [
+          "single bold-bead statement strand",
+          "long relic pendant necklace"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Test one bold single-strand bead necklace as a counterweight to our layering-heavy necklace range."
+      },
+      {
+        "name": "Jewel-tone and Royalberry colour",
+        "what": "Winter 2027 colour runs to emerald, sapphire, ruby and icy silver, with Royalberry — rich red with purple — flagged for jewellery.",
+        "searches": [
+          "jewel tone jewellery",
+          "royalberry colour trend 2027",
+          "emerald jewellery outfit",
+          "winter colour palette jewellery"
+        ],
+        "evidence": "Shipwreck Beads sets winter as emerald, sapphire, ruby and icy silver, spring as true red, royal blue, coral and lime, and calls January the 'bridge colours' month. JCK flags Pinterest's 'Royalberry' — rich red with purple — as refreshing in jewellery. Perles & Co names animal and natural-stone motifs among five FW26/27 trends alongside vintage, seed-bead weaving and resin.",
+        "sources": [
+          {
+            "name": "Shipwreck Beads",
+            "url": "https://www.shipwreckbeads.com/blogs/news/bead-trends-winter-into-spring-2027"
+          },
+          {
+            "name": "JCK",
+            "url": "https://www.jckonline.com/editorial-article/pinterest-predicts-2027/"
+          },
+          {
+            "name": "Perles & Co",
+            "url": "https://www.perlesandco.co.uk/resources/ft40362-fall-winter-2026-2027-jewelry-trends.html"
+          }
+        ],
+        "missing": [
+          "emerald-tone bead range",
+          "sapphire-tone pieces",
+          "ruby/royalberry coloured stone pieces"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "colorful-crystal-bead-choker",
+          "rhodochrosite-ring",
+          "birthstone-choker-necklace",
+          "turquoise-beaded-choker"
+        ],
+        "idea": "Run a jewel-tone colour post to demand-test interest before committing to an emerald/sapphire/ruby bead range."
+      }
+    ],
+    "gaps": [],
+    "blogIdeas": [
+      {
+        "query": "2010s jewelry trends",
+        "why": "Pinterest Predicts 2027 reports '2010s fashion' searches up 125%, calling out statement jewellery and arm parties (FASHION Magazine).",
+        "productIds": [
+          "dainty-chain-bracelet",
+          "cuban-chain-bracelet",
+          "coin-disc-bracelet",
+          "layered-body-chain"
+        ]
+      },
+      {
+        "query": "extradressed",
+        "why": "'Extradressed' is a named Pinterest Predicts 2027 trend (FashionUnited, Magzoid) and StyleCaster frames 2027 as the end of quiet luxury.",
+        "productIds": [
+          "maximalist-layered-necklace-stack",
+          "double-shoulder-chest-chain",
+          "pearl-body-harness",
+          "cz-star-tennis-choker-necklace"
+        ]
+      },
+      {
+        "query": "jewel tone jewellery",
+        "why": "Shipwreck Beads sets the winter palette as emerald, sapphire, ruby and icy silver with January as the 'bridge colours' month, and JCK flags Pinterest's Royalberry.",
+        "productIds": [
+          "colorful-crystal-bead-choker",
+          "rhodochrosite-ring",
+          "birthstone-choker-necklace",
+          "turquoise-beaded-choker"
+        ]
+      },
+      {
+        "query": "difference between a belly chain and a waist chain",
+        "why": "High-intent definitional query, with a timely hook in Pinterest Predicts 2027 naming 'jewellery for your jeans' (FASHION Magazine).",
+        "productIds": [
+          "silver-waist-chain",
+          "layered-hip-chain",
+          "pearl-waist-chain",
+          "coin-link-chain-belt"
+        ]
+      },
+      {
+        "query": "three kings day gift ideas for her",
+        "why": "Calendar-driven: Three Kings Day on 6 January is a major Iberian and Italian gifting moment and the one European gift date after Christmas.",
+        "productIds": [
+          "dainty-chain-bracelet",
+          "satellite-link-choker",
+          "evil-eye-ring",
+          "birth-month-teardrop-choker"
+        ]
+      },
+      {
+        "query": "whimsical jewelry",
+        "why": "Artizan Joyeria names whimsical storybook motifs a top 2027 trend and Pinterest Predicts 2027 puts bird-motif jewellery clicks up 75% (FashionUnited, nss magazine, JCK).",
+        "productIds": [
+          "butterfly-anklet",
+          "dragonfly-pendant-necklace",
+          "birth-flower-charm-necklace",
+          "star-charm-crystal-bracelet"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "researchModel": "claude-opus-5",
     "trends": [

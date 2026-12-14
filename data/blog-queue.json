@@ -1,5 +1,205 @@
 [
   {
+    "query": "2010s jewelry trends",
+    "keywords": [
+      "arm party bracelet stack ideas",
+      "2010s fashion trends coming back 2027",
+      "stacked bracelets like 2014",
+      "body chain coachella style",
+      "indie sleaze jewellery"
+    ],
+    "productIds": [
+      "dainty-chain-bracelet",
+      "cuban-chain-bracelet",
+      "coin-disc-bracelet",
+      "layered-body-chain"
+    ],
+    "category": "Style Guide",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "productCategories": [
+      "Bracelets",
+      "Body Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-14",
+    "why": "Pinterest Predicts 2027 reports '2010s fashion' searches up 125%, calling out statement jewellery and arm parties (FASHION Magazine)."
+  },
+  {
+    "query": "extradressed",
+    "keywords": [
+      "what does extradressed mean",
+      "how to dress up a plain outfit with jewellery",
+      "maximalist jewellery outfit ideas",
+      "statement body jewellery for a night out",
+      "jewellery that makes an outfit look expensive"
+    ],
+    "productIds": [
+      "maximalist-layered-necklace-stack",
+      "double-shoulder-chest-chain",
+      "pearl-body-harness",
+      "cz-star-tennis-choker-necklace"
+    ],
+    "category": "Style Guide",
+    "months": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Body Chains",
+      "Shoulder Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-14",
+    "why": "'Extradressed' is a named Pinterest Predicts 2027 trend (FashionUnited, Magzoid) and StyleCaster frames 2027 as the end of quiet luxury."
+  },
+  {
+    "query": "jewel tone jewellery",
+    "keywords": [
+      "royalberry colour trend 2027",
+      "what jewellery goes with a burgundy dress",
+      "red and purple jewellery together",
+      "emerald and silver jewellery outfit",
+      "winter colour palette jewellery"
+    ],
+    "productIds": [
+      "colorful-crystal-bead-choker",
+      "rhodochrosite-ring",
+      "birthstone-choker-necklace",
+      "turquoise-beaded-choker"
+    ],
+    "category": "Inspiration",
+    "months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Rings"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-14",
+    "why": "Shipwreck Beads sets the winter palette as emerald, sapphire, ruby and icy silver with January as the 'bridge colours' month, and JCK flags Pinterest's Royalberry."
+  },
+  {
+    "query": "difference between a belly chain and a waist chain",
+    "keywords": [
+      "what is a hip chain jewellery",
+      "where should a waist chain sit on your body",
+      "waist chain vs chain belt",
+      "can you wear a belly chain over clothes",
+      "how low should a hip chain sit"
+    ],
+    "productIds": [
+      "silver-waist-chain",
+      "layered-hip-chain",
+      "pearl-waist-chain",
+      "coin-link-chain-belt"
+    ],
+    "category": "Style Guide",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "productCategories": [
+      "Belly Chains",
+      "Body Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-14",
+    "why": "High-intent definitional query, with a timely hook in Pinterest Predicts 2027 naming 'jewellery for your jeans' (FASHION Magazine)."
+  },
+  {
+    "query": "three kings day gift ideas for her",
+    "keywords": [
+      "reyes magos gift ideas for her",
+      "epiphany gift ideas jewellery",
+      "small jewellery gifts under 25 euros",
+      "january 6 gift for girlfriend",
+      "gift ideas after christmas for her"
+    ],
+    "productIds": [
+      "dainty-chain-bracelet",
+      "satellite-link-choker",
+      "evil-eye-ring",
+      "birth-month-teardrop-choker"
+    ],
+    "category": "Gift Guide",
+    "months": [
+      12,
+      1
+    ],
+    "productCategories": [
+      "Bracelets",
+      "Necklaces",
+      "Rings"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-14",
+    "why": "Calendar-driven: Three Kings Day on 6 January is a major Iberian and Italian gifting moment and the one European gift date after Christmas."
+  },
+  {
+    "query": "whimsical jewelry",
+    "keywords": [
+      "bird motif jewellery 2027",
+      "fairytale jewellery aesthetic",
+      "nature inspired jewellery for women",
+      "whimsical charm necklace",
+      "butterfly and flower jewellery trend"
+    ],
+    "productIds": [
+      "butterfly-anklet",
+      "dragonfly-pendant-necklace",
+      "birth-flower-charm-necklace",
+      "star-charm-crystal-bracelet"
+    ],
+    "category": "Inspiration",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "productCategories": [
+      "Anklets",
+      "Necklaces",
+      "Bracelets"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-14",
+    "why": "Artizan Joyeria names whimsical storybook motifs a top 2027 trend and Pinterest Predicts 2027 puts bird-motif jewellery clicks up 75% (FashionUnited, nss magazine, JCK)."
+  },
+  {
     "query": "how to wear a tennis necklace",
     "keywords": [
       "tennis choker necklace gold",

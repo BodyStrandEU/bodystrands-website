@@ -13863,7 +13863,7 @@
   },
   {
     "id": "adjustable-ring-cz-hand-chain",
-    "name": "Adjustable Ring CZ Tennis Hand Chain",
+    "name": "CZ Ring Bracelet with Adjustable Ring",
     "price": 40,
     "currency": "EUR",
     "category": "Hand Chains",
@@ -13912,14 +13912,16 @@
       }
     ],
     "featured": false,
-    "active": false,
+    "active": true,
     "variants": [
       "Gold Tone"
     ],
-    "variantGroups": [],
     "images": [],
-    "gallery": [],
     "altText": "Gold CZ tennis hand chain with adjustable ring, waterproof cubic zirconia finger bracelet and slave bracelet for women",
-    "dateAdded": "2026-12-14T13:31:43.000Z"
+    "dateAdded": "2026-12-14T13:31:43.000Z",
+    "giftTags": [
+      "bridal"
+    ],
+    "sizeGuideImage": "/images/products/7a68b827-729b-41af-9dcc-8aa9e6ebc003.png"
   }
 ]

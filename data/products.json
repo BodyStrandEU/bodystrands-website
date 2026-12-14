@@ -13945,6 +13945,18 @@
           "Large · 19 cm + 4 cm (wrist 17–21 cm)"
         ]
       }
-    ]
+    ],
+    "variantImages": {
+      "Gold Tone": [
+        "/images/products/1a3ec647-8745-42e2-af1c-f9231a5c8e12.png",
+        "/images/products/IMG_6128.jpg",
+        "/images/products/IMG_6132.jpg",
+        "/images/products/IMG_6125.jpg",
+        "/images/products/7a68b827-729b-41af-9dcc-8aa9e6ebc003.png"
+      ]
+    },
+    "variantVideos": {
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/443974ea5f9a41ad8aa594ffa3437178/downloads/default.mp4"
+    }
   }
 ]

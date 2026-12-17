@@ -12871,8 +12871,8 @@
     "price": 35,
     "currency": "EUR",
     "category": "Bracelets",
-    "description": "A slim 2mm line of round, diamond-look cubic zirconia stones that wraps the wrist in one continuous row. No charms, no fuss, just sparkle you can wear every day, in sizes 14 to 23 cm with a 4 cm extender for adjustability.",
-    "fullDescription": "This tennis bracelet is for the girl who likes her sparkle on her wrist and her style simple. A slim 2mm line of round, diamond-look cubic zirconia stones wraps the wrist in one continuous row, with no charms and no fuss. Handmade from stainless steel with an 18k gold PVD finish, it’s built to wear solo, stack with your other bracelets, or never take off, in the shower, at the gym, or on the dance floor, without tarnishing or asking for attention it didn’t earn.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds. That’s why we call the style “diamond”, and why it can stay this affordable.\n\nMaterials: Stainless steel with 18k gold PVD plating\nStones: Cubic zirconia (CZ), round cut, prong set\nStyle: Tennis chain (continuous stone & cup chain)\nWidth: 2mm\nClosure: Lobster clasp\nSizes: 14 cm, 15 cm, 16 cm, 17 cm, 18 cm, 19 cm, 20 cm, 21 cm, 22 cm, 23 cm, each with a 4 cm extender (14 cm adjusts from 14 to 18 cm, 23 cm from 23 to 27 cm). Need a different size? Message us after purchase and we’ll adjust it for free\nWaterproof: Yes\nTarnish-resistant: Yes\n\nFit Note: Measure your wrist with a soft tape and choose the size closest to your wrist measurement plus 1 cm for a close, comfortable fit. The 4 cm extender gives you room to loosen it for a relaxed fit or to stack it with other bracelets.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.",
+    "description": "A slim 2mm line of round cubic zirconia stones that wraps the wrist in one continuous row. No charms, no fuss, just sparkle you can wear every day, in white, pink or red, in sizes 14 to 23 cm with a 4 cm extender for adjustability.",
+    "fullDescription": "This tennis bracelet is for the girl who likes her sparkle on her wrist and her style simple. A slim 2mm line of round cubic zirconia stones wraps the wrist in one continuous row, with no charms and no fuss. Choose clear white for classic diamond-look sparkle, soft pink for a romantic touch of colour, or red for a bold statement. Handmade from stainless steel with an 18k gold PVD finish, it’s built to wear solo, stack with your other bracelets, or never take off, in the shower, at the gym, or on the dance floor, without tarnishing or asking for attention it didn’t earn.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of real gemstones. The white stones have the look of diamonds, but they are not real diamonds, and the red and pink stones are coloured CZ, not natural rubies or sapphires. That’s why we call the style “diamond”, and why it can stay this affordable.\n\nMaterials: Stainless steel with 18k gold PVD plating\nStones: Cubic zirconia (CZ), round cut, prong set\nStyle: Tennis chain (continuous stone & cup chain)\nStone Colours: White / Pink / Red\nWidth: 2mm\nClosure: Lobster clasp\nSizes: 14 cm, 15 cm, 16 cm, 17 cm, 18 cm, 19 cm, 20 cm, 21 cm, 22 cm, 23 cm, each with a 4 cm extender (14 cm adjusts from 14 to 18 cm, 23 cm from 23 to 27 cm). Need a different size? Message us after purchase and we’ll adjust it for free\nWaterproof: Yes\nTarnish-resistant: Yes\n\nFit Note: Measure your wrist with a soft tape and choose the size closest to your wrist measurement plus 1 cm for a close, comfortable fit. The 4 cm extender gives you room to loosen it for a relaxed fit or to stack it with other bracelets.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.\n\nPhoto note: Some images are AI-generated to show the piece styled and worn. Every piece is 100% handmade by us.",
     "specs": [
       {
         "label": "Material",
@@ -12885,6 +12885,10 @@
       {
         "label": "Style",
         "value": "Tennis chain (continuous stone & cup chain)"
+      },
+      {
+        "label": "Stone Colours",
+        "value": "White / Pink / Red"
       },
       {
         "label": "Width",
@@ -12948,12 +12952,17 @@
     ],
     "featured": false,
     "active": true,
-    "altText": "Gold cubic zirconia tennis bracelet, 2mm diamond-look CZ stone chain in waterproof stainless steel with 18k gold PVD plating, dainty adjustable stacking wrist chain with 4cm extender in sizes 14 to 23 cm",
+    "altText": "Gold cubic zirconia tennis bracelet, 2mm CZ stone chain in white, pink or red, waterproof stainless steel with 18k gold PVD plating, dainty adjustable stacking wrist chain with 4cm extender in sizes 14 to 23 cm",
     "dateAdded": "2026-11-26T11:27:41.892Z",
     "giftTags": [
       "bridal"
     ],
-    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/dee629e13af2032f458a35d220a6e630/downloads/default.mp4"
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/dee629e13af2032f458a35d220a6e630/downloads/default.mp4",
+    "variants": [
+      "White",
+      "Pink",
+      "Red"
+    ]
   },
   {
     "id": "double-strand-layered-body-chain",

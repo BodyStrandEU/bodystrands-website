@@ -12947,7 +12947,8 @@
     "gallery": [
       "/images/products/c00ab0fe-2ffd-4a53-b54b-cb2b2eb7d885.png",
       "/images/products/e4970562-be97-4fdf-862e-555de01ba65e.png",
-      "/images/products/25f1aa66-5379-4ba4-8c6b-f15c58eb7ded.png",
+      "/images/products/f199189c-ecfd-4332-8f00-ed81057572b6.png",
+      "/images/products/1ec25611-3e5b-47c3-a9d8-54135d85a8ba.png",
       "/images/products/50ff49e8-8263-49f7-b25b-ff78f7eb45dd.png"
     ],
     "featured": false,
@@ -12962,7 +12963,16 @@
       "White",
       "Pink",
       "Red"
-    ]
+    ],
+    "variantHeroes": {
+      "Red": "/images/products/1ec25611-3e5b-47c3-a9d8-54135d85a8ba.png",
+      "Pink": "/images/products/f199189c-ecfd-4332-8f00-ed81057572b6.png"
+    },
+    "variantVideos": {
+      "White": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/e2d672465c358111eb7ba96cc70272c2/downloads/default.mp4",
+      "Pink": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/e2d672465c358111eb7ba96cc70272c2/downloads/default.mp4",
+      "Red": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/e2d672465c358111eb7ba96cc70272c2/downloads/default.mp4"
+    }
   },
   {
     "id": "double-strand-layered-body-chain",

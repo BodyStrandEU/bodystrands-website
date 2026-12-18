@@ -60,7 +60,8 @@
       "Silver Tone": "/images/products/8a35ecec-5a49-4ea7-8f8b-609ac639139b.webp"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/48.png"
+    "sizeGuideImage": "/images/products/48.png",
+    "fastShipNA": true
   },
   {
     "id": "layered-body-chain-double-choker",
@@ -146,7 +147,8 @@
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/ab9a17f92af484cb5ae80c49c6f07316/downloads/default.mp4"
     },
     "sizeGuideImage": "/images/products/901f6258-21fa-4d42-93c0-dfcda4f3eac1.png",
-    "altText": "Delicate gold-tone stainless steel layered double choker body chain for festival wear and beach outfits"
+    "altText": "Delicate gold-tone stainless steel layered double choker body chain for festival wear and beach outfits",
+    "fastShipNA": true
   },
   {
     "id": "diamond-initial-anklet",
@@ -304,7 +306,8 @@
     "dateAdded": "2026-06-17T15:24:49-04:00",
     "giftTags": [
       "confirmation"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "bridal-shoulder-chain",
@@ -394,7 +397,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/c60961fc-5268-4a1c-ad97-420558e4f0cf.png"
+    "sizeGuideImage": "/images/products/c60961fc-5268-4a1c-ad97-420558e4f0cf.png",
+    "fastShipNA": true
   },
   {
     "id": "silver-shoulder-harness",
@@ -500,7 +504,8 @@
     "giftTags": [
       "bridal"
     ],
-    "plusSize": false
+    "plusSize": false,
+    "fastShipNA": true
   },
   {
     "id": "goddess-shoulder-chain",
@@ -580,7 +585,8 @@
       "bridal"
     ],
     "tailoredFitAvailable": true,
-    "measureGuideImage": "/images/products/2bbae788-090e-4d5c-98a8-25e15c6abfe8.png"
+    "measureGuideImage": "/images/products/2bbae788-090e-4d5c-98a8-25e15c6abfe8.png",
+    "fastShipNA": true
   },
   {
     "id": "dainty-eyeglasses-chain",
@@ -647,7 +653,8 @@
       "Gold Tone": "https://i.etsystatic.com/55122258/r/il/f6d416/7889660857/il_fullxfull.7889660857_fijc.jpg",
       "Silver Tone": "https://i.etsystatic.com/55122258/r/il/08da3d/7841726450/il_fullxfull.7841726450_cqxo.jpg"
     },
-    "dateAdded": "2026-06-12T14:11:58-04:00"
+    "dateAdded": "2026-06-12T14:11:58-04:00",
+    "fastShipNA": true
   },
   {
     "id": "colorful-crystal-bead-anklet",
@@ -780,7 +787,8 @@
       "Silver Tone": "/images/products/0e4a8235-95c7-421f-8007-133e423032a5.png"
     },
     "sizeGuideImage": "/images/products/efdfd7b7-9b1a-4208-872d-f6b4ab61742f.webp",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "beaded-bikini-clip-chain",
@@ -911,7 +919,8 @@
       "Gold Tone": "/images/products/f6cab0a7-17d3-4573-a943-ef96ede908fd.png",
       "Silver Tone": "https://i.etsystatic.com/55122258/r/il/fbe2fe/7947313965/il_fullxfull.7947313965_7y6z.jpg"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "paperclip-initial-necklace",
@@ -1133,7 +1142,8 @@
     ],
     "dateAdded": "2026-07-30T14:00:00-04:00",
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/07f7a38fe961ced9f50707e1c94664a5/downloads/default.mp4",
-    "sizeGuideImage": "/images/products/cd9430c6-fb5a-4a51-8822-6f45077f585f.jpeg"
+    "sizeGuideImage": "/images/products/cd9430c6-fb5a-4a51-8822-6f45077f585f.jpeg",
+    "fastShipNA": true
   },
   {
     "id": "layered-body-chain",
@@ -1205,7 +1215,8 @@
       "Silver Tone": "/images/products/05e945bf-3596-4f59-a13a-a56602881897.webp"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/d75a26d3-2060-44af-befb-398ba171ed16.png"
+    "sizeGuideImage": "/images/products/d75a26d3-2060-44af-befb-398ba171ed16.png",
+    "fastShipNA": true
   },
   {
     "id": "diamond-initial-layered-bracelet",
@@ -1398,7 +1409,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/ae968b42-f101-4bdd-b664-92ef074c6d95-copy.png"
+    "sizeGuideImage": "/images/products/ae968b42-f101-4bdd-b664-92ef074c6d95-copy.png",
+    "fastShipNA": true
   },
   {
     "id": "zodiac-anklet",
@@ -1506,7 +1518,8 @@
     "giftTags": [
       "personalized"
     ],
-    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png"
+    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png",
+    "fastShipNA": true
   },
   {
     "id": "layered-silver-belly-chain",
@@ -1572,7 +1585,8 @@
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/bb2249f21c3cf9d5de47efd11ee26201/downloads/default.mp4",
     "altText": "Delicate layered silver belly chain in stainless steel, minimalist waist accessory for body jewelry styling",
     "sizeGuideImage": "/images/products/da3d343f-4647-4ca2-94cb-6da42e47942b.png",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "birthstone-bikini-clip-chain",
@@ -1712,7 +1726,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "silver-eyeglasses-chain",
@@ -1777,7 +1792,8 @@
       "Gold Tone": "/images/products/ef680b82-420c-4b82-948b-55e064b049a3.png",
       "Silver Tone": "https://i.etsystatic.com/55122258/r/il/2a9ec4/7847370486/il_fullxfull.7847370486_zn3k.jpg"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "boho-hair-chain",
@@ -1842,7 +1858,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/esty-thumnails-new--25-.png"
+    "sizeGuideImage": "/images/products/esty-thumnails-new--25-.png",
+    "fastShipNA": true
   },
   {
     "id": "diamond-initial-foot-chain",
@@ -2133,7 +2150,8 @@
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/6d1bffbe5f4404a422d2bb5e7bd6ee9a/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/6d1bffbe5f4404a422d2bb5e7bd6ee9a/downloads/default.mp4"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "pearl-cross-faith-bracelet",
@@ -2208,7 +2226,8 @@
       "https://i.etsystatic.com/55122258/r/il/3a1fba/8082552384/il_fullxfull.8082552384_tr23.jpg",
       "/images/products/4844a113-f32d-458f-a88c-4edea2ff7c35.webp",
       "/images/products/55110011-2bba-4572-8dcb-5f9d06f99c32.webp"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "multi-strand-shoulder-chain",
@@ -2278,7 +2297,8 @@
     "sizeGuideImage": "/images/products/cf366679-e0ef-4453-a3a5-ac21e709c1dd.png",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "gold-hand-chain",
@@ -2414,7 +2434,8 @@
       "Silver Tone": "/images/products/a7008a93-ea13-4dc1-87e8-7b2db04957e5.webp"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/2bd7ffaf-d01b-4d4c-85d8-3ae0df6267e1.png"
+    "sizeGuideImage": "/images/products/2bd7ffaf-d01b-4d4c-85d8-3ae0df6267e1.png",
+    "fastShipNA": true
   },
   {
     "id": "pearl-body-chain",
@@ -2496,7 +2517,8 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/96588b9eba63867bb5245dd2e10542d0/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/96588b9eba63867bb5245dd2e10542d0/downloads/default.mp4"
     },
-    "sizeGuideImage": "/images/products/d75a26d3-2060-44af-befb-398ba171ed16.png"
+    "sizeGuideImage": "/images/products/d75a26d3-2060-44af-befb-398ba171ed16.png",
+    "fastShipNA": true
   },
   {
     "id": "colorful-crystal-bead-bracelet",
@@ -2842,7 +2864,8 @@
     "dateAdded": "2026-06-11T18:55:36-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "initial-letter-rhinestone-choker",
@@ -2972,7 +2995,8 @@
       "https://i.etsystatic.com/55122258/r/il/35de4f/7734947967/il_fullxfull.7734947967_5sxf.jpg"
     ],
     "altText": "Gold-tone cowrie shell anklet with adjustable chain for boho beach jewelry style",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "barefoot-sandal-toe-chain",
@@ -3043,7 +3067,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/831d1711-fd2a-40e8-96c7-c82636fe0b50.png"
+    "sizeGuideImage": "/images/products/831d1711-fd2a-40e8-96c7-c82636fe0b50.png",
+    "fastShipNA": true
   },
   {
     "id": "zodiac-charm-bracelet",
@@ -3127,7 +3152,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "personalized"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "thigh-chain",
@@ -3222,7 +3248,8 @@
       "Silver Tone": "/images/products/IMG_2392-copy.webp"
     },
     "sizeGuideImage": "/images/products/7bed8d3e-34bd-47c7-b460-e93f19e7eddd.webp",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "birthstone-thigh-chain",
@@ -3409,7 +3436,8 @@
       "/images/products/3c456e1e-1abf-497c-94d7-49de4a3670d5.png",
       "/images/products/0351d2a0-9e2d-4016-8492-a473e29379d3.png"
     ],
-    "sizeGuideImage": "/images/products/84cd0cb4-ba1b-4720-a643-320d032707d4.png"
+    "sizeGuideImage": "/images/products/84cd0cb4-ba1b-4720-a643-320d032707d4.png",
+    "fastShipNA": true
   },
   {
     "id": "birth-flower-anklet",
@@ -3589,7 +3617,8 @@
       "Silver Tone": "/images/products/f1f33d88-633e-4472-bf35-69b16a308986.webp"
     },
     "sizeGuideImage": "/images/products/da3d343f-4647-4ca2-94cb-6da42e47942b.png",
-    "dateAdded": "2026-06-12T14:11:58-04:00"
+    "dateAdded": "2026-06-12T14:11:58-04:00",
+    "fastShipNA": true
   },
   {
     "id": "bikini-body-chain",
@@ -3670,7 +3699,8 @@
       "Silver Tone": "https://i.etsystatic.com/55122258/r/il/306f73/7809952647/il_fullxfull.7809952647_33wa.jpg"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/0c92cd30-8752-4ee2-8432-963e1870340d.png"
+    "sizeGuideImage": "/images/products/0c92cd30-8752-4ee2-8432-963e1870340d.png",
+    "fastShipNA": true
   },
   {
     "id": "bridal-open-back-necklace",
@@ -3756,7 +3786,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "bridal-forehead-chain",
@@ -3826,7 +3857,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "off-shoulder-chain-necklace",
@@ -3909,7 +3941,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/7b710959-4a43-4b74-ac09-759b063cbb2e.png"
+    "sizeGuideImage": "/images/products/7b710959-4a43-4b74-ac09-759b063cbb2e.png",
+    "fastShipNA": true
   },
   {
     "id": "boho-forehead-chain",
@@ -3975,7 +4008,8 @@
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/4f89ac6333242b190d0f3e156801d910/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/4f89ac6333242b190d0f3e156801d910/downloads/default.mp4"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "silver-waterproof-belly-chain",
@@ -4040,7 +4074,8 @@
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/0b78741a901616f76cee775175bfebe9/downloads/default.mp4",
     "altText": "Delicate silver-tone stainless steel belly chain for beach wear, adjustable minimalist waist chain design",
     "sizeGuideImage": "/images/products/da3d343f-4647-4ca2-94cb-6da42e47942b.png",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "gold-waist-chain",
@@ -4129,7 +4164,8 @@
       "Silver Tone": "/images/products/1832b591-8700-4761-9fb0-489f74c17e46.jpeg"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/2bd7ffaf-d01b-4d4c-85d8-3ae0df6267e1.png"
+    "sizeGuideImage": "/images/products/2bd7ffaf-d01b-4d4c-85d8-3ae0df6267e1.png",
+    "fastShipNA": true
   },
   {
     "id": "butterfly-charm-belly-chain",
@@ -4564,7 +4600,8 @@
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2ff4c648c589651e8930758858259285/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2ff4c648c589651e8930758858259285/downloads/default.mp4"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "coin-link-chain-belt",
@@ -4720,7 +4757,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "pearl-backdrop-necklace",
@@ -4788,7 +4826,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/il_fullxfull.8113384714_caup.webp"
+    "sizeGuideImage": "/images/products/il_fullxfull.8113384714_caup.webp",
+    "fastShipNA": true
   },
   {
     "id": "pearl-hand-chain",
@@ -4881,7 +4920,8 @@
     "variantHeroes": {
       "Gold Tone": "/images/products/c0da5d77-8778-4319-9ba0-c57b3ddbfe20.png",
       "Silver Tone": "/images/products/97c47b6f-7981-4f90-98a2-160b1f9fec9c.png"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "pearl-barefoot-sandal",
@@ -4931,7 +4971,8 @@
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/a049387cabee05209efa59a687db3f30/downloads/default.mp4",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "plus-size-body-chain",
@@ -5009,7 +5050,8 @@
     "altText": "Plus size gold and silver stainless steel body chain, waterproof bikini accessory for curvy women, four fitted sizes",
     "dateAdded": "2026-08-14T12:05:00-04:00",
     "sizeGuideImage": "/images/products/23820309-c4d7-4101-88c8-e89a8b2f574c.png",
-    "plusSize": true
+    "plusSize": true,
+    "fastShipNA": true
   },
   {
     "id": "personalized-birthstone-back-necklace",
@@ -5173,7 +5215,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "gemstone-zodiac-anklet",
@@ -5515,7 +5558,8 @@
       "personalized"
     ],
     "dateAdded": "2026-07-24T21:00:26-04:00",
-    "sizeGuideImage": "/images/products/96157bb8-71ca-41e5-bf15-afbb427fd8f8.png"
+    "sizeGuideImage": "/images/products/96157bb8-71ca-41e5-bf15-afbb427fd8f8.png",
+    "fastShipNA": true
   },
   {
     "id": "butterfly-backdrop-necklace",
@@ -5733,7 +5777,8 @@
       "Silver Tone": "/images/products/a5999a38-d6e5-47aa-b1b3-76c16581b41e.webp"
     },
     "sizeGuideImage": "/images/products/d75a26d3-2060-44af-befb-398ba171ed16.webp",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "pearl-glasses-chain",
@@ -5868,7 +5913,8 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7f04ab7564ab8709f0d279926565a491/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7f04ab7564ab8709f0d279926565a491/downloads/default.mp4"
     },
-    "sizeGuideImage": "/images/products/da3d343f-4647-4ca2-94cb-6da42e47942b.png"
+    "sizeGuideImage": "/images/products/da3d343f-4647-4ca2-94cb-6da42e47942b.png",
+    "fastShipNA": true
   },
   {
     "id": "beaded-glasses-chain",
@@ -6034,7 +6080,8 @@
       "Gold Tone": "https://i.etsystatic.com/55122258/r/il/3a55b4/7919963019/il_fullxfull.7919963019_95zi.jpg",
       "Silver Tone": "https://i.etsystatic.com/55122258/r/il/47ba12/7872020108/il_fullxfull.7872020108_8fgj.jpg"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "butterfly-waist-chain",
@@ -6172,7 +6219,8 @@
     ],
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/b42b4cc5e082907872ff833c35af3dad/downloads/default.mp4",
     "altText": "Gold-tone stainless steel pearl waist chain with delicate beaded design for intimate occasions",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "butterfly-backdrop-necklace-gold",
@@ -6327,7 +6375,8 @@
       "Gold Tone": "/images/products/d7b75ca7-cd7e-494e-b20c-e18ebc8da66d.png",
       "Silver Tone": "/images/products/611ddea8-d5d0-42e3-904b-96daf1eb348b.jpeg"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "cross-belly-chain",
@@ -6481,7 +6530,8 @@
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/4329f536dac0d4458ff7ff6b15529af3/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/4329f536dac0d4458ff7ff6b15529af3/downloads/default.mp4"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "pearl-bridal-head-chain",
@@ -6549,7 +6599,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "boho-finger-hand-chain",
@@ -6623,7 +6674,8 @@
     "sizeGuideImage": "/images/products/4576f8af-3c2e-46fc-9da2-605fbab221e3.png",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "pearl-wedding-back-necklace",
@@ -6718,7 +6770,8 @@
       "/images/products/06f85525-4d06-44c7-b8af-8c7b87f340ac.png",
       "/images/products/f812602a-e42d-4895-9818-5240bd25ddec.png",
       "https://i.etsystatic.com/55122258/r/il/698621/7867784241/il_fullxfull.7867784241_oh2z.jpg"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "pearl-belly-chain",
@@ -6782,7 +6835,8 @@
     ],
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/85b08c4874958526e3511c12cb090a91/downloads/default.mp4",
     "altText": "Gold-tone stainless steel pearl belly chain with adjustable waist fit for boho beach wear",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "pearl-bridal-back-chain",
@@ -6866,7 +6920,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "silver-finger-hand-chain",
@@ -6959,7 +7014,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "cowrie-shell-belly-chain",
@@ -7009,7 +7065,8 @@
     ],
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/321011b9b08756cd909599f824e74eec/downloads/default.mp4",
     "altText": "Natural cowrie shell belly chain with pull string cord, handcrafted boho waist chain for beach accessory styling",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "bridal-pearl-back-necklace",
@@ -7098,7 +7155,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/69a2a632-913d-42ed-9de2-1646f4a302c9.png"
+    "sizeGuideImage": "/images/products/69a2a632-913d-42ed-9de2-1646f4a302c9.png",
+    "fastShipNA": true
   },
   {
     "id": "pearl-lariat-backdrop",
@@ -7165,7 +7223,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "pearl-lariat-back-necklace",
@@ -7219,7 +7278,8 @@
     "dateAdded": "2026-06-12T15:00:27-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "birthstone-gemstone-anklet",
@@ -7377,7 +7437,8 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2d90f9c638aad3ceb6e838b98dd20326/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2d90f9c638aad3ceb6e838b98dd20326/downloads/default.mp4"
     },
-    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png"
+    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png",
+    "fastShipNA": true
   },
   {
     "id": "boho-belly-chain",
@@ -7446,7 +7507,8 @@
       "Silver Tone": "/images/products/7751db85-c8a1-4c0e-9dc4-277bcca85a0f.png",
       "Gold Tone": "/images/products/67f27126-249b-44e1-8f62-40c47872c28a.png"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "dainty-summer-belly-chain",
@@ -7508,7 +7570,8 @@
       "Gold Tone": "/images/products/78f7fa1f-9181-41ef-afb3-4e07bc9e6f46.png",
       "Silver Tone": "/images/products/AW6C0457.jpg"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "pearl-body-harness",
@@ -7557,7 +7620,8 @@
       "/images/products/4844a113-f32d-458f-a88c-4edea2ff7c35.webp"
     ],
     "altText": "Gold stainless steel pearl body chain harness for beach festivals and special occasions",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "gold-belly-body-chain",
@@ -7637,7 +7701,8 @@
       "Silver Tone": "/images/products/9a0c82e4-a01e-47e0-a2b1-eb146080f383-2.webp"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/42acd825-376e-49f4-b946-74047a8ed4bb-6.21.27-AM.png"
+    "sizeGuideImage": "/images/products/42acd825-376e-49f4-b946-74047a8ed4bb-6.21.27-AM.png",
+    "fastShipNA": true
   },
   {
     "id": "butterfly-layered-belly-chain",
@@ -7972,7 +8037,8 @@
       "Gold Tone": "/images/products/esty-thumnails-new.webp",
       "Silver Tone": "https://i.etsystatic.com/55122258/r/il/927a91/7746778448/il_fullxfull.7746778448_39i8.jpg"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "pearl-rosary-cross-bracelet",
@@ -8161,7 +8227,8 @@
     ],
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/2891a3a9696bb6785ee46e3048191cb2/downloads/default.mp4",
     "altText": "Boho shell choker necklace in stainless steel with cowrie shells and delicate chain for beach-inspired coastal style",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "stacked-pearl-cross-choker",
@@ -8242,7 +8309,8 @@
     "dateAdded": "2026-07-12T11:25:03-04:00",
     "giftTags": [
       "confirmation"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "zodiac-slip-on-necklace",
@@ -8478,7 +8546,8 @@
     "variantVideos": {
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/51419f2d34ad329d2864ab1e393aa97d/downloads/default.mp4",
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/51419f2d34ad329d2864ab1e393aa97d/downloads/default.mp4"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "pearl-chain-anklet",
@@ -8542,7 +8611,8 @@
       "Silver Tone": "https://i.etsystatic.com/55122258/r/il/855c02/7784114267/il_fullxfull.7784114267_9216.jpg"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png"
+    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png",
+    "fastShipNA": true
   },
   {
     "id": "layered-arm-chain",
@@ -9343,7 +9413,8 @@
     "dateAdded": "2026-07-14T13:37:20-04:00",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "curated-layered-necklace-stack",
@@ -9515,7 +9586,8 @@
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/6c14abb36a65f4d9e06aed362ea787dc/downloads/default.mp4"
     },
     "dateAdded": "2026-07-09T19:34:11-04:00",
-    "sizeGuideImage": "/images/products/b045dcb9-2e69-4b7f-832f-03cba5b65b9a.png"
+    "sizeGuideImage": "/images/products/b045dcb9-2e69-4b7f-832f-03cba5b65b9a.png",
+    "fastShipNA": true
   },
   {
     "id": "pearl-charm-bracelet",
@@ -9587,7 +9659,8 @@
       "/images/products/4844a113-f32d-458f-a88c-4edea2ff7c35.webp",
       "/images/products/0acc7259-5314-4c79-a09d-8f0f7c724ecf.webp",
       "/images/products/55110011-2bba-4572-8dcb-5f9d06f99c32.webp"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "butterfly-anklet",
@@ -9805,7 +9878,8 @@
       }
     ],
     "altText": "Dainty gold chain bracelet in waterproof stainless steel, perfect for everyday layering and stacking",
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "colorful-crystal-bead-choker",
@@ -10059,7 +10133,8 @@
       "Silver Tone": "/images/products/68bcfa0e-bff6-47d8-a4c7-b75923d83f9c.webp"
     },
     "dateAdded": "2026-06-12T15:00:27-04:00",
-    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png"
+    "sizeGuideImage": "/images/products/esty-thumnails-new--19-.png",
+    "fastShipNA": true
   },
   {
     "id": "birthstone-ring",
@@ -10406,7 +10481,8 @@
     "altText": "Plus size gold and silver stainless steel toe chain anklet, adjustable barefoot sandal for wide ankles, two fitted sizes",
     "dateAdded": "2026-08-18T09:00:00-04:00",
     "plusSize": true,
-    "sizeGuideImage": "/images/products/059371aa-4066-4f05-87c6-57026cc0f124.png"
+    "sizeGuideImage": "/images/products/059371aa-4066-4f05-87c6-57026cc0f124.png",
+    "fastShipNA": true
   },
   {
     "id": "pearl-cross-hand-chain",
@@ -10736,7 +10812,8 @@
     },
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "mirror-link-foot-chain",
@@ -10800,7 +10877,8 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c552816930d12574172b55e5848ebb1a/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c552816930d12574172b55e5848ebb1a/downloads/default.mp4"
     },
-    "sizeGuideImage": "/images/products/be89b88a-4550-4ad4-ba5b-3275a6414c91.png"
+    "sizeGuideImage": "/images/products/be89b88a-4550-4ad4-ba5b-3275a6414c91.png",
+    "fastShipNA": true
   },
   {
     "id": "pink-cross-charm-bracelet",
@@ -10871,7 +10949,8 @@
     "dateAdded": "2026-06-27T12:57:57-04:00",
     "giftTags": [
       "confirmation"
-    ]
+    ],
+    "fastShipNA": true
   },
   {
     "id": "cuban-chain-bracelet",
@@ -11246,7 +11325,8 @@
     "altText": "Plus size gold and silver stainless steel belly chain, adjustable waist chain for curvy women, four fitted sizes",
     "dateAdded": "2026-08-14T12:00:00-04:00",
     "sizeGuideImage": "/images/products/c32a3426-9ae6-4714-8d53-55813bf3220e.jpg",
-    "plusSize": true
+    "plusSize": true,
+    "fastShipNA": true
   },
   {
     "id": "bridal-shoulder-necklace",
@@ -11349,7 +11429,8 @@
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7f0ca617854a0b2fa0b608b39674fe30/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7f0ca617854a0b2fa0b608b39674fe30/downloads/default.mp4"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "double-thigh-belly-chain",
@@ -11601,7 +11682,8 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/8d536dadb05c4aa1dfb649c3c07bcc86/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/8d536dadb05c4aa1dfb649c3c07bcc86/downloads/default.mp4"
     },
-    "sizeGuideImage": "/images/products/96030b94-dbdc-408a-878e-104f949bd54e.png"
+    "sizeGuideImage": "/images/products/96030b94-dbdc-408a-878e-104f949bd54e.png",
+    "fastShipNA": true
   },
   {
     "id": "evil-eye-choker-necklace",
@@ -11872,7 +11954,8 @@
     "altText": "Plus size gold and silver stainless steel faux pearl bracelet, adjustable double-strand wrist chain for curvy women, six fitted sizes",
     "dateAdded": "2026-08-22T16:09:31.591Z",
     "plusSize": true,
-    "sizeGuideImage": "/images/products/a5f67786-25ef-4361-9a4d-9ff3b2bd7a1e.png"
+    "sizeGuideImage": "/images/products/a5f67786-25ef-4361-9a4d-9ff3b2bd7a1e.png",
+    "fastShipNA": true
   },
   {
     "id": "christmas-snowflake-necklace",
@@ -12027,7 +12110,8 @@
       "Gold Tone": "/images/products/ad47d320-fe33-421d-917a-bcc3c014778d.webp",
       "Silver Tone": "/images/products/aa6685ab-d161-4808-85b2-9a3b73e173a7.png"
     },
-    "dateAdded": "2026-06-12T15:00:27-04:00"
+    "dateAdded": "2026-06-12T15:00:27-04:00",
+    "fastShipNA": true
   },
   {
     "id": "chunky-toggle-cross-necklace",
@@ -12388,7 +12472,8 @@
     "giftTags": [
       "bridal"
     ],
-    "sizeGuideImage": "/images/products/7c04651f-913c-422e-b640-802e980ae5f4.png"
+    "sizeGuideImage": "/images/products/7c04651f-913c-422e-b640-802e980ae5f4.png",
+    "fastShipNA": true
   },
   {
     "id": "pearl-shoulder-necklace",
@@ -12472,7 +12557,8 @@
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c7a92f01b3cc098cd4e3a6e60199a6f7/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c7a92f01b3cc098cd4e3a6e60199a6f7/downloads/default.mp4"
-    }
+    },
+    "fastShipNA": true
   },
   {
     "id": "star-charm-crystal-bracelet",
@@ -13060,7 +13146,8 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/85197fe9e2b89fa2387512e5e49a7519/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/85197fe9e2b89fa2387512e5e49a7519/downloads/default.mp4"
     },
-    "sizeGuideImage": "/images/products/901f6258-21fa-4d42-93c0-dfcda4f3eac1.png"
+    "sizeGuideImage": "/images/products/901f6258-21fa-4d42-93c0-dfcda4f3eac1.png",
+    "fastShipNA": true
   },
   {
     "id": "mirror-link-waist-chain",
@@ -13129,7 +13216,8 @@
       "Silver Tone": "/images/products/2a14e9fe-0b4a-4b2e-b773-f32e457091f1.png",
       "Gold Tone": "/images/products/01f29dde-d54f-429e-a7a3-d54bb9090540.png"
     },
-    "sizeGuideImage": "/images/products/e3633156-6fdc-4575-ac77-f86e0c84af9c.png"
+    "sizeGuideImage": "/images/products/e3633156-6fdc-4575-ac77-f86e0c84af9c.png",
+    "fastShipNA": true
   },
   {
     "id": "bridal-cz-hand-chain",

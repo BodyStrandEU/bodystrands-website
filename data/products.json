@@ -13977,5 +13977,63 @@
     "variantVideos": {
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/443974ea5f9a41ad8aa594ffa3437178/downloads/default.mp4"
     }
+  },
+  {
+    "id": "cz-double-drape-back-chain",
+    "name": "Cubic Zirconia Double Drape Back Chain",
+    "price": 50,
+    "currency": "EUR",
+    "category": "Back Chains",
+    "description": "A graceful strand of sparkling cubic zirconia stones cascades down your spine and splits into a double drape at the waist. Made for open-back dresses, bridal gowns and beach days, with a slip-on neck loop and an adjustable waist chain.",
+    "fullDescription": "Turn heads on your next night out with this double-layered cubic zirconia back chain. A graceful strand of sparkling CZ stones cascades down your spine before splitting into a double drape at the waist. Style it with a plunging open-back dress, layer it over your favorite bikini for a glamorous beach day, or add a dazzling finishing touch to a backless bridal gown. Handcrafted from durable stainless steel and made to last, with free custom tailoring so it fits your measurements exactly.\n\nA note on the stones: they are cubic zirconia (CZ), lab-made stones that give the look and sparkle of diamonds. They are not real diamonds.\n\nProduct Details\nMaterials: Stainless steel chain, cubic zirconia stones\nDesign: Vertical CZ spine drape with a double-layered waist chain\n\nSize Guide\nNeck: 64 cm (25.2\") easy slip-on loop, no clasp required\nWaist/Hip fit: adjustable from 79 cm (31.1\") to 102 cm (40.2\")\nChoose Small (+7 cm / 2.8\"), Medium (+14 cm / 5.5\") or Large (+23 cm / 9.1\") extension.\n\nCustom Sizing: Need a different size? Message us after checkout with your measurements and we'll tailor it for free.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nPlease note that as each piece is handcrafted, no two pieces are identical and slight variations may occur.\n\nPhoto note: Some images are AI-generated to show the piece styled and worn. Every piece is 100% handmade by us.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel chain, cubic zirconia stones"
+      },
+      {
+        "label": "Design",
+        "value": "Vertical CZ spine drape with a double-layered waist chain"
+      },
+      {
+        "label": "Occasion",
+        "value": "Open-back dress, backless wedding gown, beach, night out"
+      },
+      {
+        "label": "Size",
+        "value": "Neck: 64 cm (25.2\") easy slip-on loop (no clasp required). Waist/Hip Fit: Adjustable from 79 cm (31.1\") to 102 cm (40.2\"). Select Small (+7 cm (2.8\")), Medium (+14 cm (5.5\")), or Large (+23 cm (9.1\")) extension."
+      },
+      {
+        "label": "Custom fit",
+        "value": "Message us after ordering with your measurements — we resize at no extra cost"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe with a soft cloth after wear. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "variantGroups": [
+      {
+        "label": "Size",
+        "options": [
+          "Small · +7 cm / 2.8\" extender",
+          "Medium · +14 cm / 5.5\" extender",
+          "Large · +23 cm / 9.1\" extender"
+        ]
+      }
+    ],
+    "images": [],
+    "gallery": [],
+    "featured": false,
+    "active": false,
+    "altText": "Cubic zirconia back chain necklace with sparkling CZ spine drape and double layered waist chain, stainless steel backdrop body chain for open back dresses, backless wedding gowns and bikini beach wear",
+    "dateAdded": "2026-12-18T03:06:55.000Z",
+    "giftTags": [
+      "bridal"
+    ]
   }
 ]

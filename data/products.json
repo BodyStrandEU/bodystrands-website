@@ -14175,11 +14175,20 @@
         "value": "Dispatches within 1–2 business days"
       }
     ],
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/426712a9-fb7e-40e2-ab64-5565e4d9f338.png"
+    ],
+    "gallery": [
+      "/images/products/426712a9-fb7e-40e2-ab64-5565e4d9f338.png",
+      "/images/products/IMG_6376.jpeg",
+      "/images/products/131bb548-bf36-4bb3-a45a-c218e5483944.png",
+      "/images/products/96030b94-dbdc-408a-878e-104f949bd54e.png"
+    ],
     "featured": false,
-    "active": false,
+    "active": true,
     "altText": "Gold stainless steel elephant pendant necklace with engraved elephant charm, waterproof good luck animal necklace for women",
-    "dateAdded": "2026-12-18T22:42:36.000Z"
+    "dateAdded": "2026-12-18T22:42:36.000Z",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/842a2e01f93b12941864e892aaa35219/downloads/default.mp4",
+    "sizeGuideImage": "/images/products/e358e728-0290-4edf-a1f7-74984260938c.png"
   }
 ]

@@ -14026,14 +14026,22 @@
         ]
       }
     ],
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/b638d391-5f6e-4e09-810b-61f3ba41f684.png"
+    ],
+    "gallery": [
+      "/images/products/b638d391-5f6e-4e09-810b-61f3ba41f684.png",
+      "/images/products/IMG_6030.jpg",
+      "/images/products/IMG_4178-2.jpg",
+      "/images/products/IMG_5985.jpg"
+    ],
     "featured": false,
-    "active": false,
+    "active": true,
     "altText": "Cubic zirconia back chain necklace with sparkling CZ spine drape and double layered waist chain, stainless steel backdrop body chain for open back dresses, backless wedding gowns and bikini beach wear",
     "dateAdded": "2026-12-18T03:06:55.000Z",
     "giftTags": [
       "bridal"
-    ]
+    ],
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7b693c701d8456976e6d5396c301f1f5/downloads/default.mp4"
   }
 ]

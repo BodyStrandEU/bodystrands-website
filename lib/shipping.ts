@@ -16,7 +16,7 @@ const EU = new Set([
 
 // Per-country transit times (business days after dispatch) for Warenpost International
 // Premium from Germany, from the Deutsche Post / DHL ranges the user supplied Dec 11 2026.
-// Germany itself is handled separately below (2–3 days). Peak-season delays are not added.
+// Germany itself is handled separately below (1–2 days). Peak-season delays are not added.
 const EU_DELIVERY_DAYS: Record<string, [number, number]> = {
   LU: [2, 3], NL: [2, 3],
   AT: [2, 4], BE: [2, 4], CZ: [2, 4], DK: [2, 4],
@@ -25,6 +25,17 @@ const EU_DELIVERY_DAYS: Record<string, [number, number]> = {
   CY: [5, 7], GR: [5, 7], MT: [5, 7],
 };
 
+// "Ship fast to North America" profile (user, Dec 18 2026). The free-shipping thresholds are unchanged.
+const FAST_NA_PRICE_CENTS = 500;
+
+/** True only when the cart is non-empty and every product in it carries the fast-shipping tag.
+ *  One untagged product anywhere in the cart means the slower, normal rates for the whole cart. */
+export function cartShipsFastNA(productIds: string[], products: { id: string; fastShipNA?: boolean }[]): boolean {
+  if (productIds.length === 0) return false;
+  const fast = new Set(products.filter((p) => p.fastShipNA).map((p) => p.id));
+  return productIds.every((id) => fast.has(id));
+}
+
 export function getShippingRate(
   countryCode: string,
   cartTotal: number,
@@ -32,15 +43,19 @@ export function getShippingRate(
   // cutoff always resolves to an exact $75 CAD, not a stale EUR approximation. US is a flat EUR threshold.
   // Defaults to the static fallback rates for call sites that only need deliveryMin/Max.
   rates: Record<CurrencyCode, number> = FALLBACK_RATES,
+  // True when EVERY product in the cart is tagged "Ship fast to North America" (see cartShipsFastNA).
+  // Only affects the US and Canada; any other country ignores it.
+  fastNA = false,
 ): ShippingRate {
-  // Germany is faster than the rest of the EU (user, Dec 11 2026: 2–3 business days after the
-  // 1–2 day processing). Same price and free-shipping threshold as the EU tier.
+  // Germany is faster than the rest of the EU (user, Dec 11 2026: 2–3 business days; Dec 18 2026:
+  // lowered to 1–2 business days of transit, on top of the 1–2 day processing, so 2–4 in total,
+  // 2–3 during the 1-day holiday processing). Same price and free-shipping threshold as the EU tier.
   if (countryCode === "DE") {
     const free = cartTotal >= 50;
     return {
       displayName: free ? "Free Shipping — Germany" : "Standard Shipping — Germany",
       amount:      free ? 0 : 500,
-      deliveryMin: 2, deliveryMax: 3,
+      deliveryMin: 1, deliveryMax: 2,
       freeThreshold: 50,
     };
   }
@@ -71,8 +86,9 @@ export function getShippingRate(
     const free = cartTotal >= threshold;
     return {
       displayName: free ? "Free Shipping — USA" : "Standard Shipping — USA",
-      amount:      free ? 0 : 1500,
-      deliveryMin: 3, deliveryMax: 10,
+      amount:      free ? 0 : fastNA ? FAST_NA_PRICE_CENTS : 1500,
+      // Fast profile (user, Dec 18 2026): €5, 4–8 business days, not incl. processing.
+      deliveryMin: fastNA ? 4 : 3, deliveryMax: fastNA ? 8 : 10,
       freeThreshold: threshold,
     };
   }
@@ -83,8 +99,9 @@ export function getShippingRate(
     const free = cartTotal >= threshold;
     return {
       displayName: free ? "Free Shipping — Canada" : "Standard Shipping — Canada",
-      amount:      free ? 0 : 500,
-      deliveryMin: 3, deliveryMax: 10,
+      amount:      free ? 0 : FAST_NA_PRICE_CENTS,
+      // Fast profile (user, Dec 18 2026): €5, 2–3 business days, not incl. processing.
+      deliveryMin: fastNA ? 2 : 3, deliveryMax: fastNA ? 3 : 10,
       freeThreshold: threshold,
     };
   }

@@ -68,11 +68,11 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_GROUPS.flatMap((g) => g.countri
 // Shipping message for the shopper's country (auto-detected, or picked in "Ship to"), using the
 // same rules the cart and checkout charge — lib/shipping.ts. Was a hard-coded "save up to €8 for
 // EU, UK & North America", which was wrong for every zone (€5 EU/UK/CA, €15 US with a $100 minimum).
-function useShippingMessage(price: number): { text: ReactNode; done: boolean } | null {
+function useShippingMessage(price: number, fastNA = false): { text: ReactNode; done: boolean } | null {
   const { format, rates } = useCurrency();
   const { shippingCountry } = useCart();
   if (!shippingCountry) return null;
-  const rate = getShippingRate(shippingCountry, price, rates);
+  const rate = getShippingRate(shippingCountry, price, rates, fastNA);
   const name = COUNTRY_NAMES[shippingCountry] ?? shippingCountry;
   if (rate.freeThreshold == null) {
     return { done: false, text: <>Shipping to {name}: <span className="text-[#2C2220]">{format(rate.amount / 100)}</span></> };
@@ -104,8 +104,8 @@ const MEASURE_PLACEHOLDER: Record<string, string> = {
 };
 const MEASURE_FALLBACK = "Your measurements, body type or any fit details";
 
-function ShippingNudge({ price }: { price: number }) {
-  const msg = useShippingMessage(price);
+function ShippingNudge({ price, fastNA }: { price: number; fastNA?: boolean }) {
+  const msg = useShippingMessage(price, fastNA);
   if (!msg) return null;
   if (msg.done) {
     return (
@@ -124,8 +124,8 @@ function ShippingNudge({ price }: { price: number }) {
   );
 }
 
-function StickyShippingLine({ price }: { price: number }) {
-  const msg = useShippingMessage(price);
+function StickyShippingLine({ price, fastNA }: { price: number; fastNA?: boolean }) {
+  const msg = useShippingMessage(price, fastNA);
   if (!msg) return null;
   return (
     <p className={`text-[0.55rem] tracking-[0.08em] uppercase text-center ${msg.done ? "text-[#A0622A]" : "text-[#8C7B6E]"}`}>
@@ -497,7 +497,8 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
             </select>
           </div>
           {shippingCountry && (() => {
-            const rate = getShippingRate(shippingCountry, totalPrice, rates);
+            const rate = getShippingRate(shippingCountry, totalPrice, rates, product.fastShipNA);
+            const fastNote = product.fastShipNA && (shippingCountry === "US" || shippingCountry === "CA");
             return (
               <p className="mt-1.5 text-[0.58rem] tracking-[0.1em] uppercase text-[#8C7B6E] flex items-center gap-2">
                 <span className="w-1 h-1 bg-[#A0622A] rounded-full inline-block flex-shrink-0" />
@@ -505,6 +506,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
                   ? <span className="text-[#A0622A]">Free shipping · {rate.deliveryMin}–{rate.deliveryMax} business days</span>
                   : <span>{format(rate.amount / 100)} shipping · {rate.deliveryMin}–{rate.deliveryMax} business days</span>
                 }
+                {fastNote && <span className="normal-case tracking-normal text-[#8C7B6E]/80">(fast shipping when your cart has only fast-shipping pieces)</span>}
               </p>
             );
           })()}
@@ -538,7 +540,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
             secondary
           />
 
-          <ShippingNudge price={totalPrice} />
+          <ShippingNudge price={totalPrice} fastNA={product.fastShipNA} />
         </div>
 
         {/* Trust badges */}
@@ -580,7 +582,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
             {addedMsg ? "Added ✓" : !allGroupsSelected ? "Select options ↑" : "Add to Cart"}
           </button>
         </div>
-        <StickyShippingLine price={totalPrice} />
+        <StickyShippingLine price={totalPrice} fastNA={product.fastShipNA} />
       </div>
     )}
     </>

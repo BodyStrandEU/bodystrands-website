@@ -3,7 +3,7 @@ import Stripe from "stripe";
 import { products, type Product } from "@/lib/products";
 import { getSalePrice } from "@/lib/pricing";
 import { SET_DISCOUNT_PERCENT, setDiscountedUnits, setUnitPrice } from "@/lib/productSets";
-import { getShippingRate, ALL_COUNTRIES } from "@/lib/shipping";
+import { getShippingRate, cartShipsFastNA, ALL_COUNTRIES } from "@/lib/shipping";
 import { fetchExchangeRates, type CurrencyCode } from "@/lib/currency";
 import { parseGaClientId, parseGaSessionId } from "@/lib/ga4-purchase";
 
@@ -76,8 +76,8 @@ function resolveImage(img: string): string {
   return img.startsWith("http") ? img : `${CANONICAL_DOMAIN}${img}`;
 }
 
-function buildSingleShippingOption(country: string, totalAmount: number, rates: Record<CurrencyCode, number>): Stripe.Checkout.SessionCreateParams.ShippingOption[] {
-  const rate = getShippingRate(country, totalAmount, rates);
+function buildSingleShippingOption(country: string, totalAmount: number, rates: Record<CurrencyCode, number>, fastNA = false): Stripe.Checkout.SessionCreateParams.ShippingOption[] {
+  const rate = getShippingRate(country, totalAmount, rates, fastNA);
   return [{
     shipping_rate_data: {
       type:          "fixed_amount" as const,
@@ -91,12 +91,12 @@ function buildSingleShippingOption(country: string, totalAmount: number, rates: 
   }];
 }
 
-function buildAllShippingOptions(totalAmount: number, rates: Record<CurrencyCode, number>): Stripe.Checkout.SessionCreateParams.ShippingOption[] {
+function buildAllShippingOptions(totalAmount: number, rates: Record<CurrencyCode, number>, fastNA = false): Stripe.Checkout.SessionCreateParams.ShippingOption[] {
   // One representative country per zone — getShippingRate is the single source of truth
   // for rates/thresholds, so this can't drift out of sync with the per-country path again.
   const zoneSamples = ["DE", "GB", "US", "CA", "AU"];
   return zoneSamples.map((code) => {
-    const rate = getShippingRate(code, totalAmount, rates);
+    const rate = getShippingRate(code, totalAmount, rates, fastNA);
     return {
       shipping_rate_data: {
         type:          "fixed_amount" as const,
@@ -200,9 +200,11 @@ export async function POST(req: NextRequest) {
       const giftNote = typeof body.giftNote === "string" ? body.giftNote.slice(0, 500) : "";
 
       // Free shipping is judged on the pre-set-discount total, so the set discount comes on top
+      // Fast US/Canada profile only if EVERY product in the cart is tagged (decided here from the server's own data)
+      const fastNA = cartShipsFastNA(validItems.map((i) => i.productId), products);
       const shipping_options = country
-        ? buildSingleShippingOption(country, itemsTotal, rates)
-        : buildAllShippingOptions(itemsTotal, rates);
+        ? buildSingleShippingOption(country, itemsTotal, rates, fastNA)
+        : buildAllShippingOptions(itemsTotal, rates, fastNA);
 
       if (giftWrap) lineItems.push(giftWrapLineItem());
 
@@ -245,9 +247,10 @@ export async function POST(req: NextRequest) {
     const totalAmount = (getSalePrice(product) ?? product.price) + computeValidatedPriceAdd(product, groupSelections);
     const measurementNote = sanitizeNote(rawMeasurementNote);
 
+    const fastNA = cartShipsFastNA([product.id], products);
     const shipping_options = country
-      ? buildSingleShippingOption(country, totalAmount, rates)
-      : buildAllShippingOptions(totalAmount, rates);
+      ? buildSingleShippingOption(country, totalAmount, rates, fastNA)
+      : buildAllShippingOptions(totalAmount, rates, fastNA);
 
     const session = await stripe.checkout.sessions.create({
       // payment_method_types intentionally omitted: Checkout Sessions manage eligible

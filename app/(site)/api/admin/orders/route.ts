@@ -5,7 +5,8 @@ import Stripe from "stripe";
 import { Resend } from "resend";
 import { isValidToken, COOKIE_NAME } from "@/lib/auth";
 import { buildTrackingUrl, carrierLabel } from "@/lib/tracking";
-import { getShippingRate } from "@/lib/shipping";
+import { getShippingRate, cartShipsFastNA } from "@/lib/shipping";
+import { products } from "@/lib/products";
 import { socialRowHtml } from "@/lib/emailSocial";
 
 // Explicit fetch-based HTTP client — required for Stripe's SDK under the Cloudflare Workers runtime.
@@ -171,7 +172,13 @@ export async function POST(req: NextRequest) {
   const trackNum = trackingNumber.trim();
   const trackUrl = buildTrackingUrl(carrier, trackNum);
 
-  const shippingRateForEmail = getShippingRate(addr?.country ?? "", 0);
+    const fastNA = cartShipsFastNA(
+    lineItems.data
+      .filter((li) => li.price?.product && typeof li.price.product === "object" && !("deleted" in li.price.product && li.price.product.deleted))
+      .map((li) => ((li.price!.product as Stripe.Product).metadata?.productId ?? "")),
+    products,
+  );
+  const shippingRateForEmail = getShippingRate(addr?.country ?? "", 0, undefined, fastNA);
   const deliveryEst = `${shippingRateForEmail.deliveryMin}–${shippingRateForEmail.deliveryMax} business days`;
 
   if (!email || !FROM) {

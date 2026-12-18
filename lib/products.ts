@@ -55,6 +55,7 @@ export type Product = {
   variants?: string[];
   variantGroups?: VariantGroup[];
   active?: boolean;
+  fastShipNA?: boolean; // admin dashboard checkbox "Ship fast to North America": US/Canada carts made ONLY of these products get the fast profile in lib/shipping.ts (€5; Canada 2–3 / USA 4–8 business days). Any other product in the cart = normal rates for the whole cart.
   altText?: string;
   infographicImages?: string[];
   sizeGuideImage?: string;

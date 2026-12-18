@@ -7,7 +7,7 @@ import { useCart } from "@/lib/cart";
 import { products } from "@/lib/products";
 import { getSalePrice } from "@/lib/pricing";
 import { useCurrency } from "@/lib/currency-context";
-import { COUNTRY_GROUPS, getShippingRate } from "@/lib/shipping";
+import { COUNTRY_GROUPS, getShippingRate, cartShipsFastNA } from "@/lib/shipping";
 import ChristmasArrivalBadge from "@/components/ChristmasArrivalBadge";
 import HolidayShippingNote from "@/components/HolidayShippingNote";
 import { TrustBadgesInline } from "@/components/TrustBadges";
@@ -101,7 +101,8 @@ export default function CartDrawer() {
 
   // Shipping calculation — free-shipping threshold is judged on the pre-set-discount total,
   // so the set discount comes on top and never pushes someone back under the threshold.
-  const shippingRate    = shippingCountry ? getShippingRate(shippingCountry, itemsTotal, rates) : null;
+  const fastNA          = cartShipsFastNA(items.map((i) => i.productId), products);
+  const shippingRate    = shippingCountry ? getShippingRate(shippingCountry, itemsTotal, rates, fastNA) : null;
   const shippingAmount  = shippingRate ? shippingRate.amount / 100 : null;
   const orderTotal      = subtotal + (shippingAmount ?? 0) + (giftWrap ? GIFT_WRAP_FEE : 0);
   const remaining       = Math.max(0, (shippingRate?.freeThreshold ?? FREE_THRESHOLD) - itemsTotal);

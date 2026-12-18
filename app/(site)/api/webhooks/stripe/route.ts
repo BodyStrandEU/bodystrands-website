@@ -2,7 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
 import { Resend } from "resend";
 import { addToAudience, SEGMENTS } from "@/lib/audience";
-import { getShippingRate } from "@/lib/shipping";
+import { getShippingRate, cartShipsFastNA } from "@/lib/shipping";
+import { products } from "@/lib/products";
 import { sendGa4Purchase } from "@/lib/ga4-purchase";
 import { socialRowHtml } from "@/lib/emailSocial";
 import { buildOwnerOrderEmail } from "@/lib/ownerOrderEmail";
@@ -118,7 +119,13 @@ export async function POST(req: NextRequest) {
     const FROM = process.env.RESEND_FROM_EMAIL;
     const shippingAddr = session.collected_information?.shipping_details?.address || session.customer_details?.address;
     const shippingName = session.collected_information?.shipping_details?.name || customerName;
-    const shippingRateForEmail = getShippingRate(shippingAddr?.country ?? "", 0);
+        const fastNA = cartShipsFastNA(
+      lineItems.data
+        .filter((li) => li.price?.product && typeof li.price.product === "object" && !("deleted" in li.price.product && li.price.product.deleted))
+        .map((li) => ((li.price!.product as Stripe.Product).metadata?.productId ?? "")),
+      products,
+    );
+    const shippingRateForEmail = getShippingRate(shippingAddr?.country ?? "", 0, undefined, fastNA);
     const deliveryEst = `${shippingRateForEmail.deliveryMin}–${shippingRateForEmail.deliveryMax} business days`;
     // Short customer-facing reference — there's no sequential order-number system, so this
     // is derived from the Stripe session id (stable, unique, and short enough to quote in an email).

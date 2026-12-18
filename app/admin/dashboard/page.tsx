@@ -27,6 +27,11 @@ export default function AdminDashboard() {
   const [error, setError] = useState("");
   const [deleting, setDeleting] = useState<string | null>(null);
   const router = useRouter();
+  // "Ship fast to North America" ticks waiting for "Save all" — product id → ticked or not.
+  // Only ids that differ from what's saved are kept here, so the bar at the bottom counts real changes.
+  const [fastEdits, setFastEdits] = useState<Record<string, boolean>>({});
+  const [savingFast, setSavingFast] = useState(false);
+  const [fastSaved, setFastSaved] = useState(false);
 
   useEffect(() => {
     fetch("/api/admin/products")
@@ -57,6 +62,44 @@ export default function AdminDashboard() {
   async function handleLogout() {
     await fetch("/api/admin/logout", { method: "POST" });
     router.push("/admin/login");
+  }
+
+  const isFast = (p: Product) => (p.id in fastEdits ? fastEdits[p.id] : !!p.fastShipNA);
+
+  function setFast(list: Product[], value: boolean) {
+    setFastSaved(false);
+    setFastEdits((prev) => {
+      const next = { ...prev };
+      for (const p of list) {
+        if (!!p.fastShipNA === value) delete next[p.id];
+        else next[p.id] = value;
+      }
+      return next;
+    });
+  }
+
+  async function saveFastAll() {
+    const count = Object.keys(fastEdits).length;
+    if (count === 0) return;
+    setSavingFast(true);
+    setError("");
+    const updated = products.map((p) =>
+      p.id in fastEdits ? { ...p, fastShipNA: fastEdits[p.id] ? true : undefined } : p
+    );
+    // One request = one save to GitHub = one deploy, however many products were ticked
+    const res = await fetch("/api/admin/products", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(updated),
+    });
+    if (res.ok) {
+      setProducts(updated);
+      setFastEdits({});
+      setFastSaved(true);
+    } else {
+      setError("Failed to save shipping changes — your ticks are still here, try again");
+    }
+    setSavingFast(false);
   }
 
   async function toggleActive(id: string) {
@@ -345,6 +388,17 @@ export default function AdminDashboard() {
             )}
           </div>
 
+          <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.75rem", fontSize: "0.8rem", color: "var(--admin-text)", cursor: "pointer", minHeight: "32px" }}>
+            <input
+              type="checkbox"
+              checked={isFast(product)}
+              onChange={(e) => setFast([product], e.target.checked)}
+              style={{ width: "18px", height: "18px", accentColor: "#A0622A", cursor: "pointer" }}
+            />
+            Ship fast to North America?
+            {product.id in fastEdits && <span style={{ fontSize: "0.65rem", color: "#A0622A" }}>unsaved</span>}
+          </label>
+
           <div style={{ display: "flex", gap: "0.5rem" }}>
             <button
               onClick={() => {
@@ -597,6 +651,18 @@ export default function AdminDashboard() {
           <p style={{ color: "var(--admin-muted)" }}>No products found.</p>
         )}
 
+        {!loading && products.length > 0 && (
+          <label style={{ display: "inline-flex", alignItems: "center", gap: "0.6rem", marginBottom: "1.5rem", padding: "0.6rem 1rem", background: "var(--admin-surface)", border: "1px solid var(--admin-border)", borderRadius: "6px", fontSize: "0.85rem", fontWeight: 500, color: "var(--admin-text)", cursor: "pointer" }}>
+            <input
+              type="checkbox"
+              checked={products.every(isFast)}
+              onChange={(e) => setFast(products, e.target.checked)}
+              style={{ width: "18px", height: "18px", accentColor: "#A0622A", cursor: "pointer" }}
+            />
+            Ship fast to North America — select all products
+          </label>
+        )}
+
         {grouped.map(({ category, items }) => (
           <div key={category} style={{ marginBottom: "2.5rem" }}>
             {/* Category header */}
@@ -626,6 +692,15 @@ export default function AdminDashboard() {
               }}>
                 {items.length}
               </span>
+              <label style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", fontSize: "0.7rem", color: "var(--admin-muted)", cursor: "pointer" }}>
+                <input
+                  type="checkbox"
+                  checked={items.every(isFast)}
+                  onChange={(e) => setFast(items, e.target.checked)}
+                  style={{ width: "16px", height: "16px", accentColor: "#A0622A", cursor: "pointer" }}
+                />
+                Fast to North America: select all {category}
+              </label>
               <div style={{ flex: 1, height: "1px", background: "var(--admin-border)" }} />
             </div>
 
@@ -642,6 +717,43 @@ export default function AdminDashboard() {
           </div>
         ))}
       </div>
+
+      {/* Save-all bar: appears as soon as anything is ticked/unticked, stays at the bottom of the screen */}
+      {(Object.keys(fastEdits).length > 0 || fastSaved) && (
+        <div style={{
+          position: "fixed", left: 0, right: 0, bottom: 0, zIndex: 50,
+          background: "var(--admin-surface)", borderTop: "2px solid #A0622A",
+          padding: "0.9rem 2rem", display: "flex", alignItems: "center", justifyContent: "center", gap: "1rem", flexWrap: "wrap",
+          boxShadow: "0 -4px 16px rgba(0,0,0,0.08)",
+        }}>
+          {Object.keys(fastEdits).length > 0 ? (
+            <>
+              <span style={{ fontSize: "0.85rem", color: "var(--admin-text)" }}>
+                {Object.keys(fastEdits).length} unsaved shipping {Object.keys(fastEdits).length === 1 ? "change" : "changes"}
+              </span>
+              <button
+                onClick={() => setFastEdits({})}
+                disabled={savingFast}
+                style={{ padding: "0.6rem 1.2rem", background: "transparent", color: "var(--admin-muted)", border: "1px solid var(--admin-border2)", borderRadius: "4px", fontSize: "0.85rem", cursor: "pointer" }}
+              >
+                Discard
+              </button>
+              <button
+                onClick={saveFastAll}
+                disabled={savingFast}
+                style={{ padding: "0.6rem 2rem", background: "#A0622A", color: "#fff", border: "none", borderRadius: "4px", fontSize: "0.9rem", fontWeight: 600, cursor: savingFast ? "wait" : "pointer", opacity: savingFast ? 0.7 : 1 }}
+              >
+                {savingFast ? "Saving…" : "Save all"}
+              </button>
+            </>
+          ) : (
+            <>
+              <span style={{ fontSize: "0.85rem", color: "#065f46" }}>✓ Saved. The site updates in a few minutes.</span>
+              <button onClick={() => setFastSaved(false)} style={{ padding: "0.4rem 1rem", background: "transparent", color: "var(--admin-muted)", border: "1px solid var(--admin-border2)", borderRadius: "4px", fontSize: "0.8rem", cursor: "pointer" }}>OK</button>
+            </>
+          )}
+        </div>
+      )}
     </div>
   );
 }

@@ -14132,5 +14132,54 @@
       "bridal"
     ],
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/7b693c701d8456976e6d5396c301f1f5/downloads/default.mp4"
+  },
+  {
+    "id": "elephant-pendant-necklace",
+    "name": "Elephant Pendant Necklace",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Necklaces",
+    "description": "A detailed engraved elephant charm on a fine gold-tone stainless steel chain, wear it solo for everyday or layer it with your other pieces.",
+    "fullDescription": "A detailed elephant charm on a fine gold-tone chain. Wear it solo for an everyday look, or layer it with your other necklaces. Made from stainless steel, so it holds up to water and everyday wear without tarnishing.\n\nA 55 cm (21.7\") base chain with a 6 cm (2.4\") extender, adjustable from 55 cm to 61 cm (21.7\" to 24\"), finished with a lobster clasp. Available in gold-tone stainless steel.\n\nCustom Size: Need it longer or shorter? Message me after ordering and I'll adjust it for you.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nPhoto note: Some images are AI-generated to show the piece styled and worn. Every piece is 100% handmade by us.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Gold-tone stainless steel"
+      },
+      {
+        "label": "Chain",
+        "value": "1.5mm stainless steel chain, lightweight and tarnish-resistant"
+      },
+      {
+        "label": "Elephant Charm",
+        "value": "Detailed engraved elephant pendant, waterproof and hypoallergenic"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp"
+      },
+      {
+        "label": "Necklace Length",
+        "value": "55 cm (21.7\") + 6 cm (2.4\") extender, adjustable 55-61 cm (21.7\"-24\")"
+      },
+      {
+        "label": "Finish",
+        "value": "Waterproof, sweat-proof and tarnish-resistant"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "images": [],
+    "gallery": [],
+    "featured": false,
+    "active": false,
+    "altText": "Gold stainless steel elephant pendant necklace with engraved elephant charm, waterproof good luck animal necklace for women",
+    "dateAdded": "2026-12-18T22:42:36.000Z"
   }
 ]

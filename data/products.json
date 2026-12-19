@@ -14237,11 +14237,21 @@
         "value": "Dispatches within 1–2 business days"
       }
     ],
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/5b899501-e114-4945-b317-f204c25109af.png"
+    ],
+    "gallery": [
+      "/images/products/5b899501-e114-4945-b317-f204c25109af.png",
+      "/images/products/d191a73b-ff2b-4b1b-8c54-2e131aefccee.png",
+      "/images/products/84e3d87a-0fea-436e-8aac-7deb44802787.png",
+      "/images/products/IMG_6352.jpeg",
+      "/images/products/7a872162-c9ed-401b-9e78-c0accc6f7b71.png"
+    ],
     "featured": false,
-    "active": false,
+    "active": true,
     "altText": "Gold stainless steel bull skull pendant necklace with engraved bull charm, waterproof unisex western necklace for men and women",
-    "dateAdded": "2026-12-19T20:52:42.000Z"
+    "dateAdded": "2026-12-19T20:52:42.000Z",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/d07947cae9d551a27797557ab6d4e246/downloads/default.mp4",
+    "sizeGuideImage": "/images/products/7a872162-c9ed-401b-9e78-c0accc6f7b71.png"
   }
 ]

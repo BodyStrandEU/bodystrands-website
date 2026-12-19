@@ -14190,5 +14190,58 @@
     "dateAdded": "2026-12-18T22:42:36.000Z",
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/842a2e01f93b12941864e892aaa35219/downloads/default.mp4",
     "sizeGuideImage": "/images/products/e358e728-0290-4edf-a1f7-74984260938c.png"
+  },
+  {
+    "id": "bull-skull-pendant-necklace",
+    "name": "Bull Skull Pendant Necklace",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Necklaces",
+    "description": "A detailed engraved bull skull charm on a fine gold-tone stainless steel chain, a unisex piece to wear solo or layer with your other necklaces.",
+    "fullDescription": "A detailed bull skull charm on a fine gold-tone chain. Made to be worn by anyone, so it works as a unisex piece. Wear it solo for an everyday look, or layer it with your other necklaces. Made from stainless steel, so it holds up to water and everyday wear without tarnishing.\n\nA 55 cm (21.7\") base chain with a 6 cm (2.4\") extender, adjustable from 55 cm to 61 cm (21.7\" to 24\"), finished with a lobster clasp. Available in gold-tone stainless steel.\n\nCustom Size: Need it longer or shorter? Message me after ordering and I'll adjust it for you.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.\n\nPhoto note: Some images are AI-generated to show the piece styled and worn. Every piece is 100% handmade by us.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Gold-tone stainless steel"
+      },
+      {
+        "label": "Chain",
+        "value": "1.5mm stainless steel chain, lightweight and tarnish-resistant"
+      },
+      {
+        "label": "Bull Skull Charm",
+        "value": "Detailed engraved bull skull pendant, waterproof and hypoallergenic"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp"
+      },
+      {
+        "label": "Necklace Length",
+        "value": "55 cm (21.7\") + 6 cm (2.4\") extender, adjustable 55-61 cm (21.7\"-24\")"
+      },
+      {
+        "label": "Finish",
+        "value": "Waterproof, sweat-proof and tarnish-resistant"
+      },
+      {
+        "label": "Fits",
+        "value": "Unisex, for men and women"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "images": [],
+    "gallery": [],
+    "featured": false,
+    "active": false,
+    "altText": "Gold stainless steel bull skull pendant necklace with engraved bull charm, waterproof unisex western necklace for men and women",
+    "dateAdded": "2026-12-19T20:52:42.000Z"
   }
 ]

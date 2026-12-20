@@ -14296,11 +14296,21 @@
         "value": "Dispatches within 1–2 business days"
       }
     ],
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/a1caaa37-3543-4b03-acf2-22294ee0c99a.png"
+    ],
+    "gallery": [
+      "/images/products/a1caaa37-3543-4b03-acf2-22294ee0c99a.png",
+      "/images/products/IMG_6360.jpeg",
+      "/images/products/84e3d87a-0fea-436e-8aac-7deb44802787.png",
+      "/images/products/6e117af8-973e-4206-ae7d-012289069ed8.png",
+      "/images/products/2a29bb28-0aa9-4003-a97e-09152fc7b14f.png"
+    ],
     "featured": false,
-    "active": false,
+    "active": true,
     "altText": "Gold butterfly pendant necklace for women, stainless steel insect charm on a fine waterproof chain, good luck animal jewelry",
-    "dateAdded": "2026-12-20T09:00:00-04:00"
+    "dateAdded": "2026-12-20T09:00:00-04:00",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/d62903abf248ecaa952b255c80870a01/downloads/default.mp4",
+    "sizeGuideImage": "/images/products/2a29bb28-0aa9-4003-a97e-09152fc7b14f.png"
   }
 ]

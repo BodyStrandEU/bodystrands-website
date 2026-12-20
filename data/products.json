@@ -14253,5 +14253,54 @@
     "dateAdded": "2026-12-19T20:52:42.000Z",
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/d07947cae9d551a27797557ab6d4e246/downloads/default.mp4",
     "sizeGuideImage": "/images/products/7a872162-c9ed-401b-9e78-c0accc6f7b71.png"
+  },
+  {
+    "id": "butterfly-pendant-necklace",
+    "name": "Butterfly Pendant Necklace",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Necklaces",
+    "description": "A detailed engraved butterfly pendant on a fine gold-tone chain — wear it solo for everyday, or layer it with your other necklaces.",
+    "fullDescription": "A detailed butterfly pendant on a fine gold-tone chain. Made to be worn by anyone, so it works as a unisex piece. Wear it solo for an everyday look, or layer it with your other necklaces. Made from stainless steel, so it holds up to water and everyday wear without tarnishing.\n\nA 55 cm (21.7\") base chain with a 6 cm (2.4\") extender, adjustable from 55 cm to 61 cm (21.7\" to 24\").\n\nCustom Size: Need it longer or shorter? Message me after ordering and I'll adjust it for you.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in an airtight container when not in use.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Gold-tone stainless steel"
+      },
+      {
+        "label": "Chain",
+        "value": "1.5mm stainless steel chain, lightweight and tarnish-resistant"
+      },
+      {
+        "label": "Butterfly Charm",
+        "value": "Detailed engraved butterfly pendant, waterproof and hypoallergenic"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp"
+      },
+      {
+        "label": "Necklace Length",
+        "value": "55 cm (21.7\") + 6 cm (2.4\") extender, adjustable 55-61 cm (21.7\"-24\")"
+      },
+      {
+        "label": "Finish",
+        "value": "Water-resistant and tarnish-resistant"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "images": [],
+    "gallery": [],
+    "featured": false,
+    "active": false,
+    "altText": "Gold butterfly pendant necklace for women, stainless steel insect charm on a fine waterproof chain, good luck animal jewelry",
+    "dateAdded": "2026-12-20T09:00:00-04:00"
   }
 ]

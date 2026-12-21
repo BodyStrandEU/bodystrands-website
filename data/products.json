@@ -14316,5 +14316,71 @@
     "dateAdded": "2026-12-20T09:00:00-04:00",
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/d62903abf248ecaa952b255c80870a01/downloads/default.mp4",
     "sizeGuideImage": "/images/products/2a29bb28-0aa9-4003-a97e-09152fc7b14f.png"
+  },
+  {
+    "id": "bat-charm-belly-chain",
+    "name": "Bat Charm Belly Chain",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Belly Chains",
+    "description": "A dainty gold belly chain with an integrated bat charm: minimalist styling with a subtle gothic edge, a Y2K-style waist chain in waterproof-friendly stainless steel. Choose your extender length, or get free custom tailoring.",
+    "fullDescription": "A dainty gold belly chain with an integrated bat charm, combining minimalist styling with a subtle gothic edge. Wear it with a cropped top, low-rise skirt or beach outfit for a touch of Y2K-inspired body jewelry.\n\nHandmade with a fine 1.5 mm stainless steel chain, this adjustable waist chain is available exclusively in gold.\n\nProduct Details\nMaterial: Gold stainless steel\nChain thickness: 1.5 mm\nCharm: Integrated bat with detailed outstretched wings\nBat dimensions: 1.2 cm high × 5 cm wide\nWater-resistant and tarnish-resistant\nHandmade with an adjustable extension chain and secure clasp\n\nSize & Dimensions\nThe chain base measures 71 cm. Choose your preferred extension length from the dropdown:\nSmall: 71 cm + 10 cm extension, adjustable from 71–81 cm\nMedium: 71 cm + 20 cm extension, adjustable from 71–91 cm\nLarge: 71 cm + 29 cm extension, adjustable from 71–100 cm\n\nHow to Choose Your Size\nMeasure around the waist or hips where you’d like the chain to sit, then select the range that includes your measurement.\n\nFree Custom Sizing\nNeed a different length? Choose “Custom Size” and enter your measurement, or message us after checkout. We’ll tailor it to your size at no additional cost.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in a dry, airtight container when not in use.\n\nShipping: Dispatches within 1–2 business days.\n\nEach piece is handmade, so slight variations may occur.\n\nPhoto note: Some images are AI-generated to show the piece styled and worn. Every piece is handmade by us.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Gold stainless steel"
+      },
+      {
+        "label": "Chain",
+        "value": "1.5 mm stainless steel chain"
+      },
+      {
+        "label": "Charm",
+        "value": "Integrated bat with detailed outstretched wings, 1.2 cm high × 5 cm wide"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold, water-resistant and tarnish-resistant"
+      },
+      {
+        "label": "Closure",
+        "value": "Secure clasp with adjustable extension chain"
+      },
+      {
+        "label": "Sizes",
+        "value": "71 cm base chain · Small Extender +10 cm (71–81 cm) · Medium Extender +20 cm (71–91 cm) · Large Extender +29 cm (71–100 cm)"
+      },
+      {
+        "label": "Custom Sizing",
+        "value": "Choose Custom Size and add your measurement — tailored to you, free of charge"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Store in a dry, airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "featured": false,
+    "active": false,
+    "tailoredFitAvailable": true,
+    "images": [],
+    "gallery": [],
+    "variantGroups": [
+      {
+        "label": "Size",
+        "type": "options",
+        "options": [
+          "Small Extender · +10 cm (71–81 cm)",
+          "Medium Extender · +20 cm (71–91 cm)",
+          "Large Extender · +29 cm (71–100 cm)",
+          "Custom Size (add your measurement below)"
+        ]
+      }
+    ],
+    "altText": "Dainty gold belly chain for women with an integrated bat charm, gothic Y2K waist chain in stainless steel, minimalist bat pendant body jewelry",
+    "dateAdded": "2026-12-21T09:00:00.000Z"
   }
 ]

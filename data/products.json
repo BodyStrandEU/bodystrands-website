@@ -14364,10 +14364,16 @@
       }
     ],
     "featured": false,
-    "active": false,
+    "active": true,
     "tailoredFitAvailable": true,
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/d9cba4a0-92f5-4b0a-a4e9-bd8cd354c835.png"
+    ],
+    "gallery": [
+      "/images/products/d9cba4a0-92f5-4b0a-a4e9-bd8cd354c835.png",
+      "/images/products/IMG_6389.jpeg",
+      "/images/products/74ea643a-8c46-4915-9514-bd0ae87f9b93.png"
+    ],
     "variantGroups": [
       {
         "label": "Size",
@@ -14381,6 +14387,7 @@
       }
     ],
     "altText": "Dainty gold belly chain for women with an integrated bat charm, gothic Y2K waist chain in stainless steel, minimalist bat pendant body jewelry",
-    "dateAdded": "2026-12-21T09:00:00.000Z"
+    "dateAdded": "2026-12-21T09:00:00.000Z",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/b3ab3911b8a54051ca8948f9b6642a82/downloads/default.mp4"
   }
 ]

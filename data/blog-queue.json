@@ -1,5 +1,196 @@
 [
   {
+    "query": "how to wear a hip chain",
+    "keywords": [
+      "where does a hip chain sit on your body",
+      "dangling waist chain outfit ideas",
+      "layered waist accessory how to style",
+      "beaded waist chain for the lower back",
+      "hip chain for curvy hips"
+    ],
+    "productIds": [
+      "layered-hip-chain",
+      "coin-link-chain-belt",
+      "mirror-link-waist-chain",
+      "turquoise-beaded-belly-chain"
+    ],
+    "category": "Style Guide",
+    "months": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "productCategories": [
+      "Belly Chains",
+      "Body Chains",
+      "Back Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-21",
+    "why": "Back Story is the #2 riser in Pinterest Predicts 2027 (PPC Land, Mamabella) with waist beads +435% and dangling waist chain saves +260%, and National Jeweler names body chains as the fit."
+  },
+  {
+    "query": "permanent bracelet alternative",
+    "keywords": [
+      "is permanent jewellery worth it",
+      "welded bracelet without the welding",
+      "permanent belly chain",
+      "dainty bracelet that looks permanent",
+      "can you take permanent jewellery off"
+    ],
+    "productIds": [
+      "dainty-chain-bracelet",
+      "cuban-chain-bracelet",
+      "satellite-link-choker",
+      "dainty-summer-belly-chain"
+    ],
+    "category": "Care & Quality",
+    "months": [
+      1,
+      2,
+      5,
+      6,
+      7
+    ],
+    "productCategories": [
+      "Bracelets",
+      "Necklaces",
+      "Belly Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-21",
+    "why": "QuickAds reports permanent jewellery, hand chains and body chains as the fastest-growing accessories sub-category with DTC jewellery revenue +41% since 2022, and TikTok Discover surfaces 'permanent belly chain' as a trending search."
+  },
+  {
+    "query": "glasses chain for thin metal frames",
+    "keywords": [
+      "glasses chain for small frames",
+      "will a glasses chain fit thin arms",
+      "silver glasses chain for wire frames",
+      "glasses chain that doesn't slip off",
+      "reading glasses chain for metal frames"
+    ],
+    "productIds": [
+      "minimalist-glasses-chain",
+      "dainty-eyeglasses-chain",
+      "silver-eyeglasses-chain",
+      "pearl-glasses-chain"
+    ],
+    "category": "Style Guide",
+    "months": [
+      1,
+      2,
+      3,
+      9,
+      10
+    ],
+    "productCategories": [
+      "Eyeglasses Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-21",
+    "why": "Pinterest's Cyber Grime trend shows thin metal frame glasses up 140% in searches (PPC Land)."
+  },
+  {
+    "query": "eid gift ideas for her",
+    "keywords": [
+      "ramadan gift ideas for her jewellery",
+      "personalised eid gift for wife",
+      "eid gifts for sister",
+      "modest jewellery gift ideas",
+      "when to order personalised eid gifts"
+    ],
+    "productIds": [
+      "initial-letter-rhinestone-choker",
+      "monogram-letter-necklace",
+      "pearl-heart-initial-bracelet",
+      "layered-pearl-bracelet"
+    ],
+    "category": "Gift Guide",
+    "months": [
+      1,
+      2,
+      3
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Bracelets"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-21",
+    "why": "Ramadan 2027 begins around 7–8 February per TGM Research citing IslamicFinder and Al-Ayn, with Andaaz Fashion noting Eid shopping starts early February and advising ordering custom pieces one to two weeks ahead."
+  },
+  {
+    "query": "elephant necklace meaning",
+    "keywords": [
+      "which way should an elephant trunk face for luck",
+      "lucky animal pendant necklace",
+      "good luck necklace for new beginnings",
+      "animal motif jewellery trend",
+      "bull skull necklace meaning"
+    ],
+    "productIds": [
+      "elephant-pendant-necklace",
+      "bull-skull-pendant-necklace",
+      "dragonfly-pendant-necklace",
+      "evil-eye-ring"
+    ],
+    "category": "Inspiration",
+    "months": [
+      1,
+      2,
+      11,
+      12
+    ],
+    "productCategories": [
+      "Necklaces",
+      "Rings"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-21",
+    "why": "Brilliant Earth lists 'Love and Luck' and 'Sentimental and Symbolic' among its ten 2027 trends and Perles & Co names animal-inspired designs as a FW 2026–27 trend."
+  },
+  {
+    "query": "what jewellery to wear on a date night",
+    "keywords": [
+      "first date jewellery ideas",
+      "valentines date night outfit jewellery",
+      "subtle body chain for a date",
+      "jewellery that looks good across a dinner table",
+      "date night jewellery for a simple black outfit"
+    ],
+    "productIds": [
+      "cz-drop-body-chain",
+      "satellite-link-choker",
+      "layered-body-chain-double-choker",
+      "silver-finger-hand-chain"
+    ],
+    "category": "Style Guide",
+    "months": [
+      1,
+      2,
+      3
+    ],
+    "productCategories": [
+      "Body Chains",
+      "Necklaces",
+      "Hand Chains"
+    ],
+    "source": "research",
+    "researchModel": "claude-opus-5",
+    "addedAt": "2026-12-21",
+    "why": "StyleCaster's 2027 jewellery piece argues quiet luxury is over and personality-led jewellery is in, while National Jeweler reports Pinterest expects body-adjacent styling to define 2027."
+  },
+  {
     "query": "2010s jewelry trends",
     "keywords": [
       "arm party bracelet stack ideas",

@@ -1,5 +1,333 @@
 [
   {
+    "date": "2026-12-21",
+    "researchModel": "claude-opus-5",
+    "trends": [
+      {
+        "name": "Back Story: waist, hip & lower-back jewellery",
+        "what": "Pinterest names the lower back and waist as the body zone Gen Z and Millennials most want to accessorise, driving demand for waist beads, hip chains and backwards-worn body chains.",
+        "searches": [
+          "waist beads designs",
+          "hip accessories",
+          "dangling waist chain",
+          "layered waist accessory",
+          "beaded waist chain",
+          "tassel waist chain",
+          "waist knot fashion"
+        ],
+        "evidence": "Pinterest Predicts 2027 via PPC Land: waist beads designs +435%, hip accessories +105%, butterfly tattoo placement +40%; saves layered waist accessory +135%, dangling waist chain +260%, waist knot fashion +45%; outbound clicks tassel waist chain +50%, beaded waist chain +50%. Mamabella: Back Story is the second-biggest riser in the entire 21-trend report, based on global search growth Sept 2025–Aug 2026. National Jeweler (4 days ago) says the back is the body part Pinterest predicts people will most want to accent and names body chains as the fit, citing Bliss Lau's Meridian pearl body chain ($660) and Jacquie Aiche. Culture Culture Media and A Digital Boom repeat the +435% waist-bead figure.",
+        "sources": [
+          {
+            "name": "PPC Land",
+            "url": "https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/"
+          },
+          {
+            "name": "Mamabella",
+            "url": "https://www.mamabella.uk/pinterest-predicts-2027-pigeon-nails-swamp-weddings-beans-trend-forecast/"
+          },
+          {
+            "name": "National Jeweler",
+            "url": "https://nationaljeweler.com/articles/15600-pinterest-trends-report-2027-maximalist-looks-feathered-friends"
+          },
+          {
+            "name": "Culture Culture Media",
+            "url": "https://cultureculturemedia.substack.com/p/the-21-trends-that-will-define-2027"
+          },
+          {
+            "name": "A Digital Boom",
+            "url": "https://adigitalboom.com/insights/pinterest-predicts-2027/"
+          }
+        ],
+        "missing": [
+          "elastic/tie-on glass seed-bead waist beads",
+          "tassel waist chains",
+          "fabric or knotted waist pieces",
+          "low-back dangling drops that hang below the waistline"
+        ],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "layered-hip-chain",
+          "coin-link-chain-belt",
+          "mirror-link-waist-chain",
+          "pearl-waist-chain"
+        ],
+        "idea": "Build a hip-and-waist styling hub around the layered hip chain, coin link belt and waist chains, including the worn-backwards back-chain read."
+      },
+      {
+        "name": "Body chains, hand chains & permanent jewellery",
+        "what": "Permanent jewellery, hand chains and body chains are the fastest-growing accessories sub-category, with most Western brands absent from it.",
+        "searches": [
+          "permanent belly chain",
+          "hand chain",
+          "body chain",
+          "permanent bracelet alternative"
+        ],
+        "evidence": "QuickAds TikTok & Meta Ad Creative Trends Report: permanent jewellery, hand chains and body chains growing faster than any other accessories sub-category in 2025–2026, most Western brands absent, DTC jewellery revenue 2026 +41% since 2022. TikTok Discover 'Mybodyjewellery' surfaces 'permanent belly chain' as a named trending search.",
+        "sources": [
+          {
+            "name": "QuickAds",
+            "url": "https://www.quickads.ai/tiktok-meta-trends-industry-update-report"
+          },
+          {
+            "name": "TikTok Discover",
+            "url": "https://www.tiktok.com/discover/mybodyjewellery"
+          }
+        ],
+        "missing": [
+          "welded permanent jewellery (requires in-person service)"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "gold-hand-chain",
+          "boho-finger-hand-chain",
+          "silver-finger-hand-chain",
+          "dainty-chain-bracelet"
+        ],
+        "idea": "Own the 'looks permanent, comes off' alternative angle with dainty chains and hand chains instead of chasing welded jewellery."
+      },
+      {
+        "name": "Pearls, reinvented",
+        "what": "Pearls return as a headline material, styled modern, easygoing and heirloom-like rather than formal.",
+        "searches": [
+          "modern pearl jewellery",
+          "pearl body chain",
+          "layered pearl necklace",
+          "baroque pearl necklace"
+        ],
+        "evidence": "StyleCaster says pearls' popularity ebbs and flows and 2027 will be their moment again, in an article arguing quiet luxury is over. Nomination lists pearls 'reinvented in a modern, easygoing way' first of four winter 2026–27 trends, alongside deep greens/intense blues, bold steel, and gold + personalisation. The Plumb Club reports pearls and charms continuing upward across FW26-27 and Spring 2027 runways. Vogue Adria says AW26/27 pearls read as if taken from a family jewellery box, with long relic-pendant necklaces the It piece.",
+        "sources": [
+          {
+            "name": "StyleCaster",
+            "url": "https://stylecaster.com/fashion/fashion-trends/1234972832/2027-jewelry-trends/"
+          },
+          {
+            "name": "Nomination",
+            "url": "https://www.nomination.com/us_en/blog/winter-2026-jewelry-trends/"
+          },
+          {
+            "name": "The Plumb Club",
+            "url": "https://plumbclub.com/trend/color-and-character-the-new-jewelry-wardrobe-2026-27/"
+          },
+          {
+            "name": "Vogue Adria",
+            "url": "https://vogueadria.com/jewellery-trends/"
+          }
+        ],
+        "missing": [
+          "baroque/irregular/keshi pearl pieces",
+          "pearl earrings"
+        ],
+        "momentum": "steady",
+        "fit": "we sell it",
+        "productIds": [
+          "pearl-body-chain",
+          "pearl-body-harness",
+          "pearl-lariat-back-necklace",
+          "layered-pearl-choker"
+        ],
+        "idea": "Push the pearl body and layering range as the modern, easygoing pearl story for 2027."
+      },
+      {
+        "name": "Arm cuffs and brooches",
+        "what": "Upper-arm cuffs and brooches return as statement metal pieces on red carpets and runways.",
+        "searches": [
+          "arm cuff",
+          "upper arm cuff bracelet",
+          "gold armlet",
+          "brooch jewellery trend"
+        ],
+        "evidence": "The Jewellery Gossip: the arm cuff is up 80% in search popularity in 2026 versus the past five years, worn by Zendaya, Zoë Kravitz and Vittoria Ceretti, with colourful gemstone variants at Balenciaga's FW26 show; brooches have cropped up all year and are expected to continue into 2027, notably at Tiffany & Co.",
+        "sources": [
+          {
+            "name": "The Jewellery Gossip",
+            "url": "https://thejewellerygossip.substack.com/p/fall-winter-2026-jewellery-trends"
+          }
+        ],
+        "missing": [
+          "upper-arm cuffs/armlets",
+          "wide chunky cuff bracelets",
+          "brooches and brooch-style clips"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Add an upper-arm cuff as the cheapest, most natural extension of the existing body-jewellery line."
+      },
+      {
+        "name": "Animal motifs, natural stone & western details",
+        "what": "Animal-inspired designs, natural stones and western-inspired details build through spring.",
+        "searches": [
+          "animal pendant necklace",
+          "western jewelry trend",
+          "turquoise and silver necklace",
+          "bull skull necklace meaning"
+        ],
+        "evidence": "Perles & Co names five FW 2026–27 trends: vintage, seed-bead weaving, natural stones, animal-inspired designs including animal print, and resin. TikTok #jewelrytrends features Leslie Curtis Jewelry naming bold pieces, mixed metals, layering, stones and western-inspired details, and shopzoila naming chunky silver statement necklaces and beaded necklaces. Brilliant Earth lists 'Love and Luck' and 'Sentimental and Symbolic' among its ten 2027 trends, alongside zodiac medallions and charms.",
+        "sources": [
+          {
+            "name": "Perles & Co",
+            "url": "https://www.perlesandco.co.uk/resources/ft40362-fall-winter-2026-2027-jewelry-trends.html"
+          },
+          {
+            "name": "TikTok #jewelrytrends",
+            "url": "https://www.tiktok.com/tag/jewelrytrends"
+          },
+          {
+            "name": "Brilliant Earth",
+            "url": "https://www.brilliantearth.com/guides/jewelry-trends/"
+          }
+        ],
+        "missing": [
+          "resin jewellery",
+          "animal print pieces",
+          "woven seed-bead work"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "bull-skull-pendant-necklace",
+          "elephant-pendant-necklace",
+          "turquoise-beaded-cable-chain-necklace",
+          "layered-turquoise-bead-bracelet"
+        ],
+        "idea": "Give the bull skull and turquoise pieces a western/animal-motif home ahead of festival season."
+      },
+      {
+        "name": "Pixiedusted sparkle & Cyber Grime chrome",
+        "what": "Whimsical glitter-fairy sparkle and thin, chromed metal forms rise together as two opposing 2027 aesthetics.",
+        "searches": [
+          "thin metal frame glasses",
+          "crystal sparkle jewellery",
+          "cybersigilism jewellery",
+          "fairy core accessories"
+        ],
+        "evidence": "BeautyMatter on Pinterest Predicts 2027: Pixiedusted whimsical fairy aesthetic +315%, duochrome makeup +140%, face glitter ideas +105%, fairy core nails +125%. PPC Land: Cyber Grime thin metal frame glasses +140% searches, pierced nails +80%; saves metallic cyber aesthetic +85%, cybersigilism fashion +230%; Pixiedusted saves soft sparkles aesthetic +65%.",
+        "sources": [
+          {
+            "name": "BeautyMatter",
+            "url": "https://beautymatter.com/articles/pinterest-predicts-2027"
+          },
+          {
+            "name": "PPC Land",
+            "url": "https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/"
+          }
+        ],
+        "missing": [
+          "cybersigilism/spiky silver forms",
+          "fairy motifs (wings, iridescent/opalescent finishes)"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "minimalist-glasses-chain",
+          "cz-star-tennis-choker-necklace",
+          "crystal-cz-belly-chain",
+          "colorful-crystal-bead-choker"
+        ],
+        "idea": "Monetise the +140% thin-metal-frame eyewear signal with dainty glasses chains, and group CZ pieces as the sparkle edit."
+      },
+      {
+        "name": "Swan Affair & feathers",
+        "what": "Swans and feathers become the 2027 party and wedding mood.",
+        "searches": [
+          "swan wedding",
+          "swans aesthetic",
+          "feather accessories",
+          "party jewellery 2027"
+        ],
+        "evidence": "PPC Land and BeautyMatter on Pinterest Predicts 2027: swans aesthetic +120%, swan wedding +125%, swan cake +120%, saves for swan place cards +535%; feather nails and lashes already seen at NYFW SS27. A Digital Boom notes Wing Woman adds feather heels +35%.",
+        "sources": [
+          {
+            "name": "PPC Land",
+            "url": "https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/"
+          },
+          {
+            "name": "BeautyMatter",
+            "url": "https://beautymatter.com/articles/pinterest-predicts-2027"
+          },
+          {
+            "name": "A Digital Boom",
+            "url": "https://adigitalboom.com/insights/pinterest-predicts-2027/"
+          }
+        ],
+        "missing": [
+          "feather motifs",
+          "swan motifs",
+          "wing/marabou pieces"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Use swan/feather party styling as editorial context for bridal and hen-party content rather than chasing the motif."
+      }
+    ],
+    "gaps": [],
+    "blogIdeas": [
+      {
+        "query": "how to wear a hip chain",
+        "why": "Back Story is the #2 riser in Pinterest Predicts 2027 (PPC Land, Mamabella) with waist beads +435% and dangling waist chain saves +260%, and National Jeweler names body chains as the fit.",
+        "productIds": [
+          "layered-hip-chain",
+          "coin-link-chain-belt",
+          "mirror-link-waist-chain",
+          "turquoise-beaded-belly-chain"
+        ]
+      },
+      {
+        "query": "permanent bracelet alternative",
+        "why": "QuickAds reports permanent jewellery, hand chains and body chains as the fastest-growing accessories sub-category with DTC jewellery revenue +41% since 2022, and TikTok Discover surfaces 'permanent belly chain' as a trending search.",
+        "productIds": [
+          "dainty-chain-bracelet",
+          "cuban-chain-bracelet",
+          "satellite-link-choker",
+          "dainty-summer-belly-chain"
+        ]
+      },
+      {
+        "query": "glasses chain for thin metal frames",
+        "why": "Pinterest's Cyber Grime trend shows thin metal frame glasses up 140% in searches (PPC Land).",
+        "productIds": [
+          "minimalist-glasses-chain",
+          "dainty-eyeglasses-chain",
+          "silver-eyeglasses-chain",
+          "pearl-glasses-chain"
+        ]
+      },
+      {
+        "query": "eid gift ideas for her",
+        "why": "Ramadan 2027 begins around 7–8 February per TGM Research citing IslamicFinder and Al-Ayn, with Andaaz Fashion noting Eid shopping starts early February and advising ordering custom pieces one to two weeks ahead.",
+        "productIds": [
+          "initial-letter-rhinestone-choker",
+          "monogram-letter-necklace",
+          "pearl-heart-initial-bracelet",
+          "layered-pearl-bracelet"
+        ]
+      },
+      {
+        "query": "elephant necklace meaning",
+        "why": "Brilliant Earth lists 'Love and Luck' and 'Sentimental and Symbolic' among its ten 2027 trends and Perles & Co names animal-inspired designs as a FW 2026–27 trend.",
+        "productIds": [
+          "elephant-pendant-necklace",
+          "bull-skull-pendant-necklace",
+          "dragonfly-pendant-necklace",
+          "evil-eye-ring"
+        ]
+      },
+      {
+        "query": "what jewellery to wear on a date night",
+        "why": "StyleCaster's 2027 jewellery piece argues quiet luxury is over and personality-led jewellery is in, while National Jeweler reports Pinterest expects body-adjacent styling to define 2027.",
+        "productIds": [
+          "cz-drop-body-chain",
+          "satellite-link-choker",
+          "layered-body-chain-double-choker",
+          "silver-finger-hand-chain"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "researchModel": "claude-opus-5",
     "trends": [

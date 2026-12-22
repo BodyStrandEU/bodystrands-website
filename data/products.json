@@ -14318,6 +14318,55 @@
     "sizeGuideImage": "/images/products/2a29bb28-0aa9-4003-a97e-09152fc7b14f.png"
   },
   {
+    "id": "scorpion-pendant-necklace",
+    "name": "Scorpion Pendant Necklace",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Necklaces",
+    "description": "A detailed scorpion pendant on a fine gold-tone chain, with sculpted claws, legs and a segmented tail. Wear it solo or layer it with your other necklaces.",
+    "fullDescription": "A detailed scorpion pendant on a fine gold-tone chain, with sculpted claws, legs and a segmented tail. This unisex necklace adds a distinctive touch worn solo or layered with other necklaces. A gift for a Scorpio or anyone drawn to animal-inspired jewelry.\n\nHandmade from stainless steel, it stands up to water and everyday wear without tarnishing.\n\nA 55 cm (21.7\") base chain with a 6 cm (2.4\") extender, adjustable from 55 cm to 61 cm (21.7\" to 24\").\n\nFree Custom Sizing: Need it longer or shorter? Message us after ordering and we'll adjust it to your preferred length at no extra cost.\n\nCare Instructions\nWipe gently with a soft cloth after each wear.\nStore in a dry, airtight container when not in use.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Gold-tone stainless steel"
+      },
+      {
+        "label": "Chain",
+        "value": "1.5mm stainless steel chain, lightweight and tarnish-resistant"
+      },
+      {
+        "label": "Scorpion Pendant",
+        "value": "Detailed scorpion, 30mm wide x 44mm high, waterproof and hypoallergenic"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp"
+      },
+      {
+        "label": "Necklace Length",
+        "value": "55 cm (21.7\") + 6 cm (2.4\") extender, adjustable 55-61 cm (21.7\"-24\")"
+      },
+      {
+        "label": "Finish",
+        "value": "Water-resistant and tarnish-resistant"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth. Store in an airtight container."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "images": [],
+    "gallery": [],
+    "featured": false,
+    "active": false,
+    "altText": "Gold-tone stainless steel scorpion pendant necklace for women and men, Scorpio zodiac animal jewelry on a fine waterproof chain",
+    "dateAdded": "2026-12-22T09:00:00-04:00"
+  },
+  {
     "id": "bat-charm-belly-chain",
     "name": "Bat Charm Belly Chain",
     "price": 30,

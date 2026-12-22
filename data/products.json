@@ -14359,12 +14359,21 @@
         "value": "Dispatches within 1–2 business days"
       }
     ],
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/1617c1ff-8999-4d9b-a05c-80e58f995bfe.png"
+    ],
+    "gallery": [
+      "/images/products/1617c1ff-8999-4d9b-a05c-80e58f995bfe.png",
+      "/images/products/84e3d87a-0fea-436e-8aac-7deb44802787.png",
+      "/images/products/IMG_6334.jpeg",
+      "/images/products/0dde1f6d-5c23-4e88-a03c-2ec51587dcc3.png"
+    ],
     "featured": false,
     "active": false,
     "altText": "Gold-tone stainless steel scorpion pendant necklace for women and men, Scorpio zodiac animal jewelry on a fine waterproof chain",
-    "dateAdded": "2026-12-22T09:00:00-04:00"
+    "dateAdded": "2026-12-22T09:00:00-04:00",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/fccd47fdd96dd7ab3cbc55232922d573/downloads/default.mp4",
+    "sizeGuideImage": "/images/products/0dde1f6d-5c23-4e88-a03c-2ec51587dcc3.png"
   },
   {
     "id": "bat-charm-belly-chain",

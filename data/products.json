@@ -14505,10 +14505,18 @@
       "unisex bracelet",
       "catholic jewelry"
     ],
-    "images": [],
-    "gallery": [],
+    "images": [
+      "/images/products/02-mens-lifestyle.png"
+    ],
+    "gallery": [
+      "/images/products/02-mens-lifestyle.png",
+      "/images/products/04-editorial-flat-lay.png",
+      "/images/products/01-hero.png",
+      "/images/products/04-macro-corrected.png",
+      "/images/products/07-size-and-fit.png"
+    ],
     "featured": false,
-    "active": false,
+    "active": true,
     "audience": "unisex",
     "material": "Black lava stone, elastic cord",
     "relatedIds": [
@@ -14520,6 +14528,8 @@
       "pink-cross-charm-bracelet"
     ],
     "altText": "Black lava stone cross bracelet with 8 mm beads and a black cross on an elastic stretch cord, unisex beaded bracelet for men and women",
-    "dateAdded": "2026-12-24T09:00:00-04:00"
+    "dateAdded": "2026-12-24T09:00:00-04:00",
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/fc15d2a831f3757a6cf59275a130a282/downloads/default.mp4",
+    "sizeGuideImage": "/images/products/07-size-and-fit.png"
   }
 ]

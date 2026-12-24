@@ -1,5 +1,5 @@
-// Automatically emails a review request to every paid order that is 7–14 days old and
-// hasn't been asked yet. Run daily via .github/workflows/review-request.yml. The 7-day
+// Automatically emails a review request to every paid order that is 10–17 days old and
+// hasn't been asked yet. Run daily via .github/workflows/review-request.yml. The 7-day-wide
 // catch-up window means a skipped or delayed run never loses an order — the next run
 // picks it up; the review_requested_at stamp stops anyone getting it twice.
 //
@@ -67,12 +67,12 @@ function createReviewToken(sessionId, category, productName, productId, customer
   return `${body}.${sign(body)}`;
 }
 
-// Orders placed 7 to 14 days ago (UTC day boundaries). Each order is emailed on the first
-// run once it's a week old; already-stamped orders are skipped on later runs.
-function sevenDaysAgoWindow() {
+// Orders placed 10 to 17 days ago (UTC day boundaries). Each order is emailed on the first
+// run once it's 10 days old; already-stamped orders are skipped on later runs.
+function tenDaysAgoWindow() {
   const now = new Date();
-  const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 14, 0, 0, 0));
-  const end = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 7, 23, 59, 59));
+  const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 17, 0, 0, 0));
+  const end = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 10, 23, 59, 59));
   return { gte: Math.floor(start.getTime() / 1000), lte: Math.floor(end.getTime() / 1000) };
 }
 
@@ -89,7 +89,7 @@ async function listSessionsInWindow({ gte, lte }) {
 }
 
 async function main() {
-  const window = sevenDaysAgoWindow();
+  const window = tenDaysAgoWindow();
   console.log(`Checking orders created ${new Date(window.gte * 1000).toISOString()} .. ${new Date(window.lte * 1000).toISOString()}`);
   console.log(LIVE ? "Mode: LIVE — will send real emails" : "Mode: DRY RUN — no emails will be sent");
 

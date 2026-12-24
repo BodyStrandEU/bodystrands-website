@@ -545,7 +545,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
 
         {/* Trust badges */}
         <div className="border-t border-[#E8B4A8]/40 pt-5">
-          <TrustBadgesRow />
+          <TrustBadgesRow hideTarnish={!!product.material} />
         </div>
 
         <ProductDetails

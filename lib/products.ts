@@ -67,6 +67,8 @@ export type Product = {
   christmasHeroImage?: string; // must be one of this product's own gallery/images entries. Shown as the card's starting photo ONLY on /christmas, so the festive lifestyle shot can live there while the regular shop grid keeps a cleaner default image.
   salePercent?: number; // admin-set real discount (e.g. 25 = 25% off), set per product via the admin dashboard's Sale control. Surfaces the product on /sales IN ADDITION to its normal category (same inclusive pattern as christmas), with real strikethrough pricing everywhere it's shown. Checkout charges the discounted price. Omitted/0 = no sale.
   tailoredFitAvailable?: boolean; // shows an optional "your measurements" text box on the product page / in cart for products sized one-size-fits-most but offering a free custom-length adjustment (e.g. Goddess Shoulder Chain). The note travels through cart -> checkout metadata -> the owner order-notification email.
+  material?: string; // ONLY for products that are NOT stainless steel (e.g. stone/bead/cord pieces). Replaces the default "Stainless Steel" in product structured data + the Merchant feed, and hides the "Tarnish-Tested" badge on that product's page. Omitted = stainless steel (the whole existing catalog).
+  relatedIds?: string[]; // hand-picked "You May Also Like" products, shown first (in this order) before the usual same-category fill. Inactive ids are skipped.
   measureGuideImage?: string; // separate "how to measure" diagram shown via its own button inside the tailoredFitAvailable box — distinct from sizeGuideImage (which shows the product's own fixed size specs)
 };
 

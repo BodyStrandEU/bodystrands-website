@@ -108,10 +108,10 @@ export function TrustBadgesStrip() {
 }
 
 /** Compact horizontal row — product page, under the buy buttons. */
-export function TrustBadgesRow() {
+export function TrustBadgesRow({ hideTarnish = false }: { hideTarnish?: boolean }) {
   return (
     <div className="grid grid-cols-2 gap-x-3 gap-y-2.5">
-      {BADGES.map((b) => (
+      {BADGES.filter((b) => !(hideTarnish && b.key === "tarnish")).map((b) => (
         <div key={b.key} className="flex items-center gap-2">
           <span className="text-[#2C2220] flex-shrink-0">{b.icon}</span>
           <p className="text-[0.58rem] tracking-[0.08em] uppercase text-[#8C7B6E] leading-snug">{b.label}</p>

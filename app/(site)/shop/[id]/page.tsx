@@ -199,7 +199,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
   });
   const common = {
     description:   product.description,
-    material:      "Stainless Steel",
+    material:      product.material ?? "Stainless Steel",
     brand:         { "@type": "Brand", name: "Bodystrands" },
     category:      product.category,
     ...(aggregateRating ? { aggregateRating } : {}),

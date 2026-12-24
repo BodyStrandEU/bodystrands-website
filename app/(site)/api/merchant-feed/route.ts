@@ -133,7 +133,7 @@ export async function GET() {
       <g:condition>new</g:condition>
       <g:brand>Bodystrands</g:brand>
       <g:mpn>${escapeXml(variantId)}</g:mpn>
-      <g:material>Stainless Steel</g:material>
+      <g:material>${escapeXml(product.material ?? "Stainless Steel")}</g:material>
       <g:google_product_category>${category}</g:google_product_category>
       <g:age_group>adult</g:age_group>
       <g:gender>${gender}</g:gender>

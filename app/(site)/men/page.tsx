@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 export default async function MenPage() {
-  const items = products.filter((p) => p.active !== false && p.audience === "men");
+  const items = products.filter((p) => p.active !== false && (p.audience === "men" || p.audience === "unisex"));
 
   return (
     <div className="pt-20 md:pt-32 pb-24">

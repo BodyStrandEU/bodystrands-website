@@ -14531,5 +14531,57 @@
     "dateAdded": "2026-12-24T09:00:00-04:00",
     "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/fc15d2a831f3757a6cf59275a130a282/downloads/default.mp4",
     "sizeGuideImage": "/images/products/07-size-and-fit.png"
+  },
+  {
+    "id": "gold-adjustable-cross-ring",
+    "name": "Gold Adjustable Crucifix Ring",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Rings",
+    "description": "A handmade gold adjustable ring featuring a delicate dangling crucifix charm. Its minimalist polished band and detailed cross make it a meaningful piece of everyday jewelry.",
+    "fullDescription": "A handmade gold adjustable ring featuring a delicate dangling crucifix charm. Its minimalist polished band and detailed cross make it a meaningful piece of everyday jewelry.\n\nProduct Details\n\nGold-tone stainless steel\nDetailed dangling crucifix charm\nWaterproof and tarnish-resistant\nAdjustable overlapping band\nHandmade in Europe\n\nDimensions and Sizing\n\nThe crucifix charm measures 8 × 15 mm (0.31 × 0.59 inches).\n\nGently pull the band apart to enlarge it or press the ends together to tighten it. The adjustable design accommodates a range of ring sizes.\n\nCare Instructions\nWipe gently with a soft cloth and avoid excessive force when adjusting the band.\n\nShipping Time: Dispatches within 1-2 business days\n\nPhoto note: Some product images are AI-generated to illustrate styling; actual product details and colors may vary slightly.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold tone"
+      },
+      {
+        "label": "Charm",
+        "value": "Dangling crucifix, 8 × 15 mm (0.31 × 0.59 in)"
+      },
+      {
+        "label": "Fit",
+        "value": "Adjustable overlapping band"
+      },
+      {
+        "label": "Waterproof",
+        "value": "Yes"
+      },
+      {
+        "label": "Tarnish-Resistant",
+        "value": "Yes"
+      },
+      {
+        "label": "Made",
+        "value": "Handmade in Europe"
+      }
+    ],
+    "featured": false,
+    "active": false,
+    "images": [],
+    "altText": "Gold adjustable cross ring with a dangling crucifix charm, waterproof tarnish-resistant stainless steel Christian ring for women",
+    "dateAdded": "2026-12-26T14:00:00-04:00",
+    "relatedIds": [
+      "black-lava-stone-cross-bracelet",
+      "gold-beaded-cross-bracelet",
+      "curb-chain-cross-necklace",
+      "chunky-toggle-cross-necklace",
+      "rosary-pearl-cross-choker",
+      "evil-eye-ring"
+    ]
   }
 ]

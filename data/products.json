@@ -14571,7 +14571,7 @@
       }
     ],
     "featured": false,
-    "active": false,
+    "active": true,
     "images": [
       "/images/products/01-hero-thumbnail.png",
       "/images/products/03-black-blazer-editorial.png",

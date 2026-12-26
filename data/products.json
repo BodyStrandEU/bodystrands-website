@@ -14572,7 +14572,14 @@
     ],
     "featured": false,
     "active": false,
-    "images": [],
+    "images": [
+      "/images/products/01-hero-thumbnail.png",
+      "/images/products/03-black-blazer-editorial.png",
+      "/images/products/07-adjustable-fit-infographic.png",
+      "/images/products/05-materials-infographic.png",
+      "/images/products/IMG_6583.jpeg",
+      "/images/products/06-dimensions-infographic.png"
+    ],
     "altText": "Gold adjustable cross ring with a dangling crucifix charm, waterproof tarnish-resistant stainless steel Christian ring for women",
     "dateAdded": "2026-12-26T14:00:00-04:00",
     "relatedIds": [
@@ -14582,6 +14589,11 @@
       "chunky-toggle-cross-necklace",
       "rosary-pearl-cross-choker",
       "evil-eye-ring"
+    ],
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/c2e8a5cffd12f24eb13d061652b7630a/downloads/default.mp4",
+    "sizeGuideImage": "/images/products/06-dimensions-infographic.png",
+    "giftTags": [
+      "confirmation"
     ]
   }
 ]

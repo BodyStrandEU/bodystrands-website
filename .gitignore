@@ -50,3 +50,6 @@ next-env.d.ts
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# macOS AppleDouble files from the external drive
+._*

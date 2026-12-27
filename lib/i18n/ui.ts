@@ -3,6 +3,7 @@
 // bundle. Product and collection copy lives in data/i18n and is rendered on the server.
 // A missing key in a language falls back to English, so a half-finished language never shows blanks.
 import type { Locale } from "@/lib/i18n/config";
+import { EXTRA_UI, EXTRA_CATEGORIES } from "./extra-ui";
 
 export const EN = {
   // shared
@@ -63,7 +64,7 @@ export const EN = {
   barShipUS: "Free Shipping in the USA over $60.00 USD",
   barShipCA: "Free Shipping in Canada over $75.00 CAD",
   barDispatch: "Ships in 1–2 Business Days",
-  barReturns: "Easy 14-Day Returns",
+  barReturns: "Easy 30-Day Returns",
   barTarnish: "Tarnish-Resistant Stainless Steel",
   barWorldwide: "Worldwide Shipping",
   // cookie banner + newsletter
@@ -190,7 +191,7 @@ const DE: Dict = {
   barShipUS: "Kostenloser Versand in die USA ab $60.00 USD",
   barShipCA: "Kostenloser Versand nach Kanada ab $75.00 CAD",
   barDispatch: "Versand in 1–2 Werktagen",
-  barReturns: "Einfache Rückgabe",
+  barReturns: "Einfache Rückgabe innerhalb von 30 Tagen",
   barTarnish: "Anlaufbeständiger Edelstahl",
   barWorldwide: "Weltweiter Versand",
   cookieText: "Wir sind ein kleines Studio, und Cookies zeigen uns, welche Stücke du liebst, damit wir mehr davon machen können. Ist das in Ordnung?",
@@ -230,8 +231,8 @@ const DE: Dict = {
   navShopByCategory: "Nach Kategorie", navGifts: "Geschenke", navMensSub: "Halsketten & mehr",
 };
 
-const DICTS: Partial<Record<Locale, Dict>> = { de: DE };
-const CATEGORY_NAMES: Partial<Record<Locale, Record<string, string>>> = { de: DE_CATEGORIES };
+const DICTS: Partial<Record<Locale, Dict>> = { de: DE, ...EXTRA_UI };
+const CATEGORY_NAMES: Partial<Record<Locale, Record<string, string>>> = { de: DE_CATEGORIES, ...EXTRA_CATEGORIES };
 const MEASURE: Partial<Record<Locale, Record<string, string>>> = { de: DE_MEASURE };
 
 export function translate(locale: Locale, key: UiKey): string {

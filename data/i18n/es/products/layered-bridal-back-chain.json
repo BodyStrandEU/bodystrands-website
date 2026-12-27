@@ -1,0 +1,66 @@
+{
+  "locale": "es",
+  "name": "Collar de espalda de tres cadenas",
+  "description": "Tres cadenas delicadas caen en cascada sobre la espalda. Un imperdible con perla se fija directamente a la ropa, sin necesidad de manejar un cierre.",
+  "fullDescription": "Tres cadenas delicadas caen en cascada sobre la espalda. Un imperdible con perla se fija directamente a la ropa, sin necesidad de manejar un cierre.\n\nHecho a mano en acero inoxidable resistente al agua y al deslustre, en tono dorado o plateado. Las cadenas miden 90, 70 y 50 cm. Ideal para vestidos de novia con espalda descubierta, vestidos de fiesta o tops con hombros al aire.\n\nEnvíanos tus medidas después de hacer el pedido y ajustaremos la longitud sin coste adicional.\n\nLimpia suavemente con un paño y guarda en un recipiente hermético. Evita dejar la perla en remojo. Cada pieza está hecha a mano y puede presentar pequeñas variaciones.\n\nEnvío en 1–2 días laborables.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Hecho a mano en acero inoxidable resistente al agua y al deslustre, en tono dorado o plateado. Las cadenas miden 90, 70 y 50 cm. Ideal para vestidos de novia con espalda descubierta, vestidos de fiesta o tops con hombros al aire."
+    },
+    {
+      "label": "Sujeción",
+      "value": "Sujeta el imperdible con perla donde prefieras en tu prenda. No hace falta ningún cierre."
+    },
+    {
+      "label": "Cadena larga",
+      "value": "90 cm"
+    },
+    {
+      "label": "Cadena mediana",
+      "value": "70 cm"
+    },
+    {
+      "label": "Cadena corta",
+      "value": "50 cm"
+    },
+    {
+      "label": "A medida",
+      "value": "Envíanos tus medidas después de hacer el pedido y ajustaremos la longitud sin coste adicional."
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpia suavemente con un paño y guarda en un recipiente hermético. Evita dejar la perla en remojo. Cada pieza está hecha a mano y puede presentar pequeñas variaciones."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo se coloca este collar de espalda?",
+      "answer": "Sujeta el imperdible con perla donde prefieras en tu prenda. No hace falta ningún cierre."
+    },
+    {
+      "question": "¿Puedo pedir otra longitud?",
+      "answer": "Sí. Envíanos tus medidas después de comprar y ajustaremos las cadenas gratuitamente."
+    }
+  ],
+  "metaTitle": "Collar de espalda de tres cadenas | Bodystrands",
+  "metaDescription": "Collar de espalda de tres cadenas de acero inoxidable con imperdible y perla. Dorado o plateado, para vestidos de novia o de fiesta.",
+  "altText": "Collar de espalda de tres cadenas — Dorado / Plateado",
+  "primaryKeyword": "Collar de espalda de tres cadenas",
+  "secondaryKeywords": [
+    "Collares de espalda",
+    "Collares de espalda para vestidos escotados"
+  ],
+  "groupLabels": {
+    "Color": "Color"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "9c51e747868486d9"
+}

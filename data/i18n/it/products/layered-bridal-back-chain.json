@@ -1,0 +1,66 @@
+{
+  "locale": "it",
+  "name": "Collana da schiena a tre catene",
+  "description": "Tre catene sottili ricadono a cascata lungo la schiena. Una spilla da balia con perla si fissa direttamente all’abito, senza bisogno di chiusura.",
+  "fullDescription": "Tre catene sottili ricadono a cascata lungo la schiena. Una spilla da balia con perla si fissa direttamente all’abito, senza bisogno di chiusura.\n\nRealizzata a mano in acciaio inox resistente all’acqua e all’ossidazione, color oro o argento. Le catene misurano 90, 70 e 50 cm. Ideale per un abito da sposa con schiena scoperta, un abito da sera o un top senza spalline.\n\nInviaci le tue misure dopo l’ordine: adatteremo gratuitamente la lunghezza.\n\nPulisci delicatamente con un panno morbido e conserva in un contenitore ermetico. Evita di lasciare la perla in ammollo. Ogni pezzo è fatto a mano e può presentare piccole variazioni.\n\nSpedizione entro 1–2 giorni lavorativi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Realizzata a mano in acciaio inox resistente all’acqua e all’ossidazione, color oro o argento. Le catene misurano 90, 70 e 50 cm. Ideale per un abito da sposa con schiena scoperta, un abito da sera o un top senza spalline."
+    },
+    {
+      "label": "Fissaggio",
+      "value": "Fissa la spilla con perla nel punto desiderato dell’abito. Non occorre una chiusura."
+    },
+    {
+      "label": "Catena lunga",
+      "value": "90 cm"
+    },
+    {
+      "label": "Catena media",
+      "value": "70 cm"
+    },
+    {
+      "label": "Catena corta",
+      "value": "50 cm"
+    },
+    {
+      "label": "Su misura",
+      "value": "Inviaci le tue misure dopo l’ordine: adatteremo gratuitamente la lunghezza."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido e conserva in un contenitore ermetico. Evita di lasciare la perla in ammollo. Ogni pezzo è fatto a mano e può presentare piccole variazioni."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si indossa questo gioiello da schiena?",
+      "answer": "Fissa la spilla con perla nel punto desiderato dell’abito. Non occorre una chiusura."
+    },
+    {
+      "question": "Posso richiedere una lunghezza diversa?",
+      "answer": "Sì. Inviaci le misure dopo l’ordine e adatteremo gratuitamente le catene."
+    }
+  ],
+  "metaTitle": "Collana da schiena a tre catene | Bodystrands",
+  "metaDescription": "Collana da schiena a tre catene in acciaio inox con spilla e perla. Color oro o argento, per abiti da sposa o da sera.",
+  "altText": "Collana da schiena a tre catene — Color oro / Color argento",
+  "primaryKeyword": "Collana da schiena a tre catene",
+  "secondaryKeywords": [
+    "Collane da schiena",
+    "Collane da schiena per abiti scollati"
+  ],
+  "groupLabels": {
+    "Color": "Colore"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "9c51e747868486d9"
+}

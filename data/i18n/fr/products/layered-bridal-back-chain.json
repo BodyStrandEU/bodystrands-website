@@ -1,0 +1,66 @@
+{
+  "locale": "fr",
+  "name": "Collier de dos à trois chaînes",
+  "description": "Trois chaînes fines tombent en cascade dans le dos. Une épingle de sûreté ornée d’une perle se fixe directement au vêtement, sans fermoir à manipuler.",
+  "fullDescription": "Trois chaînes fines tombent en cascade dans le dos. Une épingle de sûreté ornée d’une perle se fixe directement au vêtement, sans fermoir à manipuler.\n\nFabriqué à la main en acier inoxydable résistant à l’eau et au ternissement, ton doré ou argenté. Les trois chaînes mesurent 90, 70 et 50 cm. Idéal avec une robe de mariée dos nu, une robe de soirée ou un haut aux épaules dégagées.\n\nEnvoyez-nous vos mesures après la commande pour une longueur sur mesure, sans supplément.\n\nEssuyez doucement avec un chiffon doux et rangez à l’abri de l’air. Évitez de faire tremper la perle. Chaque bijou est fait à la main et peut présenter de légères variations.\n\nExpédition sous 1 à 2 jours ouvrés.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Fabriqué à la main en acier inoxydable résistant à l’eau et au ternissement, ton doré ou argenté. Les trois chaînes mesurent 90, 70 et 50 cm. Idéal avec une robe de mariée dos nu, une robe de soirée ou un haut aux épaules dégagées."
+    },
+    {
+      "label": "Fixation",
+      "value": "Accrochez l’épingle à perle à l’endroit souhaité sur votre tenue. Aucun fermoir n’est nécessaire."
+    },
+    {
+      "label": "Chaîne longue",
+      "value": "90 cm"
+    },
+    {
+      "label": "Chaîne intermédiaire",
+      "value": "70 cm"
+    },
+    {
+      "label": "Chaîne courte",
+      "value": "50 cm"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Envoyez-nous vos mesures après la commande pour une longueur sur mesure, sans supplément."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez doucement avec un chiffon doux et rangez à l’abri de l’air. Évitez de faire tremper la perle. Chaque bijou est fait à la main et peut présenter de légères variations."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment fixer ce bijou de dos ?",
+      "answer": "Accrochez l’épingle à perle à l’endroit souhaité sur votre tenue. Aucun fermoir n’est nécessaire."
+    },
+    {
+      "question": "Puis-je choisir une autre longueur ?",
+      "answer": "Oui, envoyez-nous vos mesures après la commande : nous ajustons gratuitement les chaînes."
+    }
+  ],
+  "metaTitle": "Collier de dos à trois chaînes | Bodystrands",
+  "metaDescription": "Collier de dos à trois chaînes en acier inoxydable, fixé par une épingle à perle. Doré ou argenté, pour robe dos nu ou mariage.",
+  "altText": "Collier de dos à trois chaînes — Doré / Argenté",
+  "primaryKeyword": "Collier de dos à trois chaînes",
+  "secondaryKeywords": [
+    "Bijoux de dos",
+    "Colliers de dos pour robes dos nu"
+  ],
+  "groupLabels": {
+    "Color": "Couleur"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "9c51e747868486d9"
+}

@@ -1,0 +1,66 @@
+{
+  "locale": "pt",
+  "name": "Colar de costas de três correntes",
+  "description": "Três correntes delicadas caem em cascata nas costas. Um alfinete de segurança com pérola prende-se diretamente à roupa, sem necessidade de fecho.",
+  "fullDescription": "Três correntes delicadas caem em cascata nas costas. Um alfinete de segurança com pérola prende-se diretamente à roupa, sem necessidade de fecho.\n\nFeito à mão em aço inoxidável resistente à água e ao escurecimento, em tom dourado ou prateado. As correntes medem 90, 70 e 50 cm. Ideal para vestidos de noiva com costas abertas, vestidos de festa ou tops com os ombros descobertos.\n\nEnvia-nos as tuas medidas após a encomenda; ajustamos o comprimento sem custo adicional.\n\nLimpa suavemente com um pano macio e guarda num recipiente hermético. Evita deixar a pérola de molho. Cada peça é feita à mão e pode apresentar pequenas variações.\n\nEnvio em 1–2 dias úteis.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Feito à mão em aço inoxidável resistente à água e ao escurecimento, em tom dourado ou prateado. As correntes medem 90, 70 e 50 cm. Ideal para vestidos de noiva com costas abertas, vestidos de festa ou tops com os ombros descobertos."
+    },
+    {
+      "label": "Fixação",
+      "value": "Prende o alfinete com pérola no ponto desejado da roupa. Não é necessário um fecho."
+    },
+    {
+      "label": "Corrente longa",
+      "value": "90 cm"
+    },
+    {
+      "label": "Corrente média",
+      "value": "70 cm"
+    },
+    {
+      "label": "Corrente curta",
+      "value": "50 cm"
+    },
+    {
+      "label": "À medida",
+      "value": "Envia-nos as tuas medidas após a encomenda; ajustamos o comprimento sem custo adicional."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio e guarda num recipiente hermético. Evita deixar a pérola de molho. Cada peça é feita à mão e pode apresentar pequenas variações."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como se coloca este colar de costas?",
+      "answer": "Prende o alfinete com pérola no ponto desejado da roupa. Não é necessário um fecho."
+    },
+    {
+      "question": "Posso pedir outro comprimento?",
+      "answer": "Sim. Envia-nos as tuas medidas após a encomenda e ajustamos as correntes gratuitamente."
+    }
+  ],
+  "metaTitle": "Colar de costas de três correntes | Bodystrands",
+  "metaDescription": "Colar de costas de três correntes em aço inoxidável com alfinete e pérola. Dourado ou prateado, para vestidos de noiva ou de festa.",
+  "altText": "Colar de costas de três correntes — Dourado / Prateado",
+  "primaryKeyword": "Colar de costas de três correntes",
+  "secondaryKeywords": [
+    "Colares de costas",
+    "Colares de costas para vestidos decotados"
+  ],
+  "groupLabels": {
+    "Color": "Cor"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "9c51e747868486d9"
+}

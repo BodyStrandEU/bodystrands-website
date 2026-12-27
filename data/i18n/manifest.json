@@ -14,5 +14,45 @@
       "Back Chains": "rueckenketten",
       "Shoulder Chains": "schulterketten"
     }
+  },
+  "fr": {
+    "products": [
+      "layered-bridal-back-chain"
+    ],
+    "collections": {
+      "Back Chains": "bijoux-de-dos"
+    }
+  },
+  "nl": {
+    "products": [
+      "layered-bridal-back-chain"
+    ],
+    "collections": {
+      "Back Chains": "rugkettingen"
+    }
+  },
+  "es": {
+    "products": [
+      "layered-bridal-back-chain"
+    ],
+    "collections": {
+      "Back Chains": "collares-de-espalda"
+    }
+  },
+  "it": {
+    "products": [
+      "layered-bridal-back-chain"
+    ],
+    "collections": {
+      "Back Chains": "collane-da-schiena"
+    }
+  },
+  "pt": {
+    "products": [
+      "layered-bridal-back-chain"
+    ],
+    "collections": {
+      "Back Chains": "colares-de-costas"
+    }
   }
 }

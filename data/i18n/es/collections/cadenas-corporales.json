@@ -1,0 +1,42 @@
+{
+  "locale": "es",
+  "category": "Body Chains",
+  "slug": "cadenas-corporales",
+  "name": "Cadenas corporales",
+  "h1": "Cadenas corporales y joyas para el cuerpo",
+  "intro": "Las cadenas corporales suelen unir un collar con una cadena de cintura. Dibujan una línea delicada sobre el torso, encima del bikini, bajo una camisa abierta o sobre un vestido.",
+  "guide": [
+    {
+      "type": "heading",
+      "text": "¿Qué cadena corporal elegir?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una cadena fina resulta fácil de combinar a diario. Un diseño de varias capas o con perlas destaca en una fiesta, boda o look de vacaciones."
+    },
+    {
+      "type": "heading",
+      "text": "¿Cómo medir una cadena corporal?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mide el contorno de cuello y la cintura donde quieras que se apoye la joya, además de la distancia entre ambos puntos. Hay modelos de tallas grandes en cuatro tallas y ofrecemos ajustes gratuitos después de comprar."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué cadena corporal elegir?",
+      "answer": "Una cadena fina resulta fácil de combinar a diario. Un diseño de varias capas o con perlas destaca en una fiesta, boda o look de vacaciones."
+    },
+    {
+      "question": "¿Cómo medir una cadena corporal?",
+      "answer": "Mide el contorno de cuello y la cintura donde quieras que se apoye la joya, además de la distancia entre ambos puntos. Hay modelos de tallas grandes en cuatro tallas y ofrecemos ajustes gratuitos después de comprar."
+    }
+  ],
+  "metaTitle": "Cadenas corporales | Bodystrands",
+  "metaDescription": "Cadenas corporales hechas a mano en acero inoxidable, desde cadenas para bikini hasta joyas de varias capas. Dorado o plateado, ajuste a medida.",
+  "primaryKeyword": "Cadenas corporales",
+  "secondaryKeywords": [
+    "Cadenas corporales y joyas para el cuerpo"
+  ]
+}

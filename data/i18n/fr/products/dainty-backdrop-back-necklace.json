@@ -1,0 +1,69 @@
+{
+  "locale": "fr",
+  "name": "Collier de dos fin en Y",
+  "description": "Une chaîne fine repose au niveau du cou et tombe élégamment le long de la colonne vertébrale. Le détail idéal pour un bikini, une robe de mariée ou une robe dos nu.",
+  "fullDescription": "Une chaîne fine repose au niveau du cou et tombe élégamment le long de la colonne vertébrale. Le détail idéal pour un bikini, une robe de mariée ou une robe dos nu.\n\nCe bijou de dos minimaliste en acier inoxydable existe en ton doré ou argenté. Trois rallonges permettent d’adapter la chute du collier : +7 cm, +14 cm ou +23 cm. Envoyez-nous vos mesures après commande pour un ajustement gratuit.\n\nÉvitez le contact avec le parfum et les lotions. Rangez le bijou dans un contenant hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré / Argenté"
+    },
+    {
+      "label": "Petite rallonge",
+      "value": "+7 cm / 2.8″"
+    },
+    {
+      "label": "Rallonge moyenne",
+      "value": "+14 cm / 5.5″"
+    },
+    {
+      "label": "Grande rallonge",
+      "value": "+23 cm / 9.1″"
+    },
+    {
+      "label": "Occasion",
+      "value": "Mariage, plage, robe dos nu"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Oui, communiquez-nous vos mesures après l’achat : nous adaptons gratuitement la longueur."
+    },
+    {
+      "label": "Entretien",
+      "value": "Évitez le contact avec le parfum et les lotions. Rangez le bijou dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle longueur choisir pour un collier de dos ?",
+      "answer": "Mesurez de la nuque au bas du décolleté et choisissez une longueur légèrement plus courte. Les trois rallonges de 7, 14 ou 23 cm permettent d’ajuster la chaîne."
+    },
+    {
+      "question": "Peut-on adapter ce collier à ses mesures ?",
+      "answer": "Oui, communiquez-nous vos mesures après l’achat : nous adaptons gratuitement la longueur."
+    }
+  ],
+  "metaTitle": "Collier de dos fin en Y | Bodystrands",
+  "metaDescription": "Collier de dos fin en Y en acier inoxydable doré ou argenté. Pour robe dos nu, mariage et bikini. Trois rallonges, ajustement gratuit.",
+  "altText": "Collier de dos fin en Y — Doré / Argenté",
+  "primaryKeyword": "Collier de dos fin en Y",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small · +7 cm / 2.8\" extender": "Petite rallonge · +7 cm",
+    "Medium · +14 cm / 5.5\" extender": "Rallonge moyenne · +14 cm",
+    "Large · +23 cm / 9.1\" extender": "Grande rallonge · +23 cm"
+  },
+  "sourceHash": "19bf2c477886daf0"
+}

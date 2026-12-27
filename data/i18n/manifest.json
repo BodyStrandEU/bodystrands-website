@@ -17,42 +17,62 @@
   },
   "fr": {
     "products": [
+      "dainty-backdrop-back-necklace",
       "layered-bridal-back-chain"
     ],
     "collections": {
-      "Back Chains": "bijoux-de-dos"
+      "Back Chains": "bijoux-de-dos",
+      "Shoulder Chains": "bijoux-epaule",
+      "Body Chains": "chaines-de-corps",
+      "Belly Chains": "chaines-de-taille"
     }
   },
   "nl": {
     "products": [
+      "dainty-backdrop-back-necklace",
       "layered-bridal-back-chain"
     ],
     "collections": {
-      "Back Chains": "rugkettingen"
+      "Belly Chains": "buikkettingen",
+      "Body Chains": "lichaamskettingen",
+      "Back Chains": "rugkettingen",
+      "Shoulder Chains": "schouderkettingen"
     }
   },
   "es": {
     "products": [
+      "dainty-backdrop-back-necklace",
       "layered-bridal-back-chain"
     ],
     "collections": {
+      "Body Chains": "cadenas-corporales",
+      "Belly Chains": "cadenas-de-cintura",
+      "Shoulder Chains": "cadenas-de-hombro",
       "Back Chains": "collares-de-espalda"
     }
   },
   "it": {
     "products": [
+      "dainty-backdrop-back-necklace",
       "layered-bridal-back-chain"
     ],
     "collections": {
+      "Shoulder Chains": "catene-da-spalla",
+      "Belly Chains": "catene-da-vita",
+      "Body Chains": "catene-per-il-corpo",
       "Back Chains": "collane-da-schiena"
     }
   },
   "pt": {
     "products": [
+      "dainty-backdrop-back-necklace",
       "layered-bridal-back-chain"
     ],
     "collections": {
-      "Back Chains": "colares-de-costas"
+      "Back Chains": "colares-de-costas",
+      "Body Chains": "correntes-corporais",
+      "Belly Chains": "correntes-de-cintura",
+      "Shoulder Chains": "correntes-de-ombro"
     }
   }
 }

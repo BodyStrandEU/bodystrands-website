@@ -1,0 +1,69 @@
+{
+  "locale": "nl",
+  "name": "Fijne Y-rugketting",
+  "description": "Een fijne ketting rust bij de hals en valt elegant langs de ruggengraat. Een subtiel accent bij een bikini, bruidsjurk of jurk met open rug.",
+  "fullDescription": "Een fijne ketting rust bij de hals en valt elegant langs de ruggengraat. Een subtiel accent bij een bikini, bruidsjurk of jurk met open rug.\n\nDit minimalistische rugsieraad van roestvrij staal is verkrijgbaar in goud- of zilverkleur. Drie verlengstukken passen de lengte aan: +7 cm, +14 cm of +23 cm. Stuur na je bestelling je maten door; wij passen de ketting gratis aan.\n\nVermijd contact met parfum en lotions. Bewaar in een luchtdichte doos.\n\nVerzending binnen 1–2 werkdagen.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goudkleurig / Zilverkleurig"
+    },
+    {
+      "label": "Kleine verlenging",
+      "value": "+7 cm / 2.8″"
+    },
+    {
+      "label": "Middelgrote verlenging",
+      "value": "+14 cm / 5.5″"
+    },
+    {
+      "label": "Grote verlenging",
+      "value": "+23 cm / 9.1″"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Bruiloft, strand, jurk met open rug"
+    },
+    {
+      "label": "Maatwerk",
+      "value": "Ja, stuur je maten na aankoop. Wij passen de lengte kosteloos aan."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Vermijd contact met parfum en lotions. Bewaar in een luchtdichte doos."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke lengte kies ik voor mijn rugketting?",
+      "answer": "Meet vanaf je nek tot de onderkant van de uitsnijding en kies iets korter. De drie verlengstukken van 7, 14 of 23 cm maken de ketting verstelbaar."
+    },
+    {
+      "question": "Kan ik de ketting op maat laten maken?",
+      "answer": "Ja, stuur je maten na aankoop. Wij passen de lengte kosteloos aan."
+    }
+  ],
+  "metaTitle": "Fijne Y-rugketting | Bodystrands",
+  "metaDescription": "Fijne Y-rugketting van roestvrij staal in goud- of zilverkleur. Voor open rug, bruiloft of bikini. Drie verlengstukken en gratis maatwerk.",
+  "altText": "Fijne Y-rugketting — Goudkleurig / Zilverkleurig",
+  "primaryKeyword": "Fijne Y-rugketting",
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig",
+    "Small · +7 cm / 2.8\" extender": "Kleine verlenging · +7 cm",
+    "Medium · +14 cm / 5.5\" extender": "Middelgrote verlenging · +14 cm",
+    "Large · +23 cm / 9.1\" extender": "Grote verlenging · +23 cm"
+  },
+  "sourceHash": "19bf2c477886daf0"
+}

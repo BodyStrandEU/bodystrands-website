@@ -1,0 +1,42 @@
+{
+  "locale": "fr",
+  "category": "Shoulder Chains",
+  "slug": "bijoux-epaule",
+  "name": "Bijoux d’épaule",
+  "h1": "Chaînes d’épaule pour mariage et soirée",
+  "intro": "Le bijou d’épaule est une chaîne qui part du cou et tombe sur l’épaule ou le bras. Nos chaînes d’épaule en acier inoxydable sont faites à la main, en ton doré ou argenté.",
+  "guide": [
+    {
+      "type": "heading",
+      "text": "Avec quelle tenue porter une chaîne d’épaule ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Portez-la avec une robe bustier, une robe asymétrique ou un haut sans manches pour mettre en valeur le mouvement des chaînes. Les modèles à perles se prêtent particulièrement aux mariages."
+    },
+    {
+      "type": "heading",
+      "text": "Comment choisir la taille de son bijou d’épaule ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mesurez la largeur d’épaule et le tour de bras au point où les chaînes doivent tomber. Certains modèles structurés existent en S à XL ; nous réalisons gratuitement des ajustements après commande."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Avec quelle tenue porter une chaîne d’épaule ?",
+      "answer": "Portez-la avec une robe bustier, une robe asymétrique ou un haut sans manches pour mettre en valeur le mouvement des chaînes. Les modèles à perles se prêtent particulièrement aux mariages."
+    },
+    {
+      "question": "Comment choisir la taille de son bijou d’épaule ?",
+      "answer": "Mesurez la largeur d’épaule et le tour de bras au point où les chaînes doivent tomber. Certains modèles structurés existent en S à XL ; nous réalisons gratuitement des ajustements après commande."
+    }
+  ],
+  "metaTitle": "Bijoux d’épaule | Bodystrands",
+  "metaDescription": "Bijoux d’épaule et chaînes de bras faits main en acier inoxydable, pour mariage, robe bustier et soirée. En ton doré ou argenté.",
+  "primaryKeyword": "Bijoux d’épaule",
+  "secondaryKeywords": [
+    "Chaînes d’épaule pour mariage et soirée"
+  ]
+}

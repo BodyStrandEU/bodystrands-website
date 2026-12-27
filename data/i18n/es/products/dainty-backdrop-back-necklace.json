@@ -1,0 +1,69 @@
+{
+  "locale": "es",
+  "name": "Collar de espalda fino en Y",
+  "description": "Una cadena fina se apoya en el cuello y cae con elegancia por la columna vertebral. Un detalle delicado para un bikini, un vestido de novia o un vestido de espalda descubierta.",
+  "fullDescription": "Una cadena fina se apoya en el cuello y cae con elegancia por la columna vertebral. Un detalle delicado para un bikini, un vestido de novia o un vestido de espalda descubierta.\n\nEsta joya de espalda minimalista de acero inoxidable está disponible en dorado o plateado. Tres extensiones permiten adaptar la caída: +7 cm, +14 cm o +23 cm. Envíanos tus medidas tras el pedido para un ajuste gratuito.\n\nEvita el contacto con perfumes y lociones. Guárdalo en un recipiente hermético.\n\nEnvío en 1–2 días laborables.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado / Plateado"
+    },
+    {
+      "label": "Extensión pequeña",
+      "value": "+7 cm / 2.8″"
+    },
+    {
+      "label": "Extensión mediana",
+      "value": "+14 cm / 5.5″"
+    },
+    {
+      "label": "Extensión grande",
+      "value": "+23 cm / 9.1″"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Boda, playa, vestido de espalda descubierta"
+    },
+    {
+      "label": "A medida",
+      "value": "Sí, envíanos tus medidas tras comprar. Adaptamos la longitud sin coste."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evita el contacto con perfumes y lociones. Guárdalo en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué longitud elegir para un collar de espalda?",
+      "answer": "Mide desde la nuca hasta el final del escote y elige una longitud un poco menor. Las extensiones de 7, 14 o 23 cm permiten ajustar la caída."
+    },
+    {
+      "question": "¿Se puede ajustar a mis medidas?",
+      "answer": "Sí, envíanos tus medidas tras comprar. Adaptamos la longitud sin coste."
+    }
+  ],
+  "metaTitle": "Collar de espalda fino en Y | Bodystrands",
+  "metaDescription": "Collar de espalda fino en Y de acero inoxidable, en dorado o plateado. Para vestidos de novia, fiesta y bikini. Tres extensiones y ajuste gratis.",
+  "altText": "Collar de espalda fino en Y — Dorado / Plateado",
+  "primaryKeyword": "Collar de espalda fino en Y",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small · +7 cm / 2.8\" extender": "Extensión pequeña · +7 cm",
+    "Medium · +14 cm / 5.5\" extender": "Extensión mediana · +14 cm",
+    "Large · +23 cm / 9.1\" extender": "Extensión grande · +23 cm"
+  },
+  "sourceHash": "19bf2c477886daf0"
+}

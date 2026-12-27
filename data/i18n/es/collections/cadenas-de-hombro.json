@@ -1,0 +1,42 @@
+{
+  "locale": "es",
+  "category": "Shoulder Chains",
+  "slug": "cadenas-de-hombro",
+  "name": "Cadenas de hombro",
+  "h1": "Cadenas de hombro para bodas y fiestas",
+  "intro": "Una cadena de hombro nace en el cuello y cae sobre uno o ambos hombros y el brazo. Nuestras joyas son de acero inoxidable hecho a mano, en dorado o plateado.",
+  "guide": [
+    {
+      "type": "heading",
+      "text": "¿Con qué ropa llevar una cadena de hombro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Combínala con un vestido sin tirantes, un escote asimétrico o un top sin mangas para lucir la caída de las cadenas. Los diseños con perlas encajan especialmente bien en bodas."
+    },
+    {
+      "type": "heading",
+      "text": "¿Cómo elegir la talla?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mide el ancho de hombros y el contorno del brazo en el lugar deseado. Algunos arneses se ofrecen en tallas S a XL; podemos ajustar gratuitamente la pieza tras el pedido."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Con qué ropa llevar una cadena de hombro?",
+      "answer": "Combínala con un vestido sin tirantes, un escote asimétrico o un top sin mangas para lucir la caída de las cadenas. Los diseños con perlas encajan especialmente bien en bodas."
+    },
+    {
+      "question": "¿Cómo elegir la talla?",
+      "answer": "Mide el ancho de hombros y el contorno del brazo en el lugar deseado. Algunos arneses se ofrecen en tallas S a XL; podemos ajustar gratuitamente la pieza tras el pedido."
+    }
+  ],
+  "metaTitle": "Cadenas de hombro | Bodystrands",
+  "metaDescription": "Cadenas de hombro y joyas de brazo hechas a mano en acero inoxidable, para vestidos de novia sin tirantes o fiestas. Dorado o plateado.",
+  "primaryKeyword": "Cadenas de hombro",
+  "secondaryKeywords": [
+    "Cadenas de hombro para bodas y fiestas"
+  ]
+}

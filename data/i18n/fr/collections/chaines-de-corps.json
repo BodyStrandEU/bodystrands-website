@@ -1,0 +1,42 @@
+{
+  "locale": "fr",
+  "category": "Body Chains",
+  "slug": "chaines-de-corps",
+  "name": "Chaînes de corps",
+  "h1": "Chaînes de corps et bijoux corporels",
+  "intro": "Les chaînes de corps relient généralement un collier à une chaîne de taille. Elles dessinent une ligne délicate sur le buste, sur un bikini, une chemise ouverte ou une robe.",
+  "guide": [
+    {
+      "type": "heading",
+      "text": "Quel type de chaîne de corps choisir ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une chaîne fine se porte facilement au quotidien ; un modèle à plusieurs rangs ou à perles crée un effet plus spectaculaire pour une soirée, un mariage ou des vacances."
+    },
+    {
+      "type": "heading",
+      "text": "Comment mesurer une chaîne de corps ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mesurez votre tour de cou et votre tour de taille à l’endroit souhaité, ainsi que la distance entre ces points. Les modèles grande taille sont proposés en quatre tailles. Nous ajustons gratuitement sur demande après la commande."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel type de chaîne de corps choisir ?",
+      "answer": "Une chaîne fine se porte facilement au quotidien ; un modèle à plusieurs rangs ou à perles crée un effet plus spectaculaire pour une soirée, un mariage ou des vacances."
+    },
+    {
+      "question": "Comment mesurer une chaîne de corps ?",
+      "answer": "Mesurez votre tour de cou et votre tour de taille à l’endroit souhaité, ainsi que la distance entre ces points. Les modèles grande taille sont proposés en quatre tailles. Nous ajustons gratuitement sur demande après la commande."
+    }
+  ],
+  "metaTitle": "Chaînes de corps | Bodystrands",
+  "metaDescription": "Chaînes de corps faites main en acier inoxydable, du bijou de bikini au modèle à plusieurs rangs. Doré ou argenté, ajustement sur mesure.",
+  "primaryKeyword": "Chaînes de corps",
+  "secondaryKeywords": [
+    "Chaînes de corps et bijoux corporels"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "locale": "fr",
+  "category": "Belly Chains",
+  "slug": "chaines-de-taille",
+  "name": "Chaînes de taille",
+  "h1": "Chaînes de taille et bijoux de ventre",
+  "intro": "Une chaîne de taille se porte sur la peau, à la taille naturelle ou plus bas sur les hanches. Nos bijoux sont fabriqués à la main en acier inoxydable, en ton doré ou argenté.",
+  "guide": [
+    {
+      "type": "heading",
+      "text": "Comment porter une chaîne de taille ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une chaîne fine souligne la taille sur un bikini ou un jean taille basse. Pour un look habillé, choisissez une ceinture chaîne sur une robe. Les modèles à perles apportent une touche plus romantique."
+    },
+    {
+      "type": "heading",
+      "text": "Comment choisir la bonne taille ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mesurez votre tour de taille ou de hanches exactement à l’endroit où vous souhaitez porter le bijou. Nos modèles grande taille existent en quatre tailles ; envoyez-nous vos mesures après commande pour un ajustement gratuit."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment porter une chaîne de taille ?",
+      "answer": "Une chaîne fine souligne la taille sur un bikini ou un jean taille basse. Pour un look habillé, choisissez une ceinture chaîne sur une robe. Les modèles à perles apportent une touche plus romantique."
+    },
+    {
+      "question": "Comment choisir la bonne taille ?",
+      "answer": "Mesurez votre tour de taille ou de hanches exactement à l’endroit où vous souhaitez porter le bijou. Nos modèles grande taille existent en quatre tailles ; envoyez-nous vos mesures après commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Chaînes de taille | Bodystrands",
+  "metaDescription": "Chaînes de taille et bijoux de ventre faits main en acier inoxydable. Pour bikini, robe ou jean, en ton doré ou argenté, avec tailles ajustables.",
+  "primaryKeyword": "Chaînes de taille",
+  "secondaryKeywords": [
+    "Chaînes de taille et bijoux de ventre"
+  ]
+}

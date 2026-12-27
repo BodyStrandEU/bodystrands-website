@@ -1,0 +1,69 @@
+{
+  "locale": "it",
+  "name": "Collana da schiena sottile a Y",
+  "description": "Una catena sottile poggia sul collo e scende elegantemente lungo la colonna vertebrale. Un dettaglio delicato per bikini, abiti da sposa o abiti con schiena scoperta.",
+  "fullDescription": "Una catena sottile poggia sul collo e scende elegantemente lungo la colonna vertebrale. Un dettaglio delicato per bikini, abiti da sposa o abiti con schiena scoperta.\n\nQuesto gioiello minimal in acciaio inox è disponibile color oro o argento. Tre prolunghe permettono di regolare la lunghezza: +7 cm, +14 cm o +23 cm. Inviaci le tue misure dopo l’ordine per un adattamento gratuito.\n\nEvita il contatto con profumi e lozioni. Conserva in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Colori",
+      "value": "Color oro / Color argento"
+    },
+    {
+      "label": "Prolunga piccola",
+      "value": "+7 cm / 2.8″"
+    },
+    {
+      "label": "Prolunga media",
+      "value": "+14 cm / 5.5″"
+    },
+    {
+      "label": "Prolunga grande",
+      "value": "+23 cm / 9.1″"
+    },
+    {
+      "label": "Occasione",
+      "value": "Matrimonio, spiaggia, abito con schiena scoperta"
+    },
+    {
+      "label": "Su misura",
+      "value": "Sì, inviaci le misure dopo l’acquisto: adattiamo gratuitamente la lunghezza."
+    },
+    {
+      "label": "Cura",
+      "value": "Evita il contatto con profumi e lozioni. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale lunghezza scegliere per una collana da schiena?",
+      "answer": "Misura dalla nuca fino al fondo della scollatura e scegli una lunghezza leggermente più corta. Le tre prolunghe da 7, 14 o 23 cm consentono di adattare la caduta."
+    },
+    {
+      "question": "Si può adattare alle mie misure?",
+      "answer": "Sì, inviaci le misure dopo l’acquisto: adattiamo gratuitamente la lunghezza."
+    }
+  ],
+  "metaTitle": "Collana da schiena sottile a Y | Bodystrands",
+  "metaDescription": "Collana da schiena sottile a Y in acciaio inox color oro o argento. Per abiti da sposa, schiena scoperta e bikini. Tre prolunghe, misura gratuita.",
+  "altText": "Collana da schiena sottile a Y — Color oro / Color argento",
+  "primaryKeyword": "Collana da schiena sottile a Y",
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "Small · +7 cm / 2.8\" extender": "Prolunga piccola · +7 cm",
+    "Medium · +14 cm / 5.5\" extender": "Prolunga media · +14 cm",
+    "Large · +23 cm / 9.1\" extender": "Prolunga grande · +23 cm"
+  },
+  "sourceHash": "19bf2c477886daf0"
+}

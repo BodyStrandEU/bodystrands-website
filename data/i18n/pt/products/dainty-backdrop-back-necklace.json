@@ -1,0 +1,69 @@
+{
+  "locale": "pt",
+  "name": "Colar de costas fino em Y",
+  "description": "Uma corrente delicada assenta junto ao pescoço e cai elegantemente ao longo da coluna. Um detalhe subtil para biquíni, vestido de noiva ou vestido de costas abertas.",
+  "fullDescription": "Uma corrente delicada assenta junto ao pescoço e cai elegantemente ao longo da coluna. Um detalhe subtil para biquíni, vestido de noiva ou vestido de costas abertas.\n\nEsta joia minimalista em aço inoxidável está disponível em tom dourado ou prateado. Três extensões permitem ajustar o comprimento: +7 cm, +14 cm ou +23 cm. Envia-nos as tuas medidas após a encomenda para um ajuste gratuito.\n\nEvita o contacto com perfumes e loções. Guarda num recipiente hermético.\n\nEnvio em 1–2 dias úteis.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado / Prateado"
+    },
+    {
+      "label": "Extensão pequena",
+      "value": "+7 cm / 2.8″"
+    },
+    {
+      "label": "Extensão média",
+      "value": "+14 cm / 5.5″"
+    },
+    {
+      "label": "Extensão grande",
+      "value": "+23 cm / 9.1″"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Casamento, praia, vestido de costas abertas"
+    },
+    {
+      "label": "À medida",
+      "value": "Sim, envia-nos as medidas depois da compra: ajustamos o comprimento gratuitamente."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evita o contacto com perfumes e loções. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que comprimento escolher para um colar de costas?",
+      "answer": "Mede da nuca até ao fim do decote e escolhe um comprimento um pouco menor. As extensões de 7, 14 ou 23 cm permitem ajustar a queda."
+    },
+    {
+      "question": "Posso ajustar o colar às minhas medidas?",
+      "answer": "Sim, envia-nos as medidas depois da compra: ajustamos o comprimento gratuitamente."
+    }
+  ],
+  "metaTitle": "Colar de costas fino em Y | Bodystrands",
+  "metaDescription": "Colar de costas fino em Y de aço inoxidável, dourado ou prateado. Para vestido de noiva, costas abertas e biquíni. Três extensões e ajuste gratuito.",
+  "altText": "Colar de costas fino em Y — Dourado / Prateado",
+  "primaryKeyword": "Colar de costas fino em Y",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small · +7 cm / 2.8\" extender": "Extensão pequena · +7 cm",
+    "Medium · +14 cm / 5.5\" extender": "Extensão média · +14 cm",
+    "Large · +23 cm / 9.1\" extender": "Extensão grande · +23 cm"
+  },
+  "sourceHash": "19bf2c477886daf0"
+}

@@ -15,7 +15,7 @@ import {
 } from "@/lib/i18n/server";
 import { translate } from "@/lib/i18n/ui";
 
-export const dynamicParams = false;
+// Rendered on demand if not prerendered (the deploy skips cache population); unknown or incomplete pages still 404 via notFound().
 
 export function generateStaticParams() {
   return ALT_LOCALES.flatMap((locale) => allCollectionEntries(locale).map(([, slug]) => ({ locale, slug })));

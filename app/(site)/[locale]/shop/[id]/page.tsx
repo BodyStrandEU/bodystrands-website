@@ -23,7 +23,7 @@ import {
 } from "@/lib/i18n/server";
 import { categoryName, translate } from "@/lib/i18n/ui";
 
-export const dynamicParams = false;
+// Rendered on demand if not prerendered (the deploy skips cache population); unknown or incomplete pages still 404 via notFound().
 
 const CUSTOMER_REVIEWS = customerReviewsRaw as Record<string, Review[]>;
 const ALL_REAL_REVIEWS: Review[] = Object.values(CUSTOMER_REVIEWS).flat();

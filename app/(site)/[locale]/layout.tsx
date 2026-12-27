@@ -2,8 +2,7 @@ import { notFound } from "next/navigation";
 import { ALT_LOCALES, HREFLANG, isAltLocale } from "@/lib/i18n/config";
 import { allProductTxIds, allCollectionEntries } from "@/lib/i18n/server";
 
-// Only locales that actually have complete pages exist; everything else 404s (never a thin page).
-export const dynamicParams = false;
+// Rendered on demand if not prerendered (the deploy skips cache population); unknown or incomplete pages still 404 via notFound().
 
 export function generateStaticParams() {
   return ALT_LOCALES.filter((l) => allProductTxIds(l).length + allCollectionEntries(l).length > 0).map((locale) => ({ locale }));

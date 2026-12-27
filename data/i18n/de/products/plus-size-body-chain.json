@@ -1,0 +1,72 @@
+{
+  "locale": "de",
+  "name": "Körperkette in Plus Size",
+  "description": "Die Körperkette, die auch an kurvigeren Figuren wirklich gut fällt, nicht nur bis zum Limit gedehnt. In vier passenden Größen, in Gold oder Silber aus Edelstahl.",
+  "fullDescription": "Wir haben diese Kette genauso gebaut wie unsere Bauchkette in Plus Size: ausgehend von echten Maßen, nicht von einer Standardkette, die bis zum Anschlag gedehnt wird. Diese wasserfeste Körperkette aus Edelstahl lässt sich leicht über den Kopf ziehen, fällt über die Brust und wird mit einem Karabinerverschluss an Taille oder Hüfte geschlossen. Sie ist also dafür gemacht, an einer fülligeren Figur richtig zu sitzen, und nicht nur, sie irgendwie zu bedecken. Trag sie über deinem Lieblingsbikini am Strand oder unter einem offenen Hemd für etwas Unerwartetes.\n\nMaterial: Edelstahl\nAusführung: Gold- oder Silberton\nWasserfest: Ja\nAnlaufbeständig: Ja\nHypoallergen: Ja\nVerschluss: Sicherer Karabinerverschluss, schließt hinten an Taille/Hüfte\n\nGrößenguide\nJedes Stück hat zwei Passformpunkte: einen Halsring, der sich leicht über den Kopf ziehen lässt, und einen Taillen-/Hüftverschluss, der hinten geschlossen wird.\n\nHalsweite:\nPlus 1 — 70 cm\nPlus 2 — 76 cm\nPlus 3 — 82 cm\nPlus 4 — 88 cm\n\nTaillen-/Hüftweite:\nPlus 1 — passt bei 84–102 cm. Grundlänge 100 cm, plus 8 cm Verlängerung = 100–108 cm insgesamt.\nPlus 2 — passt bei 102–120 cm. Grundlänge 118 cm, plus 8 cm Verlängerung = 118–126 cm insgesamt.\nPlus 3 — passt bei 120–138 cm. Grundlänge 136 cm, plus 8 cm Verlängerung = 136–144 cm insgesamt.\nPlus 4 — passt bei 138–156 cm. Grundlänge 154 cm, plus 8 cm Verlängerung = 154–162 cm insgesamt.\n\nHinweis zur Passform: Miss um deinen Hals und um deine natürliche Taille bzw. Hüfte und vergleiche mit den Bereichen oben, um deine Größe zu finden.\n\nPflege: Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Bei Nichtgebrauch in einer luftdichten Dose aufbewahren.\n\nDa jedes Stück von Hand gefertigt wird, gleicht kein Stück dem anderen; kleine Abweichungen sind möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Ausführung",
+      "value": "Gold- oder Silberton"
+    },
+    {
+      "label": "Größen",
+      "value": "4 passende Plus-Größen, siehe Größenguide"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Hypoallergen",
+      "value": "Ja"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größe passt mir?",
+      "answer": "Miss um deinen Hals und um deine natürliche Taille bzw. Hüfte. Plus 1 passt bei 84–102 cm, Plus 2 bei 102–120 cm, Plus 3 bei 120–138 cm und Plus 4 bei 138–156 cm Taillen-/Hüftumfang. Die Halsweite beträgt 70, 76, 82 bzw. 88 cm."
+    },
+    {
+      "question": "Wie wird die Körperkette angelegt?",
+      "answer": "Der Halsring lässt sich leicht über den Kopf ziehen, die Kette fällt über die Brust und wird hinten an Taille oder Hüfte mit einem Karabinerverschluss geschlossen."
+    },
+    {
+      "question": "Ist die Körperkette wasserfest und hypoallergen?",
+      "answer": "Ja. Sie ist aus wasserfestem, anlaufbeständigem und hypoallergenem Edelstahl, in Gold- oder Silberton."
+    },
+    {
+      "question": "Kann ich sie über dem Bikini tragen?",
+      "answer": "Ja. Sie ist dafür gemacht, am Strand über dem Bikini zu sitzen, und lässt sich auch unter einem offenen Hemd tragen."
+    }
+  ],
+  "metaTitle": "Körperkette Plus Size, wasserfest | Bodystrands",
+  "metaDescription": "Körperkette für große Größen aus wasserfestem Edelstahl in Gold oder Silber: vier passende Größen, Karabinerverschluss, hypoallergen. Handgefertigt.",
+  "altText": "Körperkette in Plus Size aus Edelstahl in Gold und Silber, wasserfestes Bikini-Accessoire in vier passenden Größen",
+  "primaryKeyword": "Körperkette Plus Size",
+  "secondaryKeywords": [
+    "Körperkette große Größen",
+    "Körperkette wasserfest",
+    "Körperkette Bikini",
+    "Körperkette Edelstahl"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "7546f04608d6cda7"
+}

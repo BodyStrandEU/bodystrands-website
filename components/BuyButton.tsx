@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useCart } from "@/lib/cart";
+import { useT } from "@/lib/i18n/useT";
 
 export default function BuyButton({
   productId,
@@ -23,6 +24,7 @@ export default function BuyButton({
   const [loading, setLoading] = useState(false);
   const [error,   setError]   = useState("");
   const { shippingCountry }   = useCart();
+  const { t } = useT();
 
   async function handleBuy() {
     setLoading(true);
@@ -51,11 +53,11 @@ export default function BuyButton({
         window.location.href = data.url;
       } else {
         setLoading(false);
-        setError(data.error ?? "Something went wrong. Please try again.");
+        setError(data.error ?? t("buyError"));
       }
     } catch {
       setLoading(false);
-      setError("Connection error. Please try again.");
+      setError(t("connError"));
     }
   }
 
@@ -73,7 +75,7 @@ export default function BuyButton({
             : "btn-primary-filled"
         }`}
       >
-        {loading ? "Processing…" : "Buy Now — Skip Cart"}
+        {loading ? t("processing") : t("buyNow")}
       </button>
       {error && (
         <p className="text-[0.6rem] tracking-wide text-[#A0622A] text-center">{error}</p>

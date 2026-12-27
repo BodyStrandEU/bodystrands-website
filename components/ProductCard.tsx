@@ -20,7 +20,7 @@ const SWATCH_COLORS: Record<string, string> = {
   "Red":         "#C23A4A",
 };
 
-export default function ProductCard({ product, priority = false, heroImageOverride }: { product: Product; priority?: boolean; heroImageOverride?: string }) {
+export default function ProductCard({ product, priority = false, heroImageOverride, displayName, href }: { product: Product; priority?: boolean; heroImageOverride?: string; displayName?: string; href?: string }) {
   const router = useRouter();
 
   const [activeVariant, setActiveVariant] = useState<string | null>(
@@ -184,14 +184,14 @@ export default function ProductCard({ product, priority = false, heroImageOverri
       dx < 0 ? goTo(slideIndex + 1) : goTo(slideIndex - 1);
     } else if (Math.abs(dx) < 12 && Math.abs(dy) < 12 && dt < 350) {
       e.preventDefault();
-      router.push(`/shop/${product.id}`);
+      router.push(href ?? `/shop/${product.id}`);
     }
     swipeDir.current = null;
   }
 
   function onCardClick() {
     if (Date.now() - lastTouch.current < 500) return;
-    router.push(`/shop/${product.id}`);
+    router.push(href ?? `/shop/${product.id}`);
   }
 
   return (
@@ -315,7 +315,7 @@ export default function ProductCard({ product, priority = false, heroImageOverri
         {/* A <p>, not <h3> — a sitewide rule forces every h1-h4 into light Cormorant
             Garamond serif, which fights the clean, bold sans look wanted here. */}
         <p role="heading" aria-level={3} className="font-body text-sm font-semibold tracking-normal text-[#2C2220] leading-snug group-hover:text-[#A0622A] transition-colors duration-300">
-          {product.name}
+          {displayName ?? product.name}
         </p>
         <div className="mt-1.5 flex items-baseline gap-1.5 flex-wrap">
           <span className="text-sm font-light tracking-wide text-[#2C2220]">

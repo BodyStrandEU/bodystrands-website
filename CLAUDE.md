@@ -603,3 +603,15 @@ User wants to be proactively alerted (not just told if they ask) as soon as Clou
 
 ## Discount codes (user decision Nov 24 2026): keep it simple
 Promo codes are entered in Stripe's own box on the final checkout page (allow_promotion_codes: true). An in-cart / product-page code box was built and REMOVED the same day: customers would not understand it. Do not rebuild it. Known limit the user accepted: the code is applied after the session is created, so free shipping is decided before the discount and a % code stacks on sale prices. Active code: SAVE25 (25%, single use, one customer, expires Dec 1 2026; Stripe promo code on coupon E0Nb7kjL). A leftover inactive-in-practice duplicate `CART-SAVE25` shares the same one-use coupon.
+
+## Multilingual SEO (German live since Dec 27, 2026)
+Real localized URLs, not just the Google Translate widget. English URLs, canonicals, product IDs, prices and the Merchant Center feed are untouched.
+- **URLs:** `/de/shop/<product-id>` and `/de/collections/<slug>` (routes in `app/(site)/[locale]/`). Translated copy is server-rendered from `data/i18n/<locale>/products|collections/*.json`, loaded one file at a time by `lib/i18n/server.ts` (never in the client bundle). Only small UI strings (`lib/i18n/ui.ts`) ship to the client.
+- **Publishing rule:** a localized page exists only if it is in `data/i18n/manifest.json` AND passes the completeness check (`productTxProblems`/`collectionTxProblems`). Otherwise it 404s and is not in the sitemap or hreflang. Never publish thin/untranslated duplicates.
+- **Tools:** `node scripts/i18n-tools.mjs stamp|manifest|validate|status`. After adding or editing a translation file: `stamp`, `manifest`, `validate`.
+- **Rollout:** `data/i18n/rollout.json`. German only for now (10 pages: Back/Body/Belly/Shoulder collections + 6 products). `auto:false` everywhere. `.github/workflows/localize.yml` + `scripts/localize-content.mjs` translate new/edited products (existing ANTHROPIC_API_KEY) only for locales with `auto:true`. Turn on fr/nl/es/it/pt only after Search Console shows German earning impressions/clicks (review ~12 weeks after launch, around Mar 2027).
+- **hreflang:** self-canonical + reciprocal alternates + x-default → English, in page metadata AND sitemap (`alternates.languages`). English pages only get hreflang once a translation exists.
+- **Language selector:** reads `<script id="bs-alternates">` and navigates to the localized URL when one exists; otherwise the old Google Translate cookie flow. The widget is NOT loaded on `/de/*` (`GoogleTranslateLoader`). No geo redirects.
+- **Cart/checkout:** one shared catalog. Option values, product IDs and cart keys stay English; only display labels are translated. Product names in cart/checkout stay English.
+- **Known English leftovers on /de pages:** reviews text, ShopTheSet, gallery micro-labels, CartDrawer, FloatingDM, country names, sale banner, gifts dropdown, email popup. `<html lang>` is still "en" (the localized content sits in a `lang="de"` wrapper).
+- **Existing inconsistency:** English TrustBar says "14-Day Returns" while badges/policy say 30 days; German TrustBar says just "Einfache Rückgabe".

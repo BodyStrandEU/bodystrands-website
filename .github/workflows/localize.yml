@@ -1,0 +1,41 @@
+name: Localize new and edited products
+
+on:
+  # Runs whenever the catalog changes (admin edits commit to main), plus manually.
+  push:
+    branches: [main]
+    paths: ["data/products.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: localize
+  cancel-in-progress: false
+
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - run: npm ci
+      # Does nothing unless a language has "auto": true in data/i18n/rollout.json
+      - name: Translate new/edited products
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/localize-content.mjs --max 10
+      - name: Validate
+        run: node scripts/i18n-tools.mjs validate
+      - name: Commit (no [skip ci]: the new pages must deploy)
+        run: |
+          git config user.name "Bodystrands Localize Bot"
+          git config user.email "storenavaria@gmail.com"
+          git add data/i18n
+          if git diff --staged --quiet; then echo "Nothing to localize."; exit 0; fi
+          git commit -m "Localize products"
+          git pull --rebase origin main
+          git push origin main

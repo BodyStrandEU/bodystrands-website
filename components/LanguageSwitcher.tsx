@@ -38,12 +38,53 @@ function setLanguage(code: string) {
   window.location.reload();
 }
 
+/** The localized URL for this page (published by the server as <script id="bs-alternates">), if one exists. */
+function localizedUrl(code: string): string | null {
+  try {
+    const el = document.getElementById("bs-alternates");
+    const alts = el ? (JSON.parse(el.textContent || "{}") as Record<string, string>) : {};
+    return alts[code] ?? null;
+  } catch { return null; }
+}
+
+function clearTranslateCookie() {
+  const host = window.location.hostname;
+  const bareHost = host.replace(/^www\./, "");
+  for (const d of Array.from(new Set(["", host, `.${host}`, bareHost, `.${bareHost}`]))) {
+    document.cookie = `googtrans=;path=/${d ? `;domain=${d}` : ""};max-age=0`;
+  }
+}
+
+function chooseLanguage(code: string) {
+  // 1. This page has a real translated version (or English original) -> go to that URL, no widget involved.
+  const target = localizedUrl(code);
+  if (target) {
+    clearTranslateCookie();
+    if (code !== "en") document.cookie = "googtrans=/en/en;path=/";
+    window.location.assign(target);
+    return;
+  }
+  // 2. Viewing a native localized page with no page in the chosen language: go to English first, then translate there.
+  const onLocalized = /^\/(fr|de|es|it|pt|nl)(\/|$)/.test(window.location.pathname);
+  if (onLocalized) {
+    const en = localizedUrl("en");
+    clearTranslateCookie();
+    document.cookie = `googtrans=/en/${code};path=/`;
+    window.location.assign(en ?? "/");
+    return;
+  }
+  // 3. Unlocalized page: existing Google Translate fallback.
+  setLanguage(code);
+}
+
 export default function LanguageSwitcher({ light }: { light?: boolean }) {
   const [open, setOpen] = useState(false);
   const [current, setCurrent] = useState("en");
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const nativeLang = window.location.pathname.split("/")[1];
+    if (/^(fr|de|es|it|pt|nl)$/.test(nativeLang)) { setCurrent(nativeLang); return; }
     const cookie = getCookie("googtrans");
     const lang = cookie?.split("/")[2];
     if (lang) setCurrent(lang);
@@ -84,7 +125,7 @@ export default function LanguageSwitcher({ light }: { light?: boolean }) {
         {LANGUAGES.map((l) => (
           <button
             key={l.code}
-            onClick={() => setLanguage(l.code)}
+            onClick={() => chooseLanguage(l.code)}
             className={`block w-full text-left px-4 py-2 text-[0.62rem] tracking-[0.06em] transition-colors duration-150 hover:bg-[#F5EDE8]/60 ${
               current === l.code ? "text-[#A0622A]" : "text-[#8C7B6E]"
             }`}

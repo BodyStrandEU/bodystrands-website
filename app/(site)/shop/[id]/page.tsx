@@ -13,6 +13,8 @@ import ShopTheSet from "@/components/ShopTheSet";
 import { getSetFor } from "@/lib/productSets";
 import { type Review } from "@/data/category-reviews";
 import customerReviewsRaw from "@/data/customer-reviews.json";
+import LocaleAlternates from "@/components/LocaleAlternates";
+import { productAlternates, hreflangMap, hasTranslations } from "@/lib/i18n/server";
 
 const CUSTOMER_REVIEWS = customerReviewsRaw as Record<string, Review[]>;
 const ALL_REAL_REVIEWS: Review[] = Object.values(CUSTOMER_REVIEWS).flat();
@@ -79,7 +81,11 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   return {
     title: seo?.title ?? `${product.name} | ${suffix} | Bodystrands`,
     description: metaDescription,
-    alternates: { canonical: `/shop/${product.id}` },
+    // hreflang only when a complete translated page exists (reciprocal with the /de page + x-default).
+    alternates: {
+      canonical: `/shop/${product.id}`,
+      ...(hasTranslations(productAlternates(product.id)) ? { languages: hreflangMap(productAlternates(product.id)) } : {}),
+    },
     openGraph: {
       title: `${product.name} | ${suffix} — ${priceLabel}`,
       description: metaDescription,
@@ -258,6 +264,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
     <div className="pt-32 md:pt-36 pb-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <LocaleAlternates alternates={productAlternates(product.id)} />
 
       <div className="max-w-7xl mx-auto px-6 md:px-10">
 

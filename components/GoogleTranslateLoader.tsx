@@ -2,12 +2,15 @@
 
 import Script from "next/script";
 import { usePathname } from "next/navigation";
+import { localeFromPathname } from "@/lib/i18n/config";
 
 // Mounted once (in app/layout.tsx) — loads the Google Translate engine that
 // LanguageSwitcher's toggle drives via the googtrans cookie.
 export default function GoogleTranslateLoader() {
   const pathname = usePathname();
   if (pathname?.startsWith("/admin")) return null; // never translate the owner's dashboard
+  // Natively localized pages (/de/…) are real translated content: never load the widget, so it can't re-translate them.
+  if (localeFromPathname(pathname) !== "en") return null;
 
   return (
     <>

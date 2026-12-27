@@ -1,6 +1,8 @@
 import { CATEGORY_IMAGES, previewImages } from "@/lib/categoryImages";
 import { getSalePrice } from "@/lib/pricing";
 import { categorySeo } from "@/lib/seo-overrides";
+import LocaleAlternates from "@/components/LocaleAlternates";
+import { collectionAlternates, hreflangMap, hasTranslations } from "@/lib/i18n/server";
 import Link from "next/link";
 import { Suspense } from "react";
 import { CATEGORY_CONTENT } from "@/lib/category-content";
@@ -40,7 +42,10 @@ export async function generateMetadata({
     return {
       ...CATEGORY_META[category],
       ...categorySeo(category),
-      alternates: { canonical: `/shop?category=${encodeURIComponent(category)}` },
+      alternates: {
+        canonical: `/shop?category=${encodeURIComponent(category)}`,
+        ...(hasTranslations(collectionAlternates(category)) ? { languages: hreflangMap(collectionAlternates(category)) } : {}),
+      },
       // This category's own worn-jewelry photo for Google and link previews
       ...(CATEGORY_IMAGES[category] ? previewImages(CATEGORY_IMAGES[category], `${category} worn by a model — Bodystrands`) : {}),
     };
@@ -86,6 +91,7 @@ export default async function ShopPage({
 
   return (
     <div className="min-h-screen pt-28 md:pt-32 pb-24">
+      {isFiltered && category && <LocaleAlternates alternates={collectionAlternates(category)} />}
       <div className="max-w-7xl mx-auto px-1 md:px-10">
 
         {/* Page header */}

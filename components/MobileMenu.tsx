@@ -11,6 +11,8 @@ import Link from "next/link";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { INSTAGRAM_URL, FACEBOOK_URL } from "@/lib/social";
 import SaleGate from "@/components/SaleGate";
+import { useT } from "@/lib/i18n/useT";
+import { categoryHref } from "@/lib/i18n/links";
 
 type NavLink = { href: string; label: string };
 
@@ -87,6 +89,7 @@ function Row({ href, children, onNavigate, accent = false }: { href: string; chi
 
 export default function MobileMenu({ open, onClose, categories }: { open: boolean; onClose: () => void; categories: string[] }) {
   const [mounted, setMounted] = useState(false);
+  const { t, cat, locale } = useT();
   useEffect(() => setMounted(true), []);
 
   // Lock the page behind, and tell the floating WhatsApp button to step aside
@@ -108,7 +111,7 @@ export default function MobileMenu({ open, onClose, categories }: { open: boolea
 
   const categoryLinks: NavLink[] = [
     // Shoppers search "arm chain" for the same pieces (Search Console, Oct 2026)
-    ...categories.map((c) => ({ href: `/shop?category=${encodeURIComponent(c)}`, label: c === "Shoulder Chains" ? "Shoulder & Arm Chains" : c })),
+    ...categories.map((c) => ({ href: categoryHref(locale, c), label: locale === "en" ? (c === "Shoulder Chains" ? "Shoulder & Arm Chains" : c) : cat(c) })),
   ];
 
   return createPortal(
@@ -124,13 +127,13 @@ export default function MobileMenu({ open, onClose, categories }: { open: boolea
       </div>
 
       <nav className="flex-1 overflow-y-auto px-6 pb-10">
-        <Row href="/shop" onNavigate={onClose}>Shop All</Row>
-        <Section title="Shop by Category" links={categoryLinks} onNavigate={onClose} />
-        <Row href="/men" onNavigate={onClose}>Men&apos;s Pieces</Row>
+        <Row href="/shop" onNavigate={onClose}>{t("navAllPieces")}</Row>
+        <Section title={t("navShopByCategory")} links={categoryLinks} onNavigate={onClose} />
+        <Row href="/men" onNavigate={onClose}>{t("navMens")}</Row>
         <Section title="Collections" links={COLLECTIONS} onNavigate={onClose} />
-        <Section title="Gifts" links={GIFTS} onNavigate={onClose} />
-        <SaleGate><Row href="/sales" onNavigate={onClose} accent>Sale</Row></SaleGate>
-        <Row href="/blog" onNavigate={onClose}>Journal</Row>
+        <Section title={t("navGifts")} links={GIFTS} onNavigate={onClose} />
+        <SaleGate><Row href="/sales" onNavigate={onClose} accent>{t("navSale")}</Row></SaleGate>
+        <Row href="/blog" onNavigate={onClose}>{t("navJournal")}</Row>
 
         <div className="mt-8">
           <Section title="Help" links={HELP} onNavigate={onClose} small />

@@ -1,27 +1,29 @@
 "use client";
 
 import { useCurrency } from "@/lib/currency-context";
+import { useT } from "@/lib/i18n/useT";
 
 const DOT = <span className="mx-4 text-[#A0622A]/60">✦</span>;
 
 export default function TrustBar() {
   const { currency, format } = useCurrency();
+  const { t } = useT();
 
   // US/CA get their own fixed native-currency thresholds instead of a converted EUR50 —
   // keep these two figures in sync by hand with lib/shipping.ts's US/CA freeThreshold.
   const shippingLine = currency === "USD"
-    ? "Free Shipping in the USA over $60.00 USD"
+    ? t("barShipUS")
     : currency === "CAD"
-      ? "Free Shipping in Canada over $75.00 CAD"
-      : `Free Shipping Europe & North America over ${format(50)}`;
+      ? t("barShipCA")
+      : t("barShipEU", { price: format(50) });
 
   const ITEMS = [
-    "Handmade in Portugal and Canada",
+    t("tbHandmade"),
     shippingLine,
-    "Ships in 1–2 Business Days",
-    "Easy 14-Day Returns",
-    "Tarnish-Resistant Stainless Steel",
-    "Worldwide Shipping",
+    t("barDispatch"),
+    t("barReturns"),
+    t("barTarnish"),
+    t("barWorldwide"),
   ];
 
   const items = [...ITEMS, ...ITEMS];

@@ -3,21 +3,20 @@ import Link from "next/link";
 import { activeCategories } from "@/lib/products";
 import SocialLinks from "@/components/SocialLinks";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
+import { T, CategoryLink } from "@/components/T";
+import type { UiKey } from "@/lib/i18n/ui";
 
-const SHOP_LINKS = [
-  { href: "/shop", label: "All Pieces" },
-  ...activeCategories.map((c) => ({ href: `/shop?category=${encodeURIComponent(c)}`, label: c })),
-];
+const LINK_CLS = "py-2.5 md:py-0 text-[0.7rem] md:text-[0.65rem] font-light tracking-[0.1em] text-[#E8B4A8]/70 md:text-[#E8B4A8]/60 hover:text-[#E8B4A8] transition-colors";
 
-const INFO_LINKS = [
-  { href: "/about",          label: "About Us" },
-  { href: "/contact",        label: "Contact" },
-  { href: "/track",          label: "Track Your Order" },
-  { href: "/shipping",       label: "Shipping & Returns" },
-  { href: "/care",           label: "Jewelry Care" },
-  { href: "/faq",            label: "FAQ" },
-  { href: "/privacy-policy", label: "Privacy Policy" },
-  { href: "/terms",          label: "Terms & Conditions" },
+const INFO_LINKS: { href: string; label: string; k: UiKey }[] = [
+  { href: "/about",          label: "About Us", k: "ftAbout" },
+  { href: "/contact",        label: "Contact", k: "ftContactLink" },
+  { href: "/track",          label: "Track Your Order", k: "ftTrack" },
+  { href: "/shipping",       label: "Shipping & Returns", k: "ftShipping" },
+  { href: "/care",           label: "Jewelry Care", k: "ftCare" },
+  { href: "/faq",            label: "FAQ", k: "ftFaq" },
+  { href: "/privacy-policy", label: "Privacy Policy", k: "ftPrivacy" },
+  { href: "/terms",          label: "Terms & Conditions", k: "ftTerms" },
 ];
 
 export default function Footer() {
@@ -37,7 +36,7 @@ export default function Footer() {
             className="h-4 w-auto object-contain opacity-80"
           />
           <p className="text-[0.7rem] font-light leading-relaxed tracking-wide text-[#E8B4A8]/70 max-w-[220px]">
-            Handmade body jewelry crafted with love in Portugal. Dainty, minimal, and made to last.
+            <T k="ftTagline" />
           </p>
           <div className="pt-1">
             <p className="text-[0.55rem] tracking-[0.25em] uppercase text-[#E8B4A8]/50 mb-3">Follow us</p>
@@ -47,28 +46,23 @@ export default function Footer() {
 
         {/* Shop */}
         <div className="flex flex-col gap-0 md:gap-3">
-          <p className="text-[0.6rem] tracking-[0.25em] uppercase text-[#E8B4A8]/50 mb-1">Shop</p>
-          {SHOP_LINKS.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="py-2.5 md:py-0 text-[0.7rem] md:text-[0.65rem] font-light tracking-[0.1em] text-[#E8B4A8]/70 md:text-[#E8B4A8]/60 hover:text-[#E8B4A8] transition-colors"
-            >
-              {l.label}
-            </Link>
+          <p className="text-[0.6rem] tracking-[0.25em] uppercase text-[#E8B4A8]/50 mb-1"><T k="ftShop" /></p>
+          <Link href="/shop" className={LINK_CLS}><T k="ftAll" /></Link>
+          {activeCategories.map((c) => (
+            <CategoryLink key={c} category={c} className={LINK_CLS} />
           ))}
         </div>
 
         {/* Info */}
         <div className="flex flex-col gap-0 md:gap-3">
-          <p className="text-[0.6rem] tracking-[0.25em] uppercase text-[#E8B4A8]/50 mb-1">Info</p>
+          <p className="text-[0.6rem] tracking-[0.25em] uppercase text-[#E8B4A8]/50 mb-1"><T k="ftInfo" /></p>
           {INFO_LINKS.map((l) => (
             <Link
               key={l.href}
               href={l.href}
               className="py-2.5 md:py-0 text-[0.7rem] md:text-[0.65rem] font-light tracking-[0.1em] text-[#E8B4A8]/70 md:text-[#E8B4A8]/60 hover:text-[#E8B4A8] transition-colors"
             >
-              {l.label}
+              <T k={l.k} />
             </Link>
           ))}
           <CookieSettingsLink className="text-left py-2.5 md:py-0 text-[0.7rem] md:text-[0.65rem] font-light tracking-[0.1em] text-[#E8B4A8]/70 md:text-[#E8B4A8]/60 hover:text-[#E8B4A8] transition-colors" />
@@ -76,7 +70,7 @@ export default function Footer() {
 
         {/* Contact */}
         <div className="flex flex-col gap-0 md:gap-3">
-          <p className="text-[0.6rem] tracking-[0.25em] uppercase text-[#E8B4A8]/50 mb-1">Contact</p>
+          <p className="text-[0.6rem] tracking-[0.25em] uppercase text-[#E8B4A8]/50 mb-1"><T k="ftContact" /></p>
           <a
             href="mailto:info@bodystrands.com"
             className="py-2.5 md:py-0 text-[0.7rem] md:text-[0.65rem] font-light tracking-[0.1em] text-[#E8B4A8]/70 md:text-[#E8B4A8]/60 hover:text-[#E8B4A8] transition-colors"
@@ -92,10 +86,10 @@ export default function Footer() {
             WhatsApp: +351 935 483 918
           </a>
           <p className="text-[0.65rem] font-light tracking-[0.1em] text-[#E8B4A8]/60">
-            Handmade in Portugal & Canada
+            <T k="ftMade" />
           </p>
           <p className="text-[0.65rem] font-light tracking-[0.1em] text-[#E8B4A8]/60">
-            Ships Worldwide
+            <T k="ftShips" />
           </p>
         </div>
       </div>
@@ -104,11 +98,11 @@ export default function Footer() {
       <div className="border-t border-[#E8B4A8]/10">
         <div className="max-w-7xl mx-auto px-6 md:px-10 pt-5 pb-24 md:pb-5 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-[0.6rem] tracking-[0.18em] uppercase text-[#E8B4A8]/35">
-            © {year} Bodystrands. All rights reserved.
+            © {year} Bodystrands. <T k="ftRights" />
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
             <span className="w-full md:w-auto text-center text-[0.5rem] tracking-[0.15em] uppercase text-[#E8B4A8]/40 whitespace-nowrap">
-              🔒 Secure Checkout
+              <T k="ftSecure" />
             </span>
             {["VISA", "MASTERCARD", "AMEX", "APPLE PAY", "GOOGLE PAY"].map((brand) => (
               <span

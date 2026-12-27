@@ -1,9 +1,15 @@
+"use client";
+
+import { useT } from "@/lib/i18n/useT";
+import type { UiKey } from "@/lib/i18n/ui";
 import type { ReactNode } from "react";
 
 type Badge = {
   key: string;
   label: string;
   sublabel?: string;
+  lk: UiKey;
+  sk: UiKey;
   icon: ReactNode;
 };
 
@@ -56,30 +62,40 @@ function ShieldCheckIcon() {
 export const BADGES: Badge[] = [
   {
     key: "handmade",
+    lk: "tbHandmade",
+    sk: "tbHandmadeSub",
     label: "Handmade in Portugal and Canada",
     sublabel: "By El & Gio, piece by piece",
     icon: <PinIcon />,
   },
   {
     key: "tarnish",
+    lk: "tbTarnish",
+    sk: "tbTarnishSub",
     label: "Tarnish-Tested",
     sublabel: "Soaked in water for days — zero fade",
     icon: <DropletIcon />,
   },
   {
     key: "secure",
+    lk: "tbSecure",
+    sk: "tbSecureSub",
     label: "Secure Checkout",
     sublabel: "Encrypted payment via Stripe",
     icon: <LockIcon />,
   },
   {
     key: "shipping",
+    lk: "tbShips",
+    sk: "tbShipsSub",
     label: "Ships Worldwide",
     sublabel: "Dispatched in 1–2 days",
     icon: <TruckIcon />,
   },
   {
     key: "guarantee",
+    lk: "tbGuarantee",
+    sk: "tbGuaranteeSub",
     label: "30-Day Guarantee",
     sublabel: "Easy, hassle-free returns",
     icon: <ShieldCheckIcon />,
@@ -88,6 +104,7 @@ export const BADGES: Badge[] = [
 
 /** Full-width 5-icon strip — homepage, below the hero. */
 export function TrustBadgesStrip() {
+  const { t } = useT();
   return (
     <section className="border-y border-[#8C7B6E]/20 bg-[#FAF7F5]">
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-10 md:py-12 grid grid-cols-2 md:grid-cols-5 gap-8 md:gap-6">
@@ -95,9 +112,9 @@ export function TrustBadgesStrip() {
           <div key={b.key} className="flex flex-col items-center text-center gap-2.5">
             <span className="text-[#2C2220]">{b.icon}</span>
             <div>
-              <p className="text-[0.6rem] tracking-[0.15em] uppercase text-[#2C2220]">{b.label}</p>
+              <p className="text-[0.6rem] tracking-[0.15em] uppercase text-[#2C2220]">{t(b.lk)}</p>
               {b.sublabel && (
-                <p className="text-[0.55rem] tracking-[0.05em] text-[#8C7B6E] mt-1 leading-snug">{b.sublabel}</p>
+                <p className="text-[0.55rem] tracking-[0.05em] text-[#8C7B6E] mt-1 leading-snug">{t(b.sk)}</p>
               )}
             </div>
           </div>
@@ -109,12 +126,13 @@ export function TrustBadgesStrip() {
 
 /** Compact horizontal row — product page, under the buy buttons. */
 export function TrustBadgesRow({ hideTarnish = false }: { hideTarnish?: boolean }) {
+  const { t } = useT();
   return (
     <div className="grid grid-cols-2 gap-x-3 gap-y-2.5">
       {BADGES.filter((b) => !(hideTarnish && b.key === "tarnish")).map((b) => (
         <div key={b.key} className="flex items-center gap-2">
           <span className="text-[#2C2220] flex-shrink-0">{b.icon}</span>
-          <p className="text-[0.58rem] tracking-[0.08em] uppercase text-[#8C7B6E] leading-snug">{b.label}</p>
+          <p className="text-[0.58rem] tracking-[0.08em] uppercase text-[#8C7B6E] leading-snug">{t(b.lk)}</p>
         </div>
       ))}
     </div>
@@ -123,10 +141,11 @@ export function TrustBadgesRow({ hideTarnish = false }: { hideTarnish?: boolean 
 
 /** Single-line micro version — cart dropdown, checkout areas. */
 export function TrustBadgesInline() {
+  const { t } = useT();
   return (
     <p className="flex items-center justify-center gap-1.5 text-[0.52rem] tracking-[0.1em] uppercase text-[#8C7B6E]">
       <ShieldCheckIcon />
-      <span>30-Day Guarantee · Secure Checkout</span>
+      <span>{t("tbInline")}</span>
     </p>
   );
 }

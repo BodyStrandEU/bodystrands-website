@@ -14,6 +14,9 @@ import WishlistButton from "@/components/WishlistButton";
 import { trackRecentlyViewed } from "@/lib/recentlyViewed";
 import SizeGuideButton from "@/components/SizeGuideButton";
 import { useCurrency } from "@/lib/currency-context";
+import { useT } from "@/lib/i18n/useT";
+import { measurePlaceholder } from "@/lib/i18n/ui";
+import type { ProductI18n } from "@/lib/i18n/types";
 import ProductReviews from "@/components/ProductReviews";
 import { TrustBadgesRow } from "@/components/TrustBadges";
 import { type Review, dedupeReviews } from "@/data/category-reviews";
@@ -27,6 +30,7 @@ const ALL_REAL_REVIEWS: Review[] = Object.values(customerReviewsRaw as Record<st
 
 
 function ShareButton({ name }: { name: string }) {
+  const { t } = useT();
   const [done, setDone] = useState(false);
 
   async function handleShare() {
@@ -45,11 +49,11 @@ function ShareButton({ name }: { name: string }) {
   return (
     <button
       onClick={handleShare}
-      aria-label="Share this piece"
+      aria-label={t("share")}
       className="flex items-center gap-1.5 text-[#8C7B6E]/60 hover:text-[#A0622A] transition-colors duration-200"
     >
       {done ? (
-        <span className="text-[0.48rem] tracking-[0.18em] uppercase text-[#A0622A]">Copied ✓</span>
+        <span className="text-[0.48rem] tracking-[0.18em] uppercase text-[#A0622A]">{t("copied")}</span>
       ) : (
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8" />
@@ -69,19 +73,20 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_GROUPS.flatMap((g) => g.countri
 // same rules the cart and checkout charge — lib/shipping.ts. Was a hard-coded "save up to €8 for
 // EU, UK & North America", which was wrong for every zone (€5 EU/UK/CA, €15 US with a $100 minimum).
 function useShippingMessage(price: number, fastNA = false): { text: ReactNode; done: boolean } | null {
+  const { t, tNode } = useT();
   const { format, rates } = useCurrency();
   const { shippingCountry } = useCart();
   if (!shippingCountry) return null;
   const rate = getShippingRate(shippingCountry, price, rates, fastNA);
   const name = COUNTRY_NAMES[shippingCountry] ?? shippingCountry;
   if (rate.freeThreshold == null) {
-    return { done: false, text: <>Shipping to {name}: <span className="text-[#2C2220]">{format(rate.amount / 100)}</span></> };
+    return { done: false, text: tNode("shippingTo", { name, price: <span className="text-[#2C2220]">{format(rate.amount / 100)}</span> }) };
   }
-  if (rate.amount === 0) return { done: true, text: <>Free shipping to {name}</> };
+  if (rate.amount === 0) return { done: true, text: t("freeShippingTo", { name }) };
   const remaining = rate.freeThreshold - price;
   return {
     done: false,
-    text: <>Add <span className="text-[#2C2220] font-medium">{format(remaining)}</span> more for free shipping to {name} (saves {format(rate.amount / 100)})</>,
+    text: tNode("addMoreFree", { remaining: <span className="text-[#2C2220] font-medium">{format(remaining)}</span>, name, save: format(rate.amount / 100) }),
   };
 }
 
@@ -105,6 +110,7 @@ const MEASURE_PLACEHOLDER: Record<string, string> = {
 const MEASURE_FALLBACK = "Your measurements, body type or any fit details";
 
 function ShippingNudge({ price, fastNA }: { price: number; fastNA?: boolean }) {
+  const { t } = useT();
   const msg = useShippingMessage(price, fastNA);
   if (!msg) return null;
   if (msg.done) {
@@ -118,7 +124,7 @@ function ShippingNudge({ price, fastNA }: { price: number; fastNA?: boolean }) {
     <p className="mt-2.5 text-[0.58rem] tracking-[0.1em] uppercase text-[#8C7B6E] leading-relaxed">
       {msg.text}{" — "}
       <Link href="/shop" className="text-[#A0622A] underline underline-offset-2 hover:text-[#8A5222] transition-colors">
-        browse more
+        {t("browseMore")}
       </Link>
     </p>
   );
@@ -143,7 +149,12 @@ const SWATCH_COLORS: Record<string, string> = {
   "Red":         "#C23A4A",
 };
 
-export default function ProductPageClient({ product, setSlot }: { product: Product; setSlot?: ReactNode }) {
+export default function ProductPageClient({ product, setSlot, i18n }: { product: Product; setSlot?: ReactNode; i18n?: ProductI18n }) {
+  const { t, locale, cat } = useT();
+  // Display-only overlay: ids, option values and cart/checkout keys stay the English catalog values.
+  const dName = i18n?.name ?? product.name;
+  const dOpt = (s: string) => i18n?.optionLabels?.[s] ?? s;
+  const dGroup = (s: string) => i18n?.groupLabels?.[s] ?? s;
   const { add: addToCart, openDrawer, shippingCountry, setShippingCountry } = useCart();
   const [activeVariant, setActiveVariant] = useState<string>(
     product.variants?.[0] ?? ""
@@ -272,7 +283,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
 
       {/* Gallery — full bleed on mobile */}
       <div className="-mx-6 md:mx-0 md:col-start-1 md:row-start-1">
-        <ProductGallery product={product} activeVariant={activeVariant} />
+        <ProductGallery product={i18n ? { ...product, name: i18n.name, altText: i18n.altText } : product} activeVariant={activeVariant} />
       </div>
 
       {/* Details + purchase controls — spans both rows on desktop so it stays beside
@@ -281,16 +292,16 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
 
         <div className="flex items-center justify-between">
           <p className="text-[0.55rem] tracking-[0.25em] uppercase text-[#A0622A]">
-            {product.category}
+            {cat(product.category)}
           </p>
           <div className="flex items-center gap-4">
             <WishlistButton productId={product.id} productName={product.name} variant="page" />
-            <ShareButton name={product.name} />
+            <ShareButton name={dName} />
           </div>
         </div>
 
         <h1 className="font-heading text-[2rem] leading-tight md:text-5xl font-light text-[#2C2220]">
-          {product.name}
+          {dName}
         </h1>
 
         {/* Inline star rating — real data: this product's own reviews if it has any,
@@ -308,7 +319,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
               </svg>
             ))}
           </div>
-          <span className="text-[0.65rem] tracking-[0.12em] text-[#8C7B6E] group-hover/stars:text-[#A0622A] group-hover/stars:underline underline-offset-2 transition-colors">{badgeAvg.toFixed(1)} · {badgeReviews.length} shop review{badgeReviews.length !== 1 ? "s" : ""}</span>
+          <span className="text-[0.65rem] tracking-[0.12em] text-[#8C7B6E] group-hover/stars:text-[#A0622A] group-hover/stars:underline underline-offset-2 transition-colors">{badgeAvg.toFixed(1)} · {badgeReviews.length} {badgeReviews.length !== 1 ? t("shopReviews") : t("shopReview")}</span>
         </button>
         )}
 
@@ -338,20 +349,20 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
         <div className="h-px bg-[#E8B4A8]/40" />
 
         <p className="text-sm font-light leading-relaxed tracking-wide text-[#8C7B6E]">
-          {product.description}
+          {i18n?.description ?? product.description}
         </p>
         {/* AI image disclosure — same wording as every Etsy listing (Etsy AI policy, Oct 2026;
             California SB 1050 requires it for AI-generated models from Jan 1, 2027). Keep "AI-generated".
             Oct 24, 2026: paired with a reassurance + guarantee line so the disclosure reads as
             confidence, not a buried confession. */}
         <p className="-mt-3 text-xs font-light leading-relaxed tracking-wide text-[#8C7B6E]/80 italic">
-          Photo note: Some images are AI-generated to show the piece styled and worn.
+          {t("photoNote")}
           <br />
-          Every piece is 100% handmade with quality materials, and backed by our{" "}
+          {t("handmadeLine")}{" "}
           <Link href="/return-policy" className="underline hover:text-[#A0622A] transition-colors not-italic">
-            return policy
+            {t("returnPolicy")}
           </Link>{" "}
-          — not happy? Send it back.
+          {t("notHappy")}
         </p>
 
         <div className="h-px bg-[#E8B4A8]/40" />
@@ -362,7 +373,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
             below, so it isn't shown twice. */}
         {product.sizeGuideImage && !product.variantGroups?.some((g) => (g.label ?? "").toLowerCase().includes("size")) && (
           <div className="flex justify-end">
-            <SizeGuideButton image={product.sizeGuideImage} />
+            <SizeGuideButton image={product.sizeGuideImage} label={t("sizeGuide")} />
           </div>
         )}
 
@@ -370,20 +381,20 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
         {product.category !== "Rings" && (
           <details className="group">
             <summary className="cursor-pointer select-none text-[0.6rem] tracking-[0.15em] uppercase text-[#A0622A] hover:text-[#8a5224] transition-colors">
-              Want a tailored fit? Add your measurements (optional) ▾
+              {t("measureSummary")}
             </summary>
             <textarea
               value={measurementNote}
               onChange={(e) => setMeasurementNote(e.target.value.slice(0, 300))}
-              placeholder={MEASURE_PLACEHOLDER[product.category] ?? MEASURE_FALLBACK}
+              placeholder={(locale !== "en" ? measurePlaceholder(locale, product.category) : undefined) ?? MEASURE_PLACEHOLDER[product.category] ?? (locale !== "en" ? t("measureFallback") : MEASURE_FALLBACK)}
               rows={2}
               maxLength={300}
               className="mt-2 w-full border border-[#E8B4A8]/50 px-3 py-2 text-xs font-light text-[#2C2220] placeholder:text-[#8C7B6E]/50 focus:outline-none focus:border-[#A0622A] resize-none"
             />
-            <p className="mt-1 text-[0.55rem] tracking-wide text-[#8C7B6E]">Not sure what to include? Tell us about your body type or how you like it to fit.</p>
+            <p className="mt-1 text-[0.55rem] tracking-wide text-[#8C7B6E]">{t("measureHint")}</p>
             {product.measureGuideImage && (
               <div className="mt-2">
-                <SizeGuideButton image={product.measureGuideImage} label="How to Measure" />
+                <SizeGuideButton image={product.measureGuideImage} label={t("howToMeasure")} />
               </div>
             )}
           </details>
@@ -393,15 +404,15 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
         {product.variants && product.variants.length > 1 && !finishGroup && (
           <div>
             <p className="text-[0.55rem] tracking-[0.25em] uppercase text-[#8C7B6E] mb-3">
-              Finish —{" "}
-              <span className="text-[#2C2220]">{activeVariant}</span>
+              {t("finish")} —{" "}
+              <span className="text-[#2C2220]">{dOpt(activeVariant)}</span>
             </p>
             <div className="flex gap-3 flex-wrap">
               {product.variants.map((v) => (
                 <button
                   key={v}
                   onClick={() => setActiveVariant(v)}
-                  aria-label={v}
+                  aria-label={dOpt(v)}
                   className={`flex items-center gap-2 px-4 py-3 border text-[0.58rem] tracking-[0.15em] uppercase transition-all duration-200 ${
                     activeVariant === v
                       ? "border-[#2C2220] text-[#2C2220]"
@@ -412,7 +423,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
                     className="w-3 h-3 rounded-full flex-shrink-0"
                     style={{ backgroundColor: SWATCH_COLORS[v] ?? "#888" }}
                   />
-                  {v}
+                  {dOpt(v)}
                 </button>
               ))}
             </div>
@@ -424,17 +435,17 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
           <div key={group.label}>
             <div className="flex items-center justify-between mb-3">
               <p className="text-[0.55rem] tracking-[0.25em] uppercase text-[#8C7B6E]">
-                {group.label}
+                {dGroup(group.label)}
                 {group.type !== "text" && (
                   !groupSelections[group.label] ? (
-                    <span className="ml-2 text-[#A0622A]">— please select</span>
+                    <span className="ml-2 text-[#A0622A]">{t("pleaseSelect")}</span>
                   ) : (
-                    <span className="ml-2 text-[#2C2220]">— {groupSelections[group.label]}</span>
+                    <span className="ml-2 text-[#2C2220]">— {dOpt(groupSelections[group.label])}</span>
                   )
                 )}
               </p>
               {(group.label ?? "").toLowerCase().includes("size") && (
-                <SizeGuideButton image={product.sizeGuideImage} />
+                <SizeGuideButton image={product.sizeGuideImage} label={t("sizeGuide")} />
               )}
             </div>
 
@@ -445,7 +456,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
                 onChange={(e) =>
                   setGroupSelections((prev) => ({ ...prev, [group.label]: e.target.value }))
                 }
-                placeholder={group.placeholder ?? `Enter ${group.label.toLowerCase()}`}
+                placeholder={group.placeholder ?? t("enter", { label: locale === "en" ? group.label.toLowerCase() : dGroup(group.label) })}
                 className="w-full border border-[#E8B4A8]/50 px-4 py-3 text-sm font-light text-[#2C2220] tracking-wide placeholder:text-[#8C7B6E]/60 focus:outline-none focus:border-[#2C2220] transition-colors bg-transparent"
               />
             ) : (
@@ -464,7 +475,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
                           : "border-[#E8B4A8]/50 text-[#8C7B6E] hover:border-[#2C2220]"
                       }`}
                     >
-                      {opt}
+                      {dOpt(opt)}
                       {add ? <span className="ml-1 normal-case">+{format(add)}</span> : null}
                     </button>
                   );
@@ -477,7 +488,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
         {/* Shipping destination selector */}
         <div>
           <p className="text-[0.55rem] tracking-[0.25em] uppercase text-[#8C7B6E] mb-2">
-            Ship to
+            {t("shipTo")}
           </p>
           <div className="relative">
             <select
@@ -486,7 +497,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
               className="w-full border border-[#E8B4A8]/50 bg-transparent px-4 py-3 text-[0.65rem] tracking-wide text-[#2C2220] focus:outline-none focus:border-[#2C2220] transition-colors appearance-none cursor-pointer"
               style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238C7B6E' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E")`, backgroundRepeat: "no-repeat", backgroundPosition: "right 14px center" }}
             >
-              <option value="">Select your country…</option>
+              <option value="">{t("selectCountry")}</option>
               {COUNTRY_GROUPS.map((group) => (
                 <optgroup key={group.label} label={group.label}>
                   {group.countries.map((c) => (
@@ -503,17 +514,17 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
               <p className="mt-1.5 text-[0.58rem] tracking-[0.1em] uppercase text-[#8C7B6E] flex items-center gap-2">
                 <span className="w-1 h-1 bg-[#A0622A] rounded-full inline-block flex-shrink-0" />
                 {rate.amount === 0
-                  ? <span className="text-[#A0622A]">Free shipping · {rate.deliveryMin}–{rate.deliveryMax} business days</span>
-                  : <span>{format(rate.amount / 100)} shipping · {rate.deliveryMin}–{rate.deliveryMax} business days</span>
+                  ? <span className="text-[#A0622A]">{t("freeShippingDays", { min: rate.deliveryMin, max: rate.deliveryMax })}</span>
+                  : <span>{t("paidShippingDays", { price: format(rate.amount / 100), min: rate.deliveryMin, max: rate.deliveryMax })}</span>
                 }
-                {fastNote && <span className="normal-case tracking-normal text-[#8C7B6E]/80">(fast shipping when your cart has only fast-shipping pieces)</span>}
+                {fastNote && <span className="normal-case tracking-normal text-[#8C7B6E]/80">{t("fastNote")}</span>}
               </p>
             );
           })()}
           {shippingCountry && <ChristmasArrivalBadge country={shippingCountry} className="mt-2" />}
           {!shippingCountry && (
             <p className="mt-1.5 text-[0.55rem] tracking-[0.1em] uppercase text-[#8C7B6E]/60">
-              Select country to see shipping cost
+              {t("selectCountryHint")}
             </p>
           )}
         </div>
@@ -524,10 +535,10 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
           <button
             onClick={handleAddToCart}
             disabled={!allGroupsSelected}
-            title={!allGroupsSelected ? "Please complete all options above" : undefined}
+            title={!allGroupsSelected ? t("completeOptions") : undefined}
             className="btn-primary-filled w-full text-center py-4 disabled:opacity-60 disabled:cursor-not-allowed"
           >
-            {addedMsg ? "Added to cart ✓" : !allGroupsSelected ? "Please complete all options above" : "Add to Cart"}
+            {addedMsg ? t("addedToCart") : !allGroupsSelected ? t("completeOptions") : t("addToCart")}
           </button>
 
           {/* Buy Now — direct checkout */}
@@ -549,8 +560,8 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
         </div>
 
         <ProductDetails
-          fullDescription={product.fullDescription}
-          specs={product.specs}
+          fullDescription={i18n?.fullDescription ?? product.fullDescription}
+          specs={i18n?.specs ?? product.specs}
         />
 
         {/* Shop the Set — right under the details so mobile shoppers see it before the reviews.
@@ -568,7 +579,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
       <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-[#FDF9F7]/95 backdrop-blur-sm border-t border-[#E8B4A8]/40 px-4 pt-3 pb-4 flex flex-col gap-1.5 shadow-[0_-4px_24px_rgba(44,34,32,0.08)] animate-slide-up">
         <div className="flex items-center gap-4">
           <div className="flex-1 min-w-0">
-            <p className="text-[0.55rem] tracking-[0.15em] uppercase text-[#8C7B6E] truncate">{product.name}</p>
+            <p className="text-[0.55rem] tracking-[0.15em] uppercase text-[#8C7B6E] truncate">{dName}</p>
             <p className="text-base font-light text-[#2C2220] tracking-wide">{format(totalPrice)}</p>
           </div>
           <button
@@ -579,7 +590,7 @@ export default function ProductPageClient({ product, setSlot }: { product: Produ
             }}
             className="flex-shrink-0 bg-[#2C2220] text-[#FDF9F7] px-6 py-3 min-h-[44px] text-[0.6rem] tracking-[0.2em] uppercase transition-colors hover:bg-[#A0622A]"
           >
-            {addedMsg ? "Added ✓" : !allGroupsSelected ? "Select options ↑" : "Add to Cart"}
+            {addedMsg ? t("added") : !allGroupsSelected ? t("selectOptions") : t("addToCart")}
           </button>
         </div>
         <StickyShippingLine price={totalPrice} fastNA={product.fastShipNA} />

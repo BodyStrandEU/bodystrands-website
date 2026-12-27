@@ -1,6 +1,12 @@
 import { MetadataRoute } from "next";
 import { products, CATEGORIES } from "@/lib/products";
 import blogPosts from "@/data/blog-posts.json";
+import { ALT_LOCALES, collectionPath, productPath } from "@/lib/i18n/config";
+import { allCollectionEntries, allProductTxIds, collectionAlternates, hreflangMap, productAlternates } from "@/lib/i18n/server";
+
+// Absolute hreflang map (incl. x-default) for the sitemap — identical on the English and localized entries (reciprocal).
+const abs = (p: string) => `${BASE}${p}`;
+const langsFor = (alts: Record<string, string>) => Object.fromEntries(Object.entries(alts).map(([k, v]) => [k, abs(v)]));
 
 const BASE = "https://www.bodystrands.com";
 
@@ -37,6 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((c) => activeCategories.has(c))
     .map((c) => ({
       url:             `${BASE}/shop?category=${encodeURIComponent(c)}`,
+      ...(collectionAlternates(c) && Object.keys(collectionAlternates(c)).length > 1 ? { alternates: { languages: langsFor(hreflangMap(collectionAlternates(c))) } } : {}),
       priority:        0.85,
       changeFrequency: "weekly" as const,
       lastModified:    buildTime,
@@ -46,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((p) => p.active !== false)
     .map((p) => ({
       url:             `${BASE}/shop/${p.id}`,
+      ...(Object.keys(productAlternates(p.id)).length > 1 ? { alternates: { languages: langsFor(hreflangMap(productAlternates(p.id))) } } : {}),
       priority:        0.8,
       changeFrequency: "weekly" as const,
       lastModified:    buildTime,
@@ -58,5 +66,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified:    new Date(p.date),
   }));
 
-  return [...staticPages, ...categoryPages, ...productPages, blogPages[0] ? { url: `${BASE}/blog`, priority: 0.8, changeFrequency: "daily" as const } : null, ...blogPages].filter(Boolean) as MetadataRoute.Sitemap;
+  // Localized pages — only those with a complete, validated translation (the manifest), never thin copies.
+  const localizedPages: MetadataRoute.Sitemap = ALT_LOCALES.flatMap((l) => [
+    ...allCollectionEntries(l).map(([category, slug]) => ({
+      url: abs(collectionPath(l, slug)), priority: 0.85, changeFrequency: "weekly" as const, lastModified: buildTime,
+      alternates: { languages: langsFor(hreflangMap(collectionAlternates(category))) },
+    })),
+    ...allProductTxIds(l).filter((id) => products.some((p) => p.id === id && p.active !== false)).map((id) => ({
+      url: abs(productPath(l, id)), priority: 0.8, changeFrequency: "weekly" as const, lastModified: buildTime,
+      alternates: { languages: langsFor(hreflangMap(productAlternates(id))) },
+    })),
+  ]);
+
+  return [...staticPages, ...categoryPages, ...productPages, ...localizedPages, blogPages[0] ? { url: `${BASE}/blog`, priority: 0.8, changeFrequency: "daily" as const } : null, ...blogPages].filter(Boolean) as MetadataRoute.Sitemap;
 }

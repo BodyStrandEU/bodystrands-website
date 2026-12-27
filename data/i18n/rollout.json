@@ -1,0 +1,9 @@
+{
+  "_readme": "Per-language rollout. `enabled` languages are served; `auto` means new/edited catalog products are localized automatically by .github/workflows/localize.yml (needs the ANTHROPIC_API_KEY repo secret that the blog workflow already uses). Keep `auto` false until Search Console shows the language earns impressions and clicks (review ~12 weeks after launch). Pilot scope: the pages that already have a translation file.",
+  "de": { "enabled": true,  "auto": false, "launched": "2026-12-27" },
+  "fr": { "enabled": false, "auto": false },
+  "nl": { "enabled": false, "auto": false },
+  "es": { "enabled": false, "auto": false },
+  "it": { "enabled": false, "auto": false },
+  "pt": { "enabled": false, "auto": false }
+}

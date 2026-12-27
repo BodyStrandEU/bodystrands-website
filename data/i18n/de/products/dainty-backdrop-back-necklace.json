@@ -1,0 +1,83 @@
+{
+  "locale": "de",
+  "name": "Zarte Rückenkette (Y-Drop)",
+  "description": "Das i-Tüpfelchen für deinen rückenfreien Look. Diese zarte Rückenkette in Gold oder Silber fällt in eleganter Schlichtheit die Wirbelsäule hinab, für Bikini, Brautkleid und alle Kleider mit offenem Rücken, die einen schönen Rücken verdienen.",
+  "fullDescription": "Eine feine Kette liegt am Ausschnitt und fällt über den offenen Rücken, einstellbar auf deine genaue Länge. Klar, elegant und vielseitig genug für jedes Kleidungsstück mit offenem Rücken.\n\nErhältlich in Gold oder Silber aus Edelstahl, mit drei Verlängerungsgrößen. Schick uns nach der Bestellung deine Maße, und wir passen die Kette ohne Aufpreis an.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "Kleine Verlängerung",
+      "value": "+7 cm"
+    },
+    {
+      "label": "Mittlere Verlängerung",
+      "value": "+14 cm"
+    },
+    {
+      "label": "Große Verlängerung",
+      "value": "+23 cm"
+    },
+    {
+      "label": "Anlass",
+      "value": "Hochzeit, Strand, Kleid mit offenem Rücken"
+    },
+    {
+      "label": "Maßanfertigung",
+      "value": "Für eine perfekte Passform schick uns nach der Bestellung deine Maße: Wir passen die Größe ohne Aufpreis an"
+    },
+    {
+      "label": "Pflege",
+      "value": "Kontakt mit Parfüm und Lotionen vermeiden. In einer luftdichten Dose aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie lang sollte die Rückenkette sein?",
+      "answer": "Miss vom Halsansatz bis zu der Stelle, an der der Rückenausschnitt deines Kleides endet, und wähle eine Länge, die etwas kürzer ist. Diese Rückenkette gibt es mit drei Verlängerungen (+7, +14 und +23 cm), und wir passen sie auf Wunsch kostenlos an."
+    },
+    {
+      "question": "Welche Kette trägt man zu einem rückenfreien Kleid?",
+      "answer": "Eine Rückenkette: Sie fällt über die Wirbelsäule, sodass der offene Rücken zum Teil des Looks wird. Wähle eine Länge, die knapp über dem Ende des Rückenausschnitts aufhört."
+    },
+    {
+      "question": "Kann ich eine Rückenkette zu Bikini oder Badeanzug tragen?",
+      "answer": "Ja. Feine Rückenketten passen zu Tops mit offenem Rücken, Bodys und Bademode, und Edelstahl ist wasserbeständig, also auch am Strand geeignet."
+    },
+    {
+      "question": "Gold oder Silber?",
+      "answer": "Goldton lässt Elfenbein, Champagner und Rosé wärmer wirken. Silberton passt zu strahlendem Weiß, Schwarz und kühlen Farben. Beide sind aus Edelstahl und färben die Haut nicht grün."
+    }
+  ],
+  "metaTitle": "Zarte Rückenkette Gold oder Silber, Y-Form | Bodystrands",
+  "metaDescription": "Zarte Rückenkette aus Edelstahl in Gold oder Silber für Kleider mit offenem Rücken, Brautkleid und Bikini. Drei Verlängerungen, Anpassung gratis.",
+  "altText": "Zarte goldfarbene Rückenkette in Y-Form aus Edelstahl für Kleider mit offenem Rücken und Strandoutfits",
+  "primaryKeyword": "Rückenkette gold",
+  "secondaryKeywords": [
+    "Rückenkette silber",
+    "Rückenschmuck",
+    "Rückenkette Kleid",
+    "Rücken Halskette"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "Small · +7 cm / 2.8\" extender": "Klein · +7 cm Verlängerung",
+    "Medium · +14 cm / 5.5\" extender": "Mittel · +14 cm Verlängerung",
+    "Large · +23 cm / 9.1\" extender": "Groß · +23 cm Verlängerung"
+  },
+  "sourceHash": "19bf2c477886daf0"
+}

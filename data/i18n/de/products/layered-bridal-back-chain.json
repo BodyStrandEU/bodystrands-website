@@ -1,0 +1,76 @@
+{
+  "locale": "de",
+  "name": "Dreisträngige Rückenkette",
+  "description": "Drei fließende Ketten fallen in einer weichen, geschichteten Kurve über den Rücken. Kein Verschluss, kein Gefummel: Du steckst die Sicherheitsnadel mit Perle einfach irgendwo an dein Outfit. In Edelstahl in Gold- oder Silberton macht dieses Stück jedes rückenfreie Kleid, jedes Top mit offenem Rücken und jede freie Schulter zum Mittelpunkt.",
+  "fullDescription": "Drei Ketten in unterschiedlichen Längen (lang, mittel und kurz) fallen von einer Sicherheitsnadel mit Perle über den Rücken. Es gibt also keinen Verschluss, mit dem du kämpfen musst. Einfach irgendwo am Outfit anstecken: So passt sich die Kette jedem Ausschnitt und jeder rückenfreien Silhouette an, nicht nur einem Kleid.\n\nHandgefertigt aus wasserfestem, anlaufbeständigem Edelstahl in Gold- oder Silberton. Länge der Ketten: lang 90 cm, mittel 70 cm, kurz 50 cm. Du möchtest eine Kette kürzer oder länger? Schreib uns nach der Bestellung, wir passen sie kostenlos an.\n\nPflege: Nach dem Tragen sanft mit einem weichen Tuch abwischen. Bei Nichtgebrauch in einer luftdichten Dose aufbewahren.\n\nVersand: Versand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück von Hand gefertigt wird, gleicht kein Stück dem anderen; kleine Abweichungen sind möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Handgefertigter Edelstahl (wasserfest & anlaufbeständig), Gold- oder Silberton"
+    },
+    {
+      "label": "Befestigung",
+      "value": "Sicherheitsnadel mit Perle: frei verstellbar, lässt sich überall am Outfit anstecken"
+    },
+    {
+      "label": "Lange Kette",
+      "value": "90 cm"
+    },
+    {
+      "label": "Mittlere Kette",
+      "value": "70 cm"
+    },
+    {
+      "label": "Kurze Kette",
+      "value": "50 cm"
+    },
+    {
+      "label": "Maßanfertigung",
+      "value": "Schreib uns nach der Bestellung: Wir passen die Größe ohne Aufpreis an"
+    },
+    {
+      "label": "Pflege",
+      "value": "Sanft mit einem weichen Tuch abwischen. In einer luftdichten Dose aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie befestige ich die Rückenkette am Kleid?",
+      "answer": "Diese Rückenkette hat keinen Verschluss. Du steckst die Sicherheitsnadel mit Perle an einer beliebigen Stelle deines Outfits fest, und die drei Ketten fallen über deinen Rücken."
+    },
+    {
+      "question": "Passt die Rückenkette zu einem rückenfreien Brautkleid?",
+      "answer": "Ja. Sie passt zu rückenfreien Kleidern, Tops mit offenem Rücken und freien Schultern, auch zum Brautkleid."
+    },
+    {
+      "question": "Wie lang sind die drei Ketten?",
+      "answer": "Die lange Kette misst 90 cm, die mittlere 70 cm und die kurze 50 cm. Wenn du sie kürzer oder länger möchtest, schreib uns nach der Bestellung, und wir passen sie kostenlos an."
+    },
+    {
+      "question": "Ist die Rückenkette wasserfest?",
+      "answer": "Die Ketten sind aus wasserfestem, anlaufbeständigem Edelstahl. Die Perle an der Sicherheitsnadel solltest du nicht lange einweichen und nach dem Tragen trocken wischen."
+    }
+  ],
+  "metaTitle": "Rückenkette für rückenfreie Kleider | Bodystrands",
+  "metaDescription": "Dreisträngige Rückenkette aus wasserfestem Edelstahl mit Perlen-Sicherheitsnadel, ohne Verschluss. Für rückenfreie Kleider und Brautkleid, Gold/Silber.",
+  "altText": "Dreisträngige Rückenkette mit Perlen-Sicherheitsnadel in Gold- oder Silberton aus Edelstahl für rückenfreie Hochzeitskleider",
+  "primaryKeyword": "Rückenkette",
+  "secondaryKeywords": [
+    "Rückenkette Brautkleid",
+    "Rückenkette Hochzeit",
+    "Rückenkette am Kleid befestigen",
+    "Rückenschmuck Braut"
+  ],
+  "groupLabels": {
+    "Color": "Farbe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "9c51e747868486d9"
+}

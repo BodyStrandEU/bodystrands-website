@@ -1,0 +1,70 @@
+{
+  "locale": "de",
+  "name": "Mehrsträngige Schulterkette",
+  "description": "Dein dramatischster Schulterschmuck. Diese mehrsträngige Schulterkette fällt in geschichteten Wellen vom Hals bis zum Oberarm: architektonisch, elegant und zu einem trägerlosen Kleid oder Abendlook unvergesslich.",
+  "fullDescription": "Mehrere feine Ketten schwingen vom Ausschnitt über die Schulter und den Oberarm hinab und bilden eine geschichtete, fließende Silhouette, die aus jedem Blickwinkel fotogen wirkt. Gemacht für festliche Anlässe, Brautlooks und alle, die ihre Schultern die Geschichte erzählen lassen wollen.\n\nHandgefertigt aus Edelstahl in Gold oder Silber. Anpassbar: Schick uns nach der Bestellung deine Maße, und wir ändern die Größe ohne Aufpreis.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "Stil",
+      "value": "Mehrsträngige, geschichtete Schulterkette"
+    },
+    {
+      "label": "Anlass",
+      "value": "Hochzeit, festliche Anlässe, Abschlussball, Abend"
+    },
+    {
+      "label": "Maßanfertigung",
+      "value": "Schreib uns nach der Bestellung: Wir passen die Größe ohne Aufpreis an"
+    },
+    {
+      "label": "Pflege",
+      "value": "Sanft mit einem weichen Tuch abwischen. In einer luftdichten Dose aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Passt die Schulterkette zu einem trägerlosen Kleid?",
+      "answer": "Ja. Sie ist für trägerlose Kleider, Brautlooks und festliche Anlässe gedacht: Die Ketten fallen vom Ausschnitt über die Schulter bis zum Oberarm."
+    },
+    {
+      "question": "Kann ich die Schulterkette anpassen lassen?",
+      "answer": "Ja. Schick uns nach der Bestellung deine Maße, und wir ändern die Größe ohne Aufpreis."
+    },
+    {
+      "question": "Aus welchem Material ist die Schulterkette?",
+      "answer": "Sie ist von Hand aus Edelstahl gefertigt, in Gold oder Silber. Edelstahl ist wasser- und anlaufbeständig und verträgt auch einmal einen Schwimmgang oder eine Dusche."
+    },
+    {
+      "question": "Kann ich eine Schulterkette auf einer Hochzeit tragen?",
+      "answer": "Ja. Als Braut oder Brautjungfer passt sie gut zu trägerlosen und schulterfreien Kleidern. Als Gast wählst du am besten eine feine, schlichte Kette, damit sie nicht mit der Braut konkurriert."
+    }
+  ],
+  "metaTitle": "Schulterkette Gold & Silber, Hochzeit | Bodystrands",
+  "metaDescription": "Mehrsträngige Schulterkette aus Edelstahl in Gold oder Silber: fließt vom Hals über die Schulter zum Oberarm. Für Hochzeit und Abend, Anpassung gratis.",
+  "altText": "Mehrsträngige goldfarbene Schulterkette aus Edelstahl, die vom Hals über die Schulter zum Oberarm fällt",
+  "primaryKeyword": "Schulterkette gold",
+  "secondaryKeywords": [
+    "Schulterkette Hochzeit",
+    "Schulterkette silber",
+    "Armkette Oberarm",
+    "Schulterschmuck"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "f7f1dbffd22b6336"
+}

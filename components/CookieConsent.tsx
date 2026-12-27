@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { useT } from "@/lib/i18n/useT";
 import { CONSENT_KEY, readRegion, readChoice } from "@/lib/consent";
 
 // Shown only to EU/EEA, UK and Swiss visitors who haven't answered yet (see lib/consent.ts).
@@ -30,6 +31,7 @@ function applyConsent(granted: boolean) {
 
 export default function CookieConsent() {
   const [visible, setVisible] = useState(false);
+  const { t } = useT();
 
   useEffect(() => {
     if (readRegion() === "eu" && readChoice() === null) setVisible(true);
@@ -55,10 +57,9 @@ export default function CookieConsent() {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-5 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 justify-between">
         <p className="text-[0.7rem] font-light tracking-wide leading-relaxed text-[#E8B4A8]/85 max-w-xl">
-          We&apos;re a small studio, and cookies help us see which pieces you love so we can make more of them.
-          Is that okay?{" "}
+          {t("cookieText")}{" "}
           <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-[#E8B4A8] transition-colors">
-            Privacy Policy
+            {t("privacy")}
           </Link>
         </p>
 
@@ -67,13 +68,13 @@ export default function CookieConsent() {
             onClick={() => choose(false)}
             className="min-h-[44px] text-[0.6rem] tracking-[0.2em] uppercase border border-[#E8B4A8]/40 text-[#E8B4A8] px-5 hover:border-[#E8B4A8] transition-colors"
           >
-            Decline
+            {t("decline")}
           </button>
           <button
             onClick={() => choose(true)}
             className="min-h-[44px] text-[0.6rem] tracking-[0.2em] uppercase bg-[#A0622A] text-[#FDF9F7] px-5 hover:bg-[#8A5222] transition-colors"
           >
-            Accept
+            {t("accept")}
           </button>
         </div>
       </div>

@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { useT } from "@/lib/i18n/useT";
 
 type Spec = { label: string; value: string };
 
@@ -11,6 +12,7 @@ export default function ProductDetails({
   specs?: Spec[];
 }) {
   const [open, setOpen] = useState(false);
+  const { t } = useT();
 
   if (!fullDescription && !specs?.length) return null;
 
@@ -20,7 +22,7 @@ export default function ProductDetails({
         onClick={() => setOpen(!open)}
         className="w-full flex items-center justify-between py-4 text-[0.58rem] tracking-[0.2em] uppercase text-[#8C7B6E] hover:text-[#2C2220] transition-colors duration-200"
       >
-        <span>Product Details</span>
+        <span>{t("details")}</span>
         <span className={`transition-transform duration-200 text-[0.5rem] ${open ? "rotate-180" : ""}`}>▾</span>
       </button>
 

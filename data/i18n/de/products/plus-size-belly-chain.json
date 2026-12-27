@@ -1,0 +1,72 @@
+{
+  "locale": "de",
+  "name": "Bauchkette in Plus Size",
+  "description": "Die Bauchkette für echte Kurven, nicht dafür gedehnt. In vier passenden Größen, in Gold oder Silber aus Edelstahl.",
+  "fullDescription": "Wir haben diese Kette anders gebaut: nicht, indem wir eine Kette dehnen, die nie für dich gemacht war, sondern ausgehend von echten Plus-Size-Maßen. Diese zarte Bauchkette aus Edelstahl gibt es in vier passenden Größen. Statt eine einzige „Einheitsgröße“ bis zum Limit auszureizen und zu hoffen, dass sie gut fällt, bekommst du eine Länge, die von Anfang an dafür gedacht ist, schön auf deinen Hüften zu sitzen. Ob zu deinem Lieblingsbadeanzug am Strand oder als dezenter Akzent unter einem Crop-Top: Diese anlaufbeständige Taillenkette fehlt noch in deiner Körperschmuck-Sammlung.\n\nMaterial: Edelstahl\nAusführung: Gold- oder Silberton\nWasserfest: Ja\nAnlaufbeständig: Ja\nHypoallergen: Ja\nVerschluss: Sicherer Karabinerverschluss\n\nGrößenguide\nPlus 1 — passt bei 84–102 cm Taillenumfang. Grundlänge 100 cm, plus 8 cm Verlängerung = 100–108 cm insgesamt.\nPlus 2 — passt bei 102–120 cm Taillenumfang. Grundlänge 118 cm, plus 8 cm Verlängerung = 118–126 cm insgesamt.\nPlus 3 — passt bei 120–138 cm Taillenumfang. Grundlänge 136 cm, plus 8 cm Verlängerung = 136–144 cm insgesamt.\nPlus 4 — passt bei 138–156 cm Taillenumfang. Grundlänge 154 cm, plus 8 cm Verlängerung = 154–162 cm insgesamt.\n\nHinweis zur Passform: Miss um deine natürliche Taille und vergleiche mit den Bereichen oben, um deine Größe zu finden.\n\nPflege: Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Bei Nichtgebrauch in einer luftdichten Dose aufbewahren.\n\nDa jedes Stück von Hand gefertigt wird, gleicht kein Stück dem anderen; kleine Abweichungen sind möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Ausführung",
+      "value": "Gold- oder Silberton"
+    },
+    {
+      "label": "Größen",
+      "value": "4 passende Plus-Größen, siehe Größenguide"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Hypoallergen",
+      "value": "Ja"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größe der Bauchkette passt mir?",
+      "answer": "Miss um deine natürliche Taille und vergleiche mit den Bereichen: Plus 1 passt bei 84–102 cm, Plus 2 bei 102–120 cm, Plus 3 bei 120–138 cm und Plus 4 bei 138–156 cm. Jede Größe hat zusätzlich eine Verlängerung von 8 cm."
+    },
+    {
+      "question": "Ist die Bauchkette wasserfest?",
+      "answer": "Ja. Sie ist aus wasserfestem, anlaufbeständigem Edelstahl, in Gold- oder Silberton, und hypoallergen."
+    },
+    {
+      "question": "Wo sitzt eine Bauchkette?",
+      "answer": "Wo du möchtest: an der natürlichen Taille für einen zarten Look oder tiefer auf den Hüften, zum Beispiel über einer tief sitzenden Jeans oder einem Bikini. Miss die Stelle, an der sie sitzen soll."
+    },
+    {
+      "question": "Welchen Verschluss hat die Bauchkette?",
+      "answer": "Einen sicheren Karabinerverschluss, dazu eine 8 cm lange Verlängerung."
+    }
+  ],
+  "metaTitle": "Bauchkette Plus Size, wasserfest | Bodystrands",
+  "metaDescription": "Bauchkette für große Größen aus wasserfestem Edelstahl in Gold oder Silber: vier passende Größen für Taille 84–156 cm, mit Karabinerverschluss.",
+  "altText": "Bauchkette in Plus Size aus Edelstahl in Gold und Silber, Taillenkette für kurvige Frauen in vier passenden Größen",
+  "primaryKeyword": "Bauchkette Plus Size",
+  "secondaryKeywords": [
+    "Bauchkette große Größen",
+    "Bauchkette wasserfest",
+    "Bauchkette Edelstahl",
+    "Taillenkette"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "29a7fdfa16eab082"
+}

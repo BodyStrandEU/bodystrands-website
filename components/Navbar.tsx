@@ -13,6 +13,8 @@ import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { activeSale } from "@/lib/sale";
 import { holidayShippingActive } from "@/lib/holiday-shipping";
 import { useSalesLive } from "@/components/SaleGate";
+import { useT } from "@/lib/i18n/useT";
+import { categoryHref } from "@/lib/i18n/links";
 
 function WishlistIcon({ light }: { light?: boolean }) {
   const { ids } = useWishlist();
@@ -41,6 +43,7 @@ export default function Navbar() {
   // nav — so nav text/icons should never switch to the light/white variant on this page.
   const overDarkHero = false;
   const { currency, format } = useCurrency();
+  const { t, cat: catName, locale } = useT();
 
   // Countries with their own fixed native-currency thresholds instead of a converted EUR50 —
   // keep these figures in sync by hand with lib/shipping.ts's matching freeThreshold values.
@@ -98,15 +101,15 @@ export default function Navbar() {
   ];
 
   const pages = [
-    { href: "/sales", label: "Sale" },
-    { href: "/men", label: "Men" },
-    { href: "/christmas", label: "Christmas" },
-    { href: "/plus-size", label: "Plus Size" },
-    { href: "/personalized", label: "Personalized" },
-    { href: "/bridal", label: "Bridal" },
-    { href: "/blog", label: "Journal" },
-    { href: "/about", label: "About" },
-    { href: "/contact", label: "Contact" },
+    { href: "/sales", label: "Sale", text: t("navSale") },
+    { href: "/men", label: "Men", text: t("navMen") },
+    { href: "/christmas", label: "Christmas", text: t("navChristmas") },
+    { href: "/plus-size", label: "Plus Size", text: t("navPlus") },
+    { href: "/personalized", label: "Personalized", text: t("navPersonalized") },
+    { href: "/bridal", label: "Bridal", text: t("navBridal") },
+    { href: "/blog", label: "Journal", text: t("navJournal") },
+    { href: "/about", label: "About", text: t("navAbout") },
+    { href: "/contact", label: "Contact", text: t("navContact") },
   ];
 
   // Split active categories into two columns
@@ -181,7 +184,7 @@ export default function Navbar() {
                   shopOpen ? "text-[#A0622A]" : (scrolled || !overDarkHero) ? "text-[#2C2220] hover:text-[#A0622A]" : "text-[#FDF9F7] hover:text-white [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]"
                 }`}
               >
-                Shop
+                {t("navShop")}
                 <span className={`text-[0.5rem] transition-transform duration-200 ${shopOpen ? "rotate-180" : ""}`}>
                   ▾
                 </span>
@@ -199,7 +202,7 @@ export default function Navbar() {
                   {/* Category links */}
                   <div className="p-8">
                     <div className="flex items-center gap-3 mb-5">
-                      <p className="text-[0.55rem] tracking-[0.3em] uppercase text-[#A0622A]">Shop by Category</p>
+                      <p className="text-[0.55rem] tracking-[0.3em] uppercase text-[#A0622A]">{t("navShopByCategory")}</p>
                       <div className="flex-1 h-px bg-[#E8B4A8]/40" />
                     </div>
                     <Link
@@ -209,7 +212,7 @@ export default function Navbar() {
                     >
                       <span className="text-[#A0622A] text-[0.5rem]">◆</span>
                       <span className="font-heading text-base font-light text-[#2C2220] group-hover:text-[#A0622A] transition-colors">
-                        All Pieces
+                        {t("navAllPieces")}
                       </span>
                     </Link>
                     <div className="grid grid-cols-2 gap-x-8">
@@ -217,13 +220,13 @@ export default function Navbar() {
                         {col1.map((cat) => (
                           <Link
                             key={cat}
-                            href={`/shop?category=${encodeURIComponent(cat)}`}
+                            href={categoryHref(locale, cat)}
                             onClick={() => setShopOpen(false)}
                             className="group flex items-center gap-2 py-1.5 -mx-2 px-2 rounded-sm hover:bg-[#F5EDE8]/60 transition-colors duration-150"
                           >
                             <span className="w-1 h-1 rounded-full bg-[#A0622A]/50 group-hover:bg-[#A0622A] transition-colors flex-shrink-0" />
                             <span className="text-[0.58rem] tracking-[0.13em] uppercase text-[#8C7B6E] group-hover:text-[#2C2220] transition-colors">
-                              {cat}
+                              {catName(cat)}
                             </span>
                           </Link>
                         ))}
@@ -232,13 +235,13 @@ export default function Navbar() {
                         {col2.map((cat) => (
                           <Link
                             key={cat}
-                            href={`/shop?category=${encodeURIComponent(cat)}`}
+                            href={categoryHref(locale, cat)}
                             onClick={() => setShopOpen(false)}
                             className="group flex items-center gap-2 py-1.5 -mx-2 px-2 rounded-sm hover:bg-[#F5EDE8]/60 transition-colors duration-150"
                           >
                             <span className="w-1 h-1 rounded-full bg-[#A0622A]/50 group-hover:bg-[#A0622A] transition-colors flex-shrink-0" />
                             <span className="text-[0.58rem] tracking-[0.13em] uppercase text-[#8C7B6E] group-hover:text-[#2C2220] transition-colors">
-                              {cat}
+                              {catName(cat)}
                             </span>
                           </Link>
                         ))}
@@ -252,9 +255,9 @@ export default function Navbar() {
                     >
                       <span className="text-[#A0622A] text-[0.5rem]">◆</span>
                       <span className="font-heading text-base font-light text-[#2C2220] group-hover:text-[#A0622A] transition-colors">
-                        Men&apos;s Pieces
+                        {t("navMens")}
                       </span>
-                      <span className="text-[0.5rem] tracking-[0.2em] uppercase text-[#8C7B6E]">Necklaces &amp; more</span>
+                      <span className="text-[0.5rem] tracking-[0.2em] uppercase text-[#8C7B6E]">{t("navMensSub")}</span>
                     </Link>
                   </div>
                 </div>
@@ -269,7 +272,7 @@ export default function Navbar() {
                   giftsOpen ? "text-[#A0622A]" : (scrolled || !overDarkHero) ? "text-[#2C2220] hover:text-[#A0622A]" : "text-[#FDF9F7] hover:text-white [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]"
                 }`}
               >
-                Gifts
+                {t("navGifts")}
                 <span className={`text-[0.5rem] transition-transform duration-200 ${giftsOpen ? "rotate-180" : ""}`}>
                   ▾
                 </span>
@@ -313,7 +316,7 @@ export default function Navbar() {
                     : `font-light ${(scrolled || !overDarkHero) ? "text-[#2C2220] hover:text-[#A0622A]" : "text-[#FDF9F7] hover:text-white [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]"}`
                 }`}
               >
-                {link.label}
+                {link.text}
               </Link>
             ))}
           </nav>

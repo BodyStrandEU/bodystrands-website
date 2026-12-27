@@ -1,0 +1,73 @@
+{
+  "locale": "de",
+  "name": "Mehrlagige Körperkette mit Doppel-Choker",
+  "description": "Am Strand über dem Bikini, im restlichen Jahr über Top oder Kleid: Diese zarte Körperkette funktioniert zu jedem Anlass. Ich fertige sie von Hand mit einem doppelten Choker am Hals, der in eine mehrlagige Taillenkette übergeht. So wirkt sie wie Halskette und Bauchkette in einem Stück, mit echter Tiefe statt eines flachen Strangs.",
+  "fullDescription": "Aus wasserfestem, anlaufbeständigem Edelstahl in Gold- oder Silberton: Du kannst darin schwimmen und ausgehen, ohne dass etwas anläuft.\n\nGrößenguide\nHals: feste Größe, 38 cm + 8 cm Verlängerung\nTaille: feste Größe + Verlängerung. Die Größe richtet sich nach der Länge der Verlängerung:\nS — +10 cm Verlängerung\nM — +14 cm Verlängerung\nL — +18 cm Verlängerung\nXL — +23 cm Verlängerung\n\nHinweis zur Passform: Die Halskette passt den meisten Hälsen ohne Änderung. Miss für die Taille die Stelle, an der die Kette sitzen soll, und wähle die nächstpassende Größe. Die Verlängerung sorgt für die Feinanpassung.\n\nMaßanfertigung: Du brauchst ein bestimmtes Maß? Schreib mir nach der Bestellung, und ich fertige die Kette ohne Aufpreis in deiner Größe.\n\nPflege: Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Bei Nichtgebrauch in einer luftdichten Dose aufbewahren.\n\nVersand: Versand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück von Hand gefertigt wird, gleicht kein Stück dem anderen; kleine Abweichungen sind möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Wasserfester, anlaufbeständiger Edelstahl in Gold- oder Silberton, 2-mm-Gliederkette (Mirror Link)"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold, Silber"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss + Verlängerungskette, jeweils am Hals und an der Taille"
+    },
+    {
+      "label": "Wasserfest & schweißfest",
+      "value": "Ja, sicher bei Wasser, Sonne und im Alltag"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Bei Nichtgebrauch in einer luftdichten Dose aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist die Körperkette wasserfest?",
+      "answer": "Ja. Sie besteht aus wasserfestem, anlaufbeständigem Edelstahl und ist für Wasser, Sonne und den Alltag gemacht. Nach dem Schwimmen im Meer hilft es, sie kurz mit klarem Wasser abzuspülen und zu trocknen."
+    },
+    {
+      "question": "Welche Größe soll ich für die Taille wählen?",
+      "answer": "Miss die Stelle, an der die Kette sitzen soll, und wähle die nächstpassende Größe, von S (+10 cm Verlängerung) bis XL (+23 cm). Die Verlängerung sorgt für die Feinanpassung. Der Halsteil passt den meisten Hälsen (38 cm + 8 cm Verlängerung)."
+    },
+    {
+      "question": "Kann ich die Körperkette in meiner Größe anfertigen lassen?",
+      "answer": "Ja. Schreib uns nach der Bestellung dein Maß, dann fertigen wir die Kette ohne Aufpreis in deiner Größe."
+    },
+    {
+      "question": "Kann ich die Körperkette über Kleidung tragen?",
+      "answer": "Ja: am Strand direkt über dem Bikini, abends über einem Slip-Dress oder zu einem offenen Hemd. Mehrlagige Modelle wie dieses wirken am besten auf schlichten, einfarbigen Stoffen."
+    }
+  ],
+  "metaTitle": "Körperkette mit Choker, wasserfest | Bodystrands",
+  "metaDescription": "Handgefertigte Körperkette mit Doppel-Choker und Taillenkette aus wasserfestem Edelstahl. Gold oder Silber, 4 Größen, Maßanfertigung gratis.",
+  "altText": "Zarte goldfarbene Körperkette aus Edelstahl mit doppeltem Choker und mehrlagiger Taillenkette für Strand und Festival",
+  "primaryKeyword": "Körperkette wasserfest",
+  "secondaryKeywords": [
+    "Körperkette gold",
+    "Körperkette silber",
+    "Körperkette Bikini",
+    "Körperkette Edelstahl"
+  ],
+  "groupLabels": {
+    "Finish": "Farbe",
+    "Waist Size": "Taillengröße"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "S — +10cm extension": "S — +10 cm Verlängerung",
+    "M — +14cm extension": "M — +14 cm Verlängerung",
+    "L — +18cm extension": "L — +18 cm Verlängerung",
+    "XL — +23cm extension": "XL — +23 cm Verlängerung"
+  },
+  "sourceHash": "510a015be2c0b795"
+}

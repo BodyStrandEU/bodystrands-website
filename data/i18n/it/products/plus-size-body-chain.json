@@ -1,0 +1,67 @@
+{
+  "locale": "it",
+  "name": "Catena per il corpo taglie curvy",
+  "description": "Una catena per il corpo progettata per cadere bene su una figura curvy. Quattro taglie adatte, in acciaio inossidabile color oro o argento.",
+  "fullDescription": "L’abbiamo progettata come la nostra catena da vita per taglie curvy, partendo da misure reali invece di allungare al massimo una catena standard. Questa catena per il corpo in acciaio inossidabile resistente all’acqua si infila facilmente dalla testa, scende sul petto e si chiude saldamente sul retro all’altezza della vita o dei fianchi con un moschettone. È pensata per cadere bene sulle curve, non solo per coprirle. Indossala sopra il tuo bikini preferito in spiaggia o sotto una camicia aperta per un dettaglio inaspettato.\n\nMateriale: Acciaio inossidabile\nFinitura: Color oro o argento\nResistente all’acqua: Sì\nResistente all’ossidazione: Sì\nIpoallergenico: Sì\nChiusura: moschettone sicuro sul retro della vita o dei fianchi\n\nGuida alle taglie\nOgni pezzo ha due punti di vestibilità: un anello per il collo da infilare dalla testa e una chiusura in vita o sui fianchi sul retro.\n\nCirconferenza collo:\nPlus 1 — 70 cm (28 pollici)\nPlus 2 — 76 cm (30 pollici)\nPlus 3 — 82 cm (32 pollici)\nPlus 4 — 88 cm (35 pollici)\n\nCirconferenza vita/fianchi:\nPlus 1 — adatta a 84–102 cm (33–40 pollici). lunghezza base 100 cm (39 pollici) + prolunga di 8 cm (3 pollici) = 100–108 cm (39–43 pollici) totali.\nPlus 2 — adatta a 102–120 cm (40–47 pollici). lunghezza base 118 cm (46 pollici) + prolunga di 8 cm (3 pollici) = 118–126 cm (46–50 pollici) totali.\nPlus 3 — adatta a 120–138 cm (47–54 pollici). lunghezza base 136 cm (54 pollici) + prolunga di 8 cm (3 pollici) = 136–144 cm (54–57 pollici) totali.\nPlus 4 — adatta a 138–156 cm (54–61 pollici). lunghezza base 154 cm (61 pollici) + prolunga di 8 cm (3 pollici) = 154–162 cm (61–64 pollici) totali.\n\nMisura collo, vita naturale o fianchi e confronta con gli intervalli riportati.\n\nCura: pulisci delicatamente con un panno morbido dopo ogni utilizzo. Conserva in un contenitore ermetico quando non la indossi.\n\nOgni gioiello è realizzato a mano: non esistono due pezzi identici e possono esserci lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Taglie",
+      "value": "4 taglie curvy, consulta la guida alle taglie"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’ossidazione",
+      "value": "Sì"
+    },
+    {
+      "label": "Ipoallergenico",
+      "value": "Sì"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale taglia scegliere?",
+      "answer": "Misura collo e vita o fianchi. Le circonferenze del collo sono 70, 76, 82 e 88 cm; quelle di vita/fianchi corrispondenti sono 84–102, 102–120, 120–138 e 138–156 cm."
+    },
+    {
+      "question": "Il gioiello è resistente all’acqua?",
+      "answer": "Sì. L’acciaio inossidabile color oro o argento è resistente all’acqua e all’ossidazione, e ipoallergenico."
+    },
+    {
+      "question": "Come si indossa la catena per il corpo?",
+      "answer": "Infila l’anello dalla testa, lascia scendere la catena sul petto e chiudi il moschettone dietro alla vita o ai fianchi."
+    }
+  ],
+  "metaTitle": "Catena per il corpo taglie curvy | Bodystrands",
+  "metaDescription": "Catena per il corpo taglie curvy in acciaio inossidabile, color oro o argento. Quattro taglie, resistente all’acqua, con moschettone.",
+  "altText": "Catena per il corpo taglie curvy, gioiello da bikini in acciaio inossidabile",
+  "primaryKeyword": "catena per il corpo taglie curvy",
+  "secondaryKeywords": [
+    "gioielli corpo taglie comode",
+    "acciaio inossidabile",
+    "gioiello da spiaggia"
+  ],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "7546f04608d6cda7"
+}

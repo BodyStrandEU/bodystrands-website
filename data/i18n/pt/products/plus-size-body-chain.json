@@ -1,0 +1,67 @@
+{
+  "locale": "pt",
+  "name": "Corrente de corpo tamanhos grandes",
+  "description": "Uma corrente de corpo concebida para assentar bem numa silhueta com curvas. Quatro tamanhos ajustados, em aço inoxidável dourado ou prateado.",
+  "fullDescription": "Criámos esta corrente da mesma forma que a nossa corrente de cintura de tamanhos grandes: a partir de medidas reais, e não alongando um tamanho padrão até ao limite. Esta corrente de corpo em aço inoxidável resistente à água passa facilmente pela cabeça, cai sobre o peito e fecha de forma segura atrás da cintura ou das ancas com um fecho mosquetão. Foi pensada para assentar bem numa silhueta com curvas, e não apenas para a cobrir. Usa-a sobre o teu biquíni preferido num dia de praia ou por baixo de uma camisa aberta para um detalhe inesperado.\n\nMaterial: Aço inoxidável\nAcabamento: Tom dourado ou prateado\nResistente à água: Sim\nResistente ao escurecimento: Sim\nHipoalergénico: Sim\nFecho: mosquetão seguro, fecha atrás da cintura ou das ancas\n\nGuia de tamanhos\nCada peça tem dois pontos de ajuste: uma argola de pescoço que passa pela cabeça e um fecho de cintura/ancas que fecha atrás.\n\nPerímetro do pescoço:\nPlus 1 — 70 cm (28 pol.)\nPlus 2 — 76 cm (30 pol.)\nPlus 3 — 82 cm (32 pol.)\nPlus 4 — 88 cm (35 pol.)\n\nPerímetro da cintura/ancas:\nPlus 1 — adequada a 84–102 cm (33–40 pol.). comprimento base 100 cm (39 pol.) + extensor de 8 cm (3 pol.) = 100–108 cm (39–43 pol.) no total.\nPlus 2 — adequada a 102–120 cm (40–47 pol.). comprimento base 118 cm (46 pol.) + extensor de 8 cm (3 pol.) = 118–126 cm (46–50 pol.) no total.\nPlus 3 — adequada a 120–138 cm (47–54 pol.). comprimento base 136 cm (54 pol.) + extensor de 8 cm (3 pol.) = 136–144 cm (54–57 pol.) no total.\nPlus 4 — adequada a 138–156 cm (54–61 pol.). comprimento base 154 cm (61 pol.) + extensor de 8 cm (3 pol.) = 154–162 cm (61–64 pol.) no total.\n\nMede o pescoço e a cintura natural ou ancas e compara com os intervalos acima indicados.\n\nCuidados: limpa delicadamente com um pano macio após cada utilização. Guarda num recipiente hermético quando não usares a peça.\n\nCada peça é feita à mão, pelo que não há duas exatamente iguais e podem existir pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Tom dourado ou prateado"
+    },
+    {
+      "label": "Tamanhos",
+      "value": "4 tamanhos grandes ajustados, consulta o guia"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    },
+    {
+      "label": "Hipoalergénico",
+      "value": "Sim"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanho devo escolher?",
+      "answer": "Mede o pescoço e a cintura ou ancas. Os perímetros do pescoço são 70, 76, 82 e 88 cm; os da cintura/ancas correspondentes são 84–102, 102–120, 120–138 e 138–156 cm."
+    },
+    {
+      "question": "A peça é resistente à água?",
+      "answer": "Sim. O aço inoxidável dourado ou prateado é resistente à água e ao escurecimento, e hipoalergénico."
+    },
+    {
+      "question": "Como se coloca a corrente de corpo?",
+      "answer": "Passa a argola pela cabeça, deixa a corrente cair sobre o peito e aperta o mosquetão atrás da cintura ou das ancas."
+    }
+  ],
+  "metaTitle": "Corrente de corpo tamanhos grandes | Bodystrands",
+  "metaDescription": "Corrente de corpo tamanhos grandes em aço inoxidável resistente à água, dourado ou prateado. Quatro tamanhos ajustados e fecho mosquetão.",
+  "altText": "Corrente de corpo tamanhos grandes em aço inoxidável, acessório para biquíni",
+  "primaryKeyword": "corrente de corpo tamanhos grandes",
+  "secondaryKeywords": [
+    "joalharia corporal plus size",
+    "aço inoxidável",
+    "acessório de praia"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "7546f04608d6cda7"
+}

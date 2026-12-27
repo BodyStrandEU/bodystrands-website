@@ -1,0 +1,67 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps grande taille",
+  "description": "Une chaîne de corps pensée pour épouser les courbes et tomber naturellement. Quatre tailles adaptées, en acier inoxydable doré ou argenté.",
+  "fullDescription": "Nous avons conçu cette chaîne comme notre chaîne de taille grande taille : à partir de véritables mensurations, sans étirer une chaîne standard au maximum. Cette chaîne de corps en acier inoxydable résistante à l’eau s’enfile facilement par la tête, retombe sur la poitrine, puis s’attache solidement à la taille ou aux hanches grâce à un fermoir mousqueton. Elle est conçue pour bien se poser sur une silhouette généreuse, pas simplement pour la couvrir. Porte-la sur ton bikini préféré à la plage ou sous une chemise ouverte pour un détail inattendu.\n\nMatière: Acier inoxydable\nFinition: Ton doré ou argenté\nRésistant à l’eau: Oui\nRésistant au ternissement: Oui\nHypoallergénique: Oui\nFermoir : mousqueton sécurisé, à fermer derrière la taille ou les hanches\n\nGuide des tailles\nDeux points d’ajustement : une boucle de cou à enfiler par la tête et une attache taille/hanches à fermer dans le dos.\n\nTour de cou:\nPlus 1 — 70 cm (28 po)\nPlus 2 — 76 cm (30 po)\nPlus 3 — 82 cm (32 po)\nPlus 4 — 88 cm (35 po)\n\nTour de taille/hanches:\nPlus 1 — convient à 84–102 cm (33–40 po). longueur de base 100 cm (39 po) + rallonge de 8 cm (3 po) = 100–108 cm (39–43 po) au total.\nPlus 2 — convient à 102–120 cm (40–47 po). longueur de base 118 cm (46 po) + rallonge de 8 cm (3 po) = 118–126 cm (46–50 po) au total.\nPlus 3 — convient à 120–138 cm (47–54 po). longueur de base 136 cm (54 po) + rallonge de 8 cm (3 po) = 136–144 cm (54–57 po) au total.\nPlus 4 — convient à 138–156 cm (54–61 po). longueur de base 154 cm (61 po) + rallonge de 8 cm (3 po) = 154–162 cm (61–64 po) au total.\n\nMesure ton tour de cou et de taille naturelle ou de hanches, puis compare aux plages ci-dessus.\n\nEntretien : essuie délicatement avec un chiffon doux après chaque port. Conserve dans un contenant hermétique lorsque tu ne la portes pas.\n\nChaque bijou est fait à la main : aucun n’est parfaitement identique et de légères variations sont possibles.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Ton doré ou argenté"
+    },
+    {
+      "label": "Tailles",
+      "value": "4 grandes tailles adaptées, voir le guide des tailles"
+    },
+    {
+      "label": "Résistant à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résistant au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Hypoallergénique",
+      "value": "Oui"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Mesure ton tour de cou et de taille ou de hanches. Les tours de cou sont de 70, 76, 82 et 88 cm ; les tours de taille/hanches correspondants sont de 84–102, 102–120, 120–138 et 138–156 cm."
+    },
+    {
+      "question": "Ce bijou résiste-t-il à l’eau ?",
+      "answer": "Oui, l’acier inoxydable doré ou argenté est résistant à l’eau et au ternissement, et hypoallergénique."
+    },
+    {
+      "question": "Comment mettre la chaîne de corps ?",
+      "answer": "Enfile la boucle par la tête, laisse la chaîne retomber sur la poitrine et ferme le mousqueton derrière la taille ou les hanches."
+    }
+  ],
+  "metaTitle": "Chaîne de corps grande taille | Bodystrands",
+  "metaDescription": "Chaîne de corps grande taille en acier inoxydable doré ou argenté. Quatre tailles, résistante à l’eau, avec fermoir mousqueton.",
+  "altText": "Chaîne de corps grande taille en acier inoxydable, bijou de bikini doré ou argenté",
+  "primaryKeyword": "chaîne de corps grande taille",
+  "secondaryKeywords": [
+    "bijou de corps grande taille",
+    "acier inoxydable",
+    "bijou de plage résistant à l’eau"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "7546f04608d6cda7"
+}

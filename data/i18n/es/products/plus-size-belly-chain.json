@@ -1,0 +1,63 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura talla grande",
+  "description": "Una cadena de cintura hecha para tus curvas, no estirada para adaptarse a ellas. Cuatro tallas en acero inoxidable dorado o plateado.",
+  "fullDescription": "Diseñamos esta cadena de forma distinta: no alargando una cadena que nunca se hizo para ti, sino partiendo de medidas reales de tallas grandes. Nuestra delicada cadena de cintura de acero inoxidable está disponible en cuatro tallas adaptadas. En lugar de llevar una talla única al límite y esperar que quede bien, puedes elegir una longitud pensada desde el principio para caer con elegancia sobre las caderas. Con tu bañador favorito en la playa o como detalle discreto bajo un top corto, esta cadena resistente al deslustre completa tu colección de joyería corporal.\n\nMaterial: Acero inoxidable\nAcabado: Tono dorado o plateado\nResistente al agua: Sí\nResistente al deslustre: Sí\nHipoalergénico: Sí\nCierre: mosquetón seguro\n\nGuía de tallas\nPlus 1 — para un contorno de 84–102 cm (33–40 pulg.). longitud base 100 cm (39 pulg.) + extensor de 8 cm (3 pulg.) = 100–108 cm (39–43 pulg.) en total.\nPlus 2 — para un contorno de 102–120 cm (40–47 pulg.). longitud base 118 cm (46 pulg.) + extensor de 8 cm (3 pulg.) = 118–126 cm (46–50 pulg.) en total.\nPlus 3 — para un contorno de 120–138 cm (47–54 pulg.). longitud base 136 cm (54 pulg.) + extensor de 8 cm (3 pulg.) = 136–144 cm (54–57 pulg.) en total.\nPlus 4 — para un contorno de 138–156 cm (54–61 pulg.). longitud base 154 cm (61 pulg.) + extensor de 8 cm (3 pulg.) = 154–162 cm (61–64 pulg.) en total.\n\nMide el contorno de tu cintura natural y compáralo con los intervalos anteriores.\n\nCuidados: limpia suavemente con un paño suave después de cada uso. Guarda la pieza en un recipiente hermético cuando no la uses.\n\nCada pieza se elabora a mano, por lo que no hay dos exactamente iguales y pueden presentar pequeñas variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Tono dorado o plateado"
+    },
+    {
+      "label": "Tallas",
+      "value": "4 tallas grandes adaptadas; consulta la guía"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Hipoalergénico",
+      "value": "Sí"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Mide tu cintura natural. Plus 1 a 4 corresponden a 84–102, 102–120, 120–138 y 138–156 cm. Cada talla incluye un extensor de 8 cm."
+    },
+    {
+      "question": "¿Es resistente al agua?",
+      "answer": "Sí. El acero inoxidable dorado o plateado es resistente al agua, al deslustre e hipoalergénico."
+    }
+  ],
+  "metaTitle": "Cadena de cintura talla grande | Bodystrands",
+  "metaDescription": "Cadena de cintura talla grande de acero inoxidable dorado o plateado. Cuatro tallas de 84 a 156 cm, resistente al agua y con extensor de 8 cm.",
+  "altText": "Cadena de cintura talla grande de acero inoxidable en dorado o plateado",
+  "primaryKeyword": "cadena de cintura talla grande",
+  "secondaryKeywords": [
+    "joyería corporal tallas grandes",
+    "acero inoxidable",
+    "joya de playa resistente al agua"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "29a7fdfa16eab082"
+}

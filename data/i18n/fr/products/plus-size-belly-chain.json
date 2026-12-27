@@ -1,0 +1,63 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille grande taille",
+  "description": "Une chaîne de taille conçue pour les courbes, plutôt qu’allongée à l’extrême. Quatre tailles adaptées, en acier inoxydable doré ou argenté.",
+  "fullDescription": "Nous avons créé cette chaîne autrement : à partir de véritables mensurations grandes tailles, et non en étirant une chaîne qui n’était pas conçue pour toi. Cette fine chaîne de taille en acier inoxydable existe en quatre tailles adaptées. Au lieu de porter une taille unique réglée au maximum en espérant qu’elle tombe bien, tu bénéficies d’une longueur pensée dès le départ pour épouser tes hanches. Avec ton maillot préféré à la plage ou en touche discrète sous un haut court, cette chaîne qui résiste au ternissement complète ta collection de bijoux de corps.\n\nMatière: Acier inoxydable\nFinition: Ton doré ou argenté\nRésistant à l’eau: Oui\nRésistant au ternissement: Oui\nHypoallergénique: Oui\nFermoir : mousqueton sécurisé\n\nGuide des tailles\nPlus 1 — convient à 84–102 cm (33–40 po). longueur de base 100 cm (39 po) + rallonge de 8 cm (3 po) = 100–108 cm (39–43 po) au total.\nPlus 2 — convient à 102–120 cm (40–47 po). longueur de base 118 cm (46 po) + rallonge de 8 cm (3 po) = 118–126 cm (46–50 po) au total.\nPlus 3 — convient à 120–138 cm (47–54 po). longueur de base 136 cm (54 po) + rallonge de 8 cm (3 po) = 136–144 cm (54–57 po) au total.\nPlus 4 — convient à 138–156 cm (54–61 po). longueur de base 154 cm (61 po) + rallonge de 8 cm (3 po) = 154–162 cm (61–64 po) au total.\n\nMesure ton tour de taille naturelle et compare-le aux plages ci-dessus.\n\nEntretien : essuie délicatement avec un chiffon doux après chaque port. Conserve dans un contenant hermétique lorsque tu ne la portes pas.\n\nChaque bijou est fait à la main : aucun n’est parfaitement identique et de légères variations sont possibles.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Ton doré ou argenté"
+    },
+    {
+      "label": "Tailles",
+      "value": "4 grandes tailles adaptées, voir le guide des tailles"
+    },
+    {
+      "label": "Résistant à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résistant au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Hypoallergénique",
+      "value": "Oui"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Mesure ton tour de taille naturelle. Les quatre tailles couvrent 84–102, 102–120, 120–138 et 138–156 cm. Chaque taille comprend une rallonge de 8 cm."
+    },
+    {
+      "question": "Ce bijou résiste-t-il à l’eau ?",
+      "answer": "Oui, l’acier inoxydable doré ou argenté est résistant à l’eau et au ternissement, et hypoallergénique."
+    }
+  ],
+  "metaTitle": "Chaîne de taille grande taille | Bodystrands",
+  "metaDescription": "Chaîne de taille grande taille en acier inoxydable, doré ou argenté, pour tours de taille de 84 à 156 cm. Quatre tailles et rallonge de 8 cm.",
+  "altText": "Chaîne de taille en acier inoxydable doré ou argenté pour grandes tailles",
+  "primaryKeyword": "chaîne de taille grande taille",
+  "secondaryKeywords": [
+    "bijou de corps grande taille",
+    "acier inoxydable",
+    "bijou de plage résistant à l’eau"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "29a7fdfa16eab082"
+}

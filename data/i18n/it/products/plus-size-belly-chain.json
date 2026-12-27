@@ -1,0 +1,63 @@
+{
+  "locale": "it",
+  "name": "Catena da vita taglie curvy",
+  "description": "Una catena da vita pensata per le curve, non semplicemente allungata. Quattro taglie adatte, in acciaio inossidabile color oro o argento.",
+  "fullDescription": "Abbiamo progettato questa catena in modo diverso: non allungando una catena mai pensata per te, ma partendo da misure reali delle taglie curvy. Questa delicata catena da vita in acciaio inossidabile è disponibile in quattro taglie. Anziché allungare una catena a taglia unica fino al limite e sperare che cada bene, scegli una lunghezza pensata fin dall’inizio per posarsi naturalmente sui fianchi. Con il tuo costume preferito in spiaggia o come dettaglio discreto sotto un top corto, questa catena resistente all’ossidazione completa la tua collezione di gioielli per il corpo.\n\nMateriale: Acciaio inossidabile\nFinitura: Color oro o argento\nResistente all’acqua: Sì\nResistente all’ossidazione: Sì\nIpoallergenico: Sì\nChiusura: moschettone sicuro\n\nGuida alle taglie\nPlus 1 — adatta a 84–102 cm (33–40 pollici). lunghezza base 100 cm (39 pollici) + prolunga di 8 cm (3 pollici) = 100–108 cm (39–43 pollici) totali.\nPlus 2 — adatta a 102–120 cm (40–47 pollici). lunghezza base 118 cm (46 pollici) + prolunga di 8 cm (3 pollici) = 118–126 cm (46–50 pollici) totali.\nPlus 3 — adatta a 120–138 cm (47–54 pollici). lunghezza base 136 cm (54 pollici) + prolunga di 8 cm (3 pollici) = 136–144 cm (54–57 pollici) totali.\nPlus 4 — adatta a 138–156 cm (54–61 pollici). lunghezza base 154 cm (61 pollici) + prolunga di 8 cm (3 pollici) = 154–162 cm (61–64 pollici) totali.\n\nMisura la circonferenza della vita naturale e confrontala con gli intervalli riportati.\n\nCura: pulisci delicatamente con un panno morbido dopo ogni utilizzo. Conserva in un contenitore ermetico quando non la indossi.\n\nOgni gioiello è realizzato a mano: non esistono due pezzi identici e possono esserci lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Taglie",
+      "value": "4 taglie curvy, consulta la guida alle taglie"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’ossidazione",
+      "value": "Sì"
+    },
+    {
+      "label": "Ipoallergenico",
+      "value": "Sì"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale taglia scegliere?",
+      "answer": "Misura la vita naturale. Plus 1–4 corrispondono a 84–102, 102–120, 120–138 e 138–156 cm. Ogni taglia comprende una prolunga di 8 cm."
+    },
+    {
+      "question": "Il gioiello è resistente all’acqua?",
+      "answer": "Sì. L’acciaio inossidabile color oro o argento è resistente all’acqua e all’ossidazione, e ipoallergenico."
+    }
+  ],
+  "metaTitle": "Catena da vita taglie curvy | Bodystrands",
+  "metaDescription": "Catena da vita taglie curvy in acciaio inossidabile color oro o argento, resistente all’acqua. Quattro taglie per vita 84–156 cm.",
+  "altText": "Catena da vita taglie curvy in acciaio inossidabile color oro o argento",
+  "primaryKeyword": "catena da vita taglie curvy",
+  "secondaryKeywords": [
+    "gioielli corpo taglie comode",
+    "acciaio inossidabile",
+    "gioiello da spiaggia"
+  ],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "Plus 1": "Plus 1",
+    "Plus 2": "Plus 2",
+    "Plus 3": "Plus 3",
+    "Plus 4": "Plus 4"
+  },
+  "sourceHash": "29a7fdfa16eab082"
+}

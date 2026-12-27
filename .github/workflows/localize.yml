@@ -30,7 +30,7 @@ jobs:
         run: node scripts/localize-content.mjs --max 10
       - name: Validate
         run: node scripts/i18n-tools.mjs validate
-      - name: Commit (no [skip ci]: the new pages must deploy)
+      - name: Commit and push (deliberately without skip-ci so new pages deploy)
         run: |
           git config user.name "Bodystrands Localize Bot"
           git config user.email "storenavaria@gmail.com"

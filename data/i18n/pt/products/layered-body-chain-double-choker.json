@@ -1,0 +1,59 @@
+{
+  "locale": "pt",
+  "name": "Corrente corporal de várias camadas com choker duplo",
+  "description": "Use-a por cima do biquíni na praia ou sobre um top ou vestido no resto do ano. Faço à mão esta delicada corrente corporal, com um choker duplo no pescoço que desce até uma corrente de cintura em várias camadas. Combina colar e corrente de cintura numa só peça, com volume em vez de um único fio plano.",
+  "fullDescription": "Em aço inoxidável em tom dourado ou prateado, resistente à água e ao escurecimento. Pode nadar com ela ou usá-la para sair, sem preocupações com o escurecimento.\n\nGuia de tamanhos\nPescoço: tamanho fixo de 38 cm + extensão de 8 cm\nCintura: comprimento fixo + extensão; o tamanho varia consoante o comprimento da extensão:\nS — extensão de +10 cm\nM — extensão de +14 cm\nL — extensão de +18 cm\nXL — extensão de +23 cm\n\nNota sobre o ajuste: o colar adapta-se à maioria dos pescoços sem alteração. Para a cintura, meça o local onde pretende usar a corrente e escolha o tamanho mais próximo; a extensão permite regular o ajuste.\n\nPor medida: precisa de uma medida específica? Envie-me uma mensagem após a encomenda e farei a corrente à sua medida exata sem custo adicional.\n\nCuidados : Limpe suavemente com um pano macio após cada utilização. Guarde num recipiente hermético quando não estiver a usar a peça.\n\nEnvio : Expedição em 1–2 dias úteis.\n\nCada peça é feita à mão, pelo que não há duas iguais e podem existir pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável em tom dourado ou prateado, resistente à água e ao escurecimento, corrente de elos espelhados de 2 mm"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado, prateado"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho de mosquetão e corrente de extensão, no pescoço e na cintura"
+    },
+    {
+      "label": "Resistência à água e ao suor",
+      "value": "Sim, adequada para água, sol e uso diário"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpe suavemente com um pano macio após cada utilização. Guarde num recipiente hermético quando não estiver a usar a peça."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanho da corrente corporal devo escolher?",
+      "answer": "Meça a cintura no local onde pretende usar a corrente. Escolha S (+10 cm), M (+14 cm), L (+18 cm) ou XL (+23 cm). O choker mede 38 cm, com extensão de 8 cm."
+    },
+    {
+      "question": "Posso encomendar uma corrente corporal por medida?",
+      "answer": "Sim. Envie-me as suas medidas após a encomenda e farei a corrente à sua medida exata sem custo adicional."
+    }
+  ],
+  "metaTitle": "Corrente corporal com choker duplo | Bodystrands",
+  "metaDescription": "Corrente corporal em camadas com choker duplo de aço inoxidável resistente à água, dourado ou prateado. Quatro tamanhos e ajuste gratuito.",
+  "altText": "Corrente corporal em aço inoxidável com choker duplo e corrente de cintura em camadas, dourada ou prateada",
+  "primaryKeyword": "Corrente corporal",
+  "groupLabels": {
+    "Finish": "Cor",
+    "Waist Size": "Tamanho da cintura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "S — +10cm extension": "S — extensão de +10 cm",
+    "M — +14cm extension": "M — extensão de +14 cm",
+    "L — +18cm extension": "L — extensão de +18 cm",
+    "XL — +23cm extension": "XL — extensão de +23 cm"
+  },
+  "sourceHash": "510a015be2c0b795"
+}

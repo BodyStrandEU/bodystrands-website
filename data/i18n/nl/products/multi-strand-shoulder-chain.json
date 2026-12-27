@@ -1,0 +1,56 @@
+{
+  "locale": "nl",
+  "name": "Meerlagige schouderketting",
+  "description": "Een opvallend sieraad voor je schouder. Deze meerlagige armketting valt in golven van de hals naar de bovenarm: elegant, sculpturaal en onvergetelijk bij een strapless jurk of avondkleding.",
+  "fullDescription": "Meerdere fijne kettingen lopen vanaf de hals over de schouder naar de bovenarm en vormen een gelaagde, vallende lijn die vanuit elke hoek prachtig op foto's uitkomt. Ontworpen voor feestelijke gelegenheden, bruidslooks en iedereen die de schouders wil laten spreken.\n\nMet de hand gemaakt van roestvrij staal in goud- of zilverkleur. Verstelbaar: stuur ons na bestelling je maten en we passen de ketting kosteloos aan.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Stijl",
+      "value": "Meerlagige, gedrapeerde schouderketting"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Bruiloft, formele gelegenheid, gala, avond"
+    },
+    {
+      "label": "Op maat",
+      "value": "Stuur na bestelling je maten; we passen de maat gratis aan"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Veeg voorzichtig af met een zachte doek. Bewaar in een luchtdichte doos."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Past deze schouderketting bij een strapless jurk?",
+      "answer": "Ja, de kettingen vallen van de hals over de schouder en bovenarm en passen mooi bij een strapless jurk of bruidslook."
+    },
+    {
+      "question": "Kan ik de schouderketting op maat laten maken?",
+      "answer": "Ja. Stuur ons na je bestelling je maten; we passen de ketting zonder extra kosten aan."
+    }
+  ],
+  "metaTitle": "Meerlagige schouderketting | Bodystrands",
+  "metaDescription": "Handgemaakte schouderketting van roestvrij staal in goud- of zilverkleur, voor bruiloft en gala. Meerlagig, gratis op maat.",
+  "altText": "Meerlagige schouderketting van roestvrij staal in goud- of zilverkleur",
+  "primaryKeyword": "Schouderketting",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "f7f1dbffd22b6336"
+}

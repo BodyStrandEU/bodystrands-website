@@ -1,0 +1,56 @@
+{
+  "locale": "fr",
+  "name": "Collier d’épaule multirangs",
+  "description": "Une parure d’épaule spectaculaire : plusieurs chaînes en cascade relient le cou au haut du bras. Une silhouette structurée et élégante, inoubliable sur une robe bustier ou une tenue de soirée.",
+  "fullDescription": "Plusieurs chaînes délicates traversent l’épaule depuis l’encolure et descendent sur le haut du bras. Elles dessinent une cascade à plusieurs niveaux, photogénique sous tous les angles. Un bijou pensé pour les grandes occasions, les mariages et les tenues qui mettent les épaules en valeur.\n\nFabriqué à la main en acier inoxydable, en ton doré ou argenté. Ajustable : transmettez-nous vos mesures après la commande et nous l’adapterons sans supplément.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Style",
+      "value": "Collier d’épaule en cascade, multirangs"
+    },
+    {
+      "label": "Occasion",
+      "value": "Mariage, cérémonie, bal, soirée"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Communiquez vos mesures après commande : ajustement gratuit"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez délicatement avec un chiffon doux. Rangez dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ce bijou convient-il à une robe bustier ?",
+      "answer": "Oui, ses chaînes descendent de l’encolure sur l’épaule et le haut du bras, idéal pour une robe bustier, une tenue de mariée ou une soirée."
+    },
+    {
+      "question": "Peut-on le faire ajuster ?",
+      "answer": "Oui. Envoyez-nous vos mesures après commande et nous ajusterons la taille sans supplément."
+    }
+  ],
+  "metaTitle": "Collier d’épaule multirangs | Bodystrands",
+  "metaDescription": "Collier d’épaule en acier inoxydable doré ou argenté, chaînes en cascade pour mariage, cérémonie et soirée. Fait main, ajustement gratuit.",
+  "altText": "Collier d’épaule multirangs en acier inoxydable, en ton doré ou argenté",
+  "primaryKeyword": "Collier d’épaule",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "f7f1dbffd22b6336"
+}

@@ -1,0 +1,56 @@
+{
+  "locale": "pt",
+  "name": "Colar de ombro de várias correntes",
+  "description": "Um pormenor marcante para os ombros. Este colar de braço de várias correntes cai em ondas desde o pescoço até à parte superior do braço: escultural, elegante e inesquecível com um vestido sem alças ou um look de noite.",
+  "fullDescription": "Várias correntes delicadas partem do decote, passam pelo ombro e descem pela parte superior do braço. Criam uma cascata em camadas, fotogénica de todos os ângulos. Concebido para cerimónias, casamentos e para quem pretende realçar os ombros.\n\nFeito à mão em aço inoxidável, em tom dourado ou prateado. Ajustável: envie-nos as suas medidas após a encomenda e adaptamos o tamanho sem custo adicional.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Colar de ombro de várias correntes em cascata"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Casamento, cerimónia, baile, noite"
+    },
+    {
+      "label": "Por medida",
+      "value": "Envie-nos as medidas após a encomenda: ajuste sem custo adicional"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpe suavemente com um pano macio. Guarde num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "É adequado para um vestido sem alças?",
+      "answer": "Sim. As correntes caem do decote sobre o ombro e a parte superior do braço, combinando muito bem com vestidos sem alças ou de noiva."
+    },
+    {
+      "question": "É possível ajustar o tamanho?",
+      "answer": "Sim. Envie-nos as suas medidas após a encomenda e adaptamos o tamanho sem custo adicional."
+    }
+  ],
+  "metaTitle": "Colar de ombro de várias correntes | Bodystrands",
+  "metaDescription": "Colar de ombro em aço inoxidável dourado ou prateado, feito à mão. Correntes em cascata para casamento, cerimónia e noite. Ajuste gratuito.",
+  "altText": "Colar de ombro de várias correntes em aço inoxidável em tom dourado ou prateado",
+  "primaryKeyword": "Colar de ombro",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "f7f1dbffd22b6336"
+}

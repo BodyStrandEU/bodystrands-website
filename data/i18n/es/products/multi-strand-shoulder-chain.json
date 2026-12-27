@@ -1,0 +1,56 @@
+{
+  "locale": "es",
+  "name": "Collar de hombro de varias cadenas",
+  "description": "Un detalle espectacular para los hombros. Este collar de brazo de varias cadenas cae en ondas desde el cuello hasta la parte superior del brazo: escultural, elegante e inolvidable con un vestido palabra de honor o un look de noche.",
+  "fullDescription": "Varias cadenas delicadas recorren el escote, pasan sobre el hombro y descienden por la parte superior del brazo. Crean una silueta en cascada que luce preciosa en fotos desde cualquier ángulo. Diseñado para ceremonias, bodas y para quienes quieren destacar los hombros.\n\nHecho a mano en acero inoxidable, en tono dorado o plateado. Ajustable: envíanos tus medidas después del pedido y lo adaptaremos sin coste adicional.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Collar de hombro de varias cadenas en cascada"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Boda, ceremonia, graduación, noche"
+    },
+    {
+      "label": "A medida",
+      "value": "Envíanos tus medidas después del pedido: ajuste sin coste adicional"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpia suavemente con un paño suave. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Queda bien con un vestido palabra de honor?",
+      "answer": "Sí. Las cadenas caen desde el escote sobre el hombro hasta la parte superior del brazo y complementan vestidos sin tirantes y looks de novia."
+    },
+    {
+      "question": "¿Se puede ajustar a mis medidas?",
+      "answer": "Sí. Envíanos tus medidas después de hacer el pedido y ajustaremos la talla sin coste adicional."
+    }
+  ],
+  "metaTitle": "Collar de hombro de varias cadenas | Bodystrands",
+  "metaDescription": "Collar de hombro en acero inoxidable dorado o plateado, hecho a mano. Cadenas en cascada para boda, ceremonia y noche. Ajuste gratuito.",
+  "altText": "Collar de hombro de varias cadenas de acero inoxidable en dorado o plateado",
+  "primaryKeyword": "Collar de hombro",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "f7f1dbffd22b6336"
+}

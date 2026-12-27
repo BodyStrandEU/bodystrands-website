@@ -1,0 +1,59 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps multirangs à double ras-de-cou",
+  "description": "Sur un bikini à la plage ou par-dessus un haut ou une robe le reste de l’année, cette délicate chaîne de corps s’adapte à toutes ces tenues. Je la fabrique à la main : un double ras-de-cou descend jusqu’à une chaîne de taille multirangs. Elle associe collier et bijou de taille en une seule pièce, avec du relief plutôt qu’un fil unique.",
+  "fullDescription": "En acier inoxydable doré ou argenté, résistant à l’eau et au ternissement : nagez avec, portez-la en sortie, sans souci de ternissement.\n\nGuide des tailles\nCou : taille fixe de 38 cm + rallonge de 8 cm\nTaille : longueur fixe + rallonge ; la taille varie selon la longueur de la rallonge :\nS — rallonge +10 cm\nM — rallonge +14 cm\nL — rallonge +18 cm\nXL — rallonge +23 cm\n\nConseil de coupe : le collier convient à la plupart des cous sans modification. Pour la taille, mesurez l’endroit où vous souhaitez porter la chaîne et choisissez la taille la plus proche ; la rallonge permet d’ajuster la longueur.\n\nSur mesure : besoin de dimensions précises ? Envoyez-moi vos mesures après commande et je fabriquerai la chaîne à votre taille exacte sans supplément.\n\nEntretien : Essuyez délicatement avec un chiffon doux après chaque utilisation. Rangez dans un contenant hermétique lorsque vous ne portez pas le bijou.\n\nExpédition : Expédition sous 1 à 2 jours ouvrés.\n\nChaque pièce est fabriquée à la main. Aucune n’est parfaitement identique et de légères variations sont possibles.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré ou argenté résistant à l’eau et au ternissement, chaîne à maillons miroir de 2 mm"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré, argenté"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton et chaîne de rallonge au cou et à la taille"
+    },
+    {
+      "label": "Résistance à l’eau et à la transpiration",
+      "value": "Oui, pour l’eau, le soleil et le port quotidien"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez délicatement avec un chiffon doux après chaque utilisation. Rangez dans un contenant hermétique lorsque vous ne portez pas le bijou."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir pour la chaîne de corps ?",
+      "answer": "Mesurez votre taille à l’endroit où vous souhaitez porter le bijou. Choisissez parmi S (+10 cm), M (+14 cm), L (+18 cm) et XL (+23 cm). Le ras-de-cou mesure 38 cm avec une rallonge de 8 cm."
+    },
+    {
+      "question": "Peut-on faire adapter cette chaîne de corps sur mesure ?",
+      "answer": "Oui, communiquez-moi vos mesures après commande et je la fabriquerai à vos dimensions sans supplément."
+    }
+  ],
+  "metaTitle": "Chaîne de corps à double ras-de-cou | Bodystrands",
+  "metaDescription": "Chaîne de corps à double ras-de-cou et chaîne de taille multirangs en acier inoxydable doré ou argenté, résistante à l’eau. Sur mesure sans supplément.",
+  "altText": "Chaîne de corps en acier inoxydable à double ras-de-cou et chaîne de taille multirangs, doré ou argenté",
+  "primaryKeyword": "Chaîne de corps",
+  "groupLabels": {
+    "Finish": "Couleur",
+    "Waist Size": "Tour de taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "S — +10cm extension": "S — rallonge +10 cm",
+    "M — +14cm extension": "M — rallonge +14 cm",
+    "L — +18cm extension": "L — rallonge +18 cm",
+    "XL — +23cm extension": "XL — rallonge +23 cm"
+  },
+  "sourceHash": "510a015be2c0b795"
+}

@@ -1,0 +1,59 @@
+{
+  "locale": "es",
+  "name": "Cadena corporal multicapa con doble gargantilla",
+  "description": "Llévala sobre el bikini en la playa o sobre un top o vestido el resto del año. Elaboro a mano esta delicada cadena corporal con una doble gargantilla que desciende a una cadena de cintura de varias capas. Así combina en una sola pieza collar y cadena de cintura, con volumen en lugar de un único hilo plano.",
+  "fullDescription": "Fabricada en acero inoxidable en tono dorado o plateado, resistente al agua y al deslustre. Puedes nadar con ella o llevarla al salir, sin preocuparte de que se desluzca.\n\nGuía de tallas\nCuello: talla fija, 38 cm + extensión de 8 cm\nCintura: longitud fija + extensión; la talla depende de la longitud de la extensión:\nS — extensión de +10 cm\nM — extensión de +14 cm\nL — extensión de +18 cm\nXL — extensión de +23 cm\n\nConsejo de ajuste: el collar se adapta a la mayoría de los cuellos sin modificarlo. Para la cintura, mide donde quieras llevar la cadena y elige la talla más cercana; la extensión permite ajustar el largo.\n\nA medida: ¿necesitas una medida concreta? Escríbeme después de hacer el pedido y elaboraré la cadena a tu medida exacta sin coste adicional.\n\nCuidados : Limpia suavemente con un paño suave después de cada uso. Guarda en un recipiente hermético cuando no la lleves.\n\nEnvío : Envío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que no hay dos idénticas y puede haber pequeñas variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado o plateado, resistente al agua y al deslustre, cadena de eslabones espejo de 2 mm"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado, plateado"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón y cadena extensora, tanto en el cuello como en la cintura"
+    },
+    {
+      "label": "Resistencia al agua y al sudor",
+      "value": "Sí, apta para el agua, el sol y el uso diario"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpia suavemente con un paño suave después de cada uso. Guarda en un recipiente hermético cuando no la lleves."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla de cadena corporal debo elegir?",
+      "answer": "Mide el contorno de cintura en el punto donde quieras llevarla. Elige S (+10 cm), M (+14 cm), L (+18 cm) o XL (+23 cm). La gargantilla mide 38 cm con una extensión de 8 cm."
+    },
+    {
+      "question": "¿Se puede hacer la cadena corporal a medida?",
+      "answer": "Sí. Envíame tus medidas después de hacer el pedido y elaboraré la cadena a tu talla exacta sin coste adicional."
+    }
+  ],
+  "metaTitle": "Cadena corporal con doble gargantilla | Bodystrands",
+  "metaDescription": "Cadena corporal multicapa con doble gargantilla de acero inoxidable resistente al agua, dorada o plateada. Cuatro tallas, ajuste a medida gratuito.",
+  "altText": "Cadena corporal de acero inoxidable con doble gargantilla y cadena de cintura multicapa, en dorado o plateado",
+  "primaryKeyword": "Cadena corporal",
+  "groupLabels": {
+    "Finish": "Color",
+    "Waist Size": "Talla de cintura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "S — +10cm extension": "S — extensión de +10 cm",
+    "M — +14cm extension": "M — extensión de +14 cm",
+    "L — +18cm extension": "L — extensión de +18 cm",
+    "XL — +23cm extension": "XL — extensión de +23 cm"
+  },
+  "sourceHash": "510a015be2c0b795"
+}

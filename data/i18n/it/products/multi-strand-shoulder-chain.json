@@ -1,0 +1,56 @@
+{
+  "locale": "it",
+  "name": "Collana da spalla a più fili",
+  "description": "Un dettaglio scenografico per la spalla. Questa collana a più fili scende a onde dal collo alla parte superiore del braccio: scultorea, elegante e indimenticabile con un abito senza spalline o da sera.",
+  "fullDescription": "Più catenine delicate partono dalla scollatura, attraversano la spalla e scendono sulla parte superiore del braccio, creando una cascata a più livelli, fotogenica da ogni angolazione. Pensata per cerimonie, look da sposa e per chi desidera valorizzare le spalle.\n\nRealizzata a mano in acciaio inossidabile, nelle tonalità oro o argento. Regolabile: inviaci le misure dopo l’ordine e la adatteremo senza costi aggiuntivi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile"
+    },
+    {
+      "label": "Colori",
+      "value": "Tonalità oro o argento"
+    },
+    {
+      "label": "Stile",
+      "value": "Collana da spalla drappeggiata a più fili"
+    },
+    {
+      "label": "Occasione",
+      "value": "Matrimonio, cerimonia, ballo, sera"
+    },
+    {
+      "label": "Su misura",
+      "value": "Inviaci le misure dopo l’ordine: adattamento gratuito"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "È adatta a un abito senza spalline?",
+      "answer": "Sì. Le catenine scendono dalla scollatura lungo la spalla e la parte superiore del braccio, perfette con abiti senza spalline o da sposa."
+    },
+    {
+      "question": "Si può adattare alle mie misure?",
+      "answer": "Sì. Inviaci le misure dopo aver ordinato: adegueremo la taglia senza costi aggiuntivi."
+    }
+  ],
+  "metaTitle": "Collana da spalla a più fili | Bodystrands",
+  "metaDescription": "Collana da spalla a cascata in acciaio inossidabile, dorata o argentata. Fatta a mano per matrimonio e cerimonia, adattamento gratuito.",
+  "altText": "Collana da spalla a più fili in acciaio inossidabile color oro o argento",
+  "primaryKeyword": "Collana da spalla",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "f7f1dbffd22b6336"
+}

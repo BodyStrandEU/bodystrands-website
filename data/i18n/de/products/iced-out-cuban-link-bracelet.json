@@ -1,0 +1,71 @@
+{
+  "locale": "de",
+  "name": "Iced-Out Panzerarmband",
+  "description": "Markantes 12 mm breites Panzerarmband aus Edelstahl mit klaren Schmucksteinen und Kastenverschluss. Gold- oder silberfarben für einen ausdrucksstarken Streetwear-Look.",
+  "fullDescription": "Breite, polierte Panzerkettenglieder aus Edelstahl mit klaren Schmucksteinen und einem rechteckigen Kastenverschluss mit seitlichen Sicherungen. Wähle Gold- oder Silberfarbe. Ein auffälliges Geschenk für Herren und alle, die kräftige Ketten mögen.\n\nDetails: Feste Länge 20 cm (7,87 Zoll), Breite 12 mm (0,47 Zoll), Gewicht ca. 36 g. Enthält ein Armband in der gewählten Farbe.\n\nPassform: Besonders für größere Handgelenke geeignet. Miss deinen Handgelenkumfang und plane etwas Bewegungsfreiheit ein. Nicht verstellbar.\n\nPflege: Mit einem weichen Tuch abwischen; aggressive Chemikalien und längeres Einweichen vermeiden.\n\nFotohinweis: Einige Stylingbilder sind KI-unterstützt; Originalfotos sind enthalten.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl mit klaren Schmucksteinen"
+    },
+    {
+      "label": "Farbe",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Kettenart",
+      "value": "Panzerkette (Cuban Link)"
+    },
+    {
+      "label": "Länge",
+      "value": "20 cm (7,87 Zoll), feste Länge"
+    },
+    {
+      "label": "Breite",
+      "value": "12 mm (0,47 Zoll)"
+    },
+    {
+      "label": "Gewicht",
+      "value": "Ca. 36 g"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Kastenverschluss mit seitlichen Sicherungen"
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit weichem Tuch abwischen; aggressive Chemikalien und längeres Einweichen vermeiden."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist das Armband verstellbar?",
+      "answer": "Nein, es hat eine feste Länge von 20 cm. Miss dein Handgelenk mit etwas Spielraum."
+    },
+    {
+      "question": "Welche Farben stehen zur Wahl?",
+      "answer": "Goldfarben oder silberfarben, jeweils mit klaren Schmucksteinen."
+    }
+  ],
+  "metaTitle": "Iced-Out Panzerarmband Herren 12 mm | Bodystrands",
+  "metaDescription": "12 mm breites Herren-Panzerarmband aus Edelstahl mit klaren Steinen, 20 cm lang, in Gold- oder Silberfarbe. Kastenverschluss.",
+  "altText": "Gold- und silberfarbenes Panzerarmband mit klaren Schmucksteinen und Kastenverschluss",
+  "primaryKeyword": "Panzerarmband Herren",
+  "secondaryKeywords": [
+    "Iced Out Armband",
+    "Cuban Link Armband",
+    "Edelstahl Armband Herren"
+  ],
+  "groupLabels": {
+    "Finish": "Farbe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "4ae7c936cfc41072"
+}

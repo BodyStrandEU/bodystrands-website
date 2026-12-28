@@ -14595,5 +14595,117 @@
     "giftTags": [
       "confirmation"
     ]
+  },
+  {
+    "id": "iced-out-cuban-link-bracelet",
+    "name": "Iced Out Cuban Link Bracelet",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Bracelets",
+    "description": "A bold 12 mm Cuban link bracelet in stainless steel, with clear stone-set links and a box clasp. Choose gold or silver tone for a substantial streetwear look.",
+    "fullDescription": "Make a statement with this iced-out Cuban link bracelet. Chunky, polished stainless steel links with clear decorative stones give it a bold streetwear look, with a rectangular box clasp and side safety catches. Choose gold tone or silver tone. A striking gift for him or anyone who prefers a substantial chain.\n\nProduct Details\nStainless steel with clear decorative stones. Fixed length 20 cm (7.87 in), width 12 mm (0.47 in), approximately 36 g. Includes one bracelet in your chosen finish.\n\nSize & Fit\nBest suited to larger wrists. Measure your wrist and allow room for comfortable movement before ordering. The bracelet has a fixed length and is not adjustable.\n\nCare Instructions\nWipe gently with a soft cloth. Avoid harsh chemicals and prolonged soaking to protect the stones and finish.\n\nPhoto note: some styling images are AI-assisted; original product photographs are included.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel with clear decorative stones"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold tone or silver tone"
+      },
+      {
+        "label": "Chain style",
+        "value": "Cuban curb link"
+      },
+      {
+        "label": "Length",
+        "value": "20 cm (7.87 in), fixed length"
+      },
+      {
+        "label": "Width",
+        "value": "12 mm (0.47 in)"
+      },
+      {
+        "label": "Weight",
+        "value": "Approximately 36 g"
+      },
+      {
+        "label": "Closure",
+        "value": "Box clasp with side safety catches"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe gently with a soft cloth; avoid harsh chemicals and prolonged soaking."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "tags": [
+      "iced out bracelet",
+      "mens cuban chain",
+      "gold curb bracelet",
+      "silver link jewelry",
+      "hip hop accessories",
+      "chunky wrist chain",
+      "mens streetwear",
+      "stainless steel gift",
+      "gift for boyfriend",
+      "bling jewelry",
+      "box clasp bracelet",
+      "statement accessory",
+      "large wrist jewelry"
+    ],
+    "images": [
+      "/images/products/iced-cuban-01-gold-wrist-hero.webp"
+    ],
+    "gallery": [
+      "/images/products/iced-cuban-01-gold-wrist-hero.webp",
+      "/images/products/iced-cuban-02-gold-studio.webp",
+      "/images/products/iced-cuban-03-silver-wrist.webp",
+      "/images/products/iced-cuban-04-silver-studio.webp",
+      "/images/products/iced-cuban-05-two-finishes.webp",
+      "/images/products/iced-cuban-06-size-guide.webp",
+      "/images/products/iced-cuban-07-link-and-clasp-details.webp",
+      "/images/products/iced-cuban-08-real-gold-presentation.webp",
+      "/images/products/iced-cuban-09-real-gold-closeup.webp",
+      "/images/products/iced-cuban-10-real-silver-closeup.webp"
+    ],
+    "variants": [
+      "Gold Tone",
+      "Silver Tone"
+    ],
+    "variantGroups": [
+      {
+        "label": "Finish",
+        "options": [
+          "Gold Tone",
+          "Silver Tone"
+        ]
+      }
+    ],
+    "variantHeroes": {
+      "Gold Tone": "/images/products/iced-cuban-01-gold-wrist-hero.webp",
+      "Silver Tone": "/images/products/iced-cuban-03-silver-wrist.webp"
+    },
+    "infographicImages": [
+      "/images/products/iced-cuban-05-two-finishes.webp",
+      "/images/products/iced-cuban-06-size-guide.webp",
+      "/images/products/iced-cuban-07-link-and-clasp-details.webp"
+    ],
+    "sizeGuideImage": "/images/products/iced-cuban-06-size-guide.webp",
+    "featured": false,
+    "active": true,
+    "audience": "men",
+    "material": "Stainless steel with clear decorative stones",
+    "relatedIds": [
+      "cuban-chain-bracelet",
+      "black-lava-stone-cross-bracelet",
+      "curb-chain-cross-necklace",
+      "gold-beaded-cross-bracelet"
+    ],
+    "altText": "Men's 12 mm iced out Cuban link bracelet with clear stones and box clasp, gold and silver tone stainless steel",
+    "dateAdded": "2026-12-27T22:21:29-05:00"
   }
 ]

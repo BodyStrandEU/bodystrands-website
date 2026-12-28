@@ -1,0 +1,71 @@
+{
+  "locale": "pt",
+  "name": "Pulseira de malha cubana iced out",
+  "description": "Pulseira de malha cubana de 12 mm em aço inoxidável, com pedras decorativas transparentes e fecho de caixa. Tom dourado ou prateado.",
+  "fullDescription": "Elos largos e polidos de malha cubana em aço inoxidável, adornados com pedras decorativas transparentes, com fecho de caixa retangular e travas laterais. Escolhe o tom dourado ou prateado. Um presente marcante para homem ou para quem prefere correntes robustas.\n\nDetalhes: comprimento fixo de 20 cm (7,87 polegadas), largura 12 mm (0,47 polegadas), peso aproximado 36 g. Inclui uma pulseira no acabamento escolhido.\n\nTamanho: especialmente adequada a pulsos maiores. Mede o pulso e deixa alguma folga para maior conforto. Não ajustável.\n\nCuidados: limpa com um pano macio; evita produtos químicos agressivos e imersão prolongada.\n\nNota sobre as fotos: algumas imagens de estilo têm assistência de IA; estão incluídas fotografias originais.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável com pedras decorativas transparentes"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Tom dourado ou prateado"
+    },
+    {
+      "label": "Tipo de malha",
+      "value": "Malha cubana (grumet)"
+    },
+    {
+      "label": "Comprimento",
+      "value": "20 cm (7,87 polegadas), comprimento fixo"
+    },
+    {
+      "label": "Largura",
+      "value": "12 mm (0,47 polegadas)"
+    },
+    {
+      "label": "Peso",
+      "value": "Cerca de 36 g"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho de caixa com travas laterais"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar com pano macio; evitar produtos químicos agressivos e imersão prolongada."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "A pulseira é ajustável?",
+      "answer": "Não, tem comprimento fixo de 20 cm. Mede o pulso e deixa alguma folga."
+    },
+    {
+      "question": "Que acabamentos estão disponíveis?",
+      "answer": "Tom dourado ou prateado, ambos com pedras decorativas transparentes."
+    }
+  ],
+  "metaTitle": "Pulseira homem malha cubana 12 mm | Bodystrands",
+  "metaDescription": "Pulseira de malha cubana em aço inoxidável, pedras transparentes, 20 cm de comprimento e 12 mm de largura. Tom dourado ou prateado, fecho de caixa.",
+  "altText": "Pulseira de malha cubana com pedras transparentes e fecho de caixa, tom dourado ou prateado",
+  "primaryKeyword": "pulseira malha cubana homem",
+  "secondaryKeywords": [
+    "pulseira iced out",
+    "pulseira aço inoxidável homem",
+    "pulseira grumet"
+  ],
+  "groupLabels": {
+    "Finish": "Acabamento"
+  },
+  "optionLabels": {
+    "Gold Tone": "Tom dourado",
+    "Silver Tone": "Tom prateado"
+  },
+  "sourceHash": "4ae7c936cfc41072"
+}

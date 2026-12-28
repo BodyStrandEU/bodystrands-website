@@ -1,0 +1,71 @@
+{
+  "locale": "es",
+  "name": "Pulsera cubana iced out",
+  "description": "Pulsera de eslabones cubanos de 12 mm en acero inoxidable, con piedras decorativas transparentes y cierre de caja. Tono dorado o plateado.",
+  "fullDescription": "Eslabones cubanos anchos y pulidos de acero inoxidable con piedras decorativas transparentes, cierre de caja rectangular y seguros laterales. Elige el acabado dorado o plateado. Un regalo llamativo para hombre o para quien prefiera cadenas de tamaño contundente.\n\nDetalles: longitud fija de 20 cm (7,87 pulgadas), ancho 12 mm (0,47 pulgadas), peso aproximado 36 g. Incluye una pulsera en el tono seleccionado.\n\nTalla: indicada especialmente para muñecas grandes. Mide tu muñeca y deja holgura para mayor comodidad. No es ajustable.\n\nCuidados: limpia con un paño suave; evita productos químicos agresivos y el remojo prolongado.\n\nNota de las fotos: algunas imágenes de estilismo están asistidas por IA; se incluyen fotografías originales.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable con piedras decorativas transparentes"
+    },
+    {
+      "label": "Acabado",
+      "value": "Tono dorado o plateado"
+    },
+    {
+      "label": "Tipo de cadena",
+      "value": "Eslabones cubanos de barbada"
+    },
+    {
+      "label": "Longitud",
+      "value": "20 cm (7,87 pulgadas), longitud fija"
+    },
+    {
+      "label": "Anchura",
+      "value": "12 mm (0,47 pulgadas)"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 36 g"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de caja con seguros laterales"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar con paño suave; evitar productos químicos agresivos y el remojo prolongado."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿La pulsera es ajustable?",
+      "answer": "No, su longitud es fija: 20 cm. Mide tu muñeca y deja algo de holgura."
+    },
+    {
+      "question": "¿Qué acabados se ofrecen?",
+      "answer": "Tono dorado o plateado, ambos con piedras decorativas transparentes."
+    }
+  ],
+  "metaTitle": "Pulsera cubana hombre 12 mm iced out | Bodystrands",
+  "metaDescription": "Pulsera cubana de acero inoxidable para hombre, piedras transparentes, 20 cm y 12 mm de ancho. Tono dorado o plateado, cierre de caja.",
+  "altText": "Pulsera cubana con piedras transparentes y cierre de caja, acabado dorado o plateado",
+  "primaryKeyword": "pulsera cubana hombre",
+  "secondaryKeywords": [
+    "pulsera iced out",
+    "pulsera acero inoxidable hombre",
+    "pulsera hip hop"
+  ],
+  "groupLabels": {
+    "Finish": "Acabado"
+  },
+  "optionLabels": {
+    "Gold Tone": "Tono dorado",
+    "Silver Tone": "Tono plateado"
+  },
+  "sourceHash": "4ae7c936cfc41072"
+}

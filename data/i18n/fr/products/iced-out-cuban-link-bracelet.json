@@ -1,0 +1,71 @@
+{
+  "locale": "fr",
+  "name": "Bracelet gourmette Cuban Link serti",
+  "description": "Bracelet gourmette de 12 mm en acier inoxydable, orné de pierres décoratives transparentes et d’un fermoir boîte. Finition dorée ou argentée.",
+  "fullDescription": "Des maillons Cuban Link larges et polis en acier inoxydable, ornés de pierres décoratives transparentes, avec un fermoir boîte rectangulaire et des sécurités latérales. Choisissez la finition dorée ou argentée. Un cadeau de caractère pour homme ou pour toute personne qui aime les chaînes imposantes.\n\nDétails : longueur fixe de 20 cm (7,87 po), largeur 12 mm (0,47 po), poids environ 36 g. Un bracelet dans la finition choisie.\n\nTaille : convient surtout aux poignets plus larges. Mesurez votre poignet et prévoyez un peu d’aisance. Non ajustable.\n\nEntretien : essuyez avec un chiffon doux ; évitez les produits chimiques agressifs et l’immersion prolongée.\n\nNote photo : certaines images de mise en situation sont assistées par IA ; des photographies originales sont incluses.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable et pierres décoratives transparentes"
+    },
+    {
+      "label": "Finition",
+      "value": "Dorée ou argentée"
+    },
+    {
+      "label": "Type de chaîne",
+      "value": "Maille gourmette Cuban Link"
+    },
+    {
+      "label": "Longueur",
+      "value": "20 cm (7,87 po), longueur fixe"
+    },
+    {
+      "label": "Largeur",
+      "value": "12 mm (0,47 po)"
+    },
+    {
+      "label": "Poids",
+      "value": "Environ 36 g"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir boîte avec sécurités latérales"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer avec un chiffon doux ; éviter les produits agressifs et l’immersion prolongée."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La taille est-elle réglable ?",
+      "answer": "Non, la longueur est fixe : 20 cm. Mesurez votre poignet en prévoyant un peu d’aisance."
+    },
+    {
+      "question": "Quelles finitions sont proposées ?",
+      "answer": "Dorée ou argentée, chacune ornée de pierres transparentes."
+    }
+  ],
+  "metaTitle": "Bracelet gourmette homme 12 mm serti | Bodystrands",
+  "metaDescription": "Bracelet Cuban Link homme en acier inoxydable, pierres transparentes, 20 cm, largeur 12 mm. Finition dorée ou argentée, fermoir boîte.",
+  "altText": "Bracelet gourmette Cuban Link à pierres transparentes et fermoir boîte, finition dorée ou argentée",
+  "primaryKeyword": "bracelet gourmette homme",
+  "secondaryKeywords": [
+    "bracelet Cuban Link",
+    "bracelet acier inoxydable homme",
+    "bracelet hip hop"
+  ],
+  "groupLabels": {
+    "Finish": "Finition"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorée",
+    "Silver Tone": "Argentée"
+  },
+  "sourceHash": "4ae7c936cfc41072"
+}

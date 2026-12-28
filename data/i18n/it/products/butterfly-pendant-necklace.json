@@ -1,0 +1,61 @@
+{
+  "locale": "it",
+  "name": "Collana con farfalla",
+  "description": "Un ciondolo a farfalla inciso nei dettagli su una catenina dorata, da indossare da solo ogni giorno o con altre collane.",
+  "fullDescription": "Un ciondolo a farfalla ricco di dettagli su una catenina dorata. Questo gioiello unisex è adatto a chiunque: indossalo da solo ogni giorno o abbinalo ad altre collane. L’acciaio inossidabile resiste all’acqua e all’uso quotidiano senza annerirsi.\n\nCatenina base di 55 cm (21,7 pollici) con prolunga di 6 cm (2,4 pollici), regolabile da 55 a 61 cm (21,7–24 pollici).\n\nLunghezza su misura: la preferisci più lunga o più corta? Scrivici dopo l’ordine e la adatteremo per te.\n\nCura\nPulisci delicatamente con un panno morbido dopo ogni utilizzo. Riponi in un contenitore ermetico quando non la indossi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile dorato"
+    },
+    {
+      "label": "Catenina",
+      "value": "Catenina in acciaio inox da 1,5 mm, leggera e resistente all’annerimento"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "ciondolo a farfalla inciso nei dettagli, impermeabile e ipoallergenico"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura a moschettone"
+    },
+    {
+      "label": "Lunghezza",
+      "value": "55 cm (21,7 pollici) + prolunga di 6 cm (2,4 pollici), regolabile 55–61 cm (21,7–24 pollici)"
+    },
+    {
+      "label": "Finitura",
+      "value": "Resistente all’acqua e all’annerimento"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido. Riponi in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto è lunga la collana?",
+      "answer": "La catenina è regolabile da 55 a 61 cm e ha una chiusura a moschettone."
+    },
+    {
+      "question": "Posso richiedere un’altra lunghezza?",
+      "answer": "Sì, scrivici dopo l’ordine se desideri una collana più lunga o più corta."
+    }
+  ],
+  "metaTitle": "Collana farfalla in acciaio inox dorato | Bodystrands",
+  "metaDescription": "Collana farfalla in acciaio inox dorato con ciondolo inciso, regolabile da 55 a 61 cm. Da indossare sola o con altre collane.",
+  "altText": "Catenina in acciaio inox dorato con ciondolo a farfalla inciso",
+  "primaryKeyword": "collana farfalla",
+  "secondaryKeywords": [
+    "ciondolo farfalla dorato",
+    "gioiello farfalla acciaio inox"
+  ],
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "49c80703016e8e78"
+}

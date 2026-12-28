@@ -1,0 +1,61 @@
+{
+  "locale": "es",
+  "name": "Collar de mariposa",
+  "description": "Un colgante de mariposa con grabado detallado en una fina cadena dorada, para llevar solo a diario o combinar con otros collares.",
+  "fullDescription": "Un colgante de mariposa lleno de detalles en una fina cadena dorada. Esta joya unisex está pensada para cualquier persona. Llévala sola a diario o combínala con otros collares. Su acero inoxidable resiste el agua y el uso diario sin perder el brillo.\n\nCadena base de 55 cm (21,7 pulgadas) con extensor de 6 cm (2,4 pulgadas), ajustable de 55 a 61 cm (21,7 a 24 pulgadas).\n\nLongitud personalizada: ¿la prefieres más larga o más corta? Escríbenos después de hacer el pedido y la ajustaremos.\n\nCuidados\nLimpia con suavidad usando un paño blando después de cada uso. Guarda en un recipiente hermético cuando no la lleves.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado"
+    },
+    {
+      "label": "Cadena",
+      "value": "Cadena de acero inoxidable de 1,5 mm, ligera y resistente a la pérdida de brillo"
+    },
+    {
+      "label": "Colgante",
+      "value": "colgante de mariposa con grabado detallado, impermeable e hipoalergénico"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón"
+    },
+    {
+      "label": "Longitud",
+      "value": "55 cm (21,7 pulgadas) + extensor de 6 cm (2,4 pulgadas), ajustable de 55 a 61 cm (21,7 a 24 pulgadas)"
+    },
+    {
+      "label": "Acabado",
+      "value": "Resistente al agua y a la pérdida de brillo"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpia suavemente con un paño blando. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto mide el collar?",
+      "answer": "La cadena es ajustable de 55 a 61 cm y tiene cierre de mosquetón."
+    },
+    {
+      "question": "¿Puedo pedir otra longitud?",
+      "answer": "Sí, escríbenos después de hacer el pedido si necesitas una cadena más larga o más corta."
+    }
+  ],
+  "metaTitle": "Collar mariposa de acero inoxidable dorado | Bodystrands",
+  "metaDescription": "Collar de mariposa grabada en acero inoxidable dorado, ajustable de 55 a 61 cm. Llévalo a diario solo o combinado.",
+  "altText": "Cadena de acero inoxidable dorado con colgante de mariposa grabado",
+  "primaryKeyword": "collar mariposa",
+  "secondaryKeywords": [
+    "colgante mariposa dorado",
+    "joya mariposa acero inoxidable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "49c80703016e8e78"
+}

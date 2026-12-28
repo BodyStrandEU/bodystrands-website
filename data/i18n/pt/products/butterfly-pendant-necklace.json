@@ -1,0 +1,61 @@
+{
+  "locale": "pt",
+  "name": "Colar com borboleta",
+  "description": "Um pendente de borboleta com gravação detalhada numa corrente fina dourada, para usar sozinho no dia a dia ou com outros colares.",
+  "fullDescription": "Um pendente de borboleta rico em detalhes numa corrente fina dourada. É uma peça unissexo, pensada para qualquer pessoa: usa-a sozinha no dia a dia ou combina-a com outros colares. O aço inoxidável resiste à água e ao uso diário sem perder o brilho.\n\nCorrente base de 55 cm (21,7 polegadas), com extensão de 6 cm (2,4 polegadas), ajustável de 55 a 61 cm (21,7 a 24 polegadas).\n\nComprimento à medida: preferes uma corrente mais comprida ou mais curta? Envia-nos uma mensagem após encomenda e ajustamo-la para ti.\n\nCuidados\nLimpa suavemente com um pano macio após cada utilização. Guarda num recipiente hermético quando não estiveres a usar a peça.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado"
+    },
+    {
+      "label": "Corrente",
+      "value": "Corrente de aço inoxidável de 1,5 mm, leve e resistente à perda de brilho"
+    },
+    {
+      "label": "Pendente",
+      "value": "pendente de borboleta com gravação detalhada, à prova de água e hipoalergénico"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho de mosquetão"
+    },
+    {
+      "label": "Comprimento",
+      "value": "55 cm (21,7 polegadas) + extensão de 6 cm (2,4 polegadas), ajustável 55–61 cm (21,7–24 polegadas)"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Resistente à água e à perda de brilho"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qual é o comprimento do colar?",
+      "answer": "A corrente é ajustável de 55 a 61 cm e tem fecho de mosquetão."
+    },
+    {
+      "question": "Posso pedir outro comprimento?",
+      "answer": "Sim, envia-nos uma mensagem depois de encomendar se precisares de uma corrente mais comprida ou mais curta."
+    }
+  ],
+  "metaTitle": "Colar borboleta em aço inoxidável dourado | Bodystrands",
+  "metaDescription": "Colar de borboleta gravada em aço inoxidável dourado, ajustável de 55 a 61 cm. Usa sozinho ou combina com outros colares.",
+  "altText": "Corrente de aço inoxidável dourado com pendente de borboleta gravado",
+  "primaryKeyword": "colar borboleta",
+  "secondaryKeywords": [
+    "pendente borboleta dourado",
+    "joia borboleta aço inoxidável"
+  ],
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "49c80703016e8e78"
+}

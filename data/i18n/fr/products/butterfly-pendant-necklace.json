@@ -1,0 +1,61 @@
+{
+  "locale": "fr",
+  "name": "Collier papillon",
+  "description": "Un pendentif papillon finement gravé sur une chaîne dorée, à porter seul au quotidien ou en superposition.",
+  "fullDescription": "Un pendentif papillon détaillé sur une chaîne fine dorée. Ce bijou mixte se porte seul au quotidien ou en accumulation avec d’autres colliers. En acier inoxydable, il résiste à l’eau et à l’usure quotidienne sans ternir.\n\nChaîne de 55 cm (21,7 pouces) avec extension de 6 cm (2,4 pouces), réglable de 55 à 61 cm (21,7 à 24 pouces).\n\nLongueur sur mesure : vous souhaitez une chaîne plus longue ou plus courte ? Contactez-nous après votre commande pour que nous l’ajustions.\n\nEntretien\nEssuyer doucement avec un chiffon doux après chaque utilisation. Ranger dans une boîte hermétique entre les utilisations.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré"
+    },
+    {
+      "label": "Chaîne",
+      "value": "Chaîne en acier inoxydable de 1,5 mm, légère et résistante au ternissement"
+    },
+    {
+      "label": "Pendentif",
+      "value": "pendentif papillon finement gravé, résistant à l’eau et hypoallergénique"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton"
+    },
+    {
+      "label": "Longueur",
+      "value": "55 cm (21,7 pouces) + extension de 6 cm (2,4 pouces), réglable de 55 à 61 cm (21,7 à 24 pouces)"
+    },
+    {
+      "label": "Finition",
+      "value": "Résistant à l’eau et au ternissement"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer doucement avec un chiffon doux. Ranger dans une boîte hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle est la longueur du collier ?",
+      "answer": "La chaîne se règle de 55 à 61 cm et se ferme par un mousqueton."
+    },
+    {
+      "question": "Puis-je demander une autre longueur ?",
+      "answer": "Oui, contactez-nous après votre commande pour une longueur personnalisée."
+    }
+  ],
+  "metaTitle": "Collier papillon doré en acier inoxydable | Bodystrands",
+  "metaDescription": "Collier papillon gravé en acier inoxydable doré, réglable de 55 à 61 cm. Un bijou léger à porter seul ou en superposition.",
+  "altText": "Chaîne en acier inoxydable doré avec pendentif papillon gravé",
+  "primaryKeyword": "collier papillon",
+  "secondaryKeywords": [
+    "pendentif papillon doré",
+    "bijou papillon acier inoxydable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "49c80703016e8e78"
+}

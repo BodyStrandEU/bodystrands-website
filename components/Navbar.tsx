@@ -92,6 +92,13 @@ export default function Navbar() {
     return () => document.removeEventListener("mousedown", handleClick);
   }, []);
 
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const closeOnDesktop = () => { if (desktop.matches) setMenuOpen(false); };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
+
   const giftLinks = [
     { href: "/gifts#under-25", label: "Under €25" },
     { href: "/gifts#under-40", label: "Under €40" },
@@ -160,14 +167,14 @@ export default function Navbar() {
           scrolled ? "bg-[#FDF9F7]/95 backdrop-blur-sm shadow-sm" : "bg-transparent"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-6 md:px-10 h-20 md:h-24 flex items-center justify-between gap-6">
+        <div className="max-w-7xl mx-auto px-2 min-[350px]:px-3 sm:px-6 lg:px-6 2xl:px-10 h-20 md:h-24 flex items-center justify-between gap-2 sm:gap-4 lg:gap-3">
           <Link href="/" className="flex-shrink-0 outline-none">
             <Image
               src="/images/logo.png"
               alt="Bodystrands"
               width={1802}
               height={169}
-              className={`h-4 md:h-3.5 w-auto object-contain transition-all duration-300 ${
+              className={`h-2.5 min-[350px]:h-3 min-[380px]:h-3.5 sm:h-4 lg:h-3.5 w-auto object-contain transition-all duration-300 ${
                 scrolled ? "" : "[filter:drop-shadow(0_1px_6px_rgba(0,0,0,0.55))]"
               }`}
               priority
@@ -175,9 +182,9 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-6 lg:gap-8">
+          <nav className="hidden lg:flex flex-1 min-w-0 flex-wrap justify-center items-center gap-x-3 gap-y-2 xl:gap-x-4 2xl:gap-x-6">
             {/* Shop with dropdown */}
-            <div ref={dropdownRef} className="relative">
+            <div ref={dropdownRef} className="relative shrink-0">
               <button
                 onClick={() => setShopOpen(!shopOpen)}
                 className={`flex items-center gap-1.5 text-[0.65rem] font-light tracking-[0.22em] uppercase transition-colors duration-200 ${
@@ -265,7 +272,7 @@ export default function Navbar() {
             </div>
 
             {/* Gifts with dropdown */}
-            <div ref={giftsRef} className="relative">
+            <div ref={giftsRef} className="relative shrink-0">
               <button
                 onClick={() => setGiftsOpen(!giftsOpen)}
                 className={`flex items-center gap-1.5 text-[0.65rem] font-light tracking-[0.22em] uppercase transition-colors duration-200 ${
@@ -310,7 +317,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-[0.65rem] tracking-[0.22em] uppercase transition-colors duration-200 ${
+                className={`shrink-0 whitespace-nowrap text-[0.65rem] tracking-[0.22em] uppercase transition-colors duration-200 ${
                   link.label === "Sale"
                     ? "font-semibold text-[#A0622A] hover:text-[#8a5224]"
                     : `font-light ${(scrolled || !overDarkHero) ? "text-[#2C2220] hover:text-[#A0622A]" : "text-[#FDF9F7] hover:text-white [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]"}`
@@ -322,7 +329,7 @@ export default function Navbar() {
           </nav>
 
           {/* Desktop: search + cart */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden lg:flex shrink-0 items-center gap-2 xl:gap-3">
             <button
               onClick={() => setSearchOpen(true)}
               aria-label="Search"
@@ -340,7 +347,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile: search + wishlist + cart + hamburger */}
-          <div className="md:hidden flex items-center gap-2">
+          <div className="lg:hidden flex shrink-0 items-center gap-0 min-[350px]:gap-1 sm:gap-2">
           <button
             onClick={() => setSearchOpen(true)}
             aria-label="Search"

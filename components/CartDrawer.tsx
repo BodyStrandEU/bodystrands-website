@@ -133,7 +133,7 @@ export default function CartDrawer() {
         method:  "POST",
         headers: { "Content-Type": "application/json" },
         body:    JSON.stringify({
-          items:   items.map((i) => ({ productId: i.productId, variant: i.variant, groupSelections: i.groupSelections, quantity: i.quantity })),
+          items:   items.map((i) => ({ productId: i.productId, variant: i.variant, groupSelections: i.groupSelections, measurementNote: i.measurementNote, quantity: i.quantity })),
           country: shippingCountry,
           cancelPath: window.location.pathname,
           giftWrap,

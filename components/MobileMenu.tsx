@@ -115,7 +115,7 @@ export default function MobileMenu({ open, onClose, categories }: { open: boolea
   ];
 
   return createPortal(
-    <div role="dialog" aria-modal="true" aria-label="Menu" className="fixed inset-0 z-[1000] bg-[#FDF9F7] flex flex-col animate-page-in md:hidden">
+    <div role="dialog" aria-modal="true" aria-label="Menu" className="fixed inset-0 z-[1000] bg-[#FDF9F7] flex flex-col animate-page-in lg:hidden">
       {/* Top bar */}
       <div className="flex items-center justify-between px-6 h-20 border-b border-[#E8B4A8]/30 flex-shrink-0">
         <Link href="/" onClick={onClose} aria-label="Bodystrands home">

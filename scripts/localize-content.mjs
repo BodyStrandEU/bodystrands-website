@@ -23,7 +23,7 @@ const tools = (cmd) => execFileSync("node", [join(ROOT, "scripts/i18n-tools.mjs"
 import { createHash } from "crypto";
 const sourceHash = (p) =>
   createHash("sha256")
-    .update(JSON.stringify({ n: p.name, d: p.description, f: p.fullDescription, s: p.specs, v: p.variants, g: p.variantGroups }))
+    .update(JSON.stringify({ n: p.name, d: p.description, f: p.fullDescription, s: p.specs, v: p.variants, g: p.variantGroups, faq: p.faq }))
     .digest("hex").slice(0, 16);
 
 const locales = (arg("locale") ? [arg("locale")] : Object.keys(rollout).filter((k) => !k.startsWith("_") && rollout[k].enabled && rollout[k].auto));
@@ -31,9 +31,9 @@ if (!locales.length) { console.log("No locale has auto:true — nothing to do.")
 if (!process.env.ANTHROPIC_API_KEY && !DRY) { console.error("ANTHROPIC_API_KEY missing"); process.exit(1); }
 
 async function translate(locale, p) {
-  const src = { name: p.name, description: p.description, fullDescription: p.fullDescription, specs: p.specs, variants: p.variants, variantGroups: p.variantGroups };
+  const src = { name: p.name, description: p.description, fullDescription: p.fullDescription, specs: p.specs, variants: p.variants, variantGroups: p.variantGroups, faq: p.faq };
   const prompt = `Translate this jewelry product into natural, native ${NAMES[locale]} for a shop in that country. Use the words local shoppers actually search for. Plain, warm language. No hype, no invented facts: keep every measurement, material and policy exactly as the source. Keep the brand name "Bodystrands" and product proper names (e.g. "Pearl Waist Chain") recognisable but translate the descriptive type.
-Return ONLY JSON with keys: name, description, fullDescription (keep the same line structure), specs (same labels/values translated, same count), faq (4 items {question,answer} answered strictly from the source), metaTitle (<=60 chars, ends with " | Bodystrands"), metaDescription (<=150 chars), altText (long-tail, <=125 chars), primaryKeyword, secondaryKeywords (array), groupLabels (object: every variantGroups label -> translation, skip type "text"), optionLabels (object: EVERY variant and EVERY variantGroups option string -> translation).
+Return ONLY JSON with keys: name, description, fullDescription (keep the same line structure), specs (same labels/values translated, same count), faq (translate every supplied FAQ question and answer faithfully if present; otherwise 4 items {question,answer} answered strictly from the source; if fewer than 2 supplied, add strictly source-grounded questions to reach 2), metaTitle (<=60 chars, ends with " | Bodystrands"), metaDescription (<=150 chars), altText (long-tail, <=125 chars), primaryKeyword, secondaryKeywords (array), groupLabels (object: every variantGroups label -> translation, skip type "text"), optionLabels (object: EVERY variant and EVERY variantGroups option string -> translation).
 SOURCE:\n${JSON.stringify(src)}`;
   const res = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
@@ -67,7 +67,8 @@ for (const locale of locales) {
   }
 }
 if (!DRY) {
-  try { tools("stamp"); } catch {}
+  // New/edited translations are stamped when written. Do not stamp untouched stale files,
+  // because that would silently mark their old FAQs as current.
   // manifest only lists files that PASS validation; invalid ones simply stay unpublished.
   console.log(tools("manifest"));
 }

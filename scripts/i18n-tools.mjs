@@ -20,7 +20,7 @@ const nonEmpty = (s) => typeof s === "string" && s.trim().length > 0;
 
 export const sourceHash = (p) =>
   createHash("sha256")
-    .update(JSON.stringify({ n: p.name, d: p.description, f: p.fullDescription, s: p.specs, v: p.variants, g: p.variantGroups }))
+    .update(JSON.stringify({ n: p.name, d: p.description, f: p.fullDescription, s: p.specs, v: p.variants, g: p.variantGroups, faq: p.faq }))
     .digest("hex").slice(0, 16);
 
 function productProblems(tx, product) {

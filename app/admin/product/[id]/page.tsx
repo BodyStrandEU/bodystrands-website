@@ -21,6 +21,9 @@ import {
 import { arrayMove } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
 import { CATEGORIES, type Category, type Product, GIFT_TAGS, suggestGiftTags } from "@/lib/products";
+import ProductSeoPanel from "@/components/admin/ProductSeoPanel";
+import ProductFAQEditor from "@/components/admin/ProductFAQEditor";
+import { cleanProductFAQs } from "@/lib/product-faq";
 
 // ─── Sortable image item ──────────────────────────────────────────────────────
 
@@ -1094,6 +1097,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
         price: Number(form.price),
         dateAdded: form.dateAdded ?? (isNew ? new Date().toISOString() : undefined),
         fullDescription: form.fullDescription || undefined,
+        faq: cleanProductFAQs(form.faq).length ? cleanProductFAQs(form.faq) : undefined,
         video: form.video || undefined,
         gallery: (form.gallery ?? []).length > 0 ? form.gallery : undefined,
         sizeGuideImage: form.sizeGuideImage || undefined,
@@ -1570,6 +1574,12 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
               placeholder="Longer copy shown in collapsible details"
             />
           </div>
+        </div>
+
+        <ProductSeoPanel product={{ ...form, price: Number(form.price) || 0 }} onAltTextChange={(altText) => setForm(f => ({ ...f, altText }))} />
+
+        <div style={{ marginBottom: "1.5rem" }}>
+          <ProductFAQEditor product={form} onChange={faq => setForm(f => ({ ...f, faq }))} />
         </div>
 
         {/* Specs */}

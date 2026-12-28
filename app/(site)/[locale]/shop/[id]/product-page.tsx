@@ -8,6 +8,8 @@ import { getSalePrice } from "@/lib/pricing";
 import { getShippingRate, COUNTRY_GROUPS, ALL_COUNTRIES } from "@/lib/shipping";
 import { feedVariantId, feedVariantUrl, feedVariantHero, feedVariantPriceAdd, resolveFeedVariant } from "@/lib/merchant";
 import { getSetFor } from "@/lib/productSets";
+import ProductFAQSection from "@/components/ProductFAQSection";
+import { cleanProductFAQs } from "@/lib/product-faq";
 import ProductPageClient from "@/components/ProductPageClient";
 import YouMayAlsoLike from "@/components/YouMayAlsoLike";
 import RecentlyViewed from "@/components/RecentlyViewed";
@@ -168,16 +170,11 @@ export async function renderProductPage({ params, variantValue, requireVariant =
       { "@type": "ListItem", position: 3, name: tx.name, item: url },
     ],
   };
-  const faqJsonLd = {
-    "@context": "https://schema.org", "@type": "FAQPage", inLanguage: locale,
-    mainEntity: tx.faq.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
-  };
 
   return (
     <div className="pt-32 md:pt-36 pb-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <LocaleAlternates alternates={Object.fromEntries(Object.entries(productAlternates(id)).map(([lang, path]) => [lang, feedVariantUrl(path, initialVariant ?? null)]))} />
 
       <div className="max-w-7xl mx-auto px-6 md:px-10">
@@ -210,20 +207,7 @@ export async function renderProductPage({ params, variantValue, requireVariant =
           })()}
         />
 
-        <section className="mt-16 md:mt-24 max-w-3xl">
-          <h2 className="font-heading text-2xl md:text-3xl font-light text-[#2C2220] mb-6">{translate(locale, "faqHeading")}</h2>
-          <div className="divide-y divide-[#E8B4A8]/30 border-y border-[#E8B4A8]/30">
-            {tx.faq.map((f) => (
-              <details key={f.question} className="group py-4">
-                <summary className="cursor-pointer list-none flex justify-between gap-4 text-[#2C2220] font-body text-sm md:text-base">
-                  {f.question}
-                  <span className="text-[#A0622A] transition-transform group-open:rotate-45">+</span>
-                </summary>
-                <p className="mt-3 text-sm md:text-base font-light leading-relaxed text-[#8C7B6E]">{f.answer}</p>
-              </details>
-            ))}
-          </div>
-        </section>
+        <ProductFAQSection faq={cleanProductFAQs(tx.faq)} heading={translate(locale, "faqHeading")} language={locale} />
 
         <YouMayAlsoLike product={product} locale={locale} />
         <RecentlyViewed excludeId={product.id} />

@@ -1,3 +1,4 @@
+import type { ProductFAQ } from "./product-faq";
 import productsData from "@/data/products.json";
 import categoryOrderData from "@/data/category-order.json";
 import collectionCategoryOrderData from "@/data/collection-category-order.json";
@@ -45,6 +46,7 @@ export type Product = {
   description: string;
   fullDescription?: string;
   specs?: Spec[];
+  faq?: ProductFAQ[]; // optional owner-edited FAQ; omitted = automatic catalog-specific answers
   images: string[];
   gallery?: string[];
   variantImages?: Record<string, string[]>;

@@ -1,0 +1,58 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille double rang",
+  "description": "Une chaîne de taille fine en acier inoxydable qui ne ternit pas, ton doré ou argenté. Un bijou de corps résistant à l’eau pour le bikini, l’été et le quotidien.",
+  "fullDescription": "Simple, résistante et élégante. Cette chaîne de ventre à deux rangs se porte seule pour souligner délicatement la taille ou avec d’autres chaînes. Acier inoxydable ton doré ou argenté.\n\nRésistante à l’eau, au ternissement et hypoallergénique. Sa longueur est réglable pour un ajustement confortable.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable (résistant au ternissement, hypoallergénique)"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne de ventre minimaliste"
+    },
+    {
+      "label": "Ajustement",
+      "value": "Réglable"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer doucement avec un chiffon doux et ranger à l’abri de l’air."
+    },
+    {
+      "label": "Expédition",
+      "value": "Sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Cette chaîne de taille résiste-t-elle à l’eau ?",
+      "answer": "Oui, elle est en acier inoxydable résistant à l’eau et au ternissement."
+    },
+    {
+      "question": "Comment porter cette chaîne de ventre ?",
+      "answer": "Portez-la seule ou superposez-la à d’autres chaînes. La longueur est réglable."
+    }
+  ],
+  "metaTitle": "Chaîne de taille double rang en acier | Bodystrands",
+  "metaDescription": "Chaîne de ventre double en acier inoxydable, dorée ou argentée. Réglable et résistante à l’eau, pour bikini et tenues du quotidien.",
+  "altText": "Chaîne de taille double rang en acier inoxydable",
+  "primaryKeyword": "chaîne de taille double rang",
+  "secondaryKeywords": [
+    "chaîne de ventre acier inoxydable",
+    "bijou de taille résistant à l’eau"
+  ],
+  "groupLabels": {
+    "Color": "Couleur"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "989202a41e4540e2"
+}

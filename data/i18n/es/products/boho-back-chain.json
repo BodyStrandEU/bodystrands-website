@@ -1,0 +1,66 @@
+{
+  "locale": "es",
+  "name": "Collar de espalda en capas con caída larga",
+  "description": "Una joya de espalda boho para bodas y festivales. La cadena cae con elegancia a lo largo de la columna y combina con bodas en la playa, ceremonias bohemias y fiestas de verano.",
+  "fullDescription": "La delicada cadena se desliza por el escote y dibuja una curva elegante sobre la espalda descubierta. Ideal para una boda boho en la playa, un festival o una fiesta de verano.\n\nHecho a mano en acero inoxidable. Longitud ajustable. Envíanos las medidas de tu espalda después del pedido para un ajuste gratuito a medida.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Estilo",
+      "value": "Collar de espalda boho / joya de espalda"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Boda, festival, boho, playa"
+    },
+    {
+      "label": "A medida",
+      "value": "Envíanos tus medidas después del pedido; ajuste sin coste."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evitar perfumes y lociones; guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    },
+    {
+      "label": "Talla",
+      "value": "Aro de cuello de 64 cm (25,2 pulgadas), para introducir por la cabeza sin cierre. Ajuste de cintura/cadera de 79 cm (31,1 pulgadas) a 102 cm (40,2 pulgadas). Extensión Small +7 cm (2,8 pulgadas), Medium +14 cm (5,5 pulgadas) o Large +23 cm (9,1 pulgadas)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo me pongo el collar de espalda?",
+      "answer": "Pasa el aro de cuello de 64 cm por la cabeza sin cierre. El ajuste de cintura/cadera es de 79 a 102 cm."
+    },
+    {
+      "question": "¿Puedo solicitar un ajuste de longitud?",
+      "answer": "Sí, elige una extensión de 7, 14 o 23 cm o envíanos las medidas de tu espalda tras el pedido para un ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Collar de espalda boho en capas de acero | Bodystrands",
+  "metaDescription": "Collar de espalda boho de acero inoxidable con caída larga para vestidos de espalda descubierta, bodas y festivales. Ajustable, dorado o plateado.",
+  "altText": "Collar de espalda boho en capas con caída larga",
+  "primaryKeyword": "collar de espalda boho en capas",
+  "secondaryKeywords": [
+    "joya de espalda vestido escotado",
+    "collar de espalda boda playa"
+  ],
+  "groupLabels": {
+    "Color": "Color",
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small · +7 cm / 2.8\" extender": "Small · extensión +7 cm / 2,8 pulgadas",
+    "Medium · +14 cm / 5.5\" extender": "Medium · extensión +14 cm / 5,5 pulgadas",
+    "Large · +23 cm / 9.1\" extender": "Large · extensión +23 cm / 9,1 pulgadas"
+  },
+  "sourceHash": "424745be1cee6333"
+}

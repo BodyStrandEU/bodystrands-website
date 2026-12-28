@@ -1,0 +1,66 @@
+{
+  "locale": "fr",
+  "name": "Collier de dos superposé à retombée longue",
+  "description": "Un bijou de dos bohème pour un festival ou un mariage. La chaîne descend élégamment le long de la colonne vertébrale, parfaite pour les mariages à la plage, les cérémonies bohèmes et les fêtes d’été.",
+  "fullDescription": "Une chaîne délicate s’enfile autour de l’encolure et dessine une courbe élégante sur le dos nu. Idéale pour un mariage bohème à la plage, un festival ou une soirée d’été.\n\nFabriqué à la main en acier inoxydable. Longueur réglable. Envoyez-nous vos mesures de dos après la commande pour un ajustement sur mesure gratuit.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Style",
+      "value": "Collier de dos bohème / bijou de dos"
+    },
+    {
+      "label": "Occasion",
+      "value": "Mariage, festival, bohème, plage"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Envoyez-nous vos mesures après la commande ; ajustement gratuit."
+    },
+    {
+      "label": "Entretien",
+      "value": "Éviter parfums et lotions ; ranger à l’abri de l’air."
+    },
+    {
+      "label": "Expédition",
+      "value": "Sous 1 à 2 jours ouvrés"
+    },
+    {
+      "label": "Taille",
+      "value": "Boucle d’encolure de 64 cm (25,2 pouces), à enfiler sans fermoir. Tour de taille/hanches réglable de 79 cm (31,1 pouces) à 102 cm (40,2 pouces). Rallonge Small +7 cm (2,8 pouces), Medium +14 cm (5,5 pouces) ou Large +23 cm (9,1 pouces)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment enfiler ce collier de dos ?",
+      "answer": "Passez la boucle d’encolure de 64 cm sans fermoir. Le tour de taille/hanches se règle de 79 à 102 cm."
+    },
+    {
+      "question": "Puis-je faire ajuster la longueur ?",
+      "answer": "Oui, choisissez une rallonge de 7, 14 ou 23 cm ou envoyez-nous vos mesures de dos après commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Collier de dos bohème superposé en acier | Bodystrands",
+  "metaDescription": "Collier de dos bohème en acier inoxydable à retombée longue pour robe dos nu, mariage ou festival. Réglable, doré ou argenté.",
+  "altText": "Collier de dos bohème superposé à retombée longue",
+  "primaryKeyword": "collier de dos bohème superposé",
+  "secondaryKeywords": [
+    "bijou de dos robe dos nu",
+    "collier de dos mariage plage"
+  ],
+  "groupLabels": {
+    "Color": "Couleur",
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small · +7 cm / 2.8\" extender": "Small · rallonge +7 cm / 2,8 pouces",
+    "Medium · +14 cm / 5.5\" extender": "Medium · rallonge +14 cm / 5,5 pouces",
+    "Large · +23 cm / 9.1\" extender": "Large · rallonge +23 cm / 9,1 pouces"
+  },
+  "sourceHash": "424745be1cee6333"
+}

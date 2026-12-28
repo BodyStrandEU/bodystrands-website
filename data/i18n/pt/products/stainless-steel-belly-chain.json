@@ -1,0 +1,58 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura dupla",
+  "description": "Corrente de cintura discreta em aço inoxidável resistente ao escurecimento, em tom dourado ou prateado. Joia corporal resistente à água para biquínis, verão e dia a dia.",
+  "fullDescription": "Simples, duradoura e elegante. Esta corrente de cintura dupla pode ser usada sozinha como um detalhe delicado ou combinada com outras correntes. Aço inoxidável em tom dourado ou prateado.\n\nResistente à água e ao escurecimento e hipoalergénica. Comprimento ajustável para um encaixe confortável.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável (resistente ao escurecimento, hipoalergénico)"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente de cintura minimalista"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustável"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio e guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "A corrente de cintura é resistente à água?",
+      "answer": "Sim, é feita de aço inoxidável resistente à água e ao escurecimento."
+    },
+    {
+      "question": "Como posso usar a corrente de cintura?",
+      "answer": "Use-a sozinha ou combine-a com outras correntes de cintura. O comprimento é ajustável."
+    }
+  ],
+  "metaTitle": "Corrente de cintura dupla em aço inox | Bodystrands",
+  "metaDescription": "Corrente dupla de cintura em aço inoxidável, dourada ou prateada. Ajustável e resistente à água, para biquíni e looks do dia a dia.",
+  "altText": "Corrente de cintura dupla em aço inoxidável",
+  "primaryKeyword": "corrente de cintura dupla",
+  "secondaryKeywords": [
+    "corrente de barriga aço inoxidável",
+    "joia de cintura resistente à água"
+  ],
+  "groupLabels": {
+    "Color": "Cor"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "989202a41e4540e2"
+}

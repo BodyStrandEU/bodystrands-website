@@ -1,0 +1,66 @@
+{
+  "locale": "de",
+  "name": "Mehrreihige Rückenkette mit tiefem Fall",
+  "description": "Boho-Rückenschmuck für Hochzeiten und Festivals. Die filigrane Kette fällt elegant entlang der Wirbelsäule und passt zu Strandhochzeiten, Boho-Zeremonien und Sommerfesten.",
+  "fullDescription": "Die zarte Kette wird über den Kopf gezogen, liegt am Halsausschnitt und fällt in einem eleganten Bogen über den freien Rücken. Ideal für eine Boho-Strandhochzeit, ein Festival oder eine Sommerparty.\n\nHandgefertigt aus Edelstahl. Verstellbare Länge. Sende uns nach der Bestellung deine Rückenmaße für eine kostenlose Anpassung.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Stil",
+      "value": "Boho-Rückenkette / Rückenschmuck"
+    },
+    {
+      "label": "Anlass",
+      "value": "Hochzeit, Festival, Boho, Strand"
+    },
+    {
+      "label": "Maßanfertigung",
+      "value": "Nach der Bestellung Nachricht senden; Größenanpassung kostenlos"
+    },
+    {
+      "label": "Pflege",
+      "value": "Parfüm und Lotionen vermeiden; luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    },
+    {
+      "label": "Größe",
+      "value": "Halsumfang der Schlaufe: 64 cm (25,2 Zoll), zum Überstreifen, ohne Verschluss. Taillen-/Hüftumfang: verstellbar von 79 cm (31,1 Zoll) bis 102 cm (40,2 Zoll). Verlängerung Small +7 cm (2,8 Zoll), Medium +14 cm (5,5 Zoll) oder Large +23 cm (9,1 Zoll)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wird die Rückenkette angezogen?",
+      "answer": "Die 64 cm lange Halsschlaufe wird ohne Verschluss übergestreift. Die Taillen-/Hüftpassform ist von 79 bis 102 cm verstellbar."
+    },
+    {
+      "question": "Kann die Länge angepasst werden?",
+      "answer": "Ja. Wähle eine Verlängerung mit 7, 14 oder 23 cm oder sende uns nach der Bestellung deine Rückenmaße für eine kostenlose Anpassung."
+    }
+  ],
+  "metaTitle": "Mehrreihige Boho Rückenkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Filigrane Rückenkette aus Edelstahl mit tiefem Fall, für rückenfreie Kleider, Hochzeit und Festival. Verstellbar, Gold- oder Silberton.",
+  "altText": "Mehrreihige Boho Rückenkette mit tiefem Fall",
+  "primaryKeyword": "mehrreihige Rückenkette",
+  "secondaryKeywords": [
+    "Boho Rückenschmuck",
+    "Rückenkette rückenfreies Kleid"
+  ],
+  "groupLabels": {
+    "Color": "Farbe",
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "Small · +7 cm / 2.8\" extender": "Small · +7 cm / 2,8 Zoll Verlängerung",
+    "Medium · +14 cm / 5.5\" extender": "Medium · +14 cm / 5,5 Zoll Verlängerung",
+    "Large · +23 cm / 9.1\" extender": "Large · +23 cm / 9,1 Zoll Verlängerung"
+  },
+  "sourceHash": "424745be1cee6333"
+}

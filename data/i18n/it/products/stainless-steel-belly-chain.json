@@ -1,0 +1,58 @@
+{
+  "locale": "it",
+  "name": "Catena da vita a doppio filo",
+  "description": "Una sottile catenina da vita in acciaio inox resistente all’ossidazione, color oro o argento. Gioiello per il corpo resistente all’acqua, per bikini, estate e tutti i giorni.",
+  "fullDescription": "Semplice, resistente ed elegante. Questa catena da vita a doppio filo si può indossare da sola per valorizzare discretamente la vita oppure abbinare ad altre catene. Acciaio inox color oro o argento.\n\nResistente all’acqua e all’ossidazione, ipoallergenica. Lunghezza regolabile per una vestibilità confortevole.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox (resistente all’ossidazione, ipoallergenico)"
+    },
+    {
+      "label": "Colori",
+      "value": "Oro o argento"
+    },
+    {
+      "label": "Stile",
+      "value": "Catena da vita minimalista"
+    },
+    {
+      "label": "Vestibilità",
+      "value": "Regolabile"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La catena da vita è resistente all’acqua?",
+      "answer": "Sì, è realizzata in acciaio inox resistente all’acqua e all’ossidazione."
+    },
+    {
+      "question": "Come si indossa la catena da vita?",
+      "answer": "Puoi indossarla da sola o abbinarla ad altre catenine da vita. La lunghezza è regolabile."
+    }
+  ],
+  "metaTitle": "Catena da vita doppia in acciaio inox | Bodystrands",
+  "metaDescription": "Catena da vita a due fili in acciaio inox color oro o argento. Regolabile, resistente all’acqua, per bikini e look quotidiani.",
+  "altText": "Catena da vita a doppio filo in acciaio inox",
+  "primaryKeyword": "catena da vita doppia",
+  "secondaryKeywords": [
+    "catenina pancia acciaio inox",
+    "gioiello da vita resistente all’acqua"
+  ],
+  "groupLabels": {
+    "Color": "Colore"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "989202a41e4540e2"
+}

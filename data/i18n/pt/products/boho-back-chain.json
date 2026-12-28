@@ -1,0 +1,66 @@
+{
+  "locale": "pt",
+  "name": "Colar de costas boho em camadas",
+  "description": "Uma joia de costas boho para festivais e casamentos. A corrente cai elegantemente ao longo da coluna e combina com casamentos na praia, cerimónias boémias e festas de verão.",
+  "fullDescription": "A corrente delicada passa pelo decote e desenha uma curva elegante nas costas descobertas. Ideal para um casamento boho na praia, festival ou festa de verão.\n\nFeito à mão em aço inoxidável. Comprimento ajustável. Envie-nos as medidas das costas depois da encomenda para um ajuste gratuito à medida.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Estilo",
+      "value": "Colar de costas boho / joia de costas"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Casamento, festival, boho, praia"
+    },
+    {
+      "label": "À medida",
+      "value": "Envie-nos as medidas após a encomenda; ajuste gratuito."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evitar perfumes e loções; guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    },
+    {
+      "label": "Tamanho",
+      "value": "Argola do pescoço de 64 cm (25,2 polegadas), para passar pela cabeça sem fecho. Cintura/anca ajustável de 79 cm (31,1 polegadas) a 102 cm (40,2 polegadas). Extensão Small +7 cm (2,8 polegadas), Medium +14 cm (5,5 polegadas) ou Large +23 cm (9,1 polegadas)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como se coloca o colar de costas?",
+      "answer": "A argola de pescoço de 64 cm passa pela cabeça sem fecho. O ajuste da cintura/anca é de 79 a 102 cm."
+    },
+    {
+      "question": "Posso pedir um ajuste de comprimento?",
+      "answer": "Sim, escolha uma extensão de 7, 14 ou 23 cm ou envie-nos as medidas das costas depois da encomenda para um ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Colar de costas boho em aço inoxidável | Bodystrands",
+  "metaDescription": "Colar de costas boho em aço inoxidável com queda longa para vestidos de costas abertas, casamentos e festivais. Ajustável, dourado ou prateado.",
+  "altText": "Colar de costas boho em camadas com queda longa",
+  "primaryKeyword": "colar de costas boho em camadas",
+  "secondaryKeywords": [
+    "joia para vestido de costas abertas",
+    "colar de costas casamento praia"
+  ],
+  "groupLabels": {
+    "Color": "Cor",
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small · +7 cm / 2.8\" extender": "Small · extensão +7 cm / 2,8 polegadas",
+    "Medium · +14 cm / 5.5\" extender": "Medium · extensão +14 cm / 5,5 polegadas",
+    "Large · +23 cm / 9.1\" extender": "Large · extensão +23 cm / 9,1 polegadas"
+  },
+  "sourceHash": "424745be1cee6333"
+}

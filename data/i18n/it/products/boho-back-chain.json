@@ -1,0 +1,66 @@
+{
+  "locale": "it",
+  "name": "Collana da schiena a più fili con caduta lunga",
+  "description": "Un gioiello da schiena boho per matrimoni e festival. La catena scende elegantemente lungo la colonna vertebrale, perfetta per nozze in spiaggia, cerimonie bohemien e feste estive.",
+  "fullDescription": "La catena sottile si infila al collo e disegna una curva elegante sulla schiena scoperta. Ideale per un matrimonio boho in spiaggia, un festival o una festa estiva.\n\nRealizzata a mano in acciaio inox. Lunghezza regolabile. Inviaci le misure della schiena dopo l’ordine per una regolazione su misura gratuita.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Stile",
+      "value": "Collana da schiena boho / gioiello da schiena"
+    },
+    {
+      "label": "Occasione",
+      "value": "Matrimonio, festival, boho, spiaggia"
+    },
+    {
+      "label": "Su misura",
+      "value": "Invia le misure dopo l’ordine; regolazione gratuita."
+    },
+    {
+      "label": "Cura",
+      "value": "Evitare profumi e lozioni; conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    },
+    {
+      "label": "Taglia",
+      "value": "Anello al collo di 64 cm (25,2 pollici), da infilare senza chiusura. Vita/fianchi regolabili da 79 cm (31,1 pollici) a 102 cm (40,2 pollici). Estensione Small +7 cm (2,8 pollici), Medium +14 cm (5,5 pollici) o Large +23 cm (9,1 pollici)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si indossa la collana da schiena?",
+      "answer": "Infila l’anello al collo di 64 cm senza chiusura. La vestibilità su vita/fianchi è regolabile da 79 a 102 cm."
+    },
+    {
+      "question": "Posso far regolare la lunghezza?",
+      "answer": "Sì, scegli un’estensione da 7, 14 o 23 cm o inviaci le misure della schiena dopo l’ordine per una regolazione gratuita."
+    }
+  ],
+  "metaTitle": "Collana da schiena boho in acciaio inox | Bodystrands",
+  "metaDescription": "Collana da schiena boho in acciaio inox a più fili per abiti con schiena scoperta, nozze o festival. Regolabile, color oro o argento.",
+  "altText": "Collana da schiena boho a più fili con caduta lunga",
+  "primaryKeyword": "collana da schiena boho a più fili",
+  "secondaryKeywords": [
+    "gioiello da schiena abito scollato",
+    "collana da schiena matrimonio"
+  ],
+  "groupLabels": {
+    "Color": "Colore",
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "Small · +7 cm / 2.8\" extender": "Small · estensione +7 cm / 2,8 pollici",
+    "Medium · +14 cm / 5.5\" extender": "Medium · estensione +14 cm / 5,5 pollici",
+    "Large · +23 cm / 9.1\" extender": "Large · estensione +23 cm / 9,1 pollici"
+  },
+  "sourceHash": "424745be1cee6333"
+}

@@ -1,0 +1,66 @@
+{
+  "locale": "nl",
+  "name": "Gelaagde rugketting met lange val",
+  "description": "Een boho rugsieraad voor een festival of bruiloft. De ketting valt sierlijk langs de wervelkolom en past bij strandbruiloften, bohemien ceremonies en zomerfeesten.",
+  "fullDescription": "De fijne ketting schuift over je hals en maakt een elegante boog over je blote rug. Even mooi bij een boho strandbruiloft als op een festival of zomerfeest.\n\nHandgemaakt van roestvrij staal. Verstelbare lengte. Stuur ons na bestelling je rugmaten voor een kosteloze aanpassing.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Stijl",
+      "value": "Boho rugketting / rugsieraad"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Bruiloft, festival, boho, strand"
+    },
+    {
+      "label": "Maatwerk",
+      "value": "Stuur je maten na bestelling; kosteloze aanpassing"
+    },
+    {
+      "label": "Verzorging",
+      "value": "Vermijd parfum en lotions; luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    },
+    {
+      "label": "Maat",
+      "value": "Halslus 64 cm (25,2 inch), over het hoofd aan te trekken zonder sluiting. Taille/heup verstelbaar van 79 cm (31,1 inch) tot 102 cm (40,2 inch). Verlengstuk Small +7 cm (2,8 inch), Medium +14 cm (5,5 inch) of Large +23 cm (9,1 inch)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe doe ik de rugketting om?",
+      "answer": "De halslus van 64 cm gaat zonder sluiting over het hoofd. Rond taille of heup is ze verstelbaar van 79 tot 102 cm."
+    },
+    {
+      "question": "Kan ik de lengte laten aanpassen?",
+      "answer": "Ja, kies een verlenging van 7, 14 of 23 cm of stuur je rugmaten na bestelling voor een gratis aanpassing."
+    }
+  ],
+  "metaTitle": "Gelaagde boho rugketting van RVS | Bodystrands",
+  "metaDescription": "Boho rugketting van roestvrij staal met lange val voor open rug, bruiloft of festival. Verstelbaar, goud- of zilverkleurig.",
+  "altText": "Gelaagde boho rugketting met lange val",
+  "primaryKeyword": "gelaagde rugketting",
+  "secondaryKeywords": [
+    "boho rugsieraad",
+    "rugketting open rug jurk"
+  ],
+  "groupLabels": {
+    "Color": "Kleur",
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig",
+    "Small · +7 cm / 2.8\" extender": "Small · +7 cm / 2,8 inch verlengstuk",
+    "Medium · +14 cm / 5.5\" extender": "Medium · +14 cm / 5,5 inch verlengstuk",
+    "Large · +23 cm / 9.1\" extender": "Large · +23 cm / 9,1 inch verlengstuk"
+  },
+  "sourceHash": "424745be1cee6333"
+}

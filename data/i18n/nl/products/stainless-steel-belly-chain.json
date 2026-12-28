@@ -1,0 +1,58 @@
+{
+  "locale": "nl",
+  "name": "Dubbellaagse buikketting",
+  "description": "Een subtiele tailleketting van aanslagbestendig roestvrij staal in goud- of zilverkleur. Waterbestendig lichaamssieraad voor bikini’s, zomerlooks en elke dag.",
+  "fullDescription": "Eenvoudig, duurzaam en elegant. Draag deze dubbellaagse buikketting alleen voor een subtiel accent om je taille of combineer haar met andere kettingen. Roestvrij staal in goud- of zilverkleur.\n\nWaterbestendig, aanslagbestendig en hypoallergeen. De lengte is verstelbaar voor een comfortabele pasvorm.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal (aanslagbestendig, hypoallergeen)"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Stijl",
+      "value": "Minimalistische buikketting"
+    },
+    {
+      "label": "Pasvorm",
+      "value": "Verstelbaar"
+    },
+    {
+      "label": "Verzorging",
+      "value": "Voorzichtig afnemen met een zachte doek en luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is de buikketting waterbestendig?",
+      "answer": "Ja, ze is gemaakt van waterbestendig, aanslagbestendig roestvrij staal."
+    },
+    {
+      "question": "Hoe draag ik de buikketting?",
+      "answer": "Draag haar alleen of combineer haar met andere taillekettingen. De lengte is verstelbaar."
+    }
+  ],
+  "metaTitle": "Dubbellaagse buikketting van RVS | Bodystrands",
+  "metaDescription": "Verstelbare dubbele buikketting van waterbestendig roestvrij staal in goud- of zilverkleur. Minimalistisch taillesieraad voor bikini en dagelijks gebruik.",
+  "altText": "Dubbellaagse buikketting van roestvrij staal",
+  "primaryKeyword": "dubbellaagse buikketting",
+  "secondaryKeywords": [
+    "tailleketting RVS",
+    "waterbestendige buikketting"
+  ],
+  "groupLabels": {
+    "Color": "Kleur"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "989202a41e4540e2"
+}

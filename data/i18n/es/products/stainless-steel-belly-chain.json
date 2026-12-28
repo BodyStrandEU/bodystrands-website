@@ -1,0 +1,58 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura doble",
+  "description": "Cadena de cintura discreta de acero inoxidable resistente al deslustre, en tono dorado o plateado. Joya corporal resistente al agua para bikinis, looks de verano y el día a día.",
+  "fullDescription": "Sencilla, duradera y elegante. Esta cadena de cintura de dos vueltas se puede llevar sola como un detalle minimalista o combinar con otras cadenas. Acero inoxidable en tono dorado o plateado.\n\nResistente al agua y al deslustre e hipoalergénica. Longitud ajustable para adaptarse cómodamente.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (resistente al deslustre, hipoalergénico)"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena de cintura minimalista"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustable"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿La cadena de cintura es resistente al agua?",
+      "answer": "Sí, está hecha de acero inoxidable resistente al agua y al deslustre."
+    },
+    {
+      "question": "¿Cómo puedo llevarla?",
+      "answer": "Puedes llevarla sola o combinarla con otras cadenas de cintura. Su longitud es ajustable."
+    }
+  ],
+  "metaTitle": "Cadena de cintura doble de acero | Bodystrands",
+  "metaDescription": "Cadena doble de cintura en acero inoxidable dorado o plateado. Ajustable y resistente al agua, para bikini y looks diarios.",
+  "altText": "Cadena de cintura doble de acero inoxidable",
+  "primaryKeyword": "cadena de cintura doble",
+  "secondaryKeywords": [
+    "cadena de vientre acero inoxidable",
+    "joya corporal resistente al agua"
+  ],
+  "groupLabels": {
+    "Color": "Color"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "989202a41e4540e2"
+}

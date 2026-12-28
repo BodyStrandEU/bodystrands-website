@@ -1,0 +1,58 @@
+{
+  "locale": "de",
+  "name": "Doppelreihige Bauchkette",
+  "description": "Dezente Taillenkette aus anlaufbeständigem Edelstahl in Gold- oder Silberton. Wasserfester Schmuck für Bikini, Sommer und Alltag.",
+  "fullDescription": "Schlicht, robust und elegant. Die zweireihige Bauchkette lässt sich mit anderen Ketten kombinieren oder allein als zarter Akzent an der Taille tragen. Aus Edelstahl in Gold- oder Silberton.\n\nWasserfest, anlaufbeständig und hypoallergen. Die Länge lässt sich anpassen, damit die Kette bequem sitzt.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl (anlaufbeständig, hypoallergen)"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Stil",
+      "value": "Minimalistische Bauchkette"
+    },
+    {
+      "label": "Passform",
+      "value": "Verstellbar"
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit einem weichen Tuch abwischen und luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist die Bauchkette wasserfest?",
+      "answer": "Ja, sie besteht aus wasserfestem, anlaufbeständigem Edelstahl."
+    },
+    {
+      "question": "Wie lässt sich die Bauchkette tragen?",
+      "answer": "Trage sie allein oder kombiniere sie mit anderen Taillenketten. Die Länge ist verstellbar."
+    }
+  ],
+  "metaTitle": "Doppelreihige Bauchkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Wasserfeste doppelte Bauchkette aus Edelstahl in Gold- oder Silberton. Verstellbarer, minimalistischer Taillenschmuck für Alltag und Bikini.",
+  "altText": "Doppelreihige Bauchkette aus Edelstahl",
+  "primaryKeyword": "doppelreihige Bauchkette",
+  "secondaryKeywords": [
+    "Taillenkette Edelstahl",
+    "Bauchkette wasserfest"
+  ],
+  "groupLabels": {
+    "Color": "Farbe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "989202a41e4540e2"
+}

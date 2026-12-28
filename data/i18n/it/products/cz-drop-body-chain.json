@@ -1,0 +1,79 @@
+{
+  "locale": "it",
+  "name": "Catena corpo con zirconi a cascata",
+  "description": "Catena corpo dorata sottile con una fila centrale di zirconi bianchi, rossi o rosa, acciaio inox resistente all’acqua e vita regolabile.",
+  "fullDescription": "Una fila sottile di zirconi cubici scende dal collare al centro del busto fino alla vita. Scegli il bianco per una brillantezza classica, il rosso per un tocco deciso o il rosa per uno stile più delicato. Indossala sopra il bikini, con un outfit da sposa o un crop top da festival. La catena in acciaio inox dorato è resistente all’acqua e all’ossidazione, ipoallergenica, adatta a spiaggia, piscina e doccia.\n\nGli zirconi cubici (CZ) sono pietre create in laboratorio con la brillantezza delle gemme: non sono diamanti autentici.\n\nMateriale: Catena in acciaio inox dorato da 1,5 mm, resistente all’acqua e all’ossidazione\nGirocollo: 64 cm, si infila facilmente dalla testa\nVita/fianchi: Regolabile da 79 a 102 cm secondo la prolunga\nProlunga: Piccola +7 cm, Media +14 cm, Grande +23 cm\n\nSe sei tra due taglie o desideri un’altra lunghezza, scrivici dopo l’acquisto. Adatteremo gratuitamente la catena alle tue misure.\n\nPulisci delicatamente con un panno morbido dopo ogni utilizzo. Conserva in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nLavorata a mano; sono possibili piccole variazioni e differenze di colore secondo lo schermo.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Catena in acciaio inox dorato da 1,5 mm, resistente all’acqua e all’ossidazione"
+    },
+    {
+      "label": "Pietre",
+      "value": "Zirconi cubici (CZ), cascata centrale"
+    },
+    {
+      "label": "Colore pietre",
+      "value": "Bianco, Rosso, Rosa"
+    },
+    {
+      "label": "Girocollo",
+      "value": "64 cm, si infila facilmente dalla testa"
+    },
+    {
+      "label": "Vita/fianchi",
+      "value": "Regolabile da 79 a 102 cm secondo la prolunga"
+    },
+    {
+      "label": "Prolunga",
+      "value": "Piccola +7 cm, Media +14 cm, Grande +23 cm"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Ipoallergenica",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido dopo ogni utilizzo. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale taglia scegliere?",
+      "answer": "Il girocollo misura 64 cm. Vita o fianchi sono regolabili da 79 a 102 cm secondo la prolunga. Adattamento gratuito dopo l’acquisto."
+    },
+    {
+      "question": "Le pietre sono diamanti autentici?",
+      "answer": "No, sono zirconi cubici (CZ) creati in laboratorio, bianchi, rossi o rosa."
+    }
+  ],
+  "metaTitle": "Catena corpo dorata con zirconi | Bodystrands",
+  "metaDescription": "Catena corpo in acciaio inox resistente all’acqua con zirconi bianchi, rossi o rosa. Vita regolabile 79–102 cm. Lavorata a mano.",
+  "altText": "Catena corpo con zirconi a cascata",
+  "primaryKeyword": "catena corpo zirconi",
+  "secondaryKeywords": [
+    "gioiello corpo bikini",
+    "catena vita dorata"
+  ],
+  "groupLabels": {
+    "Stone Color": "Colore pietre",
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Pink": "Rosa",
+    "Red": "Rosso",
+    "White": "Bianco",
+    "Small · +7 cm extender": "Piccola · +7 cm",
+    "Medium · +14 cm extender": "Media · +14 cm",
+    "Large · +23 cm extender": "Grande · +23 cm"
+  },
+  "sourceHash": "843bd3a2b954fd10"
+}

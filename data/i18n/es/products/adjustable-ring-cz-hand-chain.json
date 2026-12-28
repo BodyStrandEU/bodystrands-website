@@ -1,0 +1,88 @@
+{
+  "locale": "es",
+  "name": "Pulsera de mano con anillo ajustable y circonitas",
+  "description": "Pulsera de mano dorada tipo tenis con anillo ajustable y circonitas brillantes, resistente al agua y adaptable a tus medidas.",
+  "fullDescription": "Una fina hilera de circonitas de 2 mm une el anillo ajustable con la pulsera a través del dorso de la mano. El anillo se adapta cómodamente al dedo que elijas. Ligera y hecha a mano, es ideal para salir, bodas, festivales de estilo bohemio o el día a día. El acero inoxidable dorado sin níquel resiste el agua y el sudor, apto para el agua, el sol y el uso diario.\n\nLas circonitas cúbicas (CZ) son piedras creadas en laboratorio que imitan el brillo del diamante; no son diamantes auténticos.\n\nSepara suavemente los extremos del anillo para abrirlo y júntalos para ajustarlo.\n\nTallas de muñeca:\nPequeña 15 cm (5.9″) · +4 cm (1.6″) · muñeca 13–17 cm\nMediana 17 cm (6.7″) · +4 cm (1.6″) · muñeca 15–19 cm\nGrande 19 cm (7.5″) · +4 cm (1.6″) · muñeca 17–21 cm\n\nMide la muñeca con cinta flexible o una tira de papel. Entre dos tallas, elige la mayor y ajusta la extensión. Envíanos las medidas de muñeca y dedo anular para un ajuste gratuito. Las tres tallas estándar encajan cómodamente en la mayoría de las muñecas.\n\nLimpia suavemente con un paño después de cada uso. Guarda en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nHecha a mano; pueden existir pequeñas variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado sin níquel"
+    },
+    {
+      "label": "Piedras",
+      "value": "Circonitas cúbicas (CZ), hilera tipo tenis de 2 mm"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Pulsera de mano tipo tenis con anillo ajustable"
+    },
+    {
+      "label": "Anillo",
+      "value": "Ajustable, separar o juntar los extremos"
+    },
+    {
+      "label": "Cadena central",
+      "value": "9 cm (3,5 pulgadas) del anillo a la muñeca"
+    },
+    {
+      "label": "Tallas de muñeca",
+      "value": "Pequeña 15 cm (5.9″) · +4 cm (1.6″) · muñeca 13–17 cm; Mediana 17 cm (6.7″) · +4 cm (1.6″) · muñeca 15–19 cm; Grande 19 cm (7.5″) · +4 cm (1.6″) · muñeca 17–21 cm"
+    },
+    {
+      "label": "Extensión",
+      "value": "+4 cm (1,6 pulgadas) en cada talla"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cadena de muñeca ajustable"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí, apta para agua, sol y uso diario"
+    },
+    {
+      "label": "A medida",
+      "value": "Envía las medidas de muñeca y dedo anular, ajuste gratuito"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpia suavemente con un paño después de cada uso. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El anillo se adapta a distintos dedos?",
+      "answer": "Sí, se ajusta abriendo o juntando suavemente los extremos."
+    },
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Mide la muñeca: pequeña 13–17 cm, mediana 15–19 cm, grande 17–21 cm. También ofrecemos ajuste a medida gratuito."
+    }
+  ],
+  "metaTitle": "Pulsera de mano con anillo y circonitas | Bodystrands",
+  "metaDescription": "Pulsera de mano dorada con circonitas de 2 mm, anillo ajustable y tres tallas. Acero inoxidable sin níquel resistente al agua. Ajuste gratuito.",
+  "altText": "Pulsera de mano con anillo ajustable y circonitas",
+  "primaryKeyword": "pulsera de mano con anillo",
+  "secondaryKeywords": [
+    "pulsera anillo circonitas",
+    "joya de mano dorada"
+  ],
+  "groupLabels": {
+    "Wrist Size": "Tallas de muñeca"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Small · 15 cm + 4 cm (wrist 13–17 cm)": "Pequeña · 15 cm + 4 cm (muñeca 13–17 cm)",
+    "Medium · 17 cm + 4 cm (wrist 15–19 cm)": "Mediana · 17 cm + 4 cm (muñeca 15–19 cm)",
+    "Large · 19 cm + 4 cm (wrist 17–21 cm)": "Grande · 19 cm + 4 cm (muñeca 17–21 cm)"
+  },
+  "sourceHash": "3de32e764d67c9b3"
+}

@@ -1,0 +1,88 @@
+{
+  "locale": "fr",
+  "name": "Bijou de main zirconium avec bague réglable",
+  "description": "Chaîne de main tennis dorée et scintillante avec bague ajustable, résistante à l’eau et personnalisable à vos mesures.",
+  "fullDescription": "Une fine rangée tennis de zircons cubiques de 2 mm relie la bague réglable au bracelet en passant sur le dos de la main. La bague s’adapte au doigt de votre choix. Léger et réalisé à la main, ce bijou accompagne les soirées, les mariages, les festivals bohèmes et le quotidien. L’acier inoxydable doré sans nickel résiste à l’eau et à la transpiration, adapté à l’eau, au soleil et à un usage quotidien.\n\nLes zircons cubiques (CZ) sont des pierres créées en laboratoire qui imitent l’éclat des diamants, et non de vrais diamants.\n\nÉcartez doucement la bague pour l’élargir, resserrez-la pour la réduire.\n\nTailles du poignet:\nPetit 15 cm (5.9″) · +4 cm (1.6″) · poignet 13–17 cm\nMoyen 17 cm (6.7″) · +4 cm (1.6″) · poignet 15–19 cm\nGrand 19 cm (7.5″) · +4 cm (1.6″) · poignet 17–21 cm\n\nMesurez votre poignet avec un mètre souple ou une bande de papier. Entre deux tailles, choisissez la plus grande et ajustez la rallonge. Envoyez-nous vos mesures de poignet et de doigt pour une adaptation gratuite. Les trois tailles standard conviennent à la plupart des poignets.\n\nEssuyez délicatement avec un chiffon doux après chaque port. Rangez dans un contenant hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce est faite à la main; de légères variations sont possibles.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré sans nickel"
+    },
+    {
+      "label": "Pierres",
+      "value": "Oxyde de zirconium (CZ), rangée tennis de 2 mm"
+    },
+    {
+      "label": "Finition",
+      "value": "Dorée"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne de main tennis avec bague réglable"
+    },
+    {
+      "label": "Bague",
+      "value": "Réglable, à écarter ou resserrer"
+    },
+    {
+      "label": "Chaîne centrale",
+      "value": "9 cm (3,5 pouces) entre bague et poignet"
+    },
+    {
+      "label": "Tailles du poignet",
+      "value": "Petit 15 cm (5.9″) · +4 cm (1.6″) · poignet 13–17 cm; Moyen 17 cm (6.7″) · +4 cm (1.6″) · poignet 15–19 cm; Grand 19 cm (7.5″) · +4 cm (1.6″) · poignet 17–21 cm"
+    },
+    {
+      "label": "Rallonge",
+      "value": "+4 cm (1,6 pouce) avec chaque taille"
+    },
+    {
+      "label": "Fermeture",
+      "value": "Chaîne de poignet ajustable"
+    },
+    {
+      "label": "Résistance à l’eau",
+      "value": "Oui, adaptée à l’eau, au soleil et au quotidien"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Envoyez les mesures du poignet et du doigt, ajustement gratuit"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez délicatement avec un chiffon doux après chaque port. Rangez dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés."
+    }
+  ],
+  "faq": [
+    {
+      "question": "La bague convient-elle à différents doigts ?",
+      "answer": "Oui, elle se règle en l’écartant ou en la resserrant délicatement."
+    },
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Mesurez votre poignet : petit 13–17 cm, moyen 15–19 cm, grand 17–21 cm. Ajustement gratuit sur demande."
+    }
+  ],
+  "metaTitle": "Bijou de main avec bague et zirconium | Bodystrands",
+  "metaDescription": "Bijou de main doré, zircons cubiques de 2 mm, bague réglable et trois tailles. Acier inoxydable sans nickel résistant à l’eau, ajustement gratuit.",
+  "altText": "Bijou de main zirconium avec bague réglable",
+  "primaryKeyword": "bijou de main bague",
+  "secondaryKeywords": [
+    "bracelet bague",
+    "chaîne de main dorée"
+  ],
+  "groupLabels": {
+    "Wrist Size": "Tailles du poignet"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Small · 15 cm + 4 cm (wrist 13–17 cm)": "Petit · 15 cm + 4 cm (poignet 13–17 cm)",
+    "Medium · 17 cm + 4 cm (wrist 15–19 cm)": "Moyen · 17 cm + 4 cm (poignet 15–19 cm)",
+    "Large · 19 cm + 4 cm (wrist 17–21 cm)": "Grand · 19 cm + 4 cm (poignet 17–21 cm)"
+  },
+  "sourceHash": "3de32e764d67c9b3"
+}

@@ -1,0 +1,79 @@
+{
+  "locale": "es",
+  "name": "Cadena corporal con caída de circonitas",
+  "description": "Fina cadena corporal dorada con una hilera central de circonitas blancas, rojas o rosas, acero inoxidable resistente al agua y cintura ajustable.",
+  "fullDescription": "Una fina hilera de circonitas cúbicas baja desde el collar por el centro del torso hasta la cintura. Elige blanco para un brillo clásico, rojo para un toque atrevido o rosa para un estilo más suave. Llévala sobre un bikini, con un conjunto de novia o un top corto de festival. La cadena de acero inoxidable dorado es resistente al agua y al deslustre e hipoalergénica, apta para playa, piscina y ducha.\n\nLas circonitas cúbicas (CZ) son piedras creadas en laboratorio con el brillo de gemas; no son diamantes auténticos.\n\nMaterial: Cadena de acero inoxidable dorado de 1,5 mm, resistente al agua y al deslustre\nContorno de cuello: 64 cm, fácil de poner por la cabeza\nCintura/cadera: Ajustable de 79 a 102 cm según la extensión\nExtensión: Pequeña +7 cm, Mediana +14 cm, Grande +23 cm\n\nSi estás entre tallas o quieres otro largo, escríbenos después de comprar. Ajustaremos la cadena a tus medidas sin coste adicional.\n\nLimpia suavemente con un paño después de cada uso. Guarda en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nHecha a mano; puede haber pequeñas variaciones y diferencias de color según la pantalla.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Cadena de acero inoxidable dorado de 1,5 mm, resistente al agua y al deslustre"
+    },
+    {
+      "label": "Piedras",
+      "value": "Circonitas cúbicas (CZ), caída central"
+    },
+    {
+      "label": "Color de las piedras",
+      "value": "Blanco, Rojo, Rosa"
+    },
+    {
+      "label": "Contorno de cuello",
+      "value": "64 cm, fácil de poner por la cabeza"
+    },
+    {
+      "label": "Cintura/cadera",
+      "value": "Ajustable de 79 a 102 cm según la extensión"
+    },
+    {
+      "label": "Extensión",
+      "value": "Pequeña +7 cm, Mediana +14 cm, Grande +23 cm"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Hipoalergénica",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpia suavemente con un paño después de cada uso. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "El cuello mide 64 cm y la cintura o cadera se ajusta entre 79 y 102 cm según la extensión. Ofrecemos ajuste gratuito tras la compra."
+    },
+    {
+      "question": "¿Son diamantes auténticos?",
+      "answer": "No, son circonitas cúbicas (CZ) creadas en laboratorio, en blanco, rojo o rosa."
+    }
+  ],
+  "metaTitle": "Cadena corporal dorada con circonitas | Bodystrands",
+  "metaDescription": "Cadena corporal de acero inoxidable resistente al agua, con circonitas blancas, rojas o rosas. Cintura ajustable 79–102 cm. Hecha a mano.",
+  "altText": "Cadena corporal con caída de circonitas",
+  "primaryKeyword": "cadena corporal circonitas",
+  "secondaryKeywords": [
+    "joya corporal bikini",
+    "cadena cintura dorada"
+  ],
+  "groupLabels": {
+    "Stone Color": "Color de las piedras",
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Pink": "Rosa",
+    "Red": "Rojo",
+    "White": "Blanco",
+    "Small · +7 cm extender": "Pequeña · +7 cm",
+    "Medium · +14 cm extender": "Mediana · +14 cm",
+    "Large · +23 cm extender": "Grande · +23 cm"
+  },
+  "sourceHash": "843bd3a2b954fd10"
+}

@@ -7,7 +7,7 @@
 // (normally 1-2). The pages that say "1-2 business days" (shipping, FAQ, product pages,
 // emails) were left as is on purpose: 1 business day is inside that promise.
 // To go back to normal: delete the HOLIDAY_PROCESSING line below (or let `until` pass).
-export const HOLIDAY_PROCESSING = { days: 1, until: "2027-01-02T23:59:59Z" };
+export const HOLIDAY_PROCESSING = { days: 1, until: "2026-12-27T23:59:59Z" };
 
 export const NORMAL_PROCESSING_DAYS_MAX = 2;
 

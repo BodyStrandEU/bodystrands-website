@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { catalogPage } from "../lib/admin-catalog.ts";
+const products = Array.from({ length: 187 }, (_, i) => ({ id: "p-" + i, name: i === 186 ? "Iced Out Cuban Link Bracelet" : "Product " + i, category: i % 2 ? "Rings" : "Bracelets", active: i !== 3, dateAdded: new Date(2026, 0, i+1).toISOString(), tags: i===186 ? ["hip hop"] : [] }));
+const base = { query:"", category:"", status:"all", sort:"newest", page:1, pageSize:24, categoryOrder:["Rings","Bracelets"] };
+test("only one page of cards is built and newest is first", () => { const r=catalogPage(products, base); assert.equal(r.items.length,24); assert.equal(r.total,187); assert.equal(r.pages,8); assert.equal(r.items[0].id,"p-186"); assert.equal(r.groups[0].items.length,24); });
+test("search finds a product across all pages and keyword terms", () => { const r=catalogPage(products,{...base,query:"cuban hip",page:7}); assert.equal(r.total,1); assert.equal(r.page,1); assert.equal(r.items[0].id,"p-186"); });
+test("active and category filters never include other records", () => { const r=catalogPage(products,{...base,category:"Rings",status:"inactive"}); assert.deepEqual(r.items.map(p=>p.id),["p-3"]); });
+test("category mode preserves category order and bounds page size", () => { const r=catalogPage(products,{...base,sort:"category",page:1}); assert.equal(r.groups[0].category,"Rings"); assert.equal(r.items.length,24); });
+test("page clamped after deletion, empty result safe", () => { assert.equal(catalogPage(products,{...base,page:999}).page,8); const r=catalogPage(products,{...base,query:"not a match"});assert.equal(r.total,0);assert.equal(r.page,1);assert.equal(r.groups.length,0); });

@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { catalogPage, type CatalogSort, type CatalogStatus } from "@/lib/admin-catalog";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import type { Product } from "@/lib/products";
 
 const CATEGORY_ORDER = [
@@ -21,6 +23,268 @@ const CATEGORY_ORDER = [
   "Bikini Clip Chains",
 ];
 
+type ProductCardProps = {
+  product: Product;
+  isDeleting: boolean;
+  fast: boolean;
+  fastDirty: boolean;
+  onDelete: (id: string, name: string) => void;
+  onPrice: (id: string, price: number) => void;
+  onSale: (id: string, percent: number | null) => void;
+  onFast: (product: Product, value: boolean) => void;
+  onEdit: (id: string) => void;
+  onToggle: (id: string) => void;
+};
+
+function ProductCard({ product, isDeleting, fast, fastDirty, onDelete, onPrice, onSale, onFast, onEdit, onToggle }: ProductCardProps) {
+  const isActive = product.active ?? true;
+  const [saleInput, setSaleInput] = useState(product.salePercent ? String(product.salePercent) : "");
+  const [priceInput, setPriceInput] = useState(String(product.price));
+  const hasSale = (product.salePercent ?? 0) > 0;
+  const [imageFailed, setImageFailed] = useState(false);
+  return (
+    <div
+      style={{
+        background: "var(--admin-surface)",
+        border: "1px solid var(--admin-border)",
+        borderRadius: "8px",
+        overflow: "hidden",
+        opacity: isActive ? 1 : 0.6,
+        position: "relative",
+      }}
+    >
+      {/* Thumbnail */}
+      <div style={{
+        height: "180px",
+        background: "var(--admin-surface2)",
+        overflow: "hidden",
+        position: "relative",
+      }}>
+        {product.images[0] && !imageFailed ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={product.images[0]}
+            alt={product.name}
+              loading="lazy"
+              decoding="async"
+              onError={() => setImageFailed(true)}
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+        ) : (
+          <div style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            height: "100%",
+            color: "var(--admin-muted2)",
+            fontSize: "0.75rem",
+          }}>
+            {imageFailed ? "Image not available yet" : "No image"}
+          </div>
+        )}
+        {/* Delete X — top left */}
+        <button
+          onClick={() => onDelete(product.id, product.name)}
+          disabled={isDeleting}
+          title="Delete product"
+          style={{
+            position: "absolute",
+            top: "0.5rem",
+            left: "0.5rem",
+            width: "24px",
+            height: "24px",
+            borderRadius: "50%",
+            border: "none",
+            background: isDeleting ? "#fca5a5" : "#ef4444",
+            color: "#fff",
+            fontSize: "0.75rem",
+            fontWeight: 700,
+            cursor: isDeleting ? "not-allowed" : "pointer",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            lineHeight: 1,
+            opacity: 0.85,
+            zIndex: 10,
+          }}
+          onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.opacity = "1"; }}
+          onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.opacity = "0.85"; }}
+        >
+          {isDeleting ? "…" : "✕"}
+        </button>
+        {/* Active badge — top right */}
+        <span style={{
+          position: "absolute",
+          top: "0.5rem",
+          right: "0.5rem",
+          padding: "0.2rem 0.5rem",
+          background: isActive ? "#d1fae5" : "#fee2e2",
+          color: isActive ? "#065f46" : "#991b1b",
+          borderRadius: "12px",
+          fontSize: "0.65rem",
+          fontWeight: 600,
+        }}>
+          {isActive ? "Active" : "Inactive"}
+        </span>
+      </div>
+
+      {/* Info */}
+      <div style={{ padding: "1rem" }}>
+        <h3 style={{ margin: "0 0 0.25rem", fontSize: "0.95rem", fontWeight: 600, color: "var(--admin-text)" }}>
+          {product.name}
+        </h3>
+        <p style={{ margin: "0 0 0.3rem", fontSize: "0.7rem", color: "var(--admin-muted)" }}>{product.category}</p>
+        <p style={{ margin: "0 0 0.75rem", fontSize: "0.9rem", fontWeight: 500, color: "#A0622A" }}>
+          €{product.price.toFixed(2)}
+          {hasSale && (
+            <span style={{ marginLeft: "0.5rem", fontSize: "0.7rem", fontWeight: 700, color: "#fff", background: "#A0622A", padding: "0.1rem 0.4rem", borderRadius: "3px" }}>
+              -{product.salePercent}%
+            </span>
+          )}
+        </p>
+
+        <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", marginBottom: "0.5rem" }}>
+          <input
+            type="number"
+            min={0}
+            step="0.01"
+            placeholder="Price"
+            value={priceInput}
+            onChange={(e) => setPriceInput(e.target.value)}
+            style={{
+              width: "70px",
+              padding: "0.3rem 0.5rem",
+              fontSize: "0.8rem",
+              border: "1px solid var(--admin-border2)",
+              borderRadius: "4px",
+              background: "var(--admin-surface)",
+              color: "var(--admin-text)",
+            }}
+          />
+          <button
+            onClick={() => {
+              const n = Number(priceInput);
+              if (priceInput !== "" && n > 0) onPrice(product.id, n);
+            }}
+            disabled={priceInput === "" || Number(priceInput) <= 0}
+            style={{
+              padding: "0.3rem 0.6rem",
+              fontSize: "0.75rem",
+              background: "#2C2220",
+              color: "#fff",
+              border: "none",
+              borderRadius: "4px",
+              cursor: priceInput === "" || Number(priceInput) <= 0 ? "not-allowed" : "pointer",
+              opacity: priceInput === "" || Number(priceInput) <= 0 ? 0.5 : 1,
+            }}
+          >
+            Set Price
+          </button>
+        </div>
+
+        <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", marginBottom: "1rem" }}>
+          <input
+            type="number"
+            min={0}
+            max={90}
+            placeholder="Sale %"
+            value={saleInput}
+            onChange={(e) => setSaleInput(e.target.value)}
+            style={{
+              width: "70px",
+              padding: "0.3rem 0.5rem",
+              fontSize: "0.8rem",
+              border: "1px solid var(--admin-border2)",
+              borderRadius: "4px",
+              background: "var(--admin-surface)",
+              color: "var(--admin-text)",
+            }}
+          />
+          <button
+            onClick={() => {
+              const n = Number(saleInput);
+              if (saleInput !== "" && n > 0) onSale(product.id, n);
+            }}
+            disabled={saleInput === "" || Number(saleInput) <= 0}
+            style={{
+              padding: "0.3rem 0.6rem",
+              fontSize: "0.75rem",
+              background: "#A0622A",
+              color: "#fff",
+              border: "none",
+              borderRadius: "4px",
+              cursor: saleInput === "" || Number(saleInput) <= 0 ? "not-allowed" : "pointer",
+              opacity: saleInput === "" || Number(saleInput) <= 0 ? 0.5 : 1,
+            }}
+          >
+            Set Sale
+          </button>
+          {hasSale && (
+            <button
+              onClick={() => { setSaleInput(""); onSale(product.id, null); }}
+              style={{
+                padding: "0.3rem 0.6rem",
+                fontSize: "0.75rem",
+                background: "transparent",
+                color: "var(--admin-muted)",
+                border: "1px solid var(--admin-border2)",
+                borderRadius: "4px",
+                cursor: "pointer",
+              }}
+            >
+              Clear
+            </button>
+          )}
+        </div>
+
+        <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.75rem", fontSize: "0.8rem", color: "var(--admin-text)", cursor: "pointer", minHeight: "32px" }}>
+          <input
+            type="checkbox"
+            checked={fast}
+            onChange={(e) => onFast(product, e.target.checked)}
+            style={{ width: "18px", height: "18px", accentColor: "#A0622A", cursor: "pointer" }}
+          />
+          Ship fast to North America?
+          {fastDirty && <span style={{ fontSize: "0.65rem", color: "#A0622A" }}>unsaved</span>}
+        </label>
+
+        <div style={{ display: "flex", gap: "0.5rem" }}>
+          <button
+            onClick={() => onEdit(product.id)}
+            style={{
+              flex: 1,
+              padding: "0.4rem",
+              background: "#2C2220",
+              color: "#fff",
+              border: "none",
+              borderRadius: "4px",
+              fontSize: "0.8rem",
+              cursor: "pointer",
+            }}
+          >
+            Edit
+          </button>
+          <button
+            onClick={() => onToggle(product.id)}
+            style={{
+              padding: "0.4rem 0.75rem",
+              background: "transparent",
+              color: "var(--admin-muted)",
+              border: "1px solid var(--admin-border2)",
+              borderRadius: "4px",
+              fontSize: "0.75rem",
+              cursor: "pointer",
+            }}
+          >
+            {isActive ? "Deactivate" : "Activate"}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+
 export default function AdminDashboard() {
   const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
@@ -32,6 +296,14 @@ export default function AdminDashboard() {
   const [fastEdits, setFastEdits] = useState<Record<string, boolean>>({});
   const [savingFast, setSavingFast] = useState(false);
   const [fastSaved, setFastSaved] = useState(false);
+  const [query, setQuery] = useState("");
+  const [categoryFilter, setCategoryFilter] = useState("");
+  const [statusFilter, setStatusFilter] = useState<CatalogStatus>("all");
+  const [sort, setSort] = useState<CatalogSort>("newest");
+  const [page, setPage] = useState(1);
+  const pageSize = 24;
+
+
 
   useEffect(() => {
     fetch("/api/admin/products")
@@ -43,7 +315,19 @@ export default function AdminDashboard() {
         return r.json() as Promise<Product[]>;
       })
       .then((data) => {
-        if (data) setProducts(data);
+        if (data) {
+          setProducts(data);
+          try {
+            const raw = sessionStorage.getItem("admin-catalog-view");
+            if (!raw) return;
+            const saved = JSON.parse(raw);
+            if (typeof saved.query === "string") setQuery(saved.query);
+            if (typeof saved.category === "string") setCategoryFilter(saved.category);
+            if (["all", "active", "inactive"].includes(saved.status)) setStatusFilter(saved.status);
+            if (["newest", "category", "name"].includes(saved.sort)) setSort(saved.sort);
+            if (Number.isInteger(saved.page) && saved.page > 0) setPage(saved.page);
+          } catch { /* an invalid saved view must not block the catalog */ }
+        }
       })
       .catch(() => setError("Failed to load products"))
       .finally(() => setLoading(false));
@@ -167,276 +451,29 @@ export default function AdminDashboard() {
     setDeleting(null);
   }
 
-  // Group products by category in defined order
-  const grouped: { category: string; items: Product[] }[] = [];
-  const seen = new Set<string>();
+  const categories = useMemo(() => [...new Set(products.map((p) => p.category))].sort(), [products]);
+  const result = useMemo(() => catalogPage(products, {
+    query, category: categoryFilter, status: statusFilter, sort, page, pageSize,
+    categoryOrder: CATEGORY_ORDER,
+  }), [products, query, categoryFilter, statusFilter, sort, page]);
 
-  for (const cat of CATEGORY_ORDER) {
-    const items = products.filter((p) => p.category === cat);
-    if (items.length > 0) {
-      grouped.push({ category: cat, items });
-      seen.add(cat);
-    }
-  }
-  // Catch any category not in the order list
-  for (const p of products) {
-    if (!seen.has(p.category)) {
-      const existing = grouped.find((g) => g.category === p.category);
-      if (existing) {
-        existing.items.push(p);
-      } else {
-        grouped.push({ category: p.category, items: [p] });
-        seen.add(p.category);
-      }
-    }
+  function changePage(next: number) {
+    setPage(next);
+    window.scrollTo({ top: 0, behavior: "instant" });
   }
 
-  function ProductCard({ product }: { product: Product }) {
-    const isActive = product.active ?? true;
-    const isDeleting = deleting === product.id;
-    const [saleInput, setSaleInput] = useState(product.salePercent ? String(product.salePercent) : "");
-    const [priceInput, setPriceInput] = useState(String(product.price));
-    const onSale = (product.salePercent ?? 0) > 0;
-    return (
-      <div
-        style={{
-          background: "var(--admin-surface)",
-          border: "1px solid var(--admin-border)",
-          borderRadius: "8px",
-          overflow: "hidden",
-          opacity: isActive ? 1 : 0.6,
-          position: "relative",
-        }}
-      >
-        {/* Thumbnail */}
-        <div style={{
-          height: "180px",
-          background: "var(--admin-surface2)",
-          overflow: "hidden",
-          position: "relative",
-        }}>
-          {product.images[0] ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={product.images[0]}
-              alt={product.name}
-              style={{ width: "100%", height: "100%", objectFit: "cover" }}
-            />
-          ) : (
-            <div style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              height: "100%",
-              color: "var(--admin-muted2)",
-              fontSize: "0.75rem",
-            }}>
-              No image
-            </div>
-          )}
-          {/* Delete X — top left */}
-          <button
-            onClick={() => deleteProduct(product.id, product.name)}
-            disabled={isDeleting}
-            title="Delete product"
-            style={{
-              position: "absolute",
-              top: "0.5rem",
-              left: "0.5rem",
-              width: "24px",
-              height: "24px",
-              borderRadius: "50%",
-              border: "none",
-              background: isDeleting ? "#fca5a5" : "#ef4444",
-              color: "#fff",
-              fontSize: "0.75rem",
-              fontWeight: 700,
-              cursor: isDeleting ? "not-allowed" : "pointer",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              lineHeight: 1,
-              opacity: 0.85,
-              zIndex: 10,
-            }}
-            onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.opacity = "1"; }}
-            onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.opacity = "0.85"; }}
-          >
-            {isDeleting ? "…" : "✕"}
-          </button>
-          {/* Active badge — top right */}
-          <span style={{
-            position: "absolute",
-            top: "0.5rem",
-            right: "0.5rem",
-            padding: "0.2rem 0.5rem",
-            background: isActive ? "#d1fae5" : "#fee2e2",
-            color: isActive ? "#065f46" : "#991b1b",
-            borderRadius: "12px",
-            fontSize: "0.65rem",
-            fontWeight: 600,
-          }}>
-            {isActive ? "Active" : "Inactive"}
-          </span>
-        </div>
-
-        {/* Info */}
-        <div style={{ padding: "1rem" }}>
-          <h3 style={{ margin: "0 0 0.25rem", fontSize: "0.95rem", fontWeight: 600, color: "var(--admin-text)" }}>
-            {product.name}
-          </h3>
-          <p style={{ margin: "0 0 0.75rem", fontSize: "0.9rem", fontWeight: 500, color: "#A0622A" }}>
-            €{product.price.toFixed(2)}
-            {onSale && (
-              <span style={{ marginLeft: "0.5rem", fontSize: "0.7rem", fontWeight: 700, color: "#fff", background: "#A0622A", padding: "0.1rem 0.4rem", borderRadius: "3px" }}>
-                -{product.salePercent}%
-              </span>
-            )}
-          </p>
-
-          <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", marginBottom: "0.5rem" }}>
-            <input
-              type="number"
-              min={0}
-              step="0.01"
-              placeholder="Price"
-              value={priceInput}
-              onChange={(e) => setPriceInput(e.target.value)}
-              style={{
-                width: "70px",
-                padding: "0.3rem 0.5rem",
-                fontSize: "0.8rem",
-                border: "1px solid var(--admin-border2)",
-                borderRadius: "4px",
-                background: "var(--admin-surface)",
-                color: "var(--admin-text)",
-              }}
-            />
-            <button
-              onClick={() => {
-                const n = Number(priceInput);
-                if (priceInput !== "" && n > 0) setProductPrice(product.id, n);
-              }}
-              disabled={priceInput === "" || Number(priceInput) <= 0}
-              style={{
-                padding: "0.3rem 0.6rem",
-                fontSize: "0.75rem",
-                background: "#2C2220",
-                color: "#fff",
-                border: "none",
-                borderRadius: "4px",
-                cursor: priceInput === "" || Number(priceInput) <= 0 ? "not-allowed" : "pointer",
-                opacity: priceInput === "" || Number(priceInput) <= 0 ? 0.5 : 1,
-              }}
-            >
-              Set Price
-            </button>
-          </div>
-
-          <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", marginBottom: "1rem" }}>
-            <input
-              type="number"
-              min={0}
-              max={90}
-              placeholder="Sale %"
-              value={saleInput}
-              onChange={(e) => setSaleInput(e.target.value)}
-              style={{
-                width: "70px",
-                padding: "0.3rem 0.5rem",
-                fontSize: "0.8rem",
-                border: "1px solid var(--admin-border2)",
-                borderRadius: "4px",
-                background: "var(--admin-surface)",
-                color: "var(--admin-text)",
-              }}
-            />
-            <button
-              onClick={() => {
-                const n = Number(saleInput);
-                if (saleInput !== "" && n > 0) setSalePercent(product.id, n);
-              }}
-              disabled={saleInput === "" || Number(saleInput) <= 0}
-              style={{
-                padding: "0.3rem 0.6rem",
-                fontSize: "0.75rem",
-                background: "#A0622A",
-                color: "#fff",
-                border: "none",
-                borderRadius: "4px",
-                cursor: saleInput === "" || Number(saleInput) <= 0 ? "not-allowed" : "pointer",
-                opacity: saleInput === "" || Number(saleInput) <= 0 ? 0.5 : 1,
-              }}
-            >
-              Set Sale
-            </button>
-            {onSale && (
-              <button
-                onClick={() => { setSaleInput(""); setSalePercent(product.id, null); }}
-                style={{
-                  padding: "0.3rem 0.6rem",
-                  fontSize: "0.75rem",
-                  background: "transparent",
-                  color: "var(--admin-muted)",
-                  border: "1px solid var(--admin-border2)",
-                  borderRadius: "4px",
-                  cursor: "pointer",
-                }}
-              >
-                Clear
-              </button>
-            )}
-          </div>
-
-          <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.75rem", fontSize: "0.8rem", color: "var(--admin-text)", cursor: "pointer", minHeight: "32px" }}>
-            <input
-              type="checkbox"
-              checked={isFast(product)}
-              onChange={(e) => setFast([product], e.target.checked)}
-              style={{ width: "18px", height: "18px", accentColor: "#A0622A", cursor: "pointer" }}
-            />
-            Ship fast to North America?
-            {product.id in fastEdits && <span style={{ fontSize: "0.65rem", color: "#A0622A" }}>unsaved</span>}
-          </label>
-
-          <div style={{ display: "flex", gap: "0.5rem" }}>
-            <button
-              onClick={() => {
-                sessionStorage.setItem("admin-scroll-y", String(window.scrollY));
-                router.push(`/admin/product/${product.id}`);
-              }}
-              style={{
-                flex: 1,
-                padding: "0.4rem",
-                background: "#2C2220",
-                color: "#fff",
-                border: "none",
-                borderRadius: "4px",
-                fontSize: "0.8rem",
-                cursor: "pointer",
-              }}
-            >
-              Edit
-            </button>
-            <button
-              onClick={() => toggleActive(product.id)}
-              style={{
-                padding: "0.4rem 0.75rem",
-                background: "transparent",
-                color: "var(--admin-muted)",
-                border: "1px solid var(--admin-border2)",
-                borderRadius: "4px",
-                fontSize: "0.75rem",
-                cursor: "pointer",
-              }}
-            >
-              {isActive ? "Deactivate" : "Activate"}
-            </button>
-          </div>
-        </div>
-      </div>
-    );
+  function openProduct(id: string) {
+    sessionStorage.setItem("admin-scroll-y", String(window.scrollY));
+    sessionStorage.setItem("admin-catalog-view", JSON.stringify({ query, category: categoryFilter, status: statusFilter, sort, page: result.page }));
+    router.push(`/admin/product/${id}`);
   }
+
+  const filterStyle: React.CSSProperties = {
+    minHeight: "38px", padding: "0.5rem 0.7rem", borderRadius: "4px", border: "1px solid var(--admin-border2)",
+    background: "var(--admin-surface)", color: "var(--admin-text)", fontSize: "0.85rem",
+  };
+  const pageButtonStyle: React.CSSProperties = { ...filterStyle, cursor: "pointer" };
+
 
   return (
     <div style={{ minHeight: "100vh", background: "var(--admin-bg)" }}>
@@ -456,12 +493,12 @@ export default function AdminDashboard() {
           <p style={{ margin: 0, fontSize: "0.75rem", color: "var(--admin-muted)" }}>Product Manager</p>
         </div>
         <div style={{ display: "flex", gap: "1rem", alignItems: "center" }}>
-          <a
+          <Link
             href="/"
             style={{ fontSize: "0.8rem", color: "var(--admin-muted)", textDecoration: "none" }}
           >
             ← Back to site
-          </a>
+          </Link>
           <button
             onClick={handleLogout}
             style={{
@@ -663,7 +700,34 @@ export default function AdminDashboard() {
           </label>
         )}
 
-        {grouped.map(({ category, items }) => (
+        {!loading && products.length > 0 && (
+          <section aria-label="Product search and filters" style={{ marginBottom: "1.5rem", padding: "1rem", border: "1px solid var(--admin-border)", borderRadius: "8px", background: "var(--admin-surface)" }}>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", alignItems: "center" }}>
+              <input aria-label="Search products" placeholder="Search name, ID or keywords…" value={query} onChange={(e) => { setQuery(e.target.value); setPage(1); }} style={{ ...filterStyle, flex: "1 1 240px", minWidth: 0 }} />
+              <select aria-label="Filter by category" value={categoryFilter} onChange={(e) => { setCategoryFilter(e.target.value); setPage(1); }} style={filterStyle}>
+                <option value="">All categories</option>
+                {categories.map((c) => <option key={c} value={c}>{c}</option>)}
+              </select>
+              <select aria-label="Filter by status" value={statusFilter} onChange={(e) => { setStatusFilter(e.target.value as CatalogStatus); setPage(1); }} style={filterStyle}>
+                <option value="all">All statuses</option><option value="active">Active</option><option value="inactive">Inactive</option>
+              </select>
+              <select aria-label="Sort products" value={sort} onChange={(e) => { setSort(e.target.value as CatalogSort); setPage(1); }} style={filterStyle}>
+                <option value="newest">Newest first</option><option value="category">Grouped by category</option><option value="name">Name A–Z</option>
+              </select>
+              {(query || categoryFilter || statusFilter !== "all") && <button style={pageButtonStyle} onClick={() => { setQuery(""); setCategoryFilter(""); setStatusFilter("all"); setPage(1); }}>Clear filters</button>}
+            </div>
+            <div style={{ marginTop: "0.8rem", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.75rem", flexWrap: "wrap", fontSize: "0.8rem", color: "var(--admin-muted)" }}>
+              <span role="status">{result.total ? `Showing ${result.start + 1}–${result.start + result.items.length} of ${result.total} matching products` : "No matching products"} · {products.length} in catalog</span>
+              <div style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
+                <button style={pageButtonStyle} disabled={result.page <= 1} onClick={() => changePage(result.page - 1)}>Previous</button>
+                <span>Page {result.page} of {result.pages}</span>
+                <button style={pageButtonStyle} disabled={result.page >= result.pages} onClick={() => changePage(result.page + 1)}>Next</button>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {result.groups.map(({ category, items }) => (
           <div key={category} style={{ marginBottom: "2.5rem" }}>
             {/* Category header */}
             <div style={{
@@ -690,17 +754,17 @@ export default function AdminDashboard() {
                 borderRadius: "10px",
                 padding: "0.1rem 0.5rem",
               }}>
-                {items.length}
+                {items.length} on page
               </span>
-              <label style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", fontSize: "0.7rem", color: "var(--admin-muted)", cursor: "pointer" }}>
+              {category !== "Products" && <label style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", fontSize: "0.7rem", color: "var(--admin-muted)", cursor: "pointer" }}>
                 <input
                   type="checkbox"
-                  checked={items.every(isFast)}
-                  onChange={(e) => setFast(items, e.target.checked)}
+                  checked={products.filter((p) => p.category === category).every(isFast)}
+                  onChange={(e) => setFast(products.filter((p) => p.category === category), e.target.checked)}
                   style={{ width: "16px", height: "16px", accentColor: "#A0622A", cursor: "pointer" }}
                 />
-                Fast to North America: select all {category}
-              </label>
+                Fast to North America: select all {category} ({products.filter((p) => p.category === category).length})
+              </label>}
               <div style={{ flex: 1, height: "1px", background: "var(--admin-border)" }} />
             </div>
 
@@ -711,11 +775,18 @@ export default function AdminDashboard() {
               gap: "1.25rem",
             }}>
               {items.map((product) => (
-                <ProductCard key={product.id} product={product} />
+                <ProductCard key={`${product.id}-${product.price}-${product.salePercent ?? 0}-${product.images[0] ?? ""}`} product={product} isDeleting={deleting === product.id} fast={isFast(product)} fastDirty={product.id in fastEdits} onDelete={deleteProduct} onPrice={setProductPrice} onSale={setSalePercent} onFast={(p, value) => setFast([p], value)} onEdit={openProduct} onToggle={toggleActive} />
               ))}
             </div>
           </div>
         ))}
+        {result.pages > 1 && (
+          <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: "0.75rem", margin: "1.5rem 0 4rem", color: "var(--admin-muted)", fontSize: "0.85rem" }}>
+            <button style={pageButtonStyle} disabled={result.page <= 1} onClick={() => changePage(result.page - 1)}>Previous</button>
+            Page {result.page} of {result.pages}
+            <button style={pageButtonStyle} disabled={result.page >= result.pages} onClick={() => changePage(result.page + 1)}>Next</button>
+          </div>
+        )}
       </div>
 
       {/* Save-all bar: appears as soon as anything is ticked/unticked, stays at the bottom of the screen */}

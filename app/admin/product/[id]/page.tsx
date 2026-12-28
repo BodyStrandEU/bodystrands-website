@@ -57,6 +57,7 @@ function SortableImage({ id, url, onDelete, onExpand, localPreview, heroBadges }
   // Local paths served directly
   const displaySrc = localPreview
     ?? (url.startsWith("http") ? `/_next/image?url=${encodeURIComponent(url)}&w=256&q=75` : url);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
 
   return (
     <div ref={setNodeRef} style={style} {...attributes} {...listeners}>
@@ -71,15 +72,19 @@ function SortableImage({ id, url, onDelete, onExpand, localPreview, heroBadges }
       }}>
         {url.endsWith(".mp4") || url.endsWith(".mov") ? (
           <video
-            src={url}
+            src={localPreview ?? url}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
             muted
           />
+        ) : failedSrc === displaySrc ? (
+          <div role="status" style={{ height: "100%", display: "grid", placeItems: "center", textAlign: "center", padding: "0.5rem", fontSize: "0.65rem", color: "var(--admin-muted)" }}>Image unavailable.<br />Refresh after deployment.</div>
         ) : (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={displaySrc}
             alt=""
+            decoding="async"
+            onError={() => setFailedSrc(displaySrc)}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
             draggable={false}
           />
@@ -114,7 +119,7 @@ function SortableImage({ id, url, onDelete, onExpand, localPreview, heroBadges }
           onPointerDown={(e) => e.stopPropagation()}
           onClick={(e) => {
             e.stopPropagation();
-            onExpand(url);
+            onExpand(localPreview ?? url);
           }}
           title="View larger"
           style={{
@@ -246,14 +251,16 @@ function ImageLightbox({ url, onClose }: { url: string; onClose: () => void }) {
 
 // ─── Image section with dnd ───────────────────────────────────────────────────
 
+type UploadBatchResult = { url: string | null; error?: string };
+
 interface ImageSectionProps {
   title: string;
   images: string[];
   onChange: (images: string[]) => void;
-  onUpload: (file: File) => Promise<string>;
+  onUploadBatch: (files: File[]) => Promise<UploadBatchResult[]>;
 }
 
-function ImageSection({ title, images, onChange, onUpload }: ImageSectionProps) {
+function ImageSection({ title, images, onChange, onUploadBatch }: ImageSectionProps) {
   const [dragOver, setDragOver] = useState(false);
   // pending: blob preview URLs shown while GitHub upload is in flight
   const [pending, setPending] = useState<{ id: string; previewUrl: string }[]>([]);
@@ -261,6 +268,9 @@ function ImageSection({ title, images, onChange, onUpload }: ImageSectionProps) 
   const [localPreviews, setLocalPreviews] = useState<Record<string, string>>({});
   const [lightboxUrl, setLightboxUrl] = useState<string | null>(null);
 
+  const busyRef = useRef(false);
+  const imagesRef = useRef(images);
+  useEffect(() => { imagesRef.current = images; }, [images]);
   const sensors = useSensors(
     useSensor(PointerSensor),
     useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates })
@@ -280,39 +290,40 @@ function ImageSection({ title, images, onChange, onUpload }: ImageSectionProps) 
   }
 
   async function handleFiles(files: FileList | null) {
-    if (!files || files.length === 0) return;
+    if (!files || files.length === 0 || busyRef.current) return;
+    if (files.length > 30) { alert("Please select no more than 30 files at once."); return; }
+    busyRef.current = true;
     const items = Array.from(files).map((file) => ({
-      id: Math.random().toString(36).slice(2),
+      id: crypto.randomUUID(),
       file,
       previewUrl: URL.createObjectURL(file),
     }));
-    // Show blob previews immediately — no waiting for deploy
-    setPending((p) => [...p, ...items.map(({ id, previewUrl }) => ({ id, previewUrl }))]);
-    // Upload the whole batch in parallel instead of one at a time — each thumbnail still
-    // flips from "Uploading…" to done as its own request finishes, but a 5-photo drop no
-    // longer takes 5x as long. Promise.allSettled so one failure doesn't lose the rest.
-    const results = await Promise.allSettled(
-      items.map(async (item) => {
-        const url = await onUpload(item.file);
-        // Keep blob alive — real path 404s until the site redeploys (~1 min)
-        setLocalPreviews((prev) => ({ ...prev, [url]: item.previewUrl }));
-        setPending((p) => p.filter((x) => x.id !== item.id));
-        return url;
-      })
-    );
-    const realUrls: string[] = [];
-    const failures: string[] = [];
-    results.forEach((result, i) => {
-      if (result.status === "fulfilled") {
-        realUrls.push(result.value);
-      } else {
-        failures.push(items[i].file.name);
-        setPending((p) => p.filter((x) => x.id !== items[i].id));
-        URL.revokeObjectURL(items[i].previewUrl);
-      }
-    });
-    if (realUrls.length > 0) onChange([...images, ...realUrls]);
-    if (failures.length > 0) alert(`Upload failed for: ${failures.join(", ")}`);
+    setPending(items.map(({ id, previewUrl }) => ({ id, previewUrl })));
+    try {
+      const results = await onUploadBatch(items.map(item => item.file));
+      const urls: string[] = [];
+      const failures: string[] = [];
+      const previews: Record<string, string> = {};
+      items.forEach((item, i) => {
+        const result = results[i];
+        if (result?.url) {
+          urls.push(result.url);
+          previews[result.url] = item.previewUrl;
+        } else {
+          URL.revokeObjectURL(item.previewUrl);
+          failures.push(`${item.file.name}: ${result?.error ?? "Upload failed"}`);
+        }
+      });
+      setLocalPreviews(prev => ({ ...prev, ...previews }));
+      if (urls.length) onChange([...imagesRef.current, ...urls]);
+      if (failures.length) alert(`Some files could not be uploaded:\n${failures.join("\n")}`);
+    } catch (err) {
+      items.forEach(item => URL.revokeObjectURL(item.previewUrl));
+      alert(err instanceof Error ? err.message : "Upload failed");
+    } finally {
+      setPending([]);
+      busyRef.current = false;
+    }
   }
 
   const isUploading = pending.length > 0;
@@ -368,11 +379,11 @@ function ImageSection({ title, images, onChange, onUpload }: ImageSectionProps) 
           accept="image/jpeg,image/png,image/webp,video/mp4,video/quicktime"
           multiple
           style={{ display: "none" }}
-          onChange={(e) => { void handleFiles(e.target.files); }}
+          onChange={(e) => { void handleFiles(e.target.files); e.target.value = ""; }}
           disabled={isUploading}
         />
         <span style={{ fontSize: "0.78rem", color: "var(--admin-muted)" }}>
-          {isUploading ? "Uploading..." : "Drop files here or click to upload (jpg, png, webp, mp4, mov)"}
+          {isUploading ? "Uploading..." : "Drop multiple files here or click to select (up to 30, 20 MB each)"}
         </span>
       </label>
 
@@ -406,7 +417,7 @@ interface GallerySectionProps {
   variants: string[];
   variantHeroes: Record<string, string>;
   onReorder: (imgs: string[]) => void;
-  onUpload: (file: File) => Promise<string>;
+  onUploadBatch: (files: File[]) => Promise<UploadBatchResult[]>;
   onSetHero: (variant: string, img: string) => void;
 }
 
@@ -415,7 +426,7 @@ function GallerySection({
   variants,
   variantHeroes,
   onReorder,
-  onUpload,
+  onUploadBatch,
   onSetHero,
 }: GallerySectionProps) {
   const [dragOver, setDragOver] = useState(false);
@@ -423,6 +434,9 @@ function GallerySection({
   const [localPreviews, setLocalPreviews] = useState<Record<string, string>>({});
   const [lightboxUrl, setLightboxUrl] = useState<string | null>(null);
 
+  const busyRef = useRef(false);
+  const imagesRef = useRef(images);
+  useEffect(() => { imagesRef.current = images; }, [images]);
   const sensors = useSensors(
     useSensor(PointerSensor),
     useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates })
@@ -438,36 +452,40 @@ function GallerySection({
   }
 
   async function handleFiles(files: FileList | null) {
-    if (!files || files.length === 0) return;
+    if (!files || files.length === 0 || busyRef.current) return;
+    if (files.length > 30) { alert("Please select no more than 30 files at once."); return; }
+    busyRef.current = true;
     const items = Array.from(files).map((file) => ({
-      id: Math.random().toString(36).slice(2),
+      id: crypto.randomUUID(),
       file,
       previewUrl: URL.createObjectURL(file),
     }));
-    setPending((p) => [...p, ...items.map(({ id, previewUrl }) => ({ id, previewUrl }))]);
-    // Upload the whole batch in parallel and accumulate results, then reorder once at the
-    // end — calling onReorder per-file inside a loop captured a stale `images` closure and
-    // could silently drop earlier uploads whenever multiple files were added at once.
-    const results = await Promise.allSettled(
-      items.map(async (item) => {
-        const url = await onUpload(item.file);
-        setLocalPreviews((prev) => ({ ...prev, [url]: item.previewUrl }));
-        setPending((p) => p.filter((x) => x.id !== item.id));
-        return url;
-      })
-    );
-    const realUrls: string[] = [];
-    const failures: string[] = [];
-    results.forEach((result, i) => {
-      if (result.status === "fulfilled") {
-        realUrls.push(result.value);
-      } else {
-        failures.push(items[i].file.name);
-        setPending((p) => p.filter((x) => x.id !== items[i].id));
-      }
-    });
-    if (realUrls.length > 0) onReorder([...images, ...realUrls]);
-    if (failures.length > 0) alert(`Upload failed for: ${failures.join(", ")}`);
+    setPending(items.map(({ id, previewUrl }) => ({ id, previewUrl })));
+    try {
+      const results = await onUploadBatch(items.map(item => item.file));
+      const urls: string[] = [];
+      const failures: string[] = [];
+      const previews: Record<string, string> = {};
+      items.forEach((item, i) => {
+        const result = results[i];
+        if (result?.url) {
+          urls.push(result.url);
+          previews[result.url] = item.previewUrl;
+        } else {
+          URL.revokeObjectURL(item.previewUrl);
+          failures.push(`${item.file.name}: ${result?.error ?? "Upload failed"}`);
+        }
+      });
+      setLocalPreviews(prev => ({ ...prev, ...previews }));
+      if (urls.length) onReorder([...imagesRef.current, ...urls]);
+      if (failures.length) alert(`Some files could not be uploaded:\n${failures.join("\n")}`);
+    } catch (err) {
+      items.forEach(item => URL.revokeObjectURL(item.previewUrl));
+      alert(err instanceof Error ? err.message : "Upload failed");
+    } finally {
+      setPending([]);
+      busyRef.current = false;
+    }
   }
 
   const isUploading = pending.length > 0;
@@ -537,11 +555,11 @@ function GallerySection({
           accept="image/jpeg,image/png,image/webp,video/mp4,video/quicktime"
           multiple
           style={{ display: "none" }}
-          onChange={(e) => { void handleFiles(e.target.files); }}
+          onChange={(e) => { void handleFiles(e.target.files); e.target.value = ""; }}
           disabled={isUploading}
         />
         <span style={{ fontSize: "0.78rem", color: "var(--admin-muted)" }}>
-          {isUploading ? "Uploading..." : "Drop files here or click to upload (jpg, png, webp, mp4, mov)"}
+          {isUploading ? "Uploading..." : "Drop multiple files here or click to select (up to 30, 20 MB each)"}
         </span>
       </label>
 
@@ -552,60 +570,48 @@ function GallerySection({
 
 // ─── Video drop zone ─────────────────────────────────────────────────────────
 
-async function fileToBase64(file: File): Promise<string> {
-  const buffer = await file.arrayBuffer();
-  const bytes = new Uint8Array(buffer);
-  let binary = "";
-  const chunkSize = 8192;
-  for (let i = 0; i < bytes.length; i += chunkSize) {
-    binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+// Stage each file independently, then publish all successful files in a single Git commit.
+async function uploadImageBatch(files: File[]): Promise<UploadBatchResult[]> {
+  const results: UploadBatchResult[] = files.map(() => ({ url: null }));
+  const staged: ({ sha: string; filename: string; receipt: string; expires: number } | null)[] = files.map(() => null);
+  let cursor = 0;
+  async function worker() {
+    while (cursor < files.length) {
+      const i = cursor++;
+      try {
+        const form = new FormData();
+        form.append("file", files[i]);
+        const response = await fetch("/api/admin/product-images", { method: "POST", body: form });
+        const data = await response.json() as { sha?: string; filename?: string; receipt?: string; expires?: number; error?: string };
+        if (!response.ok || !data.sha || !data.filename || !data.receipt || typeof data.expires !== "number") throw new Error(data.error || "Could not stage file");
+        staged[i] = { sha: data.sha, filename: data.filename, receipt: data.receipt, expires: data.expires };
+      } catch (error) {
+        results[i].error = error instanceof Error ? error.message : "Could not stage file";
+      }
+    }
   }
-  return btoa(binary);
-}
-
-// Fetched once and reused for every file in a batch — previously this was re-fetched
-// per file, adding a wasted round-trip to every single upload. Cached as an in-flight
-// promise (not just the resolved value) so concurrent uploads that all fire on mount
-// share one request instead of racing separate fetches.
-let uploadConfigPromise: Promise<{ token: string; repo: string; branch: string }> | null = null;
-function getUploadConfig(): Promise<{ token: string; repo: string; branch: string }> {
-  if (!uploadConfigPromise) {
-    uploadConfigPromise = fetch("/api/admin/upload-config").then((res) => {
-      if (!res.ok) { uploadConfigPromise = null; throw new Error("Not authorised"); }
-      return res.json() as Promise<{ token: string; repo: string; branch: string }>;
-    }).catch((err) => { uploadConfigPromise = null; throw err; });
-  }
-  return uploadConfigPromise;
-}
-
-async function uploadFileDirect(file: File): Promise<string> {
-  const { token, repo, branch } = await getUploadConfig();
-
-  const filename = file.name.replace(/[^a-zA-Z0-9._-]/g, "-");
-  const path = `public/images/products/${filename}`;
-
-  let sha: string | undefined;
+  await Promise.all(Array.from({ length: Math.min(3, files.length) }, worker));
+  const indexes = staged.flatMap((item, i) => item ? [i] : []);
+  if (!indexes.length) return results;
   try {
-    const check = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?ref=${branch}`, {
-      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+    const commit = () => fetch("/api/admin/product-images", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ files: indexes.map(i => staged[i]) }),
     });
-    if (check.ok) sha = ((await check.json()) as { sha: string }).sha;
-  } catch { /* new file */ }
-
-  const base64 = await fileToBase64(file);
-  const body: Record<string, string> = { message: `Upload product file: ${filename}`, content: base64, branch };
-  if (sha) body.sha = sha;
-
-  const res = await fetch(`https://api.github.com/repos/${repo}/contents/${path}`, {
-    method: "PUT",
-    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  });
-  if (!res.ok) {
-    const text = await res.text();
-    throw new Error(`Upload failed: ${text.slice(0, 200)}`);
+    let response = await commit();
+    let data = await response.json() as { urls?: string[]; error?: string };
+    // Previews stay pending during a bounded retry; the same staged receipts can be reused.
+    if (response.status === 409) {
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      response = await commit();
+      data = await response.json() as { urls?: string[]; error?: string };
+    }
+    if (!response.ok || !data.urls || data.urls.length !== indexes.length) throw new Error(data.error || "Could not publish images");
+    indexes.forEach((i, index) => { results[i] = { url: data.urls![index] }; });
+  } catch (error) {
+    indexes.forEach(i => { results[i].error = error instanceof Error ? error.message : "Could not publish images"; });
   }
-  return `/images/products/${filename}`;
+  return results;
 }
 
 interface VideoDropZoneProps {
@@ -881,12 +887,12 @@ interface SortableVariantBlockProps {
   onImagesChange: (imgs: string[]) => void;
   onVideoChange: (url: string) => void;
   onRemove: () => void;
-  onUpload: (file: File) => Promise<string>;
+  onUploadBatch: (files: File[]) => Promise<UploadBatchResult[]>;
 }
 
 function SortableVariantBlock({
   variant, images, videoValue, isFirst,
-  onImagesChange, onVideoChange, onRemove, onUpload,
+  onImagesChange, onVideoChange, onRemove, onUploadBatch,
 }: SortableVariantBlockProps) {
   const {
     attributes,
@@ -970,7 +976,7 @@ function SortableVariantBlock({
         title={`${variant} — Images (drag to reorder)`}
         images={images}
         onChange={onImagesChange}
-        onUpload={onUpload}
+        onUploadBatch={onUploadBatch}
       />
 
       <div>
@@ -992,6 +998,8 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
 
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
+  const [uploadingImages, setUploadingImages] = useState(0);
+  const activeImageUploads = useRef(0);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
 
@@ -1054,11 +1062,23 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
       .finally(() => setLoading(false));
   }, [id, isNew, router]);
 
-  const uploadFile = useCallback(async (file: File): Promise<string> => {
-    return uploadFileDirect(file);
+  const uploadBatch = useCallback(async (files: File[]): Promise<UploadBatchResult[]> => {
+    activeImageUploads.current++;
+    setUploadingImages(activeImageUploads.current);
+    try { return await uploadImageBatch(files); }
+    finally {
+      activeImageUploads.current--;
+      setUploadingImages(activeImageUploads.current);
+    }
   }, []);
+  const uploadFile = useCallback(async (file: File): Promise<string> => {
+    const [result] = await uploadBatch([file]);
+    if (!result.url) throw new Error(result.error || "Upload failed");
+    return result.url;
+  }, [uploadBatch]);
 
   async function handleSave() {
+    if (activeImageUploads.current > 0) { setError("Wait for the photo uploads to finish before saving."); return; }
     setError("");
     setSaving(true);
     setSuccess(false);
@@ -1147,6 +1167,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
   }
 
   function removeVariant(name: string) {
+    if (activeImageUploads.current > 0) { alert("Wait for the photos to finish uploading."); return; }
     if (!confirm(`Remove variant "${name}"?`)) return;
     setForm((f) => {
       const vi = { ...(f.variantImages ?? {}) };
@@ -1353,7 +1374,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
           )}
           <button
             onClick={handleSave}
-            disabled={saving}
+            disabled={saving || uploadingImages > 0}
             style={{
               padding: "0.5rem 1.5rem",
               background: saving ? "#9ca3af" : "#A0622A",
@@ -1365,7 +1386,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
               fontWeight: 500,
             }}
           >
-            {saving ? "Saving..." : "Save"}
+            {uploadingImages > 0 ? "Uploading photos…" : saving ? "Saving..." : "Save"}
           </button>
         </div>
       </div>
@@ -1476,7 +1497,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
               ))}
             </div>
             <p style={{ fontSize: "0.7rem", color: "var(--admin-muted)", marginTop: "0.35rem" }}>
-              "Suggest" is a starting point based on keywords in the name — always double check it's actually right before saving.
+              &quot;Suggest&quot; is a starting point based on keywords in the name — always double check it&apos;s actually right before saving.
             </p>
           </div>
 
@@ -1711,7 +1732,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
               title=""
               images={form.images}
               onChange={(imgs) => setForm((f) => ({ ...f, images: imgs }))}
-              onUpload={uploadFile}
+              onUploadBatch={uploadBatch}
             />
           </div>
         )}
@@ -1729,7 +1750,9 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
             </div>
             <div style={{ display: "flex", gap: "0.5rem" }}>
               <button
+                disabled={uploadingImages > 0}
                 onClick={() => {
+                  if (activeImageUploads.current > 0) return;
                   if (form.gallery) {
                     // Switch back to per-variant mode
                     const vi: Record<string, string[]> = {};
@@ -1805,7 +1828,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
                 variants={form.variants ?? []}
                 variantHeroes={form.variantHeroes ?? {}}
                 onReorder={(imgs) => setForm((f) => ({ ...f, gallery: imgs }))}
-                onUpload={uploadFile}
+                onUploadBatch={uploadBatch}
                 onSetHero={(variant, img) => setForm((f) => ({
                   ...f,
                   variantHeroes: { ...(f.variantHeroes ?? {}), [variant]: img },
@@ -1836,7 +1859,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
             /* Per-Variant Mode (existing behavior) */
             <>
               {(form.variants ?? []).length === 0 && (
-                <p style={{ fontSize: "0.78rem", color: "var(--admin-muted2)" }}>No variants. Click "Add Variant" to add one.</p>
+                <p style={{ fontSize: "0.78rem", color: "var(--admin-muted2)" }}>No variants. Click &quot;Add Variant&quot; to add one.</p>
               )}
               <DndContext
                 sensors={variantSensors}
@@ -1854,7 +1877,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
                       onImagesChange={(imgs) => updateVariantImages(variant, imgs)}
                       onVideoChange={(v) => updateVariantVideo(variant, v)}
                       onRemove={() => removeVariant(variant)}
-                      onUpload={uploadFile}
+                      onUploadBatch={uploadBatch}
                     />
                   ))}
                 </SortableContext>
@@ -1894,7 +1917,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
           </button>
           <button
             onClick={handleSave}
-            disabled={saving}
+            disabled={saving || uploadingImages > 0}
             style={{
               padding: "0.6rem 1.5rem",
               background: saving ? "#9ca3af" : "#A0622A",
@@ -1906,7 +1929,7 @@ export default function ProductEditor({ params }: { params: Promise<{ id: string
               fontWeight: 500,
             }}
           >
-            {saving ? "Saving..." : "Save Changes"}
+            {uploadingImages > 0 ? "Uploading photos…" : saving ? "Saving..." : "Save Changes"}
           </button>
         </div>
 

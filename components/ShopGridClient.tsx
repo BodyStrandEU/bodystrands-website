@@ -105,7 +105,7 @@ export default function ShopGridClient({
         ) : (
           <div className={gridCls}>
             {results.map((product, i) => (
-              <ProductCard key={product.id} product={product} priority={!noPriority && i < 4} heroImageOverride={heroFor(product)} />
+              <ProductCard deferCarouselImages key={product.id} product={product} priority={!noPriority && i < 4} heroImageOverride={heroFor(product)} />
             ))}
           </div>
         )
@@ -128,6 +128,7 @@ export default function ShopGridClient({
                   <ProductCard
                     key={product.id}
                     product={product}
+                    deferCarouselImages
                     priority={!noPriority && gi === 0 && i < 4}
                   />
                 ))}
@@ -139,7 +140,7 @@ export default function ShopGridClient({
         /* Filtered — flat grid */
         <div className={gridCls}>
           {filtered.map((product, i) => (
-            <ProductCard key={product.id} product={product} priority={!noPriority && i < 4} />
+            <ProductCard deferCarouselImages key={product.id} product={product} priority={!noPriority && i < 4} />
           ))}
         </div>
       )}

@@ -1,6 +1,8 @@
 "use client";
 import { useRef, useState, useMemo, useEffect } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { deferredCardSlides, watchCardVisibility } from "@/lib/card-carousel";
 import Image from "@/components/SmartImage";
 import type { Product } from "@/lib/products";
 import { INFOGRAPHIC_IMAGES } from "@/lib/products";
@@ -20,13 +22,16 @@ const SWATCH_COLORS: Record<string, string> = {
   "Red":         "#C23A4A",
 };
 
-export default function ProductCard({ product, priority = false, heroImageOverride, displayName, href }: { product: Product; priority?: boolean; heroImageOverride?: string; displayName?: string; href?: string }) {
+export default function ProductCard({ product, priority = false, heroImageOverride, displayName, href, deferCarouselImages = false }: { product: Product; priority?: boolean; heroImageOverride?: string; displayName?: string; href?: string; deferCarouselImages?: boolean }) {
   const router = useRouter();
 
   const [activeVariant, setActiveVariant] = useState<string | null>(
     (product.variants ?? [])[0] ?? null
   );
   const [slideIndex, setSlideIndex] = useState(0);
+  const [nearViewport, setNearViewport] = useState(false);
+  const [visitedSlides, setVisitedSlides] = useState<ReadonlySet<number>>(() => new Set());
+  const [hasInteracted, setHasInteracted] = useState(false);
 
   // Every photo in the card carousel fills the same portrait box (object-cover), so swiping
   // never jumps between a tall photo and a small letterboxed square — user preference, Oct 22, 2026.
@@ -79,6 +84,15 @@ export default function ProductCard({ product, priority = false, heroImageOverri
     openDrawer();
   }
 
+  // Mount only the hero in the initial shop HTML. On approach to the viewport
+  // preload the next slide using a single shared observer; hidden/offscreen cards
+  // keep their secondary images unmounted. The full product gallery is unchanged.
+  useEffect(() => {
+    const el = mediaRef.current;
+    if (!deferCarouselImages || !el) return;
+    return watchCardVisibility(el, () => setNearViewport(true));
+  }, [deferCarouselImages]);
+
   // All images for the card carousel — infographics excluded, shared packaging
   // photos (boxes, unboxing, gift wrap) appended at the end, same as the PDP gallery.
   const combinedImages = useMemo(() => {
@@ -130,10 +144,10 @@ export default function ProductCard({ product, priority = false, heroImageOverri
     if (product.gallery && product.variantHeroes?.[v]) {
       const heroUrl = product.variantHeroes[v];
       const idx = combinedImages.indexOf(heroUrl);
-      setSlideIndex(idx !== -1 ? idx : 0);
+      goTo(idx !== -1 ? idx : 0);
     } else {
       const idx = slideVariantMap.indexOf(v);
-      setSlideIndex(idx !== -1 ? idx : 0);
+      goTo(idx !== -1 ? idx : 0);
     }
     setActiveVariant(v);
   }
@@ -171,10 +185,22 @@ export default function ProductCard({ product, priority = false, heroImageOverri
   }, []);
 
   function goTo(i: number) {
-    setSlideIndex((i + combinedImages.length) % combinedImages.length);
+    if (!combinedImages.length) return;
+    const next = ((i % combinedImages.length) + combinedImages.length) % combinedImages.length;
+    if (deferCarouselImages) {
+      setHasInteracted(true);
+      setVisitedSlides((old) => new Set([...old, slideIndex, next]));
+    }
+    setSlideIndex(next);
   }
 
   function onTouchEnd(e: React.TouchEvent) {
+    // A tap on the nested favourite/quick-add/arrow buttons belongs to that
+    // button, not the product-page navigation.
+    if (deferCarouselImages && e.target instanceof Element && e.target.closest("button, a")) {
+      swipeDir.current = null;
+      return;
+    }
     lastTouch.current = Date.now();
     const dx = e.changedTouches[0].clientX - touchStart.current.x;
     const dy = e.changedTouches[0].clientY - touchStart.current.y;
@@ -193,6 +219,10 @@ export default function ProductCard({ product, priority = false, heroImageOverri
     if (Date.now() - lastTouch.current < 500) return;
     router.push(href ?? `/shop/${product.id}`);
   }
+
+  const mountedSlides = deferCarouselImages
+    ? deferredCardSlides(combinedImages.length, slideIndex, nearViewport, visitedSlides, hasInteracted)
+    : null;
 
   return (
     <div
@@ -240,7 +270,9 @@ export default function ProductCard({ product, priority = false, heroImageOverri
           // swiping back never reloads) — otherwise every card downloads its whole carousel
           // the moment it scrolls into view, ~8 photos per card on the shop page.
           const len = combinedImages.length;
-          const near = i <= slideIndex + 1 || i === (slideIndex - 1 + len) % len;
+          const near = mountedSlides
+            ? mountedSlides.has(i)
+            : i <= slideIndex + 1 || i === (slideIndex - 1 + len) % len;
           if (!near) return null;
           return (
           <Image
@@ -250,7 +282,7 @@ export default function ProductCard({ product, priority = false, heroImageOverri
             fill
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
             priority={priority && i === 0}
-            loading={priority && i === 0 ? "eager" : "lazy"}
+            loading={(priority && i === 0) || (deferCarouselImages && hasInteracted && i === slideIndex) ? "eager" : "lazy"}
             className={`object-cover transition-[opacity,transform] duration-500 ease-out group-hover:scale-[1.04] ${
               i === slideIndex ? "opacity-100" : "opacity-0"
             }`}
@@ -315,7 +347,11 @@ export default function ProductCard({ product, priority = false, heroImageOverri
         {/* A <p>, not <h3> — a sitewide rule forces every h1-h4 into light Cormorant
             Garamond serif, which fights the clean, bold sans look wanted here. */}
         <p role="heading" aria-level={3} className="font-body text-sm font-semibold tracking-normal text-[#2C2220] leading-snug group-hover:text-[#A0622A] transition-colors duration-300">
-          {displayName ?? product.name}
+          {deferCarouselImages ? (
+            <Link href={href ?? `/shop/${product.id}`} prefetch={false} onClick={(e) => e.stopPropagation()}>
+              {displayName ?? product.name}
+            </Link>
+          ) : (displayName ?? product.name)}
         </p>
         <div className="mt-1.5 flex items-baseline gap-1.5 flex-wrap">
           <span className="text-sm font-light tracking-wide text-[#2C2220]">

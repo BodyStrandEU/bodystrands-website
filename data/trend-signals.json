@@ -1,5 +1,337 @@
 [
   {
+    "date": "2026-12-28",
+    "researchModel": "claude-opus-5",
+    "trends": [
+      {
+        "name": "Waist, hip & belly chains (\"Back Story\")",
+        "what": "Beaded and dangling waist chains worn on the hip are the breakout body-jewellery look for 2027. Pinterest's \"Back Story\" trend covers waist beads, beaded waist chains and layered hip accessories.",
+        "searches": [
+          "waist beads designs",
+          "hip accessories",
+          "beaded waist chain",
+          "tassel waist chain",
+          "dangling waist chain",
+          "layered waist accessories"
+        ],
+        "evidence": "Pinterest Predicts 2027 via JCK: waist beads designs +435%, saves of dangling waist chains +260%; Pinterest claims 90% accuracy over seven years. National Jeweler: hip accessories +105%, beaded waist chain and tassel waist chain both +50%. Evry Jewels: layered waist accessories saves +135%, lists waist and hand chains among 8 defining 2027 trends.",
+        "sources": [
+          {
+            "name": "JCK",
+            "url": "jckonline.com/editorial-article/pinterest-predicts-2027/"
+          },
+          {
+            "name": "National Jeweler",
+            "url": "nationaljeweler.com/articles/15600-pinterest-trends-report-2027-maximalist-looks-feathered-friends"
+          },
+          {
+            "name": "Evry Jewels",
+            "url": "evryjewels.com/blogs/news/jewelry-trends-2027"
+          }
+        ],
+        "missing": [
+          "tassel waist chain with fringe/drop ends",
+          "traditional tie-on glass seed-bead waist beads (no clasp, cut-to-size)",
+          "multi-strand stacked waist bead sets sold as a bundle"
+        ],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "layered-hip-chain",
+          "silver-waist-chain",
+          "pearl-waist-chain",
+          "boho-belly-chain",
+          "beach-belly-chain",
+          "coin-link-chain-belt",
+          "turquoise-beaded-belly-chain",
+          "pearl-beaded-belly-chain",
+          "cowrie-shell-belly-chain",
+          "thigh-chain",
+          "double-thigh-belly-chain"
+        ],
+        "idea": "Push the beaded belly and waist chains hard ahead of the April–July peak with a waist-beads meaning post feeding the category."
+      },
+      {
+        "name": "Maximalist stacking / chunky layered necklaces",
+        "what": "Jewellery is becoming the main event of an outfit, with heavy layered necklaces and head-to-toe accessory stacks.",
+        "searches": [
+          "chunky layered necklace",
+          "fashion accessory stack",
+          "maximalist jewelry",
+          "chunky silver chain necklace"
+        ],
+        "evidence": "National Jeweler: chunky layered necklace outbound clicks +130%, fashion accessory stack saves +45%, with the whole 2027 Pinterest report framed as \"Maximalist Looks\". eRank names chunky silver chain necklace and colorful beaded bracelets with pearls among 2027 Etsy jewellery trends and notes jewellery now plays the main role in the look; Etsy keyword \"silver jewelry\" averages ~5,510 searches/month. WWD tags the Spring 2027 shows under \"Women's 2026 Trend: Maximalism\".",
+        "sources": [
+          {
+            "name": "National Jeweler",
+            "url": "nationaljeweler.com/articles/15600-pinterest-trends-report-2027-maximalist-looks-feathered-friends"
+          },
+          {
+            "name": "eRank",
+            "url": "help.erank.com/blog/etsy-trends-2027/"
+          },
+          {
+            "name": "WWD",
+            "url": "wwd.com/pop-culture/celebrity-news/zendaya-mullet-florence-pugh-updo-dune-part-three-premiere-1239477986/"
+          }
+        ],
+        "missing": [
+          "chunky/heavy link necklaces (thick curb, figaro or rolo at necklace scale)"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "maximalist-layered-necklace-stack",
+          "curated-layered-necklace-stack",
+          "turquoise-zodiac-necklace-stack",
+          "diamond-initial-necklace-stack-set",
+          "double-strand-layered-body-chain"
+        ],
+        "idea": "Build a head-to-toe stacking guide bundling necklace stacks with hip and hand chains to lift basket size."
+      },
+      {
+        "name": "Aqua / turquoise (Pantone Color of the Year 2027)",
+        "what": "Pantone's Aqua Splash makes pale blue-green the colour story of 2027, pulling turquoise and aquamarine jewellery with it.",
+        "searches": [
+          "aqua splash pantone 2027",
+          "color of the year 2027 jewelry",
+          "aqua jewellery",
+          "blue green gemstone necklace"
+        ],
+        "evidence": "Pantone announced PANTONE 14-4812 Aqua Splash as Color of the Year 2027 on 1 December 2026 with six palettes. Jukebox Print gives HEX #85CED1 and describes it as very close to light turquoise, following Cloud Dancer in 2026. The Daily Beast quotes Pantone's Dec 1 statement describing it as inspired by open water. Evry Jewels lists aqua, berry and moss green as the 2027 jewellery colour story.",
+        "sources": [
+          {
+            "name": "Pantone",
+            "url": "pantone.com/na/en-us/articles/color-of-the-year/pantone-color-of-the-year-2027-aqua-splash-color-palettes"
+          },
+          {
+            "name": "Jukebox Print",
+            "url": "jukeboxprint.com/blog/pantone-color-of-the-year-2027"
+          },
+          {
+            "name": "The Daily Beast",
+            "url": "thedailybeast.com/pantone-reveals-its-color-of-the-year-for-2027"
+          },
+          {
+            "name": "Evry Jewels",
+            "url": "evryjewels.com/blogs/news/jewelry-trends-2027"
+          }
+        ],
+        "missing": [
+          "pale aqua / aquamarine / sea-glass toned pieces",
+          "aquamarine-look crystal or enamel in #85CED1"
+        ],
+        "momentum": "rising",
+        "fit": "we sell it",
+        "productIds": [
+          "turquoise-beaded-choker",
+          "turquoise-beaded-belly-chain",
+          "turquoise-beaded-cable-chain-necklace",
+          "layered-turquoise-bead-bracelet"
+        ],
+        "idea": "Tie the turquoise range and March aquamarine birthstone pieces to Pantone's colour of the year while interest peaks Jan–April."
+      },
+      {
+        "name": "Bird, feather and swan motifs (\"Wing Woman\")",
+        "what": "Bird, feather and swan imagery is rising as a bridal-leaning motif trend for 2027.",
+        "searches": [
+          "bird motif jewelry",
+          "swan wedding",
+          "feather necklace",
+          "swamp outfit"
+        ],
+        "evidence": "National Jeweler and JCK, both reporting Pinterest Predicts 2027: bird motif jewelry outbound clicks +75%, swan wedding +125%, swamp outfit +55% with mossy-green colour direction. JCK notes it leans bridal.",
+        "sources": [
+          {
+            "name": "National Jeweler",
+            "url": "nationaljeweler.com/articles/15600-pinterest-trends-report-2027-maximalist-looks-feathered-friends"
+          },
+          {
+            "name": "JCK",
+            "url": "jckonline.com/editorial-article/pinterest-predicts-2027/"
+          }
+        ],
+        "missing": [
+          "bird/swallow/dove pendants",
+          "feather charms and feather-drop back chains",
+          "swan-motif bridal hair/head pieces",
+          "mossy-green beaded pieces"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Reference the swan/feather bridal look as inspiration in a 2027 bridal trends post while selling the pearl bridal pieces we do have."
+      },
+      {
+        "name": "Facial jewellery & mixed metals",
+        "what": "Stick-on faux dermals, clip-on septums and faux lip rings are spreading from red carpets, alongside deliberate gold-and-silver mixing.",
+        "searches": [
+          "facial jewelry",
+          "faux dermals",
+          "fake lip ring",
+          "septum jewellery",
+          "mixed metal jewelry"
+        ],
+        "evidence": "WWD, published ~12 days ago, interviewed celebrity piercers and reports facial jewellery is a growing accessories trend ahead of 2027, with celebrities including North West opting for stick-on faux facial dermals rather than real piercings; Zendaya wore a faux lip ring at the Paris premiere of Dune: Part Three on Dec 7. One piercer expects mixing metals to trend in 2027 for its more accessible price point.",
+        "sources": [
+          {
+            "name": "WWD",
+            "url": "wwd.com/pop-culture/celebrity-news/zendaya-florence-pugh-lisa-bonet-2027-facial-jewelry-trend-1239497473/"
+          }
+        ],
+        "missing": [
+          "stick-on face gems / faux dermals",
+          "clip-on septum and faux nose rings",
+          "nose-to-ear chains",
+          "two-tone gold+silver pieces"
+        ],
+        "momentum": "rising",
+        "fit": "gap",
+        "productIds": [],
+        "idea": "Lean on our no-piercing head and forehead chains as the adjacent \"jewellery above the collarbone\" answer to this trend."
+      },
+      {
+        "name": "Sculptural collars & high arm cuffs (SS27 runways)",
+        "what": "SS27 runways pushed rigid sculptural collar necklaces, cuffs worn high on the arm, and pendants hanging low on fine chains or cords.",
+        "searches": [
+          "collar necklace",
+          "arm cuff",
+          "omega necklace",
+          "antique style earrings",
+          "long pendant on a cord"
+        ],
+        "evidence": "Who What Wear says sculptural collar necklaces sitting snugly on the collarbone make a strong case for ditching usual chains, designers sent sculptural cuffs high on the arm, delicate shoulder-grazing drop earrings, and the key styling trick is letting necklaces hang low; a second Who What Wear piece names antique revival earrings at Celine, Ralph Lauren and Saint Laurent. Evry Jewels independently lists collar necklaces with high arm cuffs as a 2027 trend. National Jeweler lists chunky rings and silver hoops among Pinterest's 2027 jewellery picks, and JCK's \"Cyber Grime\" points to blackened/oxidised, angular silver.",
+        "sources": [
+          {
+            "name": "Who What Wear",
+            "url": "whowhatwear.com/fashion/jewelry/spring-summer-jewelry-trends-2027"
+          },
+          {
+            "name": "Who What Wear",
+            "url": "whowhatwear.com/fashion/runway/spring-summer-accessories-trends-2027"
+          },
+          {
+            "name": "Evry Jewels",
+            "url": "evryjewels.com/blogs/news/jewelry-trends-2027"
+          },
+          {
+            "name": "National Jeweler",
+            "url": "nationaljeweler.com/articles/15600-pinterest-trends-report-2027-maximalist-looks-feathered-friends"
+          },
+          {
+            "name": "JCK",
+            "url": "jckonline.com/editorial-article/pinterest-predicts-2027/"
+          }
+        ],
+        "missing": [
+          "arm cuffs / upper-arm bands",
+          "rigid sculptural collars or omega necklaces",
+          "earrings of any kind (hoops, sculptural statement, antique chandelier drops)",
+          "chunky rings",
+          "oxidised/blackened silver finishes"
+        ],
+        "momentum": "rising",
+        "fit": "partial",
+        "productIds": [
+          "satellite-link-choker",
+          "layered-pearl-choker",
+          "coin-disc-chain-choker",
+          "pearl-lariat-back-necklace"
+        ],
+        "idea": "Position our chokers as the soft-chain collar and our lariat backdrops as the hang-low pendant, with a choker fit guide."
+      },
+      {
+        "name": "Personalised & birthstone jewellery",
+        "what": "Personalisation remains the clearest growth lever for small jewellery sellers, concentrated around the spring gifting window.",
+        "searches": [
+          "personalized jewelry",
+          "birthstone jewellery gift",
+          "personalised necklace for mum"
+        ],
+        "evidence": "Printify reports personalized jewelry keyword growth of +186%, says Etsy's product marketing team flagged personalisation as the clearest growth lever heading into 2027, and flags Mother's Day as a February–May demand window for personalised, handmade and birthstone jewellery.",
+        "sources": [
+          {
+            "name": "Printify",
+            "url": "printify.com/blog/leading-trends-for-etsy-sellers-in-2026/"
+          }
+        ],
+        "missing": [],
+        "momentum": "steady",
+        "fit": "we sell it",
+        "productIds": [
+          "personalized-birthstone-back-necklace",
+          "birth-flower-charm-necklace",
+          "monogram-letter-necklace",
+          "birthstone-bracelet"
+        ],
+        "idea": "Run a first-Mother's-Day personalisation push across birth flower and birthstone pieces from February."
+      }
+    ],
+    "gaps": [],
+    "blogIdeas": [
+      {
+        "query": "waist beads meaning",
+        "why": "Pinterest Predicts 2027 via National Jeweler shows waist beads designs +435% and hip accessories +105%, with JCK reporting dangling waist chain saves +260%.",
+        "productIds": [
+          "turquoise-beaded-belly-chain",
+          "pearl-beaded-belly-chain",
+          "cowrie-shell-belly-chain",
+          "silver-waist-chain"
+        ]
+      },
+      {
+        "query": "lunar new year jewellery gifts",
+        "why": "Lunar New Year falls on 6 February 2027 (Year of the Fire Goat) and Brilliant Earth names \"Love and Luck\" and symbolic motifs among its ten 2027 trends.",
+        "productIds": [
+          "coin-disc-chain-choker",
+          "coin-disc-bracelet",
+          "coin-link-chain-belt",
+          "evil-eye-charm-anklet"
+        ]
+      },
+      {
+        "query": "maximalist jewellery",
+        "why": "National Jeweler reports chunky layered necklace clicks +130% and accessory stack saves +45%, with eRank saying 2027 jewellery now plays the main role in the look.",
+        "productIds": [
+          "maximalist-layered-necklace-stack",
+          "double-strand-layered-body-chain",
+          "layered-hip-chain",
+          "mirror-link-hand-chain"
+        ]
+      },
+      {
+        "query": "best choker for a short neck",
+        "why": "Who What Wear names sculptural collar necklaces a top SS27 jewellery trend and Evry Jewels lists collar necklaces among its 8 trends for 2027.",
+        "productIds": [
+          "satellite-link-choker",
+          "birth-month-teardrop-choker",
+          "layered-pearl-choker",
+          "turquoise-beaded-choker"
+        ]
+      },
+      {
+        "query": "march birthstone aquamarine meaning",
+        "why": "Pantone named Aqua Splash (HEX #85CED1) Color of the Year 2027 on 1 December 2026, a hue Jukebox Print calls very close to light turquoise — the same colour as March's birthstone.",
+        "productIds": [
+          "birthstone-ring",
+          "birthstone-bracelet",
+          "birthstone-gemstone-anklet",
+          "personalized-birthstone-back-necklace"
+        ]
+      },
+      {
+        "query": "first mother's day gift ideas",
+        "why": "Printify puts Mother's Day demand in a February–May window with strong demand for personalised and birthstone jewellery, and reports personalized jewelry keyword growth of +186%.",
+        "productIds": [
+          "birth-flower-charm-necklace",
+          "birthstone-bracelet",
+          "pearl-heart-initial-bracelet",
+          "monogram-letter-necklace"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "researchModel": "claude-opus-5",
     "trends": [

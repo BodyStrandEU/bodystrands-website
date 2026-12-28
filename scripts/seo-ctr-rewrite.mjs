@@ -1,140 +1,104 @@
 #!/usr/bin/env node
-// Drafts Google titles + meta descriptions for pages that already rank on page 1-2 but get
-// few clicks (the `opportunities` in data/seo-keywords.json). Writes data/seo-overrides.json,
-// which the blog, category and product pages read for their <title> and description.
-// Visible page copy (headlines, product names) is never changed — only what Google shows.
-//
-// NOT automatic (user decision, Oct 8, 2026): SEO needs time, so a page's Google copy is only
-// rewritten once it has had 3 months (MIN_AGE_DAYS) since its last change and still isn't
-// getting clicks or sales. Pages changed more recently are skipped; --force overrides.
-//
-// Usage: node scripts/seo-ctr-rewrite.mjs [--max 25] [--force]
-import Anthropic from "@anthropic-ai/sdk";
-import { readFileSync, writeFileSync, existsSync } from "fs";
-import { join, dirname } from "path";
-import { fileURLToPath } from "url";
+// REPLACES the old Anthropic rewrite script. No paid API calls, no --force.
+// Default is read-only eligibility. Writing requires a separately researched
+// proposal, fresh aggregate evidence, a full Git history, and an explicit output file.
+// Only English product meta overrides are changed; product names, URLs, photos,
+// localized content, blog and category SEO are untouched. See docs/seo-refresh.md.
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { readFileSync, writeFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { decideProduct, evidenceProblem, productSeoSource, validateProposal, MAX_BATCH, REVIEW_AGE_DAYS } from "./seo-refresh-guard.mjs";
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const read = (f) => JSON.parse(readFileSync(join(__dirname, "..", f), "utf-8"));
-const OUT = join(__dirname, "../data/seo-overrides.json");
-const kw = read("data/seo-keywords.json");
-const posts = read("data/blog-posts.json");
-const products = read("data/products.json");
-const redirects = read("data/blog-redirects.json");
-const cfg = readFileSync(join(__dirname, "../next.config.ts"), "utf-8");
-const shopSrc = readFileSync(join(__dirname, "../app/(site)/shop/page.tsx"), "utf-8");
-const phrases = read("data/product-title-phrases.json");
-const maxIdx = process.argv.indexOf("--max");
-const MAX = maxIdx > 0 ? Number(process.argv[maxIdx + 1]) : 25;
-const MODEL = "claude-opus-5";
-const MIN_AGE_DAYS = 90;
-const FORCE = process.argv.includes("--force");
-const BANNED = /elevat|effortless|timeless|stunning|curated|must-have|etsy|316l|solid gold|link in bio/i;
-
-// Old blog URLs Google still shows -> the live post they redirect to.
-const hop = new Map([
-  ...redirects.map((r) => [r.source, r.destination]),
-  ...[...cfg.matchAll(/source:\s*"(\/blog\/[^"]+)",\s*destination:\s*"(\/blog\/[^"]+)"/g)].map((m) => [m[1], m[2]]),
-]);
-const live = (path) => { let p = path.replace(/\/$/, ""); for (let i = 0; i < 5 && hop.has(p); i++) p = hop.get(p); return p; };
-
-/** Current Google title/description for a page, or null if it isn't one we can override. */
-function current(path) {
-  const u = new URL(path, "https://www.bodystrands.com");
-  const blog = u.pathname.match(/^\/blog\/([^/]+)$/);
-  if (blog) {
-    const p = posts.find((x) => x.slug === blog[1]);
-    return p && { kind: "blog", title: `${p.title} | Bodystrands`, description: p.excerpt, about: p.title };
+const args=process.argv.slice(2);
+const value=(name, fallback)=>{ const i=args.indexOf(name); if(i<0)return fallback;if(!args[i+1]||args[i+1].startsWith("--"))throw Error("Missing value for "+name);return args[i+1]; };
+if(args.includes("--force"))throw Error("Force rewrites are disabled; winner safeguards cannot be bypassed.");
+const repo=resolve(value("--repo",process.cwd())), ref=value("--ref","HEAD");
+const git=(...a)=>execFileSync("git",a,{cwd:repo,env:{...process.env,GIT_NO_LAZY_FETCH:"1"},encoding:"utf8",maxBuffer:25_000_000,stdio:["ignore","pipe","pipe"]}).trim();
+const now=Date.now();
+const cutoff=Math.floor((now-(REVIEW_AGE_DAYS+2)*86400000)/1000);
+const sha=git("rev-parse",ref);
+// On a partial clone, do not let Git lazily fetch giant historical image packs.
+const allowHistoryFetch=args.includes("--fetch-history");
+if(allowHistoryFetch && !/^https:\/\/github\.com\/BodyStrandEU\/bodystrands-website(?:\.git)?$/.test(git("remote","get-url","origin")))throw Error("History fetch is limited to Bodystrands origin.");
+function read(rev,path) {
+  const entry=git("ls-tree",rev,"--",path);
+  const match=entry.match(/^\d+ blob ([0-9a-f]{40})\t/);
+  if(!match)throw Error("Missing historical tree entry: "+path+" at "+rev);
+  const blob=match[1]; let body;
+  try { body=execFileSync("git",["cat-file","blob",blob],{cwd:repo,env:{...process.env,GIT_NO_LAZY_FETCH:"1"},maxBuffer:25_000_000,stdio:["ignore","pipe","pipe"]}); }
+  catch {
+    if(!allowHistoryFetch)throw Error("Historical JSON blob missing. Use a full repository or --fetch-history on the isolated Bodystrands clone.");
+    const r=JSON.parse(execFileSync("gh",["api","repos/BodyStrandEU/bodystrands-website/git/blobs/"+blob],{cwd:repo,encoding:"utf8",maxBuffer:25_000_000,stdio:["ignore","pipe","pipe"]}));
+    if(r.sha!==blob||r.encoding!=="base64")throw Error("Unexpected history response");
+    body=Buffer.from(r.content,"base64");
   }
-  const prod = u.pathname.match(/^\/shop\/([^/]+)$/);
-  if (prod) {
-    const p = products.find((x) => x.id === prod[1]);
-    return p && { kind: "product", title: `${p.name} | ${phrases[p.id] ?? p.category} | Bodystrands`, description: p.altText ?? "", about: `${p.name} — ${p.category}, €${p.price}. ${String(p.description ?? "").slice(0, 300)}` };
-  }
-  const cat = u.searchParams.get("category");
-  if (u.pathname === "/shop" && cat) {
-    const m = shopSrc.match(new RegExp(`"${cat.replace(/[.*+?^${}()|[\]\\&]/g, "\\$&")}":\\s*\\{\\s*title:\\s*"([^"]+)",\\s*description:\\s*"([^"]+)"`));
-    return m && { kind: "category", title: m[1], description: m[2], about: `shop category page: ${cat}` };
-  }
-  return null;
+  const actual=createHash("sha1").update("blob "+body.length+"\0").update(body).digest("hex");
+  if(actual!==blob)throw Error("Historical data blob does not match Git tree");
+  return JSON.parse(body.toString("utf8"));
 }
-
-// Group opportunity searches by the live page they now land on.
-const pages = new Map();
-for (const o of kw.opportunities) {
-  const key = (() => { const u = new URL(o.page, "https://www.bodystrands.com"); return u.pathname.startsWith("/blog/") ? live(u.pathname) : o.page; })();
-  const cur = current(key);
-  if (!cur) continue;
-  const g = pages.get(key) ?? { path: key, ...cur, queries: [], impressions: 0 };
-  g.queries.push(o); g.impressions += o.impressions; pages.set(key, g);
-}
-// Respect the 3-month rule: skip pages whose Google copy changed less than MIN_AGE_DAYS ago,
-// and products that sold in the data window (they're working — leave them alone).
-const prior = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf-8")) : {};
-const ageDays = (d) => (Date.now() - new Date(d).getTime()) / 86400000;
-// Last change before this tool existed: product title phrases and category titles were all
-// rewritten on Oct 2, 2026; a blog post counts from its publish date.
-const BASELINE = { product: "2026-10-02", category: "2026-10-02" };
-for (const [path, g] of pages) {
-  const changed = prior[path]?.updated ?? BASELINE[g.kind] ?? posts.find((x) => `/blog/${x.slug}` === path)?.date?.slice(0, 10);
-  const sold = g.kind === "product" && (kw.products[path.split("/").pop()]?.sales ?? 0) > 0;
-  if (!FORCE && ((changed && ageDays(changed) < MIN_AGE_DAYS) || sold)) {
-    console.error(`skip ${path}: ${sold ? "has sales" : `changed ${changed}, under ${MIN_AGE_DAYS} days`}`);
-    pages.delete(path);
-  }
-}
-const todo = [...pages.values()].sort((a, b) => b.impressions - a.impressions).slice(0, MAX);
-
-const SCHEMA = { type: "object", additionalProperties: false, required: ["pages"], properties: { pages: { type: "array", items: {
-  type: "object", additionalProperties: false, required: ["path", "title", "description"],
-  properties: { path: { type: "string" }, title: { type: "string" }, description: { type: "string" } } } } } };
-
-function issues(x) {
-  const out = [];
-  if (!x.title.endsWith(" | Bodystrands")) out.push('title must end with " | Bodystrands"');
-  if (x.title.length > 65) out.push(`title ${x.title.length} chars, max 65`);
-  if (x.description.length < 110 || x.description.length > 158) out.push(`description ${x.description.length} chars, need 110-158`);
-  if (BANNED.test(x.title + x.description)) out.push("banned word");
-  return out;
-}
-
-async function main() {
-  const client = new Anthropic();
-  const existing = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf-8")) : {};
-  const result = { ...existing };
-  let batch = todo;
-  for (let attempt = 1; attempt <= 3 && batch.length; attempt++) {
-    const res = await client.messages.create({
-      model: MODEL, max_tokens: 16000,
-      output_config: { effort: "medium", format: { type: "json_schema", schema: SCHEMA } },
-      messages: [{ role: "user", content: `These pages of Bodystrands (handmade stainless steel body jewelry shop) already appear on Google page 1-2 for the searches listed, but almost nobody clicks. Rewrite each page's Google title and meta description so a person who typed those searches clicks.
-
-Rules:
-- Title: lead with the exact wording of the page's biggest search, then what makes this result worth clicking. End with " | Bodystrands". Max 65 characters total. Title Case.
-- Description: 110-158 characters. Answer the searcher's question or show what they'll find (styles, finishes, price "from €X" when given), in plain words. One sentence or two short ones.
-- Only claim what's in the page info. Plain language, no hype (no elevate, effortless, timeless, stunning, curated, must-have). Never mention Etsy, steel grades or "solid gold". No keyword lists.
-${attempt > 1 ? "\nA previous attempt broke the length rules — count characters carefully." : ""}
-Pages:
-${batch.map((p) => `path: ${p.path}
-page: ${p.about}
-current title: ${p.title}
-current description: ${p.description}
-searches (impressions, clicks, avg position): ${p.queries.map((q) => `"${q.q}" (${q.impressions}, ${q.clicks}, #${q.position})`).join("; ")}`).join("\n\n")}` }],
-    });
-    const text = res.content.find((b) => b.type === "text")?.text;
-    if (!text) throw new Error(`no output (${res.stop_reason})`);
-    for (const x of JSON.parse(text).pages) {
-      const p = batch.find((b) => b.path === x.path);
-      if (!p) continue;
-      const bad = issues(x);
-      if (bad.length) { console.error(`retry ${x.path}: ${bad.join("; ")}`); continue; }
-      result[x.path] = { title: x.title.trim(), description: x.description.trim(), was: { title: p.title, description: p.description }, searches: p.queries.map((q) => q.q), impressions: p.impressions, updated: new Date().toISOString().slice(0, 10) };
+const productPath="data/products.json", phrasePath="data/product-title-phrases.json", overridePath="data/seo-overrides.json";
+const products=read(sha,productPath), phrases=read(sha,phrasePath), overrides=read(sha,overridePath);
+const active=products.filter(p=>p.active!==false);
+const evidencePath=value("--evidence");
+if(!evidencePath)throw Error("Fresh private SEO evidence is required; no changes made.");
+const evidence=JSON.parse(readFileSync(resolve(evidencePath),"utf8"));
+const problem=evidenceProblem(evidence,active.map(p=>p.id),now);
+if(problem)throw Error(problem+"; no changes made.");
+if(git("rev-parse","--is-shallow-repository")!=="false")throw Error("Full Git history required; no changes made.");
+const changed=new Map(active.map(p=>[p.id,cutoff*1000]));
+// Compare actual product text/metadata values rather than file timestamps.
+// Photo uploads, stock or sale-price changes therefore don't reset all listings.
+const configs=[
+ [productPath, (data)=>Object.fromEntries(data.map(p=>[p.id,productSeoSource(p)]))],
+ [phrasePath, (data)=>data],
+ [overridePath, (data)=>Object.fromEntries(Object.entries(data).filter(([k])=>/^\/shop\/[^/]+$/.test(k)).map(([k,v])=>[k.slice(6),{title:v.title??null,description:v.description??null}]))],
+];
+for(const [path,normalize] of configs) {
+  const old=git("log","--first-parent","-1","--format=%H","--before="+new Date(cutoff*1000).toISOString(),sha,"--",path);
+  if(!old && path===productPath)throw Error("Cannot establish original catalog history; no changes made.");
+  // The phrase/override dictionaries were introduced after the shop launched.
+  // If full Git history proves no prior revision existed, their baseline is empty.
+  let past=old ? normalize(read(old,path)) : {};
+  const revisions=git("log","--first-parent","--full-history","--reverse","--format=%ct%x09%H","--since-as-filter="+new Date(cutoff*1000).toISOString(),sha,"--",path).split("\n").filter(Boolean);
+  for(const line of revisions) {
+    const [time,commit]=line.split("\t");
+    const next=normalize(read(commit,path));
+    for(const p of active) {
+      if(JSON.stringify(past[p.id]??null)!==JSON.stringify(next[p.id]??null)) changed.set(p.id,Math.max(changed.get(p.id),Number(time)*1000));
     }
-    batch = batch.filter((p) => !result[p.path] || result[p.path].updated !== new Date().toISOString().slice(0, 10));
+    past=next;
   }
-  for (const p of batch) console.error(`gave up on ${p.path}`);
-  writeFileSync(OUT, JSON.stringify(result, null, 2) + "\n");
-  console.error(`wrote ${Object.keys(result).length} overrides to data/seo-overrides.json`);
+  const current=normalize(read(sha,path));
+  if(JSON.stringify(past)!==JSON.stringify(current))throw Error("Git history did not resolve current "+path+"; no changes made.");
 }
-
-main().catch((e) => { console.error(e); process.exit(1); });
+const decisions=active.map(product=>decideProduct({product,phrase:phrases[product.id],override:overrides["/shop/"+product.id],
+  lastChanged:new Date(changed.get(product.id)).toISOString(),historyKnown:true,metrics:evidence.products[product.id],now}));
+const counts={};for(const d of decisions)counts[d.state]=(counts[d.state]??0)+1;
+const eligible=decisions.filter(x=>x.state==="eligible").sort((a,b)=>b.recentImpressions-a.recentImpressions);
+const planPath=value("--apply"), out=value("--out");
+if(!planPath) {
+  console.log(JSON.stringify({ref:sha,generatedAt:evidence.generatedAt,counts,eligible,manualResearch:decisions.filter(x=>x.state==="research"),protected:decisions.filter(x=>x.state==="protected")},null,2));
+  process.exit(0);
+}
+if(!out)throw Error("--apply requires an explicit output file. No changes made.");
+const plan=JSON.parse(readFileSync(resolve(planPath),"utf8"));
+if(plan.ref!==sha||!Array.isArray(plan.proposals)||plan.proposals.length===0||plan.proposals.length>MAX_BATCH)throw Error("Plan must match the exact current commit and contain 1–3 eligible proposals.");
+const titleFor=(p)=>overrides["/shop/"+p.id]?.title??(p.name+" | "+(phrases[p.id]??(p.christmas?"Christmas "+p.category:p.plusSize?"Plus Size "+p.category:p.category))+" | Bodystrands");
+const titles=new Set(products.map(p=>titleFor(p).toLowerCase()));
+for(const [key,v] of Object.entries(overrides))if(v.title)titles.add(v.title.toLowerCase());
+const next={...overrides};const seen=new Set();
+for(const p of plan.proposals) {
+  if(seen.has(p.id))throw Error("Duplicate proposal");seen.add(p.id);
+  const candidate=eligible.find(x=>x.id===p.id);
+  if(!candidate)throw Error("Not currently eligible: "+p.id);
+  validateProposal(p,candidate,titles);
+  const key="/shop/"+p.id, old=overrides[key], source=products.find(x=>x.id===p.id);
+  next[key]={title:p.title,description:p.description,
+    was:{title:titleFor(source),description:old?.description??source.altText??source.description},
+    previousOverride:old??null,searches:candidate.queries.map(q=>q.q),impressions:candidate.recentImpressions,
+    updated:new Date(now).toISOString().slice(0,10)};
+}
+// Never write a working tree catalog by default. Exclusive create prevents accidental overwrites.
+writeFileSync(resolve(out),JSON.stringify(next,null,2)+"\n",{flag:"wx"});
+console.log(JSON.stringify({ref:sha,changed:plan.proposals.map(p=>"/shop/"+p.id),out}));

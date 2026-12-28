@@ -451,6 +451,9 @@ The Anthropic API key is NOT in .env.local — ask the user to paste it (or crea
 - All product pages have keyword-rich titles via CATEGORY_SUFFIX mapping
 - Blog posts auto-link to products + category pages for internal linking
 
+## Product SEO refresh — Dec 28, 2026 (Gio-approved; supersedes older product refresh instructions below)
+The old paid Anthropic product CTR rewrite is retired. Dot owns the scheduled no-cost review; Claude and Dot must use the shared fail-closed guard in [docs/seo-refresh.md](docs/seo-refresh.md) before changing existing English product meta titles or descriptions. Protect any lifetime sale, search click, top-two ranking, AI referral, add-to-cart or meaningful sessions, and wait at least 60 days from publication or relevant SEO edit. Never use `--force` or infer zero sales from missing data. Page-one opportunities with adequate recent impressions can qualify; low-data or page-two pages are research-only. Preserve existing winners, URLs, localized metadata and unrelated overrides. New listings and factual corrections are separate; old blog/category guidance below remains for manual review. Do not run paid generation for this product refresh.
+
 ## SEO refresh rule — UPDATED Oct 23, 2026 (supersedes the Oct 8 rule below where they differ)
 User agreed after comparing with Google's own guidance ("i think they have a point… yes you can"). Diagnose WHY a page underperforms before changing anything:
 1. **Review every 3 months** (Search Console: drops, new queries, missed chances). Next review: early January 2027. Deeper refresh every 6 months, full audit yearly. Never automatic.

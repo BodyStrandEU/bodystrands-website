@@ -1,0 +1,72 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura dourada com morcego",
+  "description": "Corrente de cintura fina dourada com morcego integrado, minimalista com um toque gótico Y2K. Aço inoxidável resistente à água, extensão à escolha ou ajuste gratuito.",
+  "fullDescription": "Uma corrente de cintura fina dourada com morcego integrado combina estilo minimalista com um toque gótico discreto. Use com um top curto, saia de cintura baixa ou roupa de praia para um visual de joias corporais Y2K.\n\nFeita à mão com corrente fina de aço inoxidável de 1,5 mm, apenas na cor dourada. Morcego com asas abertas, 1,2 cm de altura × 5 cm de largura. Resistente à água e à perda de brilho, fecho seguro com extensão ajustável.\n\nTamanhos: base 71 cm; pequena +10 cm (71–81 cm), média +20 cm (71–91 cm), grande +29 cm (71–100 cm). Meça a cintura ou as ancas no local onde pretende usar a corrente e escolha o intervalo correspondente.\n\nÀ medida grátis: selecione 'À medida' e indique o contorno ou contacte-nos após a compra.\n\nCuidados: limpar suavemente com pano macio após cada utilização. Guardar num recipiente seco e hermético. Expedição em 1–2 dias úteis. Cada peça é feita à mão, podendo existir pequenas variações.\n\nNota sobre as fotografias: algumas imagens foram geradas por IA para mostrar a peça usada e conjugada. Cada peça é feita por nós à mão.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado"
+    },
+    {
+      "label": "Corrente",
+      "value": "Aço inoxidável, 1,5 mm"
+    },
+    {
+      "label": "Motivo",
+      "value": "Morcego integrado com asas abertas, 1,2 × 5 cm"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Dourado, resistente à água e à perda de brilho"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho seguro com extensão ajustável"
+    },
+    {
+      "label": "Tamanhos",
+      "value": "Base 71 cm · pequena +10 cm (71–81 cm) · média +20 cm (71–91 cm) · grande +29 cm (71–100 cm)"
+    },
+    {
+      "label": "À medida",
+      "value": "Escolha À medida e indique o contorno sem custo"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Pano macio, guardar num recipiente seco e hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como escolho o tamanho?",
+      "answer": "Meça a cintura ou as ancas no local desejado e escolha o intervalo adequado ou o ajuste grátis à medida."
+    },
+    {
+      "question": "Qual é o tamanho do morcego?",
+      "answer": "1,2 cm de altura e 5 cm de largura."
+    }
+  ],
+  "metaTitle": "Corrente de cintura morcego dourada | Y2K | Bodystrands",
+  "metaDescription": "Corrente de cintura dourada com morcego em aço inoxidável. Joia corporal gótica Y2K feita à mão, ajustável ou à medida grátis.",
+  "altText": "Corrente de cintura fina dourada em aço inoxidável com morcego integrado, gótico Y2K",
+  "primaryKeyword": "corrente de cintura morcego",
+  "secondaryKeywords": [
+    "corrente de cintura gótica",
+    "joia corporal Y2K"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Small Extender · +10 cm (71–81 cm)": "Extensão pequena · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "Extensão média · +20 cm (71–91 cm)",
+    "Large Extender · +29 cm (71–100 cm)": "Extensão grande · +29 cm (71–100 cm)",
+    "Custom Size (add your measurement below)": "À medida (indique o contorno abaixo)"
+  },
+  "sourceHash": "fd8aa64498dc2a78"
+}

@@ -1,0 +1,72 @@
+{
+  "locale": "it",
+  "name": "Catena da vita dorata con pipistrello",
+  "description": "Catena da vita sottile dorata con pipistrello integrato, minimalista con un tocco gotico Y2K. Acciaio inox resistente all'acqua, prolunga a scelta o misura gratuita.",
+  "fullDescription": "Una sottile catena da vita dorata con pipistrello integrato combina stile minimalista e un discreto tocco gotico. Indossala con un top corto, gonna a vita bassa o look da spiaggia per un gioiello da corpo Y2K.\n\nFatta a mano con catena di acciaio inox da 1,5 mm, disponibile solo in dorato. Pipistrello con ali spiegate, 1,2 cm di altezza × 5 cm di larghezza. Resistente all'acqua e all'ossidazione, chiusura sicura e prolunga regolabile.\n\nTaglie: base 71 cm; piccola +10 cm (71–81 cm), media +20 cm (71–91 cm), grande +29 cm (71–100 cm). Misura la circonferenza della vita o dei fianchi nel punto desiderato e scegli l'intervallo corrispondente.\n\nSu misura gratuito: seleziona 'Su misura' e inserisci la circonferenza o scrivici dopo l'acquisto.\n\nCura: pulire con un panno morbido dopo ogni uso e conservare asciutta in contenitore ermetico. Spedizione entro 1–2 giorni lavorativi. Ogni pezzo è fatto a mano e può presentare lievi variazioni.\n\nNota foto: alcune immagini sono generate con IA per mostrare il gioiello indossato e abbinato. Realizziamo ogni pezzo a mano.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox dorato"
+    },
+    {
+      "label": "Catena",
+      "value": "Acciaio inox, 1,5 mm"
+    },
+    {
+      "label": "Motivo",
+      "value": "Pipistrello integrato ad ali spiegate, 1,2 × 5 cm"
+    },
+    {
+      "label": "Finitura",
+      "value": "Dorata, resistente all'acqua e all'ossidazione"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura sicura con prolunga regolabile"
+    },
+    {
+      "label": "Taglie",
+      "value": "Base 71 cm · piccola +10 cm (71–81 cm) · media +20 cm (71–91 cm) · grande +29 cm (71–100 cm)"
+    },
+    {
+      "label": "Su misura",
+      "value": "Seleziona Su misura e indica la circonferenza, gratuitamente"
+    },
+    {
+      "label": "Cura",
+      "value": "Panno morbido, conservare asciutta in contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come scelgo la taglia?",
+      "answer": "Misura vita o fianchi nel punto in cui indosserai la catena, scegli l'intervallo o il servizio gratuito su misura."
+    },
+    {
+      "question": "Quanto misura il pipistrello?",
+      "answer": "1,2 cm di altezza e 5 cm di larghezza."
+    }
+  ],
+  "metaTitle": "Catena da vita pipistrello dorata | Y2K | Bodystrands",
+  "metaDescription": "Catena da vita dorata con pipistrello in acciaio inox. Gioiello gotico Y2K fatto a mano, regolabile o su misura gratuito.",
+  "altText": "Catena da vita sottile dorata in acciaio inox con pipistrello integrato, gotico Y2K",
+  "primaryKeyword": "catena da vita pipistrello",
+  "secondaryKeywords": [
+    "catena vita gotica",
+    "gioiello corpo Y2K"
+  ],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Small Extender · +10 cm (71–81 cm)": "Prolunga piccola · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "Prolunga media · +20 cm (71–91 cm)",
+    "Large Extender · +29 cm (71–100 cm)": "Prolunga grande · +29 cm (71–100 cm)",
+    "Custom Size (add your measurement below)": "Su misura (indica la circonferenza qui sotto)"
+  },
+  "sourceHash": "fd8aa64498dc2a78"
+}

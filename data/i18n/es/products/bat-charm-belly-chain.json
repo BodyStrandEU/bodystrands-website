@@ -1,0 +1,72 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura dorada con murciélago",
+  "description": "Cadena fina dorada de cintura con murciélago integrado, minimalista con un toque gótico Y2K. Acero inoxidable resistente al agua, extensión a elegir o ajuste gratuito.",
+  "fullDescription": "Una fina cadena de cintura dorada con murciélago integrado combina estilo minimalista con un sutil aire gótico. Llévala con un top corto, falda de tiro bajo o ropa de playa para lucir una joya corporal Y2K.\n\nHecha a mano con cadena fina de acero inoxidable de 1,5 mm, disponible exclusivamente en dorado. Murciélago con alas extendidas, 1,2 cm de alto × 5 cm de ancho. Resistente al agua y al deslustre, cierre seguro y extensión ajustable.\n\nTallas: base de 71 cm; pequeña +10 cm (71–81 cm), mediana +20 cm (71–91 cm), grande +29 cm (71–100 cm). Mide tu cintura o caderas donde quieras llevarla y elige el intervalo correspondiente.\n\nA medida gratis: selecciona « A medida » e indica tu contorno, o escríbenos tras la compra.\n\nCuidados: limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente seco y hermético. Expedición en 1–2 días laborables. Hecha a mano, puede presentar pequeñas variaciones.\n\nNota fotográfica: algunas imágenes se han generado con IA para mostrar la joya puesta y combinada. Fabricamos cada pieza a mano.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado"
+    },
+    {
+      "label": "Cadena",
+      "value": "Acero inoxidable, 1,5 mm"
+    },
+    {
+      "label": "Motivo",
+      "value": "Murciélago integrado con alas extendidas, 1,2 × 5 cm"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado, resistente al agua y al deslustre"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre seguro con extensión ajustable"
+    },
+    {
+      "label": "Tallas",
+      "value": "Base de 71 cm · pequeña +10 cm (71–81 cm) · mediana +20 cm (71–91 cm) · grande +29 cm (71–100 cm)"
+    },
+    {
+      "label": "A medida",
+      "value": "Selecciona A medida e indica tu contorno sin coste"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Paño suave, guardar en recipiente seco y hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo elijo la talla?",
+      "answer": "Mide el contorno de cintura o caderas donde llevarás la cadena; elige el intervalo o el ajuste gratuito a medida."
+    },
+    {
+      "question": "¿Cuánto mide el murciélago?",
+      "answer": "1,2 cm de alto y 5 cm de ancho."
+    }
+  ],
+  "metaTitle": "Cadena de cintura murciélago dorada | Y2K | Bodystrands",
+  "metaDescription": "Cadena de cintura murciélago dorada de acero inoxidable. Joya corporal gótica Y2K hecha a mano, ajustable o a medida gratis.",
+  "altText": "Cadena de cintura fina dorada de acero inoxidable con murciélago integrado, estilo gótico Y2K",
+  "primaryKeyword": "cadena de cintura murciélago",
+  "secondaryKeywords": [
+    "cadena de cintura gótica",
+    "joyería corporal Y2K"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small Extender · +10 cm (71–81 cm)": "Extensión pequeña · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "Extensión mediana · +20 cm (71–91 cm)",
+    "Large Extender · +29 cm (71–100 cm)": "Extensión grande · +29 cm (71–100 cm)",
+    "Custom Size (add your measurement below)": "A medida (indica tu contorno abajo)"
+  },
+  "sourceHash": "fd8aa64498dc2a78"
+}

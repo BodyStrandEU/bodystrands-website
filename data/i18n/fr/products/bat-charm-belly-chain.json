@@ -1,0 +1,72 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille dorée chauve-souris",
+  "description": "Chaîne de taille fine dorée avec motif chauve-souris intégré, minimaliste et subtilement gothique, style Y2K. Acier inoxydable résistant à l'eau, rallonge au choix ou ajustement gratuit.",
+  "fullDescription": "Une fine chaîne de taille dorée avec chauve-souris intégrée allie minimalisme et touche gothique. À porter avec un crop top, une jupe taille basse ou une tenue de plage pour un bijou de corps style Y2K.\n\nFabriquée à la main en acier inoxydable fin de 1,5 mm, disponible exclusivement en doré. Chauve-souris aux ailes déployées, 1,2 cm de haut × 5 cm de large. Résistante à l'eau et au ternissement, fermoir sûr avec rallonge réglable.\n\nTailles : base 71 cm. Petite rallonge +10 cm (71–81 cm), moyenne +20 cm (71–91 cm), grande +29 cm (71–100 cm). Mesurez votre taille ou vos hanches à l'endroit souhaité, puis sélectionnez la plage correspondante.\n\nSur mesure gratuit : choisissez « Sur mesure » et indiquez votre tour, ou contactez-nous après paiement.\n\nEntretien : essuyer avec un chiffon doux après chaque port, conserver au sec dans un contenant hermétique. Expédition sous 1 à 2 jours ouvrés. Chaque pièce est faite main et peut légèrement varier.\n\nNote photo : certaines images ont été générées par IA pour montrer le bijou porté et stylisé. Chaque pièce est fabriquée à la main par nos soins.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré"
+    },
+    {
+      "label": "Chaîne",
+      "value": "Acier inoxydable, 1,5 mm"
+    },
+    {
+      "label": "Motif",
+      "value": "Chauve-souris intégrée aux ailes déployées, 1,2 × 5 cm"
+    },
+    {
+      "label": "Finition",
+      "value": "Dorée, résistante à l'eau et au ternissement"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir sûr et rallonge réglable"
+    },
+    {
+      "label": "Tailles",
+      "value": "Base 71 cm · petite +10 cm (71–81 cm) · moyenne +20 cm (71–91 cm) · grande +29 cm (71–100 cm)"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Choisissez Sur mesure et indiquez votre tour, sans frais"
+    },
+    {
+      "label": "Entretien",
+      "value": "Chiffon doux, conserver au sec dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment choisir ma taille ?",
+      "answer": "Mesurez le tour de taille ou de hanches à l'endroit souhaité et choisissez la plage adaptée, ou le sur mesure gratuit."
+    },
+    {
+      "question": "Quelles sont les dimensions de la chauve-souris ?",
+      "answer": "1,2 cm de haut et 5 cm de large."
+    }
+  ],
+  "metaTitle": "Chaîne de taille chauve-souris dorée | Y2K | Bodystrands",
+  "metaDescription": "Chaîne de taille dorée chauve-souris en acier inoxydable. Bijou de corps gothique Y2K fait main, réglable ou sur mesure gratuit.",
+  "altText": "Chaîne de taille fine dorée en acier inoxydable avec chauve-souris intégrée, style gothique Y2K",
+  "primaryKeyword": "chaîne de taille chauve-souris",
+  "secondaryKeywords": [
+    "bijou de corps gothique",
+    "chaîne de ventre dorée"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Small Extender · +10 cm (71–81 cm)": "Petite rallonge · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "Rallonge moyenne · +20 cm (71–91 cm)",
+    "Large Extender · +29 cm (71–100 cm)": "Grande rallonge · +29 cm (71–100 cm)",
+    "Custom Size (add your measurement below)": "Sur mesure (indiquer votre tour ci-dessous)"
+  },
+  "sourceHash": "fd8aa64498dc2a78"
+}

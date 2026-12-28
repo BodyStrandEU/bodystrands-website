@@ -1,0 +1,72 @@
+{
+  "locale": "de",
+  "name": "Goldene Bauchkette mit Fledermaus",
+  "description": "Zarte goldfarbene Bauchkette mit integriertem Fledermaus-Motiv, minimalistisch mit Gothic- und Y2K-Akzent. Wasserbeständiger Edelstahl, wählbare Verlängerung oder kostenlos nach Maß.",
+  "fullDescription": "Eine feine goldfarbene Bauchkette mit integrierter Fledermaus verbindet Minimalismus mit einem dezenten Gothic-Akzent. Zu Crop-Top, tief sitzendem Rock oder Strandoutfit passt sie als Y2K-Körperschmuck.\n\nVon Hand aus einer feinen 1,5-mm-Edelstahlkette gefertigt, ausschließlich in Gold erhältlich. Fledermaus mit ausgebreiteten Flügeln, 1,2 cm hoch × 5 cm breit. Wasser- und anlaufbeständig, sicherer Verschluss mit Verlängerung.\n\nGrößen: Grundkette 71 cm. Klein +10 cm (71–81 cm), mittel +20 cm (71–91 cm), groß +29 cm (71–100 cm). Miss den Umfang an Taille oder Hüfte genau dort, wo die Kette sitzen soll, und wähle den passenden Bereich.\n\nKostenlose Maßanfertigung: Wähle „Nach Maß“ und gib deinen Umfang ein oder schreib uns nach dem Kauf.\n\nPflege: Nach jedem Tragen mit weichem Tuch abwischen, trocken und luftdicht aufbewahren. Versand innerhalb von 1–2 Werktagen. Handgefertigt, kleine Abweichungen möglich.\n\nFotohinweis: Einige Bilder wurden mit KI erstellt, um das Schmuckstück getragen und gestylt zu zeigen. Jedes Stück wird von uns von Hand gefertigt.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbener Edelstahl"
+    },
+    {
+      "label": "Kette",
+      "value": "Edelstahl, 1,5 mm"
+    },
+    {
+      "label": "Motiv",
+      "value": "Integrierte Fledermaus mit ausgebreiteten Flügeln, 1,2 × 5 cm"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldfarben, wasser- und anlaufbeständig"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Sicherer Verschluss mit verstellbarer Verlängerung"
+    },
+    {
+      "label": "Größen",
+      "value": "71 cm Grundkette · klein +10 cm (71–81 cm) · mittel +20 cm (71–91 cm) · groß +29 cm (71–100 cm)"
+    },
+    {
+      "label": "Maßanfertigung",
+      "value": "Nach Maß wählen und Umfang angeben – kostenlos"
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit weichem Tuch abwischen, trocken und luftdicht lagern."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie messe ich für die Bauchkette?",
+      "answer": "Miss Taille oder Hüfte an der gewünschten Stelle; wähle den passenden Bereich oder eine kostenlose Maßanfertigung."
+    },
+    {
+      "question": "Wie groß ist die Fledermaus?",
+      "answer": "Sie ist 1,2 cm hoch und 5 cm breit."
+    }
+  ],
+  "metaTitle": "Fledermaus Bauchkette Gold | Gothic Y2K | Bodystrands",
+  "metaDescription": "Goldfarbene Fledermaus-Bauchkette aus Edelstahl, Gothic Y2K Körperschmuck. Handgefertigt, verstellbar oder kostenlos nach Maß.",
+  "altText": "Zarte goldfarbene Bauchkette aus Edelstahl mit integrierter Fledermaus, Gothic Y2K",
+  "primaryKeyword": "Fledermaus Bauchkette",
+  "secondaryKeywords": [
+    "Gothic Bauchkette",
+    "goldene Taillenkette"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Small Extender · +10 cm (71–81 cm)": "Kleine Verlängerung · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "Mittlere Verlängerung · +20 cm (71–91 cm)",
+    "Large Extender · +29 cm (71–100 cm)": "Große Verlängerung · +29 cm (71–100 cm)",
+    "Custom Size (add your measurement below)": "Nach Maß (Umfang unten angeben)"
+  },
+  "sourceHash": "fd8aa64498dc2a78"
+}

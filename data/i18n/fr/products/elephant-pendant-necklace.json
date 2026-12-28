@@ -1,0 +1,61 @@
+{
+  "locale": "fr",
+  "name": "Collier éléphant",
+  "description": "Un pendentif éléphant finement gravé sur une chaîne fine en acier inoxydable doré, à porter seul au quotidien ou en superposition.",
+  "fullDescription": "Un pendentif éléphant détaillé sur une chaîne fine dorée. Portez-le seul au quotidien ou en accumulation avec d’autres colliers. En acier inoxydable, il résiste à l’eau et à l’usure quotidienne sans ternir.\n\nChaîne de 55 cm (21,7 pouces) avec extension de 6 cm (2,4 pouces), réglable de 55 à 61 cm (21,7 à 24 pouces). Fermoir mousqueton. Disponible en acier inoxydable doré.\n\nLongueur sur mesure : vous souhaitez une chaîne plus longue ou plus courte ? Contactez-nous après votre commande pour que nous l’ajustions.\n\nEntretien\nEssuyer doucement avec un chiffon doux après chaque utilisation. Ranger dans une boîte hermétique entre les utilisations.\n\nNote sur les photos : certaines images sont générées par IA pour illustrer le bijou porté et mis en scène. Chaque pièce est entièrement réalisée à la main par nos soins.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré"
+    },
+    {
+      "label": "Chaîne",
+      "value": "Chaîne en acier inoxydable de 1,5 mm, légère et résistante au ternissement"
+    },
+    {
+      "label": "Pendentif",
+      "value": "pendentif éléphant finement gravé, résistant à l’eau et hypoallergénique"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton"
+    },
+    {
+      "label": "Longueur",
+      "value": "55 cm (21,7 pouces) + extension de 6 cm (2,4 pouces), réglable de 55 à 61 cm (21,7 à 24 pouces)"
+    },
+    {
+      "label": "Finition",
+      "value": "Résistant à l’eau, à la transpiration et au ternissement"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer doucement avec un chiffon doux. Ranger dans une boîte hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle est la longueur du collier ?",
+      "answer": "La chaîne se règle de 55 à 61 cm et se ferme par un mousqueton."
+    },
+    {
+      "question": "Puis-je demander une autre longueur ?",
+      "answer": "Oui, contactez-nous après votre commande pour une longueur personnalisée."
+    }
+  ],
+  "metaTitle": "Collier éléphant doré en acier inoxydable | Bodystrands",
+  "metaDescription": "Collier éléphant en acier inoxydable doré avec pendentif gravé, réglable de 55 à 61 cm. À porter seul ou en superposition.",
+  "altText": "Chaîne fine en acier inoxydable doré avec pendentif éléphant gravé",
+  "primaryKeyword": "collier éléphant",
+  "secondaryKeywords": [
+    "pendentif éléphant doré",
+    "bijou éléphant acier inoxydable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "4ff5144647e1e4e5"
+}

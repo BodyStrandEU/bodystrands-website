@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { products, INFOGRAPHIC_IMAGES } from "@/lib/products";
 
-import { feedVariantId } from "@/lib/merchant";
+import { feedVariantId, feedVariantUrl, feedVariantHero, feedVariantPriceAdd } from "@/lib/merchant";
 import { getSalePrice } from "@/lib/pricing";
 const BASE_URL = "https://www.bodystrands.com";
 
@@ -83,10 +83,8 @@ export async function GET() {
     const category = GOOGLE_CATEGORY[product.category] ?? BODY_JEWELRY;
 
     const productUrl = `${BASE_URL}/shop/${product.id}`;
-    const price = `${product.price.toFixed(2)} ${product.currency ?? "EUR"}`;
     // The price checkout actually charges when the product is on sale — Google shows it as "was/now"
     const sale = getSalePrice(product);
-    const salePriceTag = sale !== null ? `<g:sale_price>${escapeXml(`${sale.toFixed(2)} ${product.currency ?? "EUR"}`)}</g:sale_price>` : "";
 
     // Build one feed item per variant (Google Shopping prefers separate items per variant)
     const variants = product.variants?.length ? product.variants : [null];
@@ -94,10 +92,12 @@ export async function GET() {
     return variants.map((variant) => {
       const variantId = feedVariantId(product, variant);
       const title = variant ? `${product.name} — ${variant}` : product.name;
+      const priceAdd = feedVariantPriceAdd(product, variant);
+      const price = `${(product.price + priceAdd).toFixed(2)} ${product.currency ?? "EUR"}`;
+      const salePriceTag = sale !== null ? `<g:sale_price>${escapeXml(`${(sale + priceAdd).toFixed(2)} ${product.currency ?? "EUR"}`)}</g:sale_price>` : "";
 
       // Hero image for this variant
-      const variantHero = variant ? product.variantHeroes?.[variant] ?? product.variantImages?.[variant]?.find(isOwn) : undefined;
-      const heroSrc = variantHero && isOwn(variantHero) ? variantHero : mainImage;
+      const heroSrc = feedVariantHero(product, variant) ?? mainImage;
 
       const absoluteHero = heroSrc?.startsWith("http")
         ? heroSrc
@@ -124,7 +124,7 @@ export async function GET() {
       <g:id>${escapeXml(variantId)}</g:id>
       <g:title>${escapeXml(title)}</g:title>
       <g:description>${escapeXml(product.description)}</g:description>
-      <g:link>${escapeXml(productUrl)}</g:link>
+      <g:link>${escapeXml(feedVariantUrl(productUrl, variant))}</g:link>
       <g:image_link>${escapeXml(absoluteHero)}</g:image_link>
       ${additionalImageTags}
       <g:price>${escapeXml(price)}</g:price>

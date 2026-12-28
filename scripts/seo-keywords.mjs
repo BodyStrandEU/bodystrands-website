@@ -93,8 +93,8 @@ const start = day(DAYS + 3), end = day(3); // Search Console lags ~2-3 days
 /** "/shop/<id>" -> {product}, "/shop?category=X" -> {category}. */
 function classify(url) {
   const u = new URL(url, "https://www.bodystrands.com");
-  const m = u.pathname.match(/^\/shop\/([^/]+)\/?$/);
-  if (m) return { product: m[1] };
+  const m = u.pathname.match(/^\/shop\/([^/]+)(\/variant)?\/?$/);
+  if (m) return { product: m[1], ...(m[2] ? { variantLanding: true } : {}) };
   if (u.pathname.replace(/\/$/, "") === "/shop" && u.searchParams.get("category")) return { category: u.searchParams.get("category") };
   return null;
 }
@@ -115,7 +115,7 @@ async function main() {
     if (where?.product && byId.has(where.product)) prod(where.product).queries.push(row);
     else if (where?.category) cat(where.category).queries.push(row);
     if (row.position >= 3 && row.position <= 20 && row.impressions >= 15) {
-      out.opportunities.push({ page: new URL(page).pathname + new URL(page).search, ...row });
+      out.opportunities.push({ page: where?.variantLanding ? `/shop/${where.product}` : new URL(page).pathname + new URL(page).search, ...row });
     }
   }
 

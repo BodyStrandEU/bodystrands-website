@@ -2,6 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import Image from "@/components/SmartImage";
+import { feedVariantHero } from "@/lib/merchant";
 import type { Product } from "@/lib/products";
 import { getVideoSources } from "@/lib/videoUtils";
 import { PROCESS_VIDEO, PACKAGING_IMAGES } from "@/lib/site-media";
@@ -275,7 +276,6 @@ export default function ProductGallery({
   product: Product;
   activeVariant: string;
 }) {
-  const [activeIndex, setActiveIndex]   = useState(0);
   // Per-video state, keyed by src — a gallery can hold the product video and the process video.
   const [failedVideos, setFailedVideos] = useState<Set<string>>(new Set());
   const [readyVideos, setReadyVideos]   = useState<Set<string>>(new Set());
@@ -286,32 +286,27 @@ export default function ProductGallery({
   const touchStart = useRef({ x: 0, y: 0, time: 0 });
   const swipeDir   = useRef<"h" | "v" | null>(null);
 
-  const images = product.gallery ?? product.variantImages?.[activeVariant] ?? product.images ?? [];
+  const baseImages = product.gallery ?? product.variantImages?.[activeVariant] ?? product.images ?? [];
+  const desiredHero = feedVariantHero(product, activeVariant || null);
+  const images = desiredHero && !baseImages.includes(desiredHero) ? [desiredHero, ...baseImages] : baseImages;
   const videoSrc =
     product.variantVideos?.[activeVariant] ??
     product.video ??
     (product.variantVideos ? Object.values(product.variantVideos)[0] : undefined);
 
   const allMedia    = buildMedia(images, videoSrc);
+  const heroIndex = Math.max(0, allMedia.findIndex(m => m.type === "image" && m.src === desiredHero));
+  const [activeIndex, setActiveIndex]   = useState(heroIndex);
   const media       = allMedia.filter((m) => !(m.type === "video" && failedVideos.has(m.src)));
   const videoItems  = media.filter((m) => m.type === "video");
   const activeVideo = media[activeIndex]?.type === "video" ? media[activeIndex].src : null;
 
   // Reset when variant changes
   useEffect(() => {
-    if (product.gallery && product.variantHeroes?.[activeVariant]) {
-      const heroUrl    = product.variantHeroes[activeVariant];
-      const vid        = product.variantVideos?.[activeVariant] ?? product.video
-        ?? (product.variantVideos ? Object.values(product.variantVideos)[0] : undefined);
-      const mediaItems = buildMedia(product.gallery, vid);
-      const idx        = mediaItems.findIndex((m) => m.type === "image" && m.src === heroUrl);
-      setActiveIndex(idx !== -1 ? idx : 0);
-    } else {
-      setActiveIndex(0);
-    }
+    setActiveIndex(heroIndex);
     setFailedVideos(new Set());
     setReadyVideos(new Set());
-  }, [activeVariant, product.gallery, product.variantHeroes, product.video, product.variantVideos]);
+  }, [activeVariant, heroIndex, product.gallery, product.variantHeroes, product.variantImages, product.video, product.variantVideos]);
 
   // If the gallery shrinks (a video failed to load), keep the index in range.
   useEffect(() => {
@@ -447,7 +442,7 @@ export default function ProductGallery({
               className={`object-contain transition-opacity duration-300 ${
                 i === activeIndex ? "opacity-100" : "opacity-0"
               }`}
-              priority={i === 0}
+              priority={i === firstIndex.current}
             />
           ) : null
         )}

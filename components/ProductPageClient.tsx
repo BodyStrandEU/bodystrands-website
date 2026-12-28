@@ -14,6 +14,7 @@ import WishlistButton from "@/components/WishlistButton";
 import { trackRecentlyViewed } from "@/lib/recentlyViewed";
 import SizeGuideButton from "@/components/SizeGuideButton";
 import { useCurrency } from "@/lib/currency-context";
+import { variantGroupSelections, feedVariantHero } from "@/lib/merchant";
 import { useT } from "@/lib/i18n/useT";
 import { measurePlaceholder } from "@/lib/i18n/ui";
 import type { ProductI18n } from "@/lib/i18n/types";
@@ -149,7 +150,7 @@ const SWATCH_COLORS: Record<string, string> = {
   "Red":         "#C23A4A",
 };
 
-export default function ProductPageClient({ product, setSlot, i18n }: { product: Product; setSlot?: ReactNode; i18n?: ProductI18n }) {
+export default function ProductPageClient({ product, setSlot, i18n, initialVariant }: { product: Product; setSlot?: ReactNode; i18n?: ProductI18n; initialVariant?: string }) {
   const { t, locale, cat } = useT();
   // Display-only overlay: ids, option values and cart/checkout keys stay the English catalog values.
   const dName = i18n?.name ?? product.name;
@@ -157,9 +158,9 @@ export default function ProductPageClient({ product, setSlot, i18n }: { product:
   const dGroup = (s: string) => i18n?.groupLabels?.[s] ?? s;
   const { add: addToCart, openDrawer, shippingCountry, setShippingCountry } = useCart();
   const [activeVariant, setActiveVariant] = useState<string>(
-    product.variants?.[0] ?? ""
+    initialVariant ?? product.variants?.[0] ?? ""
   );
-  const [groupSelections, setGroupSelections] = useState<Record<string, string>>({});
+  const [groupSelections, setGroupSelections] = useState<Record<string, string>>(() => variantGroupSelections(product, initialVariant));
   const [measurementNote, setMeasurementNote] = useState("");
   const [showSticky, setShowSticky]           = useState(false);
   const [addedMsg, setAddedMsg]               = useState(false);
@@ -258,7 +259,7 @@ export default function ProductPageClient({ product, setSlot, i18n }: { product:
       priceAdd,
       groupSelections,
       unitPrice:   totalPrice,
-      image:       product.images?.[0],
+      image:       feedVariantHero(product, activeVariant || null) ?? product.images?.[0],
       currency:    product.currency,
       measurementNote: measurementNote.trim() || undefined,
     });

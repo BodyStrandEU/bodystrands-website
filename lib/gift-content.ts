@@ -7,7 +7,7 @@
 //   bracelets, evil eye and heart pieces, layered necklaces, pearls and affordable luxury
 //   lead gift searches; searches cluster around her/girlfriend/wife/mum and price caps.
 // Facts only from the listings and the site (gift wrap €4 add-on with a note, dispatch in
-// 1–2 business days, free shipping to Europe & North America over €50, 14-day returns).
+// 1–2 business days, free shipping to Europe & North America over €50, 30-day returns).
 // Occasion and seasonal searches belong here and in blog posts — not in product titles.
 import type { CategoryContent } from "@/lib/category-content";
 
@@ -36,7 +36,7 @@ export const GIFTS_CONTENT: CategoryContent = {
     { question: "What is a good jewelry gift for a new girlfriend?", answer: "Something simple she can wear every day: a dainty chain bracelet, a coin disc bracelet or a small pearl choker. Save heavily personalised pieces for later." },
     { question: "Are personalised bracelets a good gift?", answer: "Yes. Choosing her initial, birth month, birth flower or star sign makes the gift feel personal, and our charm bracelets let you pick it at checkout." },
     { question: "Can you gift wrap my order?", answer: "Yes. Tick gift wrap in your cart for €4 and add a personal note." },
-    { question: "What if it doesn't fit?", answer: "Most pieces are adjustable, we can make them to size for free, and there are 14-day returns." },
+    { question: "What if it doesn't fit?", answer: "Most pieces are adjustable, we can make them to size for free, and there are 30-day returns." },
     { question: "How fast do you ship?", answer: "Orders leave us within 1–2 business days, with free shipping to Europe and North America on orders over €50." },
   ],
 };
@@ -60,7 +60,7 @@ export const PERSONALIZED_CONTENT: CategoryContent = {
   faq: [
     { question: "How do I personalise my jewelry?", answer: "Select your letter, birth month, birth flower or star sign from the dropdown on the product page before checkout. No extra cost." },
     { question: "Can I personalise a gift for someone else?", answer: "Yes — just choose their initial, birth month or sign at checkout. If you're not sure, most of our personalised pieces also make a lovely plain gift." },
-    { question: "Are personalised pieces returnable?", answer: "Yes, the same 14-day return policy applies. If you selected the wrong letter or month, message us and we'll help sort it out." },
+    { question: "Are personalised pieces returnable?", answer: "Yes, the same 30-day return policy applies. If you selected the wrong letter or month, message us and we'll help sort it out." },
     { question: "What's the price range for personalised jewelry?", answer: "Most personalised pieces run from €20 to €44, with the majority between €24 and €30." },
   ],
 };

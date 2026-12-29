@@ -1,0 +1,90 @@
+{
+  "locale": "it",
+  "name": "Catena da vita piatta a spina di pesce",
+  "description": "Catena da vita piatta e liscia da 2,5 mm in acciaio inox color oro o argento. Scegli la prolunga o una misura personalizzata per bikini, look estivi e quotidiani.",
+  "fullDescription": "Dona un tocco luminoso alla vita con questa catena piatta a spina di pesce. Il profilo da 2,5 mm ricorda una catena serpente liscia ed elegante, senza appesantire l’outfit. Indossala con costume da bagno, crop top, pantaloni a vita bassa o abito estivo. Scegli l’acciaio inox color oro o argento.\n\nTaglia e vestibilità\nLa catena base misura 71 cm (28 pollici). Scegli S (+10 cm, 71–81 cm), M (+20 cm, 71–91 cm) o L (+30 cm, 71–101 cm). Misura il giro esattamente nel punto in cui vuoi indossarla, in vita o sui fianchi. Seleziona Su misura e inserisci la misura in cm o pollici.\n\nCura\nDopo l’uso pulisci delicatamente con un panno morbido. Evita pieghe marcate e conserva la catena distesa in un luogo asciutto.\n\nOgni ordine include una catena da vita nella finitura e taglia selezionate. Alcune immagini di styling sono realizzate con assistenza IA; sono incluse foto originali del prodotto.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Larghezza",
+      "value": "2,5 mm"
+    },
+    {
+      "label": "Catena base",
+      "value": "71 cm (28 pollici)"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura a moschettone con prolunga regolabile"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm · prolunga da 10 cm"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm · prolunga da 20 cm"
+    },
+    {
+      "label": "L",
+      "value": "71–101 cm · prolunga da 30 cm"
+    },
+    {
+      "label": "Su misura",
+      "value": "Seleziona Su misura e indica il girovita o fianchi in cm o pollici."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci con un panno morbido, evita pieghe e conserva distesa."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Cos’è una catena da vita a spina di pesce?",
+      "answer": "È una catena da vita piatta e liscia in acciaio inox con profilo a spina di pesce da 2,5 mm. Disponibile color oro e argento."
+    },
+    {
+      "question": "Quale taglia scegliere?",
+      "answer": "Misura la vita o i fianchi nel punto desiderato. S è regolabile da 71–81 cm, M da 71–91 cm e L da 71–101 cm."
+    },
+    {
+      "question": "Posso ordinare una lunghezza su misura?",
+      "answer": "Sì. Seleziona Su misura e indica la misura in cm o pollici. Adatteremo la catena alla tua misura."
+    },
+    {
+      "question": "Come si cura la catena?",
+      "answer": "Puliscila delicatamente con un panno morbido, evita le pieghe marcate e conservala distesa in un luogo asciutto."
+    }
+  ],
+  "metaTitle": "Catena da vita a spina di pesce in acciaio | Bodystrands",
+  "metaDescription": "Catena da vita piatta da 2,5 mm in acciaio inox color oro o argento. Regolabile o su misura per bikini e outfit estivi.",
+  "altText": "Catena da vita piatta a spina di pesce da 2,5 mm in acciaio inox color oro e argento",
+  "primaryKeyword": "catena da vita a spina di pesce",
+  "secondaryKeywords": [
+    "catena da vita piatta",
+    "catena serpente vita"
+  ],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "Small Extender · +10 cm (71–81 cm)": "S · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "M · +20 cm (71–91 cm)",
+    "Large Extender · +30 cm (71–101 cm)": "L · +30 cm (71–101 cm)",
+    "Custom Size (add your measurement below)": "Su misura (indica la misura qui sotto)"
+  },
+  "sourceHash": "dc9e311419e308f1"
+}

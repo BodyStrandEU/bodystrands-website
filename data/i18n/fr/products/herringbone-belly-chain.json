@@ -1,0 +1,90 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille plate herringbone",
+  "description": "Chaîne de ventre plate et lisse de 2,5 mm en acier inoxydable doré ou argenté. Longueur réglable ou sur mesure pour les tenues de plage, d’été et du quotidien.",
+  "fullDescription": "Sublimez votre taille avec cette chaîne plate à mailles en arête de poisson. Son profil de 2,5 mm rappelle une chaîne serpent lisse et apporte une touche élégante sans alourdir la tenue. Portez-la avec un maillot de bain, un crop top, un pantalon taille basse ou une robe d’été. En acier inoxydable doré ou argenté.\n\nTaille et ajustement\nLa chaîne de base mesure 71 cm (28 po). Choisissez S (+10 cm, 71–81 cm), M (+20 cm, 71–91 cm) ou L (+30 cm, 71–101 cm). Mesurez précisément la taille ou le tour de hanches selon l’endroit où vous souhaitez la porter. Choisissez Sur mesure et indiquez votre mesure en cm ou en pouces.\n\nEntretien\nEssuyez délicatement avec un chiffon doux après utilisation. Évitez les plis marqués et rangez la chaîne à plat, au sec.\n\nChaque commande comprend une chaîne de ventre dans la finition et la taille choisies. Certaines images de mise en scène sont assistées par IA ; les photos originales du produit sont incluses.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Largeur",
+      "value": "2,5 mm"
+    },
+    {
+      "label": "Chaîne de base",
+      "value": "71 cm (28 po)"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton avec chaînette de rallonge réglable"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm · rallonge de 10 cm"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm · rallonge de 20 cm"
+    },
+    {
+      "label": "L",
+      "value": "71–101 cm · rallonge de 30 cm"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Choisissez Sur mesure et indiquez votre tour de taille ou de hanches en cm ou en pouces."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer avec un chiffon doux, éviter de plier et ranger à plat."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qu’est-ce qu’une chaîne de taille herringbone ?",
+      "answer": "C’est une chaîne de taille plate et lisse en acier inoxydable, à mailles en arête de poisson de 2,5 mm. Disponible en doré et argenté."
+    },
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Mesurez votre taille ou vos hanches à l’endroit où vous porterez la chaîne. S : 71–81 cm, M : 71–91 cm, L : 71–101 cm."
+    },
+    {
+      "question": "Puis-je commander une longueur sur mesure ?",
+      "answer": "Oui. Choisissez Sur mesure et indiquez votre mesure en cm ou en pouces. Nous ajusterons la chaîne à votre mesure."
+    },
+    {
+      "question": "Comment entretenir la chaîne ?",
+      "answer": "Essuyez-la délicatement avec un chiffon doux, évitez de la plier et rangez-la à plat dans un endroit sec."
+    }
+  ],
+  "metaTitle": "Chaîne de ventre plate en acier inoxydable | Bodystrands",
+  "metaDescription": "Chaîne de taille plate de 2,5 mm, dorée ou argentée, à mailles en arête de poisson. Réglable ou sur mesure pour bikini et looks d’été.",
+  "altText": "Chaîne de ventre plate de 2,5 mm en acier inoxydable doré et argenté, réglable",
+  "primaryKeyword": "chaîne de ventre plate",
+  "secondaryKeywords": [
+    "chaîne de taille herringbone",
+    "bijou de taille acier inoxydable"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small Extender · +10 cm (71–81 cm)": "S · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "M · +20 cm (71–91 cm)",
+    "Large Extender · +30 cm (71–101 cm)": "L · +30 cm (71–101 cm)",
+    "Custom Size (add your measurement below)": "Sur mesure (indiquer la mesure ci-dessous)"
+  },
+  "sourceHash": "dc9e311419e308f1"
+}

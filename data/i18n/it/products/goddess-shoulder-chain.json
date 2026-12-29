@@ -1,0 +1,61 @@
+{
+  "locale": "it",
+  "name": "Catena incrociata per spalle",
+  "description": "Delicata catena artigianale che scende dal collo sulle due spalle e sulla parte superiore delle braccia. Acciaio inox color oro o argento resistente all’ossidazione.",
+  "fullDescription": "Le sottili catene sovrapposte ricadono dolcemente dal collo sulle spalle e sulle braccia. Ideale con abiti senza spalline, scollature a cuore o spalle scoperte. Taglia unica regolabile con prolunga da 6 cm al collo. Inviaci le tue misure dopo l’acquisto: adatteremo la catena senza costi aggiuntivi. Realizzata a mano in acciaio inox durevole, resistente all’ossidazione, color oro o argento.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox di alta qualità"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Spalla",
+      "value": "46 cm (18,1 pollici)"
+    },
+    {
+      "label": "Parte superiore del braccio",
+      "value": "55 cm (21,7 pollici)"
+    },
+    {
+      "label": "Collo",
+      "value": "38,5 cm (15,2 pollici) + 6 cm (2,4 pollici) prolunga"
+    },
+    {
+      "label": "Vestibilità su misura",
+      "value": "Invia le misure esatte dopo l’ordine; adattamento gratuito."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido dopo l’uso. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali sono le misure?",
+      "answer": "Taglia unica regolabile: spalla 46 cm, braccio 55 cm, collo 38,5 cm più prolunga da 6 cm."
+    },
+    {
+      "question": "Posso richiedere un adattamento?",
+      "answer": "Sì. Inviaci le tue misure dopo l’ordine; adatteremo ogni lunghezza senza costi aggiuntivi."
+    }
+  ],
+  "metaTitle": "Catena incrociata per spalle da sposa | Bodystrands",
+  "metaDescription": "Catena incrociata per spalle in acciaio inox color oro o argento. Ideale con abiti senza spalline; adattamento gratuito.",
+  "altText": "Catena incrociata per spalle",
+  "primaryKeyword": "Catena incrociata per spalle",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "bb8b7d379eb90249"
+}

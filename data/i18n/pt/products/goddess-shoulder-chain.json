@@ -1,0 +1,61 @@
+{
+  "locale": "pt",
+  "name": "Corrente de ombros cruzada",
+  "description": "Corrente delicada feita à mão que cai do pescoço sobre ambos os ombros e braços. Aço inoxidável dourado ou prateado resistente ao escurecimento.",
+  "fullDescription": "As correntes finas sobrepostas caem suavemente do pescoço sobre os ombros e a parte superior dos braços. Ideal para vestidos de noiva sem alças, decotes em coração ou ombros descobertos. Tamanho único ajustável com extensão de 6 cm no pescoço. Envia-nos as medidas após a encomenda para ajustarmos a corrente sem custo adicional. Feita à mão em aço inoxidável durável, dourado ou prateado, resistente ao escurecimento.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável de alta qualidade"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Ombro",
+      "value": "46 cm (18,1 polegadas)"
+    },
+    {
+      "label": "Parte superior do braço",
+      "value": "55 cm (21,7 polegadas)"
+    },
+    {
+      "label": "Pescoço",
+      "value": "38,5 cm (15,2 polegadas) + 6 cm (2,4 polegadas) extensão"
+    },
+    {
+      "label": "Ajuste à medida",
+      "value": "Envia as medidas exatas após a encomenda; ajuste gratuito."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio após utilizar. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quais são as medidas?",
+      "answer": "Tamanho único ajustável: ombro 46 cm, braço 55 cm, pescoço 38,5 cm com extensão de 6 cm."
+    },
+    {
+      "question": "Posso pedir um ajuste personalizado?",
+      "answer": "Sim. Envia-nos as medidas após a encomenda; ajustamos os comprimentos sem custo adicional."
+    }
+  ],
+  "metaTitle": "Corrente de ombros cruzada para noiva | Bodystrands",
+  "metaDescription": "Corrente de ombros cruzada em aço inoxidável dourado ou prateado para vestidos sem alças. Ajuste personalizado gratuito.",
+  "altText": "Corrente de ombros cruzada",
+  "primaryKeyword": "Corrente de ombros cruzada",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "bb8b7d379eb90249"
+}

@@ -1,0 +1,90 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura plana em espinha",
+  "description": "Corrente de cintura plana e lisa de 2,5 mm em aço inoxidável dourado ou prateado. Escolhe extensão ou tamanho à medida para biquínis, looks de verão e dia a dia.",
+  "fullDescription": "Realça a cintura com esta corrente plana em espinha. O perfil de 2,5 mm lembra uma corrente serpente lisa, elegante sem dominar o conjunto. Usa-a com roupa de banho, top curto, calças de cintura baixa ou vestido de verão. Escolhe aço inoxidável dourado ou prateado.\n\nTamanho e ajuste\nA corrente base mede 71 cm (28 polegadas). Escolhe S (+10 cm, 71–81 cm), M (+20 cm, 71–91 cm) ou L (+30 cm, 71–101 cm). Mede exatamente onde pretendes usar a corrente, na cintura ou mais abaixo na anca. Seleciona À medida e indica a medida em cm ou polegadas.\n\nCuidados\nLimpa suavemente com um pano macio após cada utilização. Evita dobras acentuadas e guarda a corrente estendida num local seco.\n\nCada encomenda inclui uma corrente de cintura no acabamento e tamanho escolhidos. Algumas imagens de styling foram criadas com apoio de IA; estão incluídas fotografias originais do produto.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Largura",
+      "value": "2,5 mm"
+    },
+    {
+      "label": "Corrente base",
+      "value": "71 cm (28 polegadas)"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho mosquetão com corrente de extensão ajustável"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm · extensão de 10 cm"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm · extensão de 20 cm"
+    },
+    {
+      "label": "L",
+      "value": "71–101 cm · extensão de 30 cm"
+    },
+    {
+      "label": "À medida",
+      "value": "Seleciona À medida e indica o perímetro da cintura ou anca em cm ou polegadas."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa com um pano macio, evita dobras e guarda estendida."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "O que é uma corrente de cintura em espinha?",
+      "answer": "É uma corrente de cintura plana e lisa de aço inoxidável, com perfil em espinha de 2,5 mm. Disponível em dourado e prateado."
+    },
+    {
+      "question": "Que tamanho devo escolher?",
+      "answer": "Mede a cintura ou a anca no ponto onde queres usar a corrente. S ajusta de 71–81 cm, M de 71–91 cm e L de 71–101 cm."
+    },
+    {
+      "question": "Posso encomendar um comprimento à medida?",
+      "answer": "Sim. Seleciona À medida e indica a tua medida em cm ou polegadas. Adaptaremos a corrente à tua medida."
+    },
+    {
+      "question": "Como devo cuidar da corrente?",
+      "answer": "Limpa suavemente com um pano macio, evita dobras acentuadas e guarda estendida num local seco."
+    }
+  ],
+  "metaTitle": "Corrente de cintura plana em aço inoxidável | Bodystrands",
+  "metaDescription": "Corrente de cintura plana em espinha de 2,5 mm, dourada ou prateada. Ajustável ou à medida para biquínis e looks de verão.",
+  "altText": "Corrente de cintura plana em espinha de 2,5 mm em aço inoxidável dourado e prateado",
+  "primaryKeyword": "corrente de cintura em espinha",
+  "secondaryKeywords": [
+    "corrente de cintura plana",
+    "corrente serpente cintura"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small Extender · +10 cm (71–81 cm)": "S · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "M · +20 cm (71–91 cm)",
+    "Large Extender · +30 cm (71–101 cm)": "L · +30 cm (71–101 cm)",
+    "Custom Size (add your measurement below)": "À medida (indica a medida abaixo)"
+  },
+  "sourceHash": "dc9e311419e308f1"
+}

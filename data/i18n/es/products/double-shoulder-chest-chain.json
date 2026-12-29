@@ -1,0 +1,74 @@
+{
+  "locale": "es",
+  "name": "Cadena doble de hombros drapeada",
+  "description": "Cadena de hombros artesanal de acero inoxidable con capas sobre ambos hombros, clavícula y brazos. Ideal para novias, graduaciones y vestidos palabra de honor.",
+  "fullDescription": "Las cadenas caen de forma simétrica sobre ambos hombros y por delante del pecho en varias capas. Combínala con un vestido palabra de honor, un vestido blanco de lino o un top negro. Hecha a mano en acero inoxidable resistente al deslustre, dorado o plateado. Envíanos tus medidas exactas después de comprar y adaptaremos la cadena sin coste adicional.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable de alta calidad"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Cadena superior del brazo",
+      "value": "28,0 cm (11 pulgadas)"
+    },
+    {
+      "label": "Cadena central del brazo",
+      "value": "31,8 cm (12,5 pulgadas)"
+    },
+    {
+      "label": "Cadena inferior del brazo",
+      "value": "35,6 cm (14 pulgadas)"
+    },
+    {
+      "label": "Cadena horizontal",
+      "value": "30,0 cm (11,8 pulgadas)"
+    },
+    {
+      "label": "Extensiones de talla",
+      "value": "S +5 cm (2 pulgadas) · M +10 cm (3,9 pulgadas) · L +15 cm (5,9 pulgadas)"
+    },
+    {
+      "label": "Ajuste a medida",
+      "value": "Envía tus medidas después de comprar; ajuste sin coste adicional."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño después de usar. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué tallas hay disponibles?",
+      "answer": "S +5 cm, M +10 cm, L +15 cm. Las cadenas de brazo miden 28,0, 31,8 y 35,6 cm."
+    },
+    {
+      "question": "¿Puedo solicitar un ajuste a medida?",
+      "answer": "Sí. Envíanos tus medidas después de hacer el pedido y adaptaremos la cadena sin coste adicional."
+    }
+  ],
+  "metaTitle": "Cadena doble de hombros para novia | Bodystrands",
+  "metaDescription": "Cadena de hombros simétrica de acero inoxidable dorado o plateado con varias capas, para novias y vestidos de fiesta.",
+  "altText": "Cadena doble de hombros drapeada",
+  "primaryKeyword": "Cadena doble de hombros drapeada",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small · +5 cm / 2\"": "S · +5 cm / 2 pulgadas",
+    "Medium · +10 cm / 3.9\"": "M · +10 cm / 3,9 pulgadas",
+    "Large · +15 cm / 5.9\"": "L · +15 cm / 5,9 pulgadas"
+  },
+  "sourceHash": "dcb3e22104cb359f"
+}

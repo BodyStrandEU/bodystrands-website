@@ -1,0 +1,74 @@
+{
+  "locale": "it",
+  "name": "Doppia catena drappeggiata per spalle",
+  "description": "Catena artigianale in acciaio inox con più fili sopra entrambe le spalle, il décolleté e le braccia. Per abiti da sposa, da ballo o senza spalline.",
+  "fullDescription": "Le catene scendono simmetricamente da entrambe le spalle, con fili sovrapposti sul petto. Abbinala a un abito senza spalline, un vestito di lino bianco o un top nero. Realizzata a mano in acciaio inox resistente all’ossidazione, color oro o argento. Inviaci le misure dopo l’acquisto: adatteremo la catena senza costi aggiuntivi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox di alta qualità"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Filo superiore del braccio",
+      "value": "28,0 cm (11 pollici)"
+    },
+    {
+      "label": "Filo centrale del braccio",
+      "value": "31,8 cm (12,5 pollici)"
+    },
+    {
+      "label": "Filo inferiore del braccio",
+      "value": "35,6 cm (14 pollici)"
+    },
+    {
+      "label": "Filo orizzontale",
+      "value": "30,0 cm (11,8 pollici)"
+    },
+    {
+      "label": "Prolunghe taglia",
+      "value": "S +5 cm (2 pollici) · M +10 cm (3,9 pollici) · L +15 cm (5,9 pollici)"
+    },
+    {
+      "label": "Vestibilità su misura",
+      "value": "Invia le misure esatte dopo l’ordine; adattamento gratuito."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido dopo l’uso. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali taglie sono disponibili?",
+      "answer": "S +5 cm, M +10 cm, L +15 cm. I fili del braccio misurano 28,0, 31,8 e 35,6 cm."
+    },
+    {
+      "question": "Posso richiedere una vestibilità su misura?",
+      "answer": "Sì. Inviaci le tue misure dopo l’ordine; adatteremo gratuitamente la catena."
+    }
+  ],
+  "metaTitle": "Doppia catena per spalle da sposa | Bodystrands",
+  "metaDescription": "Doppia catena simmetrica per spalle in acciaio inox color oro o argento, per abiti da sposa o da sera senza spalline.",
+  "altText": "Doppia catena drappeggiata per spalle",
+  "primaryKeyword": "Doppia catena drappeggiata per spalle",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "Small · +5 cm / 2\"": "S · +5 cm / 2 pollici",
+    "Medium · +10 cm / 3.9\"": "M · +10 cm / 3,9 pollici",
+    "Large · +15 cm / 5.9\"": "L · +15 cm / 5,9 pollici"
+  },
+  "sourceHash": "dcb3e22104cb359f"
+}

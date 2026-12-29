@@ -1,0 +1,74 @@
+{
+  "locale": "pt",
+  "name": "Corrente dupla drapeada para ombros",
+  "description": "Corrente artesanal em aço inoxidável com fios sobrepostos nos dois ombros, clavícula e braços. Para noivas, festas e vestidos sem alças.",
+  "fullDescription": "As correntes caem simetricamente sobre ambos os ombros e em várias camadas na zona do peito. Combina com um vestido sem alças, um vestido de linho branco ou um top preto. Feita à mão em aço inoxidável resistente ao escurecimento, dourado ou prateado. Envia-nos as medidas exatas após a compra; ajustamos a corrente sem custo adicional.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável de alta qualidade"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Corrente superior do braço",
+      "value": "28,0 cm (11 polegadas)"
+    },
+    {
+      "label": "Corrente central do braço",
+      "value": "31,8 cm (12,5 polegadas)"
+    },
+    {
+      "label": "Corrente inferior do braço",
+      "value": "35,6 cm (14 polegadas)"
+    },
+    {
+      "label": "Corrente horizontal",
+      "value": "30,0 cm (11,8 polegadas)"
+    },
+    {
+      "label": "Extensões de tamanho",
+      "value": "S +5 cm (2 polegadas) · M +10 cm (3,9 polegadas) · L +15 cm (5,9 polegadas)"
+    },
+    {
+      "label": "Ajuste à medida",
+      "value": "Envia as medidas exatas após a encomenda; ajuste gratuito."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio após utilizar. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanhos estão disponíveis?",
+      "answer": "S +5 cm, M +10 cm, L +15 cm. As correntes do braço medem 28,0, 31,8 e 35,6 cm."
+    },
+    {
+      "question": "Posso pedir um ajuste à medida?",
+      "answer": "Sim. Envia-nos as medidas após a encomenda; ajustamos gratuitamente a corrente."
+    }
+  ],
+  "metaTitle": "Corrente dupla de ombros para noiva | Bodystrands",
+  "metaDescription": "Corrente dupla simétrica para ombros em aço inoxidável dourado ou prateado, para vestidos de noiva ou de festa sem alças.",
+  "altText": "Corrente dupla drapeada para ombros",
+  "primaryKeyword": "Corrente dupla drapeada para ombros",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small · +5 cm / 2\"": "S · +5 cm / 2 polegadas",
+    "Medium · +10 cm / 3.9\"": "M · +10 cm / 3,9 polegadas",
+    "Large · +15 cm / 5.9\"": "L · +15 cm / 5,9 polegadas"
+  },
+  "sourceHash": "dcb3e22104cb359f"
+}

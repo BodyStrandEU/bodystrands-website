@@ -1,0 +1,90 @@
+{
+  "locale": "de",
+  "name": "Flache Fischgräten-Bauchkette",
+  "description": "Flache, glatte 2,5-mm-Taillenkette aus Edelstahl in Gold- oder Silberton. Mit Verlängerung oder nach Maß für Bikini, Sommerlooks und Alltag.",
+  "fullDescription": "Diese flache Bauchkette im Fischgrätenmuster setzt einen glänzenden Akzent an der Taille. Das 2,5 mm breite Profil wirkt wie eine glatte Schlangenkette, ohne das Outfit zu dominieren. Kombiniere sie mit Bademode, Crop-Tops, tief sitzenden Hosen oder Sommerkleidern. Wähle zwischen gold- und silberfarbenem Edelstahl.\n\nGröße & Passform\nDie Grundkette misst 71 cm (28 Zoll). Wähle S (+10 cm, 71–81 cm), M (+20 cm, 71–91 cm) oder L (+30 cm, 71–101 cm). Miss genau dort, wo die Kette sitzen soll, an der Taille oder tiefer auf der Hüfte. Wähle Maßanfertigung und gib dein Maß in cm oder Zoll an.\n\nPflege\nNach dem Tragen vorsichtig mit einem weichen Tuch abwischen. Knicke vermeiden und flach an einem trockenen Ort aufbewahren.\n\nPro Bestellung erhältst du eine Bauchkette in der gewählten Farbe und Größe. Einige Stylingbilder wurden mit KI-Unterstützung erstellt; Originalproduktfotos sind enthalten.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farbe",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Breite",
+      "value": "2,5 mm"
+    },
+    {
+      "label": "Grundkette",
+      "value": "71 cm (28 Zoll)"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss mit verstellbarer Verlängerungskette"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm · +10 cm Verlängerung"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm · +20 cm Verlängerung"
+    },
+    {
+      "label": "L",
+      "value": "71–101 cm · +30 cm Verlängerung"
+    },
+    {
+      "label": "Maßanfertigung",
+      "value": "Wähle Maßanfertigung und gib deinen Taillen- oder Hüftumfang in cm oder Zoll an."
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit einem weichen Tuch abwischen, Knicke vermeiden und flach lagern."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Was ist eine Fischgräten-Bauchkette?",
+      "answer": "Diese glatte, flache Taillenkette aus Edelstahl hat ein 2,5 mm breites Fischgrätenprofil. Sie ist gold- und silberfarben erhältlich."
+    },
+    {
+      "question": "Welche Größe passt mir?",
+      "answer": "Miss den Umfang an Taille oder Hüfte, wo die Kette sitzen soll. S passt von 71–81 cm, M von 71–91 cm und L von 71–101 cm."
+    },
+    {
+      "question": "Kann ich eine individuelle Länge bestellen?",
+      "answer": "Ja. Wähle Maßanfertigung und gib dein Maß in cm oder Zoll an. Wir passen die Kette an dein Maß an."
+    },
+    {
+      "question": "Wie pflege ich die Kette?",
+      "answer": "Vorsichtig mit einem weichen Tuch abwischen, Knicke vermeiden und flach an einem trockenen Ort lagern."
+    }
+  ],
+  "metaTitle": "Fischgräten-Bauchkette aus Edelstahl 2,5 mm | Bodystrands",
+  "metaDescription": "Flache 2,5-mm-Bauchkette in Gold- oder Silberton. Verstellbare Taillenkette für Bikini und Sommerlooks, auch nach Maß erhältlich.",
+  "altText": "Flache Fischgräten-Bauchkette aus Edelstahl in Gold- und Silberton mit verstellbarer Länge",
+  "primaryKeyword": "Fischgräten-Bauchkette",
+  "secondaryKeywords": [
+    "flache Schlangen-Bauchkette",
+    "Taillenkette Edelstahl"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "Small Extender · +10 cm (71–81 cm)": "S · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "M · +20 cm (71–91 cm)",
+    "Large Extender · +30 cm (71–101 cm)": "L · +30 cm (71–101 cm)",
+    "Custom Size (add your measurement below)": "Maßanfertigung (Maß unten angeben)"
+  },
+  "sourceHash": "dc9e311419e308f1"
+}

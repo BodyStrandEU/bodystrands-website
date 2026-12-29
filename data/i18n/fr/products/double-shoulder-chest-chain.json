@@ -1,0 +1,74 @@
+{
+  "locale": "fr",
+  "name": "Double chaîne d’épaules drapée",
+  "description": "Chaîne d’épaules artisanale en acier inoxydable, à rangs superposés sur les épaules, le décolleté et les bras. Pour mariage, bal ou robe bustier.",
+  "fullDescription": "Les chaînes se drapent symétriquement sur les deux épaules et retombent devant la poitrine en plusieurs rangs. Elles accompagnent une robe bustier, une robe en lin blanc ou un haut noir. Faite main en acier inoxydable durable résistant au ternissement, doré ou argenté. Envoyez-nous vos mesures après l’achat : nous ajusterons gratuitement la chaîne.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable de haute qualité"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Chaîne de bras haute",
+      "value": "28,0 cm (11 po)"
+    },
+    {
+      "label": "Chaîne de bras médiane",
+      "value": "31,8 cm (12,5 po)"
+    },
+    {
+      "label": "Chaîne de bras basse",
+      "value": "35,6 cm (14 po)"
+    },
+    {
+      "label": "Chaîne horizontale",
+      "value": "30,0 cm (11,8 po)"
+    },
+    {
+      "label": "Rallonges de taille",
+      "value": "S +5 cm (2 po) · M +10 cm (3,9 po) · L +15 cm (5,9 po)"
+    },
+    {
+      "label": "Ajustement sur mesure",
+      "value": "Envoyez vos mesures exactes après la commande ; ajustement gratuit."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après utilisation. Conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles sont les tailles disponibles ?",
+      "answer": "S +5 cm, M +10 cm, L +15 cm. Les trois chaînes de bras mesurent 28,0, 31,8 et 35,6 cm."
+    },
+    {
+      "question": "Puis-je demander un ajustement sur mesure ?",
+      "answer": "Oui. Envoyez-nous vos mesures après la commande ; nous ajusterons la chaîne gratuitement."
+    }
+  ],
+  "metaTitle": "Double chaîne d’épaules drapée mariage | Bodystrands",
+  "metaDescription": "Double chaîne d’épaules symétrique en acier inoxydable doré ou argenté. Bijou de robe de mariée, bustier ou de soirée, ajustable.",
+  "altText": "Double chaîne d’épaules drapée",
+  "primaryKeyword": "Double chaîne d’épaules drapée",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small · +5 cm / 2\"": "S · +5 cm / 2 po",
+    "Medium · +10 cm / 3.9\"": "M · +10 cm / 3,9 po",
+    "Large · +15 cm / 5.9\"": "L · +15 cm / 5,9 po"
+  },
+  "sourceHash": "dcb3e22104cb359f"
+}

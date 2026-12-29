@@ -1,0 +1,61 @@
+{
+  "locale": "nl",
+  "name": "Gekruiste schouderketting",
+  "description": "Handgemaakte fijne schouderketting die van de hals over beide schouders naar de bovenarmen valt. Aanslagbestendig roestvrij staal, goud- of zilverkleurig.",
+  "fullDescription": "De fijne gelaagde kettingen vallen licht van de hals over beide schouders en bovenarmen. Prachtig bij strapless bruidsjurken, off-shoulder jurken en hartvormige halslijnen. Eén verstelbare maat past de meeste mensen, met een verlenging van 6 cm bij de hals. Stuur voor een nauwkeurige pasvorm na bestelling je maten; we passen de ketting kosteloos aan. Handgemaakt van duurzaam, aanslagbestendig rvs in goud- of zilverkleur.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Hoogwaardig roestvrij staal"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Schouder",
+      "value": "46 cm (18,1 inch)"
+    },
+    {
+      "label": "Bovenarm",
+      "value": "55 cm (21,7 inch)"
+    },
+    {
+      "label": "Hals",
+      "value": "38,5 cm (15,2 inch) + 6 cm (2,4 inch) verlenging"
+    },
+    {
+      "label": "Op maat",
+      "value": "Stuur na bestelling je exacte maten; gratis aanpassing."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wat zijn de afmetingen?",
+      "answer": "Verstelbare maat: schouder 46 cm, bovenarm 55 cm, hals 38,5 cm met 6 cm verlenging."
+    },
+    {
+      "question": "Kan de ketting op maat worden gemaakt?",
+      "answer": "Ja. Stuur na het bestellen je exacte maten; we passen elke kettinglengte gratis aan."
+    }
+  ],
+  "metaTitle": "Gekruiste schouderketting voor bruid | Bodystrands",
+  "metaDescription": "Gekruiste schouderketting van rvs in goud- of zilverkleur voor strapless of off-shoulder jurken. Gratis op maat aangepast.",
+  "altText": "Gekruiste schouderketting",
+  "primaryKeyword": "Gekruiste schouderketting",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "bb8b7d379eb90249"
+}

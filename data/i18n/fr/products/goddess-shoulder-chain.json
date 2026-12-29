@@ -1,0 +1,61 @@
+{
+  "locale": "fr",
+  "name": "Chaîne d’épaules croisée",
+  "description": "Chaîne d’épaules délicate faite main, du cou aux deux épaules et aux bras. Acier inoxydable doré ou argenté résistant au ternissement.",
+  "fullDescription": "Les chaînes fines retombent légèrement du cou sur les deux épaules et le haut des bras, pour robes bustier, épaules dénudées ou décolleté cœur. Taille unique réglable, avec une rallonge de 6 cm au cou. Pour un ajustement précis, transmettez-nous vos mesures après la commande : nous adapterons gratuitement la chaîne. Fabriquée à la main en acier inoxydable durable, doré ou argenté, résistant au ternissement.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable de haute qualité"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Épaule",
+      "value": "46 cm (18,1 po)"
+    },
+    {
+      "label": "Haut du bras",
+      "value": "55 cm (21,7 po)"
+    },
+    {
+      "label": "Cou",
+      "value": "38,5 cm (15,2 po) + 6 cm (2,4 po) rallonge"
+    },
+    {
+      "label": "Ajustement sur mesure",
+      "value": "Envoyez vos mesures exactes après la commande ; ajustement gratuit."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après utilisation. Conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles sont les dimensions ?",
+      "answer": "Taille unique réglable : épaule 46 cm, haut du bras 55 cm, cou 38,5 cm avec rallonge de 6 cm."
+    },
+    {
+      "question": "Puis-je faire ajuster la chaîne ?",
+      "answer": "Oui. Envoyez-nous vos mesures exactes après la commande et nous adapterons les longueurs gratuitement."
+    }
+  ],
+  "metaTitle": "Chaîne d’épaules croisée pour mariée | Bodystrands",
+  "metaDescription": "Bijou d’épaules croisé en acier inoxydable doré ou argenté, pour robe bustier ou épaules dénudées. Ajustement gratuit sur mesure.",
+  "altText": "Chaîne d’épaules croisée",
+  "primaryKeyword": "Chaîne d’épaules croisée",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "bb8b7d379eb90249"
+}

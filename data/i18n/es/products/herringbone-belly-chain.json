@@ -1,0 +1,90 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura plana de espiga",
+  "description": "Cadena de cintura plana y lisa de 2,5 mm en acero inoxidable dorado o plateado. Elige extensión o talla a medida para bikinis, looks de verano y el día a día.",
+  "fullDescription": "Dale un toque pulido a la cintura con esta cadena plana de espiga. Su perfil de 2,5 mm aporta la apariencia lisa de una cadena serpiente sin recargar el conjunto. Llévala con bañador, top corto, pantalón de tiro bajo o vestido de verano. Disponible en acero inoxidable dorado o plateado.\n\nTalla y ajuste\nLa cadena base mide 71 cm (28 pulgadas). Elige S (+10 cm, 71–81 cm), M (+20 cm, 71–91 cm) o L (+30 cm, 71–101 cm). Mide exactamente donde quieres llevarla, en la cintura o más abajo en la cadera. Selecciona A medida e introduce tu medida en cm o pulgadas.\n\nCuidados\nLimpia suavemente con un paño después de usarla. Evita dobleces pronunciados y guárdala en plano, en un lugar seco.\n\nCada pedido incluye una cadena de cintura en el acabado y la talla elegidos. Algunas imágenes de estilismo están asistidas por IA; se incluyen fotos originales del producto.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Anchura",
+      "value": "2,5 mm"
+    },
+    {
+      "label": "Cadena base",
+      "value": "71 cm (28 pulgadas)"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón con cadena de extensión ajustable"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm · extensión de 10 cm"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm · extensión de 20 cm"
+    },
+    {
+      "label": "L",
+      "value": "71–101 cm · extensión de 30 cm"
+    },
+    {
+      "label": "A medida",
+      "value": "Selecciona A medida e indica el contorno de cintura o cadera en cm o pulgadas."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpia con un paño suave, evita dobleces y guarda en plano."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué es una cadena de cintura de espiga?",
+      "answer": "Es una cadena de cintura plana y lisa de acero inoxidable con perfil de espiga de 2,5 mm. Disponible en dorado y plateado."
+    },
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Mide cintura o cadera donde quieres llevar la cadena. S ajusta de 71–81 cm, M de 71–91 cm y L de 71–101 cm."
+    },
+    {
+      "question": "¿Puedo pedir una longitud a medida?",
+      "answer": "Sí. Elige A medida e introduce tu medida en cm o pulgadas. Adaptaremos la cadena a tu medida."
+    },
+    {
+      "question": "¿Cómo cuido la cadena?",
+      "answer": "Límpiala suavemente con un paño, evita dobleces pronunciados y guárdala en plano en un lugar seco."
+    }
+  ],
+  "metaTitle": "Cadena de cintura de espiga en acero | Bodystrands",
+  "metaDescription": "Cadena de cintura plana de 2,5 mm en acero inoxidable dorado o plateado. Ajustable o a medida para bikini y conjuntos de verano.",
+  "altText": "Cadena de cintura plana de espiga de 2,5 mm en acero inoxidable dorado y plateado",
+  "primaryKeyword": "cadena de cintura de espiga",
+  "secondaryKeywords": [
+    "cadena de cintura plana",
+    "cadena serpiente cintura"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small Extender · +10 cm (71–81 cm)": "S · +10 cm (71–81 cm)",
+    "Medium Extender · +20 cm (71–91 cm)": "M · +20 cm (71–91 cm)",
+    "Large Extender · +30 cm (71–101 cm)": "L · +30 cm (71–101 cm)",
+    "Custom Size (add your measurement below)": "A medida (indica tu medida abajo)"
+  },
+  "sourceHash": "dc9e311419e308f1"
+}

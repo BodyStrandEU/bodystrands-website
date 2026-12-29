@@ -1,0 +1,74 @@
+{
+  "locale": "de",
+  "name": "Symmetrische doppelte Schulterkette",
+  "description": "Handgefertigte Schulterkette aus Edelstahl mit übereinanderliegenden Ketten über beiden Schultern, dem Dekolleté und den Oberarmen. Für Brautkleider, Ballkleider und trägerlose Oberteile.",
+  "fullDescription": "Mehrere Ketten fallen symmetrisch über beide Schultern und kreuzen die Brust waagerecht. So ergänzt der Schmuck ein trägerloses Kleid, ein weißes Leinenkleid oder ein schlichtes schwarzes Top. Handgefertigt aus anlaufbeständigem Edelstahl in Gold- oder Silberton. Sende uns nach dem Kauf deine genauen Maße; wir passen die Kette kostenlos an.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Hochwertiger Edelstahl"
+    },
+    {
+      "label": "Farbe",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "Oberste Armkette",
+      "value": "28,0 cm (11 Zoll)"
+    },
+    {
+      "label": "Mittlere Armkette",
+      "value": "31,8 cm (12,5 Zoll)"
+    },
+    {
+      "label": "Unterste Armkette",
+      "value": "35,6 cm (14 Zoll)"
+    },
+    {
+      "label": "Waagerechte Kette",
+      "value": "30,0 cm (11,8 Zoll)"
+    },
+    {
+      "label": "Größenverlängerungen",
+      "value": "S +5 cm (2 Zoll) · M +10 cm (3,9 Zoll) · L +15 cm (5,9 Zoll)"
+    },
+    {
+      "label": "Maßanpassung",
+      "value": "Nach der Bestellung genaue Maße senden; kostenlose Anpassung."
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größenoptionen gibt es?",
+      "answer": "S +5 cm, M +10 cm oder L +15 cm; die Armketten sind 28,0, 31,8 und 35,6 cm lang."
+    },
+    {
+      "question": "Kann ich eine individuelle Passform bekommen?",
+      "answer": "Ja. Sende uns deine Maße nach der Bestellung. Wir passen die Kette kostenlos an."
+    }
+  ],
+  "metaTitle": "Doppelte Schulterkette für Brautkleider | Bodystrands",
+  "metaDescription": "Symmetrische Schulterkette aus Edelstahl mit mehrreihigen Ketten in Gold- oder Silberton. Für schulterfreie Kleider und Hochzeiten.",
+  "altText": "Symmetrische doppelte Schulterkette",
+  "primaryKeyword": "Symmetrische doppelte Schulterkette",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "Small · +5 cm / 2\"": "S · +5 cm / 2 Zoll",
+    "Medium · +10 cm / 3.9\"": "M · +10 cm / 3,9 Zoll",
+    "Large · +15 cm / 5.9\"": "L · +15 cm / 5,9 Zoll"
+  },
+  "sourceHash": "dcb3e22104cb359f"
+}

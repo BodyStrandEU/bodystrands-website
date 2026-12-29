@@ -1,0 +1,61 @@
+{
+  "locale": "de",
+  "name": "Überkreuzte Schulterkette",
+  "description": "Zarte, handgefertigte Schulterkette, die vom Hals über beide Schultern bis zu den Oberarmen fällt. Anlaufbeständiger Edelstahl in Gold- oder Silberton.",
+  "fullDescription": "Die feinen, übereinanderliegenden Ketten legen sich leicht über beide Schultern, vom Hals bis zu den Oberarmen. Ideal zu trägerlosen Brautkleidern, schulterfreien Kleidern und Herzausschnitten. Eine verstellbare Einheitsgröße passt den meisten, mit 6 cm Verlängerung am Hals. Für eine genaue Passform sende uns nach der Bestellung deine Maße; wir passen die Kette kostenlos an. Handgefertigt aus robustem, anlaufbeständigem Edelstahl in Gold- oder Silberton.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Hochwertiger Edelstahl"
+    },
+    {
+      "label": "Farbe",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "Schulter",
+      "value": "46 cm (18,1 Zoll)"
+    },
+    {
+      "label": "Oberarm",
+      "value": "55 cm (21,7 Zoll)"
+    },
+    {
+      "label": "Hals",
+      "value": "38,5 cm (15,2 Zoll) + 6 cm (2,4 Zoll) Verlängerung"
+    },
+    {
+      "label": "Maßanpassung",
+      "value": "Nach der Bestellung genaue Maße senden; kostenlose Anpassung."
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größe hat die Schulterkette?",
+      "answer": "Verstellbare Einheitsgröße: Schulter 46 cm, Oberarm 55 cm, Hals 38,5 cm mit 6 cm Verlängerung."
+    },
+    {
+      "question": "Kann ich die Kette anpassen lassen?",
+      "answer": "Ja. Sende uns nach der Bestellung deine genauen Maße; wir passen die Längen kostenlos an."
+    }
+  ],
+  "metaTitle": "Überkreuzte Schulterkette für Brautkleider | Bodystrands",
+  "metaDescription": "Überkreuzte Schulterkette aus Edelstahl in Gold oder Silber, passend zu trägerlosen und schulterfreien Kleidern. Kostenlose Maßanpassung.",
+  "altText": "Überkreuzte Schulterkette",
+  "primaryKeyword": "Überkreuzte Schulterkette",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "bb8b7d379eb90249"
+}

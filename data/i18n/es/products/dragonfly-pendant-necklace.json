@@ -1,0 +1,59 @@
+{
+  "locale": "es",
+  "name": "Collar con colgante de libélula",
+  "description": "Collar de eslabones reflectantes con una libélula detallada, para llevar solo o combinado con otros collares.",
+  "fullDescription": "Collar de eslabones reflectantes con un colgante de libélula detallado, para el día a día o para combinar con otros collares. El acero inoxidable resiste el agua y el deslustre.\n\nElige un acabado dorado o plateado: cadena base de 55 cm y extensión de 6 cm, ajustable de 55 a 61 cm.\n\nLongitud personalizada: escríbenos después de hacer el pedido si prefieres una cadena más corta o larga. Limpia suavemente con un paño después de cada uso y guarda en un recipiente hermético.",
+  "specs": [
+    {
+      "label": "Acero inoxidable",
+      "value": "Acero inoxidable (Dorado o plateado)"
+    },
+    {
+      "label": "Cadena",
+      "value": "Eslabones reflectantes de 2 mm"
+    },
+    {
+      "label": "Colgante de libélula",
+      "value": "35 mm de alto × 50 mm de ancho (envergadura)"
+    },
+    {
+      "label": "Longitud del collar",
+      "value": "55 cm (21.7″) + 6 cm (2.4″) · 55–61 cm (21.7–24″)"
+    },
+    {
+      "label": "Acabado",
+      "value": "Resistente al agua y al deslustre"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de usar. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Se envía en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto mide el colgante?",
+      "answer": "35 mm de alto y 50 mm de ancho (envergadura)."
+    },
+    {
+      "question": "¿Es ajustable el collar?",
+      "answer": "Sí, de 55 a 61 cm. Para otra longitud, escríbenos después de hacer el pedido."
+    }
+  ],
+  "metaTitle": "Collar libélula acero inoxidable | Bodystrands",
+  "metaDescription": "Colgante de libélula con cadena de eslabones reflectantes de 2 mm en acero inoxidable. Dorado o plateado, ajustable de 55 a 61 cm.",
+  "altText": "Collar de acero inoxidable dorado y plateado con colgante de libélula",
+  "primaryKeyword": "collar libélula",
+  "secondaryKeywords": [
+    "colgante libélula acero inoxidable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "982227b6adf01ce5"
+}

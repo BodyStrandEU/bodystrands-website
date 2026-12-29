@@ -1,0 +1,72 @@
+{
+  "locale": "it",
+  "name": "Catena da vita a maglia serpente",
+  "description": "Catena da vita minimalista e liscia in acciaio inossidabile, resistente all’acqua e all’ossidazione, dorata o argentata. Per spiaggia e piscina.",
+  "fullDescription": "Una catena serpente liscia di 71 cm in acciaio inossidabile, piacevole sulla pelle, da indossare da sola o a strati. Scegli la prolunga: piccola (71–81 cm), media (71–91 cm) o grande (71–100 cm). Aggancia la chiusura alla maglia della prolunga desiderata per regolare la misura.\n\nResistente all’acqua e all’ossidazione anche in spiaggia e in piscina. Due o tre catene si abbinano perfettamente per un look a strati.",
+  "specs": [
+    {
+      "label": "Acciaio inossidabile",
+      "value": "Acciaio inossidabile (Resistente all’acqua e all’ossidazione)"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "Lunghezza base",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Prolunga piccola",
+      "value": "+10 cm (3.9″) — 71–81 cm (28–31.9″)"
+    },
+    {
+      "label": "Prolunga media",
+      "value": "+20 cm (7.9″) — 71–91 cm (28–35.8″)"
+    },
+    {
+      "label": "Prolunga grande",
+      "value": "+29 cm (11.4″) — 71–100 cm (28–39.4″)"
+    },
+    {
+      "label": "Misura personalizzata",
+      "value": "Scrivici dopo l’ordine: regoliamo la prolunga senza costi aggiuntivi."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo l’uso. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come scelgo la taglia?",
+      "answer": "Misura la circonferenza nel punto in cui vuoi indossare la catena e scegli la prolunga adatta."
+    },
+    {
+      "question": "Posso nuotare con la catena?",
+      "answer": "Sì, l’acciaio inossidabile resiste all’acqua e all’ossidazione."
+    }
+  ],
+  "metaTitle": "Catena da vita serpente in acciaio inox | Bodystrands",
+  "metaDescription": "Catena da vita liscia in acciaio inox dorato o argentato, base da 71 cm con prolunga. Resistente all’acqua e regolabile su misura.",
+  "altText": "Catena serpente dorata in acciaio inossidabile indossata in vita",
+  "primaryKeyword": "catena da vita serpente",
+  "secondaryKeywords": [
+    "gioiello da vita acciaio inox"
+  ],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato",
+    "Small · 71–81 cm / 28–31.9\"": "Piccola · 71–81 cm / 28–31.9\"",
+    "Medium · 71–91 cm / 28–35.8\"": "Media · 71–91 cm / 28–35.8\"",
+    "Large · 71–100 cm / 28–39.4\"": "Grande · 71–100 cm / 28–39.4\""
+  },
+  "sourceHash": "8192557573ea5072"
+}

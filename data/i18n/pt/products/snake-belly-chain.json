@@ -1,0 +1,72 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura malha cobra",
+  "description": "Corrente de cintura minimalista e lisa em aço inoxidável, resistente à água e ao escurecimento, em dourado ou prateado. Para a praia e a piscina.",
+  "fullDescription": "Uma corrente lisa de malha cobra de 71 cm em aço inoxidável, confortável na pele, para usar sozinha ou em camadas. Escolhe a extensão: pequena (71–81 cm), média (71–91 cm) ou grande (71–100 cm). Prende o fecho no elo da extensão que pretenderes para um ajuste preciso.\n\nResistente à água e ao escurecimento, também na praia ou na piscina. Combina duas ou três correntes para um visual em camadas.",
+  "specs": [
+    {
+      "label": "Aço inoxidável",
+      "value": "Aço inoxidável (Resistente à água e ao escurecimento)"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Comprimento base",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Extensão pequena",
+      "value": "+10 cm (3.9″) — 71–81 cm (28–31.9″)"
+    },
+    {
+      "label": "Extensão média",
+      "value": "+20 cm (7.9″) — 71–91 cm (28–35.8″)"
+    },
+    {
+      "label": "Extensão grande",
+      "value": "+29 cm (11.4″) — 71–100 cm (28–39.4″)"
+    },
+    {
+      "label": "Ajuste à medida",
+      "value": "Envia-nos uma mensagem após a encomenda; ajustamos a extensão sem custos adicionais."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após a utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como escolho o tamanho?",
+      "answer": "Mede o perímetro no ponto onde queres usar a corrente e escolhe a extensão adequada."
+    },
+    {
+      "question": "Posso nadar com a corrente?",
+      "answer": "Sim, o aço inoxidável é resistente à água e ao escurecimento."
+    }
+  ],
+  "metaTitle": "Corrente de cintura malha cobra em aço inox | Bodystrands",
+  "metaDescription": "Corrente de cintura lisa de aço inoxidável dourado ou prateado, base de 71 cm com extensão. Resistente à água e ajustável à medida.",
+  "altText": "Corrente de cintura dourada de malha cobra em aço inoxidável",
+  "primaryKeyword": "corrente de cintura malha cobra",
+  "secondaryKeywords": [
+    "corrente de barriga aço inoxidável"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small · 71–81 cm / 28–31.9\"": "Pequeno · 71–81 cm / 28–31.9\"",
+    "Medium · 71–91 cm / 28–35.8\"": "Médio · 71–91 cm / 28–35.8\"",
+    "Large · 71–100 cm / 28–39.4\"": "Grande · 71–100 cm / 28–39.4\""
+  },
+  "sourceHash": "8192557573ea5072"
+}

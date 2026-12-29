@@ -1,0 +1,59 @@
+{
+  "locale": "fr",
+  "name": "Collier pendentif libellule",
+  "description": "Un collier à maillons miroir avec pendentif libellule finement détaillé, à porter seul ou en accumulation.",
+  "fullDescription": "Un collier à maillons miroir orné d’une libellule détaillée, idéal au quotidien seul ou avec d’autres colliers. L’acier inoxydable résiste à l’eau et au ternissement.\n\nChoisissez une finition dorée ou argentée : chaîne de 55 cm et rallonge de 6 cm, réglable de 55 à 61 cm.\n\nLongueur personnalisée : contactez-nous après votre commande pour une chaîne plus courte ou plus longue. Essuyez délicatement avec un chiffon doux après chaque utilisation et conservez dans un récipient hermétique.",
+  "specs": [
+    {
+      "label": "Acier inoxydable",
+      "value": "Acier inoxydable (Doré ou argenté)"
+    },
+    {
+      "label": "Chaîne",
+      "value": "Maillons miroir de 2 mm"
+    },
+    {
+      "label": "Pendentif libellule",
+      "value": "35 mm de haut × 50 mm de large (envergure)"
+    },
+    {
+      "label": "Longueur du collier",
+      "value": "55 cm (21.7″) + 6 cm (2.4″) · 55–61 cm (21.7–24″)"
+    },
+    {
+      "label": "Finition",
+      "value": "Résistant à l’eau et au ternissement"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après utilisation. Conserver dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédié sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles sont les dimensions du pendentif ?",
+      "answer": "35 mm de haut et 50 mm de large (envergure)."
+    },
+    {
+      "question": "Le collier est-il réglable ?",
+      "answer": "Oui, de 55 à 61 cm. Pour une autre longueur, contactez-nous après la commande."
+    }
+  ],
+  "metaTitle": "Collier libellule acier inoxydable | Bodystrands",
+  "metaDescription": "Pendentif libellule sur chaîne à maillons miroir de 2 mm en acier inoxydable. Doré ou argenté, réglable de 55 à 61 cm.",
+  "altText": "Collier en acier inoxydable doré et argenté avec pendentif libellule",
+  "primaryKeyword": "collier libellule",
+  "secondaryKeywords": [
+    "pendentif libellule acier inoxydable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "982227b6adf01ce5"
+}

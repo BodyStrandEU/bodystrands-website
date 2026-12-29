@@ -1,0 +1,59 @@
+{
+  "locale": "nl",
+  "name": "Libelleketting met hanger",
+  "description": "Een ketting met spiegelende schakels en een gedetailleerde libellehanger, alleen of met andere kettingen te dragen.",
+  "fullDescription": "Een ketting met spiegelende schakels en een gedetailleerde libellehanger, geschikt voor dagelijks gebruik of in combinatie met andere kettingen. Het roestvrije staal is waterbestendig en bestand tegen aanslag.\n\nKies goud- of zilverkleurig: basislengte 55 cm plus 6 cm verlenging, verstelbaar van 55 tot 61 cm.\n\nLengte op maat: stuur ons na het bestellen een bericht voor een kortere of langere ketting. Na elk gebruik voorzichtig afnemen met een zachte doek en luchtdicht bewaren.",
+  "specs": [
+    {
+      "label": "Roestvrij staal",
+      "value": "Roestvrij staal (Goud- of zilverkleurig)"
+    },
+    {
+      "label": "Ketting",
+      "value": "Spiegelende schakels van 2 mm"
+    },
+    {
+      "label": "Libellehanger",
+      "value": "35 mm hoog × 50 mm breed (spanwijdte)"
+    },
+    {
+      "label": "Kettinglengte",
+      "value": "55 cm (21.7″) + 6 cm (2.4″) · 55–61 cm (21.7–24″)"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Waterbestendig en bestand tegen aanslag"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe groot is de libelle?",
+      "answer": "35 mm hoog en 50 mm breed (spanwijdte)."
+    },
+    {
+      "question": "Is de lengte verstelbaar?",
+      "answer": "Ja, van 55 tot 61 cm. Stuur ons na je bestelling een bericht voor een andere lengte."
+    }
+  ],
+  "metaTitle": "Libelleketting met hanger van roestvrij staal | Bodystrands",
+  "metaDescription": "Libellehanger aan een roestvrijstalen ketting met spiegelende schakels van 2 mm. Goud- of zilverkleurig, verstelbaar van 55 tot 61 cm.",
+  "altText": "Goud- en zilverkleurige roestvrijstalen ketting met libellehanger",
+  "primaryKeyword": "libelleketting",
+  "secondaryKeywords": [
+    "libellehanger roestvrij staal"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "982227b6adf01ce5"
+}

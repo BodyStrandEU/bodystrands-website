@@ -1,0 +1,59 @@
+{
+  "locale": "pt",
+  "name": "Colar com pendente de libélula",
+  "description": "Colar de elos espelhados com pendente de libélula detalhado, para usar sozinho ou com outros colares.",
+  "fullDescription": "Colar de elos espelhados com uma libélula detalhada, para usar no dia a dia ou com outros colares. O aço inoxidável resiste à água e ao escurecimento.\n\nEscolhe o tom dourado ou prateado: corrente base de 55 cm mais extensão de 6 cm, ajustável de 55 a 61 cm.\n\nComprimento personalizado: envia-nos uma mensagem após a encomenda se preferires uma corrente mais curta ou comprida. Limpa suavemente com um pano macio após cada utilização e guarda num recipiente hermético.",
+  "specs": [
+    {
+      "label": "Aço inoxidável",
+      "value": "Aço inoxidável (Dourado ou prateado)"
+    },
+    {
+      "label": "Corrente",
+      "value": "Elos espelhados de 2 mm"
+    },
+    {
+      "label": "Pendente de libélula",
+      "value": "35 mm de altura × 50 mm de largura (envergadura)"
+    },
+    {
+      "label": "Comprimento do colar",
+      "value": "55 cm (21.7″) + 6 cm (2.4″) · 55–61 cm (21.7–24″)"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Resistente à água e ao escurecimento"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após a utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qual é o tamanho da libélula?",
+      "answer": "35 mm de altura e 50 mm de largura (envergadura)."
+    },
+    {
+      "question": "O colar é ajustável?",
+      "answer": "Sim, de 55 a 61 cm. Para outro comprimento, envia-nos uma mensagem após a encomenda."
+    }
+  ],
+  "metaTitle": "Colar libélula em aço inoxidável | Bodystrands",
+  "metaDescription": "Pendente de libélula em corrente de elos espelhados de 2 mm em aço inoxidável. Dourado ou prateado, ajustável de 55 a 61 cm.",
+  "altText": "Colar dourado e prateado em aço inoxidável com pendente de libélula",
+  "primaryKeyword": "colar libélula",
+  "secondaryKeywords": [
+    "pendente libélula aço inoxidável"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "982227b6adf01ce5"
+}

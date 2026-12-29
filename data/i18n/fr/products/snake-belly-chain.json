@@ -1,0 +1,72 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de ventre maille serpent",
+  "description": "Chaîne de taille minimaliste en acier inoxydable, lisse, résistante à l’eau et au ternissement, dorée ou argentée. À porter à la plage et à la piscine.",
+  "fullDescription": "Une chaîne serpent lisse de 71 cm en acier inoxydable, agréable sur la peau et à porter seule ou superposée. Choisissez la rallonge : petite (71–81 cm), moyenne (71–91 cm) ou grande (71–100 cm). Accrochez le fermoir au maillon souhaité pour un ajustement précis.\n\nRésistante à l’eau et au ternissement, même à la plage ou à la piscine. Deux ou trois chaînes se superposent joliment.",
+  "specs": [
+    {
+      "label": "Acier inoxydable",
+      "value": "Acier inoxydable (Résistant à l’eau et au ternissement)"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Longueur de base",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Petite rallonge",
+      "value": "+10 cm (3.9″) — 71–81 cm (28–31.9″)"
+    },
+    {
+      "label": "Rallonge moyenne",
+      "value": "+20 cm (7.9″) — 71–91 cm (28–35.8″)"
+    },
+    {
+      "label": "Grande rallonge",
+      "value": "+29 cm (11.4″) — 71–100 cm (28–39.4″)"
+    },
+    {
+      "label": "Ajustement sur mesure",
+      "value": "Écrivez-nous après la commande : nous ajustons gratuitement la longueur de la rallonge."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après utilisation. Conserver dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédié sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment choisir ma taille ?",
+      "answer": "Mesurez votre tour de taille à l’endroit souhaité et choisissez la rallonge adaptée."
+    },
+    {
+      "question": "Puis-je me baigner avec cette chaîne ?",
+      "answer": "Oui, cette chaîne en acier inoxydable résiste à l’eau et au ternissement."
+    }
+  ],
+  "metaTitle": "Chaîne de ventre maille serpent en acier | Bodystrands",
+  "metaDescription": "Chaîne de taille serpent en acier inoxydable doré ou argenté, base de 71 cm avec rallonge. Résistante à l’eau, ajustable sur mesure.",
+  "altText": "Chaîne de ventre serpent dorée en acier inoxydable",
+  "primaryKeyword": "chaîne de ventre maille serpent",
+  "secondaryKeywords": [
+    "bijou de taille acier inoxydable"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small · 71–81 cm / 28–31.9\"": "Petit · 71–81 cm / 28–31.9\"",
+    "Medium · 71–91 cm / 28–35.8\"": "Moyen · 71–91 cm / 28–35.8\"",
+    "Large · 71–100 cm / 28–39.4\"": "Grand · 71–100 cm / 28–39.4\""
+  },
+  "sourceHash": "8192557573ea5072"
+}

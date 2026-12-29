@@ -1,0 +1,59 @@
+{
+  "locale": "it",
+  "name": "Collana con ciondolo libellula",
+  "description": "Collana a maglie riflettenti con una libellula ricca di dettagli, da indossare da sola o con altre collane.",
+  "fullDescription": "Collana a maglie riflettenti con ciondolo a libellula dettagliato, da portare ogni giorno o con altre collane. L’acciaio inossidabile resiste all’acqua e all’ossidazione.\n\nScegli il tono dorato o argentato: base di 55 cm e prolunga di 6 cm, regolabile da 55 a 61 cm.\n\nLunghezza personalizzata: scrivici dopo l’ordine per una catena più corta o più lunga. Pulisci delicatamente con un panno morbido dopo ogni utilizzo e conserva in un contenitore ermetico.",
+  "specs": [
+    {
+      "label": "Acciaio inossidabile",
+      "value": "Acciaio inossidabile (Dorato o argentato)"
+    },
+    {
+      "label": "Catena",
+      "value": "Maglie riflettenti da 2 mm"
+    },
+    {
+      "label": "Ciondolo libellula",
+      "value": "35 mm di altezza × 50 mm di larghezza (apertura alare)"
+    },
+    {
+      "label": "Lunghezza collana",
+      "value": "55 cm (21.7″) + 6 cm (2.4″) · 55–61 cm (21.7–24″)"
+    },
+    {
+      "label": "Finitura",
+      "value": "Resistente all’acqua e all’ossidazione"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo l’uso. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto misura la libellula?",
+      "answer": "35 mm di altezza e 50 mm di larghezza (apertura alare)."
+    },
+    {
+      "question": "La collana è regolabile?",
+      "answer": "Sì, da 55 a 61 cm. Per altre lunghezze scrivici dopo l’ordine."
+    }
+  ],
+  "metaTitle": "Collana libellula in acciaio inox | Bodystrands",
+  "metaDescription": "Ciondolo libellula su catena a maglie riflettenti da 2 mm in acciaio inox. Dorato o argentato, regolabile da 55 a 61 cm.",
+  "altText": "Collana in acciaio inossidabile dorato e argentato con ciondolo libellula",
+  "primaryKeyword": "collana libellula",
+  "secondaryKeywords": [
+    "ciondolo libellula acciaio inox"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "982227b6adf01ce5"
+}

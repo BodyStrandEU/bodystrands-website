@@ -1,0 +1,59 @@
+{
+  "locale": "de",
+  "name": "Libellen-Halskette mit Anhänger",
+  "description": "Eine Spiegelgliederkette mit detailreichem Libellenanhänger, einzeln oder im Lagenlook.",
+  "fullDescription": "Die Spiegelgliederkette mit detailreichem Libellenanhänger lässt sich täglich tragen oder mit anderen Halsketten kombinieren. Edelstahl ist wasser- und anlaufbeständig.\n\nWähle Gold- oder Silberton: 55 cm Grundlänge plus 6 cm Verlängerung, verstellbar von 55 bis 61 cm.\n\nIndividuelle Länge: Schreib uns nach deiner Bestellung, wenn du eine kürzere oder längere Kette möchtest. Nach jedem Tragen sanft mit einem weichen Tuch abwischen und luftdicht aufbewahren.",
+  "specs": [
+    {
+      "label": "Edelstahl",
+      "value": "Edelstahl (Gold- oder Silberton)"
+    },
+    {
+      "label": "Kette",
+      "value": "2 mm Spiegelgliederkette"
+    },
+    {
+      "label": "Libellenanhänger",
+      "value": "35 mm hoch × 50 mm breit (Flügelspannweite)"
+    },
+    {
+      "label": "Kettenlänge",
+      "value": "55 cm (21.7″) + 6 cm (2.4″) · 55–61 cm (21.7–24″)"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Wasser- und anlaufbeständig"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen vorsichtig mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie groß ist die Libelle?",
+      "answer": "35 mm hoch und 50 mm breit (Flügelspannweite)."
+    },
+    {
+      "question": "Kann ich die Länge anpassen?",
+      "answer": "Die Kette ist von 55 bis 61 cm verstellbar. Für andere Längen schreib uns nach der Bestellung."
+    }
+  ],
+  "metaTitle": "Libellen-Halskette Edelstahl mit Anhänger | Bodystrands",
+  "metaDescription": "Libellenanhänger an einer 2 mm Spiegelgliederkette aus Edelstahl. Gold- oder Silberton, von 55 bis 61 cm verstellbar.",
+  "altText": "Edelstahl-Halskette mit Libellenanhänger in Gold- und Silberton",
+  "primaryKeyword": "Libellen Halskette",
+  "secondaryKeywords": [
+    "Libellenanhänger Edelstahl"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "982227b6adf01ce5"
+}

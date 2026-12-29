@@ -1,0 +1,72 @@
+{
+  "locale": "nl",
+  "name": "Slangenketting voor de taille",
+  "description": "Minimalistische gladde buikketting van waterbestendig en aanslagbestendig roestvrij staal, goud- of zilverkleurig. Voor strand en zwembad.",
+  "fullDescription": "Een gladde slangenketting van 71 cm in roestvrij staal die prettig op de huid ligt, afzonderlijk of in laagjes. Kies de verlenging: klein (71–81 cm), middel (71–91 cm) of groot (71–100 cm). Bevestig de sluiting aan een schakel naar keuze voor de juiste pasvorm.\n\nWaterbestendig en bestand tegen aanslag, ook op het strand en in het zwembad. Combineer twee of drie kettingen voor een gelaagde look.",
+  "specs": [
+    {
+      "label": "Roestvrij staal",
+      "value": "Roestvrij staal (Waterbestendig en bestand tegen aanslag)"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Basislengte",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Kleine verlenging",
+      "value": "+10 cm (3.9″) — 71–81 cm (28–31.9″)"
+    },
+    {
+      "label": "Middelgrote verlenging",
+      "value": "+20 cm (7.9″) — 71–91 cm (28–35.8″)"
+    },
+    {
+      "label": "Grote verlenging",
+      "value": "+29 cm (11.4″) — 71–100 cm (28–39.4″)"
+    },
+    {
+      "label": "Pasvorm op maat",
+      "value": "Stuur ons na het bestellen een bericht; wij passen de verlenging gratis aan."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe kies ik mijn maat?",
+      "answer": "Meet je omtrek waar je de ketting wilt dragen en kies de passende verlenging."
+    },
+    {
+      "question": "Kan ik ermee zwemmen?",
+      "answer": "Ja, de roestvrijstalen ketting is waterbestendig en bestand tegen aanslag."
+    }
+  ],
+  "metaTitle": "Slangenketting buikketting roestvrij staal | Bodystrands",
+  "metaDescription": "Gladde buikketting van roestvrij staal in goud- of zilverkleur, 71 cm met verlenging. Waterbestendig en op maat aanpasbaar.",
+  "altText": "Goudkleurige slangenketting van roestvrij staal om de taille",
+  "primaryKeyword": "buikketting slangenketting",
+  "secondaryKeywords": [
+    "tailleketting roestvrij staal"
+  ],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig",
+    "Small · 71–81 cm / 28–31.9\"": "Klein · 71–81 cm / 28–31.9\"",
+    "Medium · 71–91 cm / 28–35.8\"": "Middel · 71–91 cm / 28–35.8\"",
+    "Large · 71–100 cm / 28–39.4\"": "Groot · 71–100 cm / 28–39.4\""
+  },
+  "sourceHash": "8192557573ea5072"
+}

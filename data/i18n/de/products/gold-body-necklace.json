@@ -1,0 +1,57 @@
+{
+  "locale": "de",
+  "name": "Mehrlagige Y-Körperkette",
+  "description": "Eine zarte Y-förmige Körperkette, die über Dekolleté und Oberkörper fällt. Minimalistischer Bikinischmuck für Strand und Sommer.",
+  "fullDescription": "Feine Ketten folgen dem Ausschnitt und fallen in einer filigranen Y-Form über die Brust. Feminin, leicht und ideal, um einem schlichten schwarzen Bikini einen bewusst gestylten Look zu geben.\n\nHandgefertigt aus gold- oder silberfarbenem Edelstahl. Die Passform lässt sich für verschiedene Körperformen einstellen. Wasserfest und anlaufbeständig – ein Begleiter für die ganze Strandsaison.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Gold- oder silberfarbener Edelstahl (wasserfest und anlaufbeständig)"
+    },
+    {
+      "label": "Stil",
+      "value": "Feine Körperhalskette / Bikinischmuck"
+    },
+    {
+      "label": "Anlass",
+      "value": "Strand, Pool, Sommer, Festival"
+    },
+    {
+      "label": "Passform",
+      "value": "Verstellbar"
+    },
+    {
+      "label": "Pflege",
+      "value": "Sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie fällt die Körperkette?",
+      "answer": "Die feinen Ketten verlaufen am Dekolleté und über den Oberkörper in einer Y-Form."
+    },
+    {
+      "question": "Kann ich die Passform verstellen?",
+      "answer": "Ja. Du kannst zwischen Verlängerungen von +7 cm, +14 cm und +23 cm wählen."
+    }
+  ],
+  "metaTitle": "Y-Körperkette im Lagenlook aus Edelstahl | Bodystrands",
+  "metaDescription": "Filigrane, verstellbare Y-Körperkette aus gold- oder silberfarbenem Edelstahl für Bikini, Strand und Festival. Wasserfest und handgefertigt.",
+  "altText": "Goldfarbene Y-Körperkette aus Edelstahl in mehreren Lagen für den Bikini",
+  "primaryKeyword": "Y Körperkette",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Klein · +7 cm / 2,8″ Verlängerung",
+    "Medium · +14 cm / 5.5\" extender": "Mittel · +14 cm / 5,5″ Verlängerung",
+    "Large · +23 cm / 9.1\" extender": "Groß · +23 cm / 9,1″ Verlängerung",
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "da5a35a7b0f223e7"
+}

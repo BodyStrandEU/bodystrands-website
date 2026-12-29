@@ -1,0 +1,61 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps ras-du-cou fine",
+  "description": "Chaîne de corps délicate dorée ou argentée qui enveloppe joliment le buste. Bijou de bikini réglable, fait main en acier inoxydable résistant à l'eau et au ternissement.",
+  "fullDescription": "Un harnais de chaînes fines qui souligne le buste par-dessus un bikini ou directement sur la peau. Ce bijou de corps minimaliste est disponible en acier inoxydable doré ou argenté.\n\nTrois tailles de rallonge pour ajuster le bijou : petite (+7 cm / 2,8″), moyenne (+14 cm / 5,5″) et grande (+23 cm / 9,1″). Résiste à l'eau et au ternissement.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable (résiste à l'eau et au ternissement)"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Petite rallonge",
+      "value": "+7 cm (2,8″)"
+    },
+    {
+      "label": "Rallonge moyenne",
+      "value": "+14 cm (5,5″)"
+    },
+    {
+      "label": "Grande rallonge",
+      "value": "+23 cm (9,1″)"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer doucement avec un chiffon doux. Conserver dans une boîte hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille dois-je choisir ?",
+      "answer": "Choisissez la petite rallonge (+7 cm), la moyenne (+14 cm) ou la grande (+23 cm) selon votre morphologie."
+    },
+    {
+      "question": "Puis-je porter cette chaîne dans l'eau ?",
+      "answer": "Oui, l'acier inoxydable résiste à l'eau et au ternissement."
+    }
+  ],
+  "metaTitle": "Chaîne de corps ras-du-cou pour bikini | Bodystrands",
+  "metaDescription": "Bijou de corps minimaliste ras-du-cou en acier inoxydable doré ou argenté. Fait main, résistant à l'eau, avec trois tailles de rallonge.",
+  "altText": "Chaîne de corps ras-du-cou dorée en acier inoxydable pour plage et festival",
+  "primaryKeyword": "chaîne de corps ras du cou",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Petite · rallonge +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Moyenne · rallonge +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · rallonge +23 cm / 9,1″",
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "89b61e9cd71cbb02"
+}

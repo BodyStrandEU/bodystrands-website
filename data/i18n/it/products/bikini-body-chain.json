@@ -1,0 +1,61 @@
+{
+  "locale": "it",
+  "name": "Catena corpo sottile con choker",
+  "description": "Delicata catena corpo color oro o argento che avvolge il busto con eleganza. Gioiello minimalista per bikini, fatto a mano in acciaio inox resistente all'acqua e all'annerimento, con taglia regolabile.",
+  "fullDescription": "Un intreccio leggero di catene che valorizza il corpo sopra il bikini o direttamente sulla pelle. Questo gioiello minimalista è disponibile in acciaio inox color oro o argento.\n\nTre prolunghe consentono di adattare la vestibilità: piccola (+7 cm / 2,8″), media (+14 cm / 5,5″) o grande (+23 cm / 9,1″). Resistente all'acqua e all'annerimento.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox (resistente all'acqua e all'annerimento)"
+    },
+    {
+      "label": "Colori",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Prolunga piccola",
+      "value": "+7 cm (2,8″)"
+    },
+    {
+      "label": "Prolunga media",
+      "value": "+14 cm (5,5″)"
+    },
+    {
+      "label": "Prolunga grande",
+      "value": "+23 cm (9,1″)"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come scelgo la taglia?",
+      "answer": "Scegli la prolunga piccola (+7 cm), media (+14 cm) o grande (+23 cm) per adattare la vestibilità."
+    },
+    {
+      "question": "Posso indossarla in acqua?",
+      "answer": "Sì, l'acciaio inox è resistente all'acqua e all'annerimento."
+    }
+  ],
+  "metaTitle": "Catena corpo sottile con choker per bikini | Bodystrands",
+  "metaDescription": "Catena corpo con choker in acciaio inox color oro o argento. Fatta a mano, resistente all'acqua, con tre misure di prolunga.",
+  "altText": "Catena corpo dorata sottile con choker in acciaio inox per spiaggia e festival",
+  "primaryKeyword": "catena corpo con choker",
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Piccola · prolunga +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Media · prolunga +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · prolunga +23 cm / 9,1″",
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "89b61e9cd71cbb02"
+}

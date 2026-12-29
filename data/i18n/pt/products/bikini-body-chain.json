@@ -1,0 +1,61 @@
+{
+  "locale": "pt",
+  "name": "Corrente corporal delicada com choker",
+  "description": "Corrente corporal delicada de tom dourado ou prateado que envolve elegantemente o tronco. Joia minimalista para biquíni, feita à mão em aço inoxidável resistente à água e ao escurecimento, com tamanho ajustável.",
+  "fullDescription": "Uma estrutura de correntes finas que fica bonita sobre um biquíni ou diretamente sobre a pele. Esta joia corporal minimalista está disponível em aço inoxidável dourado ou prateado.\n\nTrês tamanhos de extensor permitem adaptar o ajuste: pequeno (+7 cm / 2,8″), médio (+14 cm / 5,5″) ou grande (+23 cm / 9,1″). Resistente à água e ao escurecimento.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável (resistente à água e ao escurecimento)"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Extensor pequeno",
+      "value": "+7 cm (2,8″)"
+    },
+    {
+      "label": "Extensor médio",
+      "value": "+14 cm (5,5″)"
+    },
+    {
+      "label": "Extensor grande",
+      "value": "+23 cm (9,1″)"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como escolho o tamanho?",
+      "answer": "Escolhe o extensor pequeno (+7 cm), médio (+14 cm) ou grande (+23 cm) para adaptar o ajuste."
+    },
+    {
+      "question": "Posso usar a corrente na água?",
+      "answer": "Sim, o aço inoxidável é resistente à água e ao escurecimento."
+    }
+  ],
+  "metaTitle": "Corrente corporal com choker para biquíni | Bodystrands",
+  "metaDescription": "Corrente corporal com choker em aço inoxidável dourado ou prateado. Feita à mão, resistente à água e com três tamanhos de extensor.",
+  "altText": "Corrente corporal dourada delicada com choker em aço inoxidável para praia e festivais",
+  "primaryKeyword": "corrente corporal com choker",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Pequeno · extensor +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Médio · extensor +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · extensor +23 cm / 9,1″",
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "89b61e9cd71cbb02"
+}

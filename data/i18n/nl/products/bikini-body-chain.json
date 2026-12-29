@@ -1,0 +1,61 @@
+{
+  "locale": "nl",
+  "name": "Fijne choker-lichaamsketting",
+  "description": "Een fijne goud- of zilverkleurige lichaamsketting die sierlijk om het bovenlichaam ligt. Handgemaakt, verstelbaar bikinisieraad van waterbestendig roestvrij staal dat niet snel aanslaat.",
+  "fullDescription": "Een fijn kettingharnas dat mooi valt over een bikini of direct op de huid. Dit minimalistische lichaamssieraad is verkrijgbaar in goud- of zilverkleurig roestvrij staal.\n\nDrie lengtes om de pasvorm af te stellen: klein (+7 cm / 2,8″), middel (+14 cm / 5,5″) of groot (+23 cm / 9,1″). Waterbestendig en bestand tegen aanslag.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal (waterbestendig en bestand tegen aanslag)"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleur"
+    },
+    {
+      "label": "Kleine verlenging",
+      "value": "+7 cm (2,8″)"
+    },
+    {
+      "label": "Middelgrote verlenging",
+      "value": "+14 cm (5,5″)"
+    },
+    {
+      "label": "Grote verlenging",
+      "value": "+23 cm (9,1″)"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Zacht afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maat kan ik kiezen?",
+      "answer": "Kies klein (+7 cm), middel (+14 cm) of groot (+23 cm) om de pasvorm af te stellen."
+    },
+    {
+      "question": "Kan ik de ketting in het water dragen?",
+      "answer": "Ja, het roestvrij staal is waterbestendig en bestand tegen aanslag."
+    }
+  ],
+  "metaTitle": "Fijne choker-lichaamsketting voor bikini | Bodystrands",
+  "metaDescription": "Minimalistische choker-lichaamsketting van roestvrij staal in goud- of zilverkleur. Handgemaakt, waterbestendig, met drie verlenglengtes.",
+  "altText": "Handgemaakte goudkleurige choker-lichaamsketting van roestvrij staal voor strand en festival",
+  "primaryKeyword": "choker lichaamsketting",
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Klein · +7 cm / 2,8″ verlenging",
+    "Medium · +14 cm / 5.5\" extender": "Middel · +14 cm / 5,5″ verlenging",
+    "Large · +23 cm / 9.1\" extender": "Groot · +23 cm / 9,1″ verlenging",
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "89b61e9cd71cbb02"
+}

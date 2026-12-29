@@ -1,0 +1,57 @@
+{
+  "locale": "pt",
+  "name": "Corrente corporal em Y de várias camadas",
+  "description": "Uma delicada corrente corporal em Y que cai sobre o decote e o tronco. Uma joia minimalista para biquíni, praia e conjuntos de verão.",
+  "fullDescription": "Correntes finas acompanham o decote e descem sobre o peito numa delicada forma em Y. Feminina e leve, dá um toque cuidado a um simples biquíni preto.\n\nFeita à mão em aço inoxidável de tom dourado ou prateado. O ajuste adaptável adequa-se a diferentes tipos de corpo. Resistente à água e ao escurecimento, ideal para acompanhar os dias de praia durante toda a estação.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado ou prateado (resistente à água e ao escurecimento)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Colar corporal delicado / joia para biquíni"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Praia, piscina, verão, festival"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustável"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como assenta esta corrente corporal?",
+      "answer": "As correntes finas acompanham o decote e descem sobre o tronco em forma de Y."
+    },
+    {
+      "question": "É possível ajustar o tamanho?",
+      "answer": "Sim, escolhe um extensor de +7 cm, +14 cm ou +23 cm."
+    }
+  ],
+  "metaTitle": "Corrente corporal em Y em aço inoxidável | Bodystrands",
+  "metaDescription": "Corrente corporal em Y de várias camadas em aço inoxidável dourado ou prateado. Ajustável, artesanal e resistente à água, ideal para biquíni.",
+  "altText": "Corrente corporal dourada em Y de várias camadas de aço inoxidável para biquíni",
+  "primaryKeyword": "corrente corporal em Y",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Pequeno · extensor +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Médio · extensor +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · extensor +23 cm / 9,1″",
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "da5a35a7b0f223e7"
+}

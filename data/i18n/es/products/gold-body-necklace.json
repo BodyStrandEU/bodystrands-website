@@ -1,0 +1,57 @@
+{
+  "locale": "es",
+  "name": "Cadena corporal en Y de varias capas",
+  "description": "Una delicada cadena corporal en Y que cae sobre el escote y el torso. Joyería minimalista para bikini, playa y looks de verano.",
+  "fullDescription": "Finas cadenas siguen el escote y descienden en forma de Y sobre el pecho. Femenina y ligera, da un toque especial a un sencillo bikini negro.\n\nHecha a mano en acero inoxidable de tono dorado o plateado. El ajuste adaptable se acomoda a distintos tipos de cuerpo. Resistente al agua y al deslustre, perfecta para acompañarte durante toda la temporada de playa.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado o plateado (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Collar corporal fino / joyería para bikini"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Playa, piscina, verano, festival"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustable"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo queda la cadena corporal?",
+      "answer": "Las cadenas finas siguen el escote y caen sobre el torso en forma de Y."
+    },
+    {
+      "question": "¿Se puede ajustar la talla?",
+      "answer": "Sí, puedes elegir un alargador de +7 cm, +14 cm o +23 cm."
+    }
+  ],
+  "metaTitle": "Cadena corporal en Y de acero inoxidable | Bodystrands",
+  "metaDescription": "Cadena corporal en Y de varias capas en acero inoxidable dorado o plateado. Ajustable, resistente al agua y hecha a mano para la playa.",
+  "altText": "Cadena corporal dorada en Y de varias capas de acero inoxidable para bikini",
+  "primaryKeyword": "cadena corporal en Y",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Pequeño · alargador +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Mediano · alargador +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · alargador +23 cm / 9,1″",
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "da5a35a7b0f223e7"
+}

@@ -1,0 +1,57 @@
+{
+  "locale": "it",
+  "name": "Catena corpo a Y multistrato",
+  "description": "Una delicata catena corpo a Y che scende sul décolleté e sul busto. Un gioiello minimalista per il bikini, la spiaggia e i look estivi.",
+  "fullDescription": "Catene sottili seguono la scollatura e scendono sul petto formando una delicata Y. Femminile e leggera, dà un tocco ricercato a un semplice bikini nero.\n\nRealizzata a mano in acciaio inox color oro o argento. La vestibilità regolabile si adatta a diverse corporature. Resistente all'acqua e all'annerimento, perfetta per accompagnarti durante tutta l'estate in spiaggia.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox color oro o argento (resistente all'acqua e all'annerimento)"
+    },
+    {
+      "label": "Stile",
+      "value": "Collana corpo sottile / gioiello per bikini"
+    },
+    {
+      "label": "Occasione",
+      "value": "Spiaggia, piscina, estate, festival"
+    },
+    {
+      "label": "Vestibilità",
+      "value": "Regolabile"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si indossa la catena corpo?",
+      "answer": "Le sottili catene seguono il décolleté e scendono sul busto in una forma a Y."
+    },
+    {
+      "question": "Posso regolare la vestibilità?",
+      "answer": "Sì, scegli la prolunga da +7 cm, +14 cm o +23 cm."
+    }
+  ],
+  "metaTitle": "Catena corpo a Y multistrato in acciaio | Bodystrands",
+  "metaDescription": "Gioiello corpo a Y in acciaio inox color oro o argento. Regolabile, fatto a mano e resistente all'acqua: ideale con un bikini.",
+  "altText": "Catena corpo dorata a Y multistrato in acciaio inox per bikini",
+  "primaryKeyword": "catena corpo a Y",
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Piccola · prolunga +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Media · prolunga +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · prolunga +23 cm / 9,1″",
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "da5a35a7b0f223e7"
+}

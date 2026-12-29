@@ -1,0 +1,61 @@
+{
+  "locale": "de",
+  "name": "Filigrane Choker-Körperkette",
+  "description": "Zarte gold- oder silberfarbene Körperkette, die sich elegant um den Oberkörper legt. Handgefertigter, verstellbarer Bikinischmuck aus wasserfestem und anlaufbeständigem Edelstahl.",
+  "fullDescription": "Ein filigranes Kettengeflecht, das über einem Bikini oder direkt auf der Haut besonders schön zur Geltung kommt. Der minimalistische Körperschmuck ist aus gold- oder silberfarbenem Edelstahl gefertigt.\n\nMit drei Verlängerungen passt du die Größe an: klein (+7 cm / 2,8″), mittel (+14 cm / 5,5″) oder groß (+23 cm / 9,1″). Wasserfest und anlaufbeständig.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl (wasserfest und anlaufbeständig)"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold- oder Silberton"
+    },
+    {
+      "label": "Kleine Verlängerung",
+      "value": "+7 cm (2,8″)"
+    },
+    {
+      "label": "Mittlere Verlängerung",
+      "value": "+14 cm (5,5″)"
+    },
+    {
+      "label": "Große Verlängerung",
+      "value": "+23 cm (9,1″)"
+    },
+    {
+      "label": "Pflege",
+      "value": "Sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wähle ich die Größe?",
+      "answer": "Wähle die kleine (+7 cm), mittlere (+14 cm) oder große (+23 cm) Verlängerung für deine Passform."
+    },
+    {
+      "question": "Kann ich sie im Wasser tragen?",
+      "answer": "Ja, der Edelstahl ist wasserfest und anlaufbeständig."
+    }
+  ],
+  "metaTitle": "Choker-Körperkette aus Edelstahl für Bikinis | Bodystrands",
+  "metaDescription": "Handgefertigte, filigrane Choker-Körperkette in Gold- oder Silberton. Wasserfester Bikinischmuck mit drei Verlängerungsgrößen.",
+  "altText": "Handgefertigte goldfarbene Choker-Körperkette aus Edelstahl für Strand und Festival",
+  "primaryKeyword": "Choker Körperkette",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Klein · +7 cm / 2,8″ Verlängerung",
+    "Medium · +14 cm / 5.5\" extender": "Mittel · +14 cm / 5,5″ Verlängerung",
+    "Large · +23 cm / 9.1\" extender": "Groß · +23 cm / 9,1″ Verlängerung",
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "89b61e9cd71cbb02"
+}

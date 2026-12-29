@@ -1,0 +1,57 @@
+{
+  "locale": "nl",
+  "name": "Gelaagde Y-lichaamsketting",
+  "description": "Een fijne Y-vormige lichaamsketting die over het decolleté en bovenlichaam valt. Minimalistische bikinisieraden voor strand en zomer.",
+  "fullDescription": "Fijne kettingen volgen de halslijn en vallen sierlijk in een Y-vorm over de borst. Vrouwelijk en licht: een eenvoudige zwarte bikini krijgt direct een doordachte uitstraling.\n\nMet de hand gemaakt van goud- of zilverkleurig roestvrij staal. Verstelbaar voor verschillende lichaamstypes. Waterbestendig en bestand tegen aanslag, ideaal voor het hele strandseizoen.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Goud- of zilverkleurig roestvrij staal (waterbestendig en bestand tegen aanslag)"
+    },
+    {
+      "label": "Stijl",
+      "value": "Fijne lichaamsketting / bikinisieraad"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Strand, zwembad, zomer, festival"
+    },
+    {
+      "label": "Pasvorm",
+      "value": "Verstelbaar"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Zacht afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe valt deze lichaamsketting?",
+      "answer": "De fijne kettingen volgen het decolleté en lopen in een Y-vorm over het bovenlichaam."
+    },
+    {
+      "question": "Kan ik de pasvorm verstellen?",
+      "answer": "Ja, kies een verlengkettinkje van +7 cm, +14 cm of +23 cm."
+    }
+  ],
+  "metaTitle": "Gelaagde Y-lichaamsketting van RVS | Bodystrands",
+  "metaDescription": "Fijne verstelbare Y-lichaamsketting van goud- of zilverkleurig roestvrij staal. Waterbestendig, handgemaakt bikinisieraad voor strand en festival.",
+  "altText": "Goudkleurige gelaagde Y-lichaamsketting van roestvrij staal bij een bikini",
+  "primaryKeyword": "Y lichaamsketting",
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Klein · +7 cm / 2,8″ verlenging",
+    "Medium · +14 cm / 5.5\" extender": "Middel · +14 cm / 5,5″ verlenging",
+    "Large · +23 cm / 9.1\" extender": "Groot · +23 cm / 9,1″ verlenging",
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "da5a35a7b0f223e7"
+}

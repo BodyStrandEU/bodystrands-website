@@ -1,0 +1,57 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps en Y à plusieurs rangs",
+  "description": "Une chaîne de corps fine en Y qui épouse le décolleté et le buste. Un bijou de bikini minimaliste pour la plage et les tenues d'été.",
+  "fullDescription": "De fines chaînes suivent l'encolure et descendent sur le buste dans une silhouette délicate en Y. Féminine et légère, elle apporte une touche travaillée à un simple bikini noir.\n\nFabriquée à la main en acier inoxydable doré ou argenté. La taille réglable s'adapte à différentes morphologies. Résiste à l'eau et au ternissement pour accompagner vos journées à la plage toute la saison.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré ou argenté (résiste à l'eau et au ternissement)"
+    },
+    {
+      "label": "Style",
+      "value": "Bijou de corps fin / bijou de bikini"
+    },
+    {
+      "label": "Occasion",
+      "value": "Plage, piscine, été, festival"
+    },
+    {
+      "label": "Taille",
+      "value": "Réglable"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer doucement avec un chiffon doux. Conserver dans une boîte hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment se porte ce bijou de corps ?",
+      "answer": "Les fines chaînes suivent le décolleté et descendent sur le buste en forme de Y."
+    },
+    {
+      "question": "La taille est-elle réglable ?",
+      "answer": "Oui, choisissez une rallonge de +7 cm, +14 cm ou +23 cm pour ajuster le bijou."
+    }
+  ],
+  "metaTitle": "Chaîne de corps en Y en acier inoxydable | Bodystrands",
+  "metaDescription": "Bijou de corps en Y à plusieurs rangs, en acier inoxydable doré ou argenté. Taille réglable, résistant à l'eau, idéal avec un bikini.",
+  "altText": "Chaîne de corps en Y dorée à plusieurs rangs en acier inoxydable portée avec un bikini",
+  "primaryKeyword": "chaîne de corps en Y",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Petite · rallonge +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Moyenne · rallonge +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · rallonge +23 cm / 9,1″",
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "da5a35a7b0f223e7"
+}

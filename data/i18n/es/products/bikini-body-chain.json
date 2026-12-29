@@ -1,0 +1,61 @@
+{
+  "locale": "es",
+  "name": "Cadena corporal fina con gargantilla",
+  "description": "Delicada cadena corporal dorada o plateada que rodea elegantemente el torso. Joya minimalista para bikini, hecha a mano en acero inoxidable resistente al agua y al deslustre, con talla ajustable.",
+  "fullDescription": "Un arnés de cadenas delicadas que queda precioso sobre el bikini o directamente sobre la piel. Esta joya corporal minimalista está disponible en acero inoxidable de tono dorado o plateado.\n\nTres tamaños de alargador permiten adaptar el ajuste: pequeño (+7 cm / 2,8″), mediano (+14 cm / 5,5″) o grande (+23 cm / 9,1″). Resistente al agua y al deslustre.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Alargador pequeño",
+      "value": "+7 cm (2,8″)"
+    },
+    {
+      "label": "Alargador mediano",
+      "value": "+14 cm (5,5″)"
+    },
+    {
+      "label": "Alargador grande",
+      "value": "+23 cm (9,1″)"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Elige el alargador pequeño (+7 cm), mediano (+14 cm) o grande (+23 cm) para adaptar el ajuste."
+    },
+    {
+      "question": "¿Puedo usarla en el agua?",
+      "answer": "Sí, el acero inoxidable es resistente al agua y al deslustre."
+    }
+  ],
+  "metaTitle": "Cadena corporal fina con gargantilla para bikini | Bodystrands",
+  "metaDescription": "Cadena corporal con gargantilla de acero inoxidable dorado o plateado. Hecha a mano, resistente al agua, con tres tamaños de alargador.",
+  "altText": "Cadena corporal fina dorada con gargantilla de acero inoxidable para playa y festivales",
+  "primaryKeyword": "cadena corporal con gargantilla",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small · +7 cm / 2.8\" extender": "Pequeño · alargador +7 cm / 2,8″",
+    "Medium · +14 cm / 5.5\" extender": "Mediano · alargador +14 cm / 5,5″",
+    "Large · +23 cm / 9.1\" extender": "Grande · alargador +23 cm / 9,1″",
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "89b61e9cd71cbb02"
+}

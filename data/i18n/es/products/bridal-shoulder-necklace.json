@@ -1,0 +1,83 @@
+{
+  "locale": "es",
+  "name": "Cadena de hombro triple con gargantilla",
+  "description": "Delicada cadena de hombro de tres filas que cae desde una gargantilla sobre el brazo. Ideal para vestidos de novia palabra de honor.",
+  "fullDescription": "Esta cadena de hombro artesanal consta de una gargantilla fina, cadenas de unión al hombro y tres filas que caen suavemente sobre el brazo. Se mueve contigo y complementa vestidos y tops sin tirantes. Hecha a mano en acero inoxidable ligero, dorado o plateado, resistente al agua y al deslustre, cómoda para llevar a diario.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable resistente al agua y al deslustre"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón"
+    },
+    {
+      "label": "Gargantilla",
+      "value": "35 cm (13,8 pulgadas) longitud base · 35–41 cm (13,8–16,1 pulgadas) + extensión"
+    },
+    {
+      "label": "Cadenas de unión",
+      "value": "16 cm (6,3 pulgadas) ×4"
+    },
+    {
+      "label": "Cadena del hombro – S",
+      "value": "superior 26 cm / central 30 cm / inferior 34 cm"
+    },
+    {
+      "label": "Cadena del hombro – M",
+      "value": "superior 28 cm / central 32 cm / inferior 36 cm"
+    },
+    {
+      "label": "Cadena del hombro – L",
+      "value": "superior 30 cm / central 34 cm / inferior 38 cm"
+    },
+    {
+      "label": "Cadena del hombro – XL",
+      "value": "superior 32 cm / central 36 cm / inferior 40 cm"
+    },
+    {
+      "label": "A medida",
+      "value": "Envía tus medidas después de hacer el pedido; ajuste sin coste adicional."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño después de usar. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuáles son las medidas de la gargantilla?",
+      "answer": "Base de 35 cm, ajustable de 35 a 41 cm. Cuatro cadenas de unión de 16 cm cada una."
+    },
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Elige S, M, L o XL según las tres cadenas del brazo. Envíanos tus medidas después de comprar para un ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Cadena de hombro con gargantilla para novia | Bodystrands",
+  "metaDescription": "Cadena de hombro triple con gargantilla de acero inoxidable dorado o plateado resistente al agua. Ajuste personalizado gratuito.",
+  "altText": "Cadena de hombro triple con gargantilla",
+  "primaryKeyword": "Cadena de hombro triple con gargantilla",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ef3b7b4a95ea02c9"
+}

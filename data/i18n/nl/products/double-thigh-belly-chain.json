@@ -1,0 +1,83 @@
+{
+  "locale": "nl",
+  "name": "Tailleketting met dubbele bovenbeenketting",
+  "description": "Handgemaakte taille- en bovenbeenketting die symmetrisch langs beide benen valt. Voor strandlooks, een feestje of onder een jurk.",
+  "fullDescription": "Deze tailleketting met dubbele bovenbeenketting valt symmetrisch langs beide benen en beweegt met je mee. Licht, waterbestendig en aanslagbestendig roestvrij staal, in goud- of zilverkleur. Draag hem bij badkleding op het strand of bij het zwembad, om de taille van een jurk, lager op de heupen of onder een rok.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Waterbestendig en aanslagbestendig roestvrij staal · Goud- of zilverkleurig"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Sluiting",
+      "value": "Verstelbare verlengketting"
+    },
+    {
+      "label": "Water- en zweetbestendig",
+      "value": "Ja, geschikt voor water, zon en dagelijks dragen"
+    },
+    {
+      "label": "Maat S",
+      "value": "Taille/hoge heup: 71 cm basislengte + 12 cm verlenging (71–83 cm) · Bovenbeen: 48 cm basislengte + 10 cm verlenging (48–58 cm) · Afhangende ketting: 20 cm"
+    },
+    {
+      "label": "Maat M",
+      "value": "Taille/hoge heup: 81 cm basislengte + 12 cm verlenging (81–93 cm) · Bovenbeen: 58 cm basislengte + 10 cm verlenging (58–68 cm) · Afhangende ketting: 21,5 cm"
+    },
+    {
+      "label": "Maat L",
+      "value": "Taille/hoge heup: 93 cm basislengte + 12 cm verlenging (93–105 cm) · Bovenbeen: 68 cm basislengte + 10 cm verlenging (68–78 cm) · Afhangende ketting: 23 cm"
+    },
+    {
+      "label": "Maat XL",
+      "value": "Taille/hoge heup: 105 cm basislengte + 12 cm verlenging (105–117 cm) · Bovenbeen: 78 cm basislengte + 10 cm verlenging (78–88 cm) · Afhangende ketting: 24,5 cm"
+    },
+    {
+      "label": "Pasvorm",
+      "value": "Dezelfde maten gelden symmetrisch voor beide bovenbenen."
+    },
+    {
+      "label": "Op maat",
+      "value": "Stuur na bestelling je exacte maten; gratis aanpassing."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maat moet ik kiezen?",
+      "answer": "Meet je taille of hoge heup en beide bovenbenen. Dezelfde afmetingen gelden voor links en rechts. Bekijk de maten S tot XL."
+    },
+    {
+      "question": "Kan de ketting op maat worden gemaakt?",
+      "answer": "Ja. Stuur na bestelling je exacte maten; we passen de kettingen kosteloos aan."
+    }
+  ],
+  "metaTitle": "Dubbele bovenbeenketting met tailleketting | Bodystrands",
+  "metaDescription": "Dubbele bovenbeenketting met verstelbare tailleketting van waterbestendig rvs in goud- of zilverkleur. Maten S tot XL.",
+  "altText": "Tailleketting met dubbele bovenbeenketting",
+  "primaryKeyword": "Tailleketting met dubbele bovenbeenketting",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ea9cb8287aeb014a"
+}

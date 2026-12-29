@@ -1,0 +1,83 @@
+{
+  "locale": "de",
+  "name": "Schulterkette mit Choker und drei Ketten",
+  "description": "Zarte dreireihige Schulterkette, die vom Choker zum Oberarm fällt. Der passende Akzent für trägerlose Brautkleider und Tops.",
+  "fullDescription": "Diese handgefertigte Schulterkette besteht aus einem feinen Choker, zwei zarten Verbindungssträngen zur Schulter und drei weich fallenden Ketten über dem Oberarm. Sie bewegt sich mit dir und ergänzt trägerlose Kleider und Tops. Leichter, wasserfester und anlaufbeständiger Edelstahl in Gold- oder Silberton sorgt für angenehmen Tragekomfort.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Wasserfester, anlaufbeständiger Edelstahl"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss"
+    },
+    {
+      "label": "Halskette",
+      "value": "35 cm (13,8 Zoll) Grundlänge · 35–41 cm (13,8–16,1 Zoll) + Verlängerung"
+    },
+    {
+      "label": "Verbindungsstränge",
+      "value": "16 cm (6,3 Zoll) ×4"
+    },
+    {
+      "label": "Schulterkette – S",
+      "value": "oben 26 cm / mitte 30 cm / unten 34 cm"
+    },
+    {
+      "label": "Schulterkette – M",
+      "value": "oben 28 cm / mitte 32 cm / unten 36 cm"
+    },
+    {
+      "label": "Schulterkette – L",
+      "value": "oben 30 cm / mitte 34 cm / unten 38 cm"
+    },
+    {
+      "label": "Schulterkette – XL",
+      "value": "oben 32 cm / mitte 36 cm / unten 40 cm"
+    },
+    {
+      "label": "Maßanpassung",
+      "value": "Nach der Bestellung genaue Maße senden; kostenlose Anpassung."
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Maße hat der Choker?",
+      "answer": "35 cm Grundlänge, mit Verlängerung 35–41 cm. Die Verbindungsstränge sind jeweils 16 cm lang (vier Stück)."
+    },
+    {
+      "question": "Welche Größe passt?",
+      "answer": "Wähle S, M, L oder XL anhand der drei Oberarmketten. Für eine genaue Passform sende uns nach dem Kauf deine Maße; wir passen sie kostenlos an."
+    }
+  ],
+  "metaTitle": "Schulterkette mit Choker für Brautkleider | Bodystrands",
+  "metaDescription": "Dreireihige Schulterkette mit Choker aus wasserfestem Edelstahl, gold- oder silberfarben. Für trägerlose Brautkleider, nach Maß anpassbar.",
+  "altText": "Schulterkette mit Choker und drei Ketten",
+  "primaryKeyword": "Schulterkette mit Choker und drei Ketten",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ef3b7b4a95ea02c9"
+}

@@ -1,0 +1,83 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura e dupla corrente de coxas",
+  "description": "Corrente artesanal de cintura e coxas, com correntes simétricas em ambas as pernas. Para a praia, uma festa ou sob um vestido.",
+  "fullDescription": "Esta corrente de cintura com dupla corrente de coxas cai simetricamente sobre ambas as pernas, acompanhando os teus movimentos. Em aço inoxidável leve dourado ou prateado, resistente à água e ao escurecimento. Usa-a com roupa de banho na praia ou piscina, na cintura de um vestido, nas ancas ou sob uma saia.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável resistente à água e ao escurecimento · Dourado ou prateado"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Fecho",
+      "value": "Corrente de extensão ajustável"
+    },
+    {
+      "label": "Resistente à água e ao suor",
+      "value": "Sim, adequada à água, ao sol e ao uso diário"
+    },
+    {
+      "label": "Tamanho S",
+      "value": "Cintura/anca alta: 71 cm comprimento base + 12 cm extensão (71–83 cm) · Coxa: 48 cm comprimento base + 10 cm extensão (48–58 cm) · Corrente descendente: 20 cm"
+    },
+    {
+      "label": "Tamanho M",
+      "value": "Cintura/anca alta: 81 cm comprimento base + 12 cm extensão (81–93 cm) · Coxa: 58 cm comprimento base + 10 cm extensão (58–68 cm) · Corrente descendente: 21,5 cm"
+    },
+    {
+      "label": "Tamanho L",
+      "value": "Cintura/anca alta: 93 cm comprimento base + 12 cm extensão (93–105 cm) · Coxa: 68 cm comprimento base + 10 cm extensão (68–78 cm) · Corrente descendente: 23 cm"
+    },
+    {
+      "label": "Tamanho XL",
+      "value": "Cintura/anca alta: 105 cm comprimento base + 12 cm extensão (105–117 cm) · Coxa: 78 cm comprimento base + 10 cm extensão (78–88 cm) · Corrente descendente: 24,5 cm"
+    },
+    {
+      "label": "Ajuste",
+      "value": "As mesmas medidas aplicam-se simetricamente a ambas as coxas."
+    },
+    {
+      "label": "À medida",
+      "value": "Envia as medidas exatas após a encomenda; ajuste gratuito."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio após utilizar. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como escolher o tamanho?",
+      "answer": "Mede a cintura ou a anca alta e ambas as coxas. As medidas são iguais nos dois lados. Consulta os tamanhos S a XL."
+    },
+    {
+      "question": "Posso pedir um ajuste à medida?",
+      "answer": "Sim. Envia-nos as medidas exatas após encomendar; ajustamos as correntes sem custo adicional."
+    }
+  ],
+  "metaTitle": "Corrente dupla de coxas e cintura em aço | Bodystrands",
+  "metaDescription": "Corrente de cintura com dupla corrente de coxas em aço inoxidável resistente à água, dourada ou prateada. Tamanhos ajustáveis S a XL.",
+  "altText": "Corrente de cintura e dupla corrente de coxas",
+  "primaryKeyword": "Corrente de cintura e dupla corrente de coxas",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ea9cb8287aeb014a"
+}

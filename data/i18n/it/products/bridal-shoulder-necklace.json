@@ -1,0 +1,83 @@
+{
+  "locale": "it",
+  "name": "Catena per spalla a tre fili con girocollo",
+  "description": "Delicata catena per spalla a tre fili che scende dal girocollo sul braccio. Ideale per abiti da sposa o top senza spalline.",
+  "fullDescription": "Questo gioiello artigianale si compone di un girocollo sottile, catene di raccordo alla spalla e tre fili che ricadono dolcemente sul braccio. Si muove con te e si abbina ad abiti e top senza spalline. Realizzato in acciaio inox leggero, color oro o argento, resistente all’acqua e all’ossidazione per una vestibilità confortevole.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox resistente all’acqua e all’ossidazione"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura a moschettone"
+    },
+    {
+      "label": "Girocollo",
+      "value": "35 cm (13,8 pollici) lunghezza base · 35–41 cm (13,8–16,1 pollici) + prolunga"
+    },
+    {
+      "label": "Catene di raccordo",
+      "value": "16 cm (6,3 pollici) ×4"
+    },
+    {
+      "label": "Catena sulla spalla – S",
+      "value": "superiore 26 cm / centrale 30 cm / inferiore 34 cm"
+    },
+    {
+      "label": "Catena sulla spalla – M",
+      "value": "superiore 28 cm / centrale 32 cm / inferiore 36 cm"
+    },
+    {
+      "label": "Catena sulla spalla – L",
+      "value": "superiore 30 cm / centrale 34 cm / inferiore 38 cm"
+    },
+    {
+      "label": "Catena sulla spalla – XL",
+      "value": "superiore 32 cm / centrale 36 cm / inferiore 40 cm"
+    },
+    {
+      "label": "Su misura",
+      "value": "Invia le misure esatte dopo l’ordine; adattamento gratuito."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido dopo l’uso. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali sono le misure del girocollo?",
+      "answer": "Base 35 cm, regolabile da 35 a 41 cm. Quattro catene di raccordo da 16 cm ciascuna."
+    },
+    {
+      "question": "Quale taglia scegliere?",
+      "answer": "Scegli S, M, L o XL in base ai tre fili del braccio. Inviaci le misure dopo l’ordine per un adattamento gratuito."
+    }
+  ],
+  "metaTitle": "Catena per spalla con girocollo da sposa | Bodystrands",
+  "metaDescription": "Catena per spalla a tre fili con girocollo in acciaio inox color oro o argento resistente all’acqua. Adattabile gratuitamente.",
+  "altText": "Catena per spalla a tre fili con girocollo",
+  "primaryKeyword": "Catena per spalla a tre fili con girocollo",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ef3b7b4a95ea02c9"
+}

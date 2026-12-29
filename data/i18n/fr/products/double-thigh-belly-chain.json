@@ -1,0 +1,83 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille et double chaîne de cuisses",
+  "description": "Chaîne de taille et de cuisses faite main, drapée symétriquement sur les deux jambes, pour la plage, les soirées ou sous une robe.",
+  "fullDescription": "Cette chaîne pour la taille et les deux cuisses se drape symétriquement sur vos jambes, en suivant vos mouvements. En acier inoxydable léger, doré ou argenté, résistant à l’eau et au ternissement. À porter avec un maillot de bain à la plage ou à la piscine, à la taille d’une robe, sur les hanches ou sous une jupe.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable résistant à l’eau et au ternissement · Doré ou argenté"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Chaînette de rallonge réglable"
+    },
+    {
+      "label": "Résistance à l’eau et à la transpiration",
+      "value": "Oui, adaptée à l’eau, au soleil et à un usage quotidien"
+    },
+    {
+      "label": "Taille S",
+      "value": "Taille/haut des hanches: 71 cm longueur de base + 12 cm rallonge (71–83 cm) · Cuisse: 48 cm longueur de base + 10 cm rallonge (48–58 cm) · Chaîne descendante: 20 cm"
+    },
+    {
+      "label": "Taille M",
+      "value": "Taille/haut des hanches: 81 cm longueur de base + 12 cm rallonge (81–93 cm) · Cuisse: 58 cm longueur de base + 10 cm rallonge (58–68 cm) · Chaîne descendante: 21,5 cm"
+    },
+    {
+      "label": "Taille L",
+      "value": "Taille/haut des hanches: 93 cm longueur de base + 12 cm rallonge (93–105 cm) · Cuisse: 68 cm longueur de base + 10 cm rallonge (68–78 cm) · Chaîne descendante: 23 cm"
+    },
+    {
+      "label": "Taille XL",
+      "value": "Taille/haut des hanches: 105 cm longueur de base + 12 cm rallonge (105–117 cm) · Cuisse: 78 cm longueur de base + 10 cm rallonge (78–88 cm) · Chaîne descendante: 24,5 cm"
+    },
+    {
+      "label": "Ajustement",
+      "value": "Les mêmes mesures s’appliquent symétriquement aux deux cuisses."
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Envoyez vos mesures exactes après la commande ; ajustement gratuit."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après utilisation. Conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment choisir la taille ?",
+      "answer": "Mesurez votre taille ou le haut des hanches ainsi que vos deux cuisses. Les mesures sont identiques des deux côtés. Consultez les tailles S à XL."
+    },
+    {
+      "question": "Est-il possible d’obtenir un ajustement sur mesure ?",
+      "answer": "Oui. Envoyez-nous vos mesures exactes après la commande ; nous adapterons les chaînes gratuitement."
+    }
+  ],
+  "metaTitle": "Double chaîne de cuisses et de taille | Bodystrands",
+  "metaDescription": "Chaîne de taille avec double chaîne de cuisses en acier inoxydable doré ou argenté, résistante à l’eau. Tailles réglables S à XL.",
+  "altText": "Chaîne de taille et double chaîne de cuisses",
+  "primaryKeyword": "Chaîne de taille et double chaîne de cuisses",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ea9cb8287aeb014a"
+}

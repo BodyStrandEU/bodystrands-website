@@ -1,0 +1,83 @@
+{
+  "locale": "de",
+  "name": "Taillen- und doppelte Oberschenkelkette",
+  "description": "Handgefertigte Taillenkette mit symmetrischen Ketten an beiden Oberschenkeln, für Strandlooks, Partys und als dezentes Detail unter einem Kleid.",
+  "fullDescription": "Diese Taillen- und doppelte Oberschenkelkette fällt symmetrisch über beide Beine. Sie bewegt sich mit dir und betont deine Silhouette. Gefertigt aus leichtem, wasserfestem, anlaufbeständigem Edelstahl in Gold- oder Silberton. Trage sie über Bademode am Strand oder Pool, an der Taille eines Kleides, tiefer auf der Hüfte oder unter einem Rock.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Wasserfester, anlaufbeständiger Edelstahl · Gold- oder silberfarben"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Verstellbare Verlängerungskette"
+    },
+    {
+      "label": "Wasser- und schweißfest",
+      "value": "Ja, für Wasser, Sonne und Alltag geeignet"
+    },
+    {
+      "label": "Größe S",
+      "value": "Taille/obere Hüfte: 71 cm Grundlänge + 12 cm Verlängerung (71–83 cm) · Oberschenkel: 48 cm Grundlänge + 10 cm Verlängerung (48–58 cm) · Senkrechte Kette: 20 cm"
+    },
+    {
+      "label": "Größe M",
+      "value": "Taille/obere Hüfte: 81 cm Grundlänge + 12 cm Verlängerung (81–93 cm) · Oberschenkel: 58 cm Grundlänge + 10 cm Verlängerung (58–68 cm) · Senkrechte Kette: 21,5 cm"
+    },
+    {
+      "label": "Größe L",
+      "value": "Taille/obere Hüfte: 93 cm Grundlänge + 12 cm Verlängerung (93–105 cm) · Oberschenkel: 68 cm Grundlänge + 10 cm Verlängerung (68–78 cm) · Senkrechte Kette: 23 cm"
+    },
+    {
+      "label": "Größe XL",
+      "value": "Taille/obere Hüfte: 105 cm Grundlänge + 12 cm Verlängerung (105–117 cm) · Oberschenkel: 78 cm Grundlänge + 10 cm Verlängerung (78–88 cm) · Senkrechte Kette: 24,5 cm"
+    },
+    {
+      "label": "Passform",
+      "value": "Gleiche Maße gelten symmetrisch für beide Oberschenkel."
+    },
+    {
+      "label": "Maßanpassung",
+      "value": "Nach der Bestellung genaue Maße senden; kostenlose Anpassung."
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wähle ich die passende Größe?",
+      "answer": "Miss Taille oder obere Hüfte sowie den Umfang beider Oberschenkel. Jede Größe gilt symmetrisch für beide Seiten. Siehe Maßangaben S bis XL."
+    },
+    {
+      "question": "Kann ich eine individuelle Passform bestellen?",
+      "answer": "Ja. Sende uns deine genauen Maße nach der Bestellung; wir passen die Ketten kostenlos an."
+    }
+  ],
+  "metaTitle": "Doppelte Oberschenkelkette mit Bauchkette | Bodystrands",
+  "metaDescription": "Handgefertigte Taillen- und doppelte Oberschenkelkette aus wasserfestem Edelstahl in Gold- oder Silberton. Verstellbare Größen S bis XL.",
+  "altText": "Taillen- und doppelte Oberschenkelkette",
+  "primaryKeyword": "Taillen- und doppelte Oberschenkelkette",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ea9cb8287aeb014a"
+}

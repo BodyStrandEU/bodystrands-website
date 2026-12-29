@@ -1,0 +1,83 @@
+{
+  "locale": "pt",
+  "name": "Corrente de ombro tripla com choker",
+  "description": "Corrente de ombro delicada de três filas que cai do choker sobre o braço. Ideal para vestidos de noiva ou tops sem alças.",
+  "fullDescription": "Esta corrente de ombro artesanal é composta por um choker fino, correntes de ligação ao ombro e três fios que caem suavemente sobre o braço. Acompanha os teus movimentos e combina com vestidos ou tops sem alças. Feita em aço inoxidável leve dourado ou prateado, resistente à água e ao escurecimento, para um uso confortável.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável resistente à água e ao escurecimento"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho mosquetão"
+    },
+    {
+      "label": "Colar justo ao pescoço",
+      "value": "35 cm (13,8 polegadas) comprimento base · 35–41 cm (13,8–16,1 polegadas) + extensão"
+    },
+    {
+      "label": "Correntes de ligação",
+      "value": "16 cm (6,3 polegadas) ×4"
+    },
+    {
+      "label": "Corrente de ombro – S",
+      "value": "superior 26 cm / central 30 cm / inferior 34 cm"
+    },
+    {
+      "label": "Corrente de ombro – M",
+      "value": "superior 28 cm / central 32 cm / inferior 36 cm"
+    },
+    {
+      "label": "Corrente de ombro – L",
+      "value": "superior 30 cm / central 34 cm / inferior 38 cm"
+    },
+    {
+      "label": "Corrente de ombro – XL",
+      "value": "superior 32 cm / central 36 cm / inferior 40 cm"
+    },
+    {
+      "label": "À medida",
+      "value": "Envia as medidas exatas após a encomenda; ajuste gratuito."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio após utilizar. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quais são as medidas do choker?",
+      "answer": "Base de 35 cm, ajustável de 35 a 41 cm. Quatro correntes de ligação de 16 cm cada."
+    },
+    {
+      "question": "Que tamanho devo escolher?",
+      "answer": "Escolhe S, M, L ou XL de acordo com os três fios do braço. Envia-nos as medidas após a encomenda para ajustarmos gratuitamente."
+    }
+  ],
+  "metaTitle": "Corrente de ombro com choker para noiva | Bodystrands",
+  "metaDescription": "Corrente de ombro de três filas com choker em aço inoxidável dourado ou prateado resistente à água. Ajuste gratuito à medida.",
+  "altText": "Corrente de ombro tripla com choker",
+  "primaryKeyword": "Corrente de ombro tripla com choker",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ef3b7b4a95ea02c9"
+}

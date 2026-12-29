@@ -1,0 +1,83 @@
+{
+  "locale": "it",
+  "name": "Catena da vita con doppia catena per cosce",
+  "description": "Catena artigianale da vita e cosce che scende simmetricamente lungo entrambe le gambe, per la spiaggia, una festa o sotto un abito.",
+  "fullDescription": "Questa catena da vita con doppia catena per cosce scende simmetricamente lungo entrambe le gambe, seguendo i tuoi movimenti. In acciaio inox leggero color oro o argento, resistente all’acqua e all’ossidazione. Indossala con il costume in spiaggia o in piscina, in vita sopra un abito, sui fianchi o sotto una gonna.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox resistente all’acqua e all’ossidazione · Color oro o argento"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Prolunga regolabile"
+    },
+    {
+      "label": "Resistenza all’acqua e al sudore",
+      "value": "Sì, adatta ad acqua, sole e uso quotidiano"
+    },
+    {
+      "label": "Taglia S",
+      "value": "Vita/parte alta dei fianchi: 71 cm lunghezza base + 12 cm prolunga (71–83 cm) · Coscia: 48 cm lunghezza base + 10 cm prolunga (48–58 cm) · Catena pendente: 20 cm"
+    },
+    {
+      "label": "Taglia M",
+      "value": "Vita/parte alta dei fianchi: 81 cm lunghezza base + 12 cm prolunga (81–93 cm) · Coscia: 58 cm lunghezza base + 10 cm prolunga (58–68 cm) · Catena pendente: 21,5 cm"
+    },
+    {
+      "label": "Taglia L",
+      "value": "Vita/parte alta dei fianchi: 93 cm lunghezza base + 12 cm prolunga (93–105 cm) · Coscia: 68 cm lunghezza base + 10 cm prolunga (68–78 cm) · Catena pendente: 23 cm"
+    },
+    {
+      "label": "Taglia XL",
+      "value": "Vita/parte alta dei fianchi: 105 cm lunghezza base + 12 cm prolunga (105–117 cm) · Coscia: 78 cm lunghezza base + 10 cm prolunga (78–88 cm) · Catena pendente: 24,5 cm"
+    },
+    {
+      "label": "Vestibilità",
+      "value": "Le stesse misure si applicano simmetricamente a entrambe le cosce."
+    },
+    {
+      "label": "Su misura",
+      "value": "Invia le misure esatte dopo l’ordine; adattamento gratuito."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido dopo l’uso. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come scelgo la taglia?",
+      "answer": "Misura la vita o la parte alta dei fianchi e le due cosce. Le misure si ripetono simmetricamente su entrambi i lati. Consulta le taglie S–XL."
+    },
+    {
+      "question": "Posso richiedere una vestibilità su misura?",
+      "answer": "Sì. Inviaci le misure esatte dopo l’acquisto: adatteremo le catene gratuitamente."
+    }
+  ],
+  "metaTitle": "Doppia catena per cosce e vita in acciaio | Bodystrands",
+  "metaDescription": "Catena da vita e doppia catena per cosce in acciaio inox resistente all’acqua color oro o argento. Taglie regolabili dalla S alla XL.",
+  "altText": "Catena da vita con doppia catena per cosce",
+  "primaryKeyword": "Catena da vita con doppia catena per cosce",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ea9cb8287aeb014a"
+}

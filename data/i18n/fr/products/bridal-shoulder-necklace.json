@@ -1,0 +1,83 @@
+{
+  "locale": "fr",
+  "name": "Chaîne d’épaule à trois rangs avec ras-du-cou",
+  "description": "Délicate chaîne d’épaule à trois rangs, du ras-du-cou au bras. Le détail idéal pour une robe de mariée bustier ou un haut sans bretelles.",
+  "fullDescription": "Ce bijou fait main se compose d’un ras-du-cou fin, de chaînes de liaison vers l’épaule et de trois rangs fluides qui drapent le haut du bras. Les chaînes suivent vos mouvements et accompagnent les robes et hauts bustier. En acier inoxydable léger, doré ou argenté, résistant à l’eau et au ternissement, pour un port confortable.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable résistant à l’eau et au ternissement"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton"
+    },
+    {
+      "label": "Ras-du-cou",
+      "value": "35 cm (13,8 po) longueur de base · 35–41 cm (13,8–16,1 po) + rallonge"
+    },
+    {
+      "label": "Chaînes de liaison",
+      "value": "16 cm (6,3 po) ×4"
+    },
+    {
+      "label": "Chaînes d’épaule – S",
+      "value": "haut 26 cm / milieu 30 cm / bas 34 cm"
+    },
+    {
+      "label": "Chaînes d’épaule – M",
+      "value": "haut 28 cm / milieu 32 cm / bas 36 cm"
+    },
+    {
+      "label": "Chaînes d’épaule – L",
+      "value": "haut 30 cm / milieu 34 cm / bas 38 cm"
+    },
+    {
+      "label": "Chaînes d’épaule – XL",
+      "value": "haut 32 cm / milieu 36 cm / bas 40 cm"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Envoyez vos mesures exactes après la commande ; ajustement gratuit."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après utilisation. Conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles sont les dimensions du ras-du-cou ?",
+      "answer": "35 cm de base, réglable de 35 à 41 cm avec la rallonge. Quatre chaînes de liaison de 16 cm chacune."
+    },
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Choisissez S, M, L ou XL selon la longueur des trois chaînes du bras. Envoyez-nous vos mesures après la commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Chaîne d’épaule ras-du-cou mariage | Bodystrands",
+  "metaDescription": "Chaîne d’épaule à trois rangs avec ras-du-cou en acier inoxydable doré ou argenté. Pour robe bustier, ajustement sur mesure gratuit.",
+  "altText": "Chaîne d’épaule à trois rangs avec ras-du-cou",
+  "primaryKeyword": "Chaîne d’épaule à trois rangs avec ras-du-cou",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ef3b7b4a95ea02c9"
+}

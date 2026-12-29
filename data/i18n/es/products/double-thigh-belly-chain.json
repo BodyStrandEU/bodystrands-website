@@ -1,0 +1,83 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura y doble cadena de muslos",
+  "description": "Cadena artesanal de cintura y muslos que cae simétricamente por ambas piernas. Para la playa, una fiesta o como detalle bajo un vestido.",
+  "fullDescription": "Esta cadena de cintura y doble cadena de muslos cae simétricamente por ambas piernas, acompañando tus movimientos. Hecha a mano con acero inoxidable ligero, dorado o plateado, resistente al agua y al deslustre. Úsala con ropa de baño en la playa o piscina, sobre la cintura de un vestido, en las caderas o debajo de una falda.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable resistente al agua y al deslustre · Dorado o plateado"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cadena de extensión ajustable"
+    },
+    {
+      "label": "Resistencia al agua y al sudor",
+      "value": "Sí, apta para agua, sol y uso diario"
+    },
+    {
+      "label": "Talla S",
+      "value": "Cintura/cadera alta: 71 cm longitud base + 12 cm extensión (71–83 cm) · Muslo: 48 cm longitud base + 10 cm extensión (48–58 cm) · Cadena descendente: 20 cm"
+    },
+    {
+      "label": "Talla M",
+      "value": "Cintura/cadera alta: 81 cm longitud base + 12 cm extensión (81–93 cm) · Muslo: 58 cm longitud base + 10 cm extensión (58–68 cm) · Cadena descendente: 21,5 cm"
+    },
+    {
+      "label": "Talla L",
+      "value": "Cintura/cadera alta: 93 cm longitud base + 12 cm extensión (93–105 cm) · Muslo: 68 cm longitud base + 10 cm extensión (68–78 cm) · Cadena descendente: 23 cm"
+    },
+    {
+      "label": "Talla XL",
+      "value": "Cintura/cadera alta: 105 cm longitud base + 12 cm extensión (105–117 cm) · Muslo: 78 cm longitud base + 10 cm extensión (78–88 cm) · Cadena descendente: 24,5 cm"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Las mismas medidas se aplican simétricamente a ambos muslos."
+    },
+    {
+      "label": "A medida",
+      "value": "Envía tus medidas después de hacer el pedido; ajuste sin coste adicional."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño después de usar. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo elegir la talla?",
+      "answer": "Mide cintura o cadera alta y ambos muslos. Las medidas se repiten simétricamente en ambos lados. Consulta las tallas S a XL."
+    },
+    {
+      "question": "¿Puedo pedir un ajuste a medida?",
+      "answer": "Sí. Envíanos tus medidas exactas después del pedido; adaptaremos las cadenas sin coste adicional."
+    }
+  ],
+  "metaTitle": "Doble cadena de muslos y cintura de acero | Bodystrands",
+  "metaDescription": "Cadena de cintura y doble cadena de muslos de acero inoxidable resistente al agua, dorado o plateado. Tallas ajustables S a XL.",
+  "altText": "Cadena de cintura y doble cadena de muslos",
+  "primaryKeyword": "Cadena de cintura y doble cadena de muslos",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ea9cb8287aeb014a"
+}

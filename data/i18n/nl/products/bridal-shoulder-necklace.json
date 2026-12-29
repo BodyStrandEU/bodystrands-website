@@ -1,0 +1,83 @@
+{
+  "locale": "nl",
+  "name": "Drielaagse schouderketting met choker",
+  "description": "Fijne drielaagse schouderketting die van een choker naar de bovenarm valt. Mooi bij een strapless bruidsjurk of top.",
+  "fullDescription": "Deze handgemaakte schouderketting bestaat uit een fijne choker, verbindingskettingen naar de schouder en drie soepel vallende kettingen over de bovenarm. Ze bewegen met je mee en passen bij strapless jurken en tops. Gemaakt van licht, waterbestendig en aanslagbestendig roestvrij staal in goud- of zilverkleur voor comfortabel dragen.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Waterbestendig en aanslagbestendig roestvrij staal"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Sluiting",
+      "value": "Karabijnsluiting"
+    },
+    {
+      "label": "Choker",
+      "value": "35 cm (13,8 inch) basislengte · 35–41 cm (13,8–16,1 inch) + verlenging"
+    },
+    {
+      "label": "Verbindingskettingen",
+      "value": "16 cm (6,3 inch) ×4"
+    },
+    {
+      "label": "Schouderketting – S",
+      "value": "boven 26 cm / midden 30 cm / onder 34 cm"
+    },
+    {
+      "label": "Schouderketting – M",
+      "value": "boven 28 cm / midden 32 cm / onder 36 cm"
+    },
+    {
+      "label": "Schouderketting – L",
+      "value": "boven 30 cm / midden 34 cm / onder 38 cm"
+    },
+    {
+      "label": "Schouderketting – XL",
+      "value": "boven 32 cm / midden 36 cm / onder 40 cm"
+    },
+    {
+      "label": "Op maat",
+      "value": "Stuur na bestelling je exacte maten; gratis aanpassing."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wat zijn de chokerafmetingen?",
+      "answer": "35 cm basis, verstelbaar van 35–41 cm. Vier verbindingskettingen van elk 16 cm."
+    },
+    {
+      "question": "Welke maat kies ik?",
+      "answer": "Kies S, M, L of XL op basis van de drie armkettingen. Stuur na bestelling je maten voor kosteloze aanpassing."
+    }
+  ],
+  "metaTitle": "Schouderketting met choker voor bruid | Bodystrands",
+  "metaDescription": "Drielaagse schouderketting met choker van waterbestendig rvs, goud- of zilverkleurig. Voor strapless jurken, gratis op maat.",
+  "altText": "Drielaagse schouderketting met choker",
+  "primaryKeyword": "Drielaagse schouderketting met choker",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig",
+    "S": "S",
+    "M": "M",
+    "L": "L",
+    "XL": "XL"
+  },
+  "sourceHash": "ef3b7b4a95ea02c9"
+}

@@ -1,0 +1,55 @@
+{
+  "locale": "fr",
+  "name": "Chaîne serpent pour lunettes",
+  "description": "Une chaîne de lunettes minimaliste en acier inoxydable doré ou argenté. Gardez vos lunettes à portée de main avec élégance au quotidien.",
+  "fullDescription": "Ni perles ni ornements : seulement une chaîne fine soignée, munie d’embouts en caoutchouc réglables qui s’adaptent à toutes les montures. Assez simple et élégante pour se porter comme un collier lorsque vos lunettes sont sur votre visage.\n\nDisponible en acier inoxydable doré ou argenté. Légère et résistante au ternissement.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finitions",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne de lunettes minimaliste"
+    },
+    {
+      "label": "Fixation",
+      "value": "Embouts en caoutchouc réglables avec bagues métalliques"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux. Ranger dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment fixer la chaîne ?",
+      "answer": "Les embouts en caoutchouc réglables se fixent aux branches grâce aux bagues métalliques."
+    },
+    {
+      "question": "La chaîne est-elle lourde ?",
+      "answer": "Non, la chaîne fine en acier inoxydable est légère et résistante au ternissement."
+    }
+  ],
+  "metaTitle": "Chaîne serpent pour lunettes en acier inoxydable | Bodystrands",
+  "metaDescription": "Chaîne de lunettes minimaliste en acier inoxydable doré ou argenté avec embouts réglables, pour lunettes de vue et de soleil.",
+  "altText": "Chaîne de lunettes fine dorée en acier inoxydable, bijou artisanal portugais",
+  "primaryKeyword": "chaîne de lunettes",
+  "secondaryKeywords": [
+    "cordon lunettes acier inoxydable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "dbd1a123edf015b7"
+}

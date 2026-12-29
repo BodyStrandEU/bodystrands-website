@@ -1,0 +1,55 @@
+{
+  "locale": "it",
+  "name": "Catenina frontale boho minimalista",
+  "description": "Un gioiello per capelli leggero e delicato che scende sulla fronte. Disponibile in dorato o argentato per matrimoni, festival e look boho di tutti i giorni.",
+  "fullDescription": "Una catenina fine disegna un arco sospeso sulla fronte, fissato discretamente ai lati per restare in posizione tutto il giorno. Leggera, facile da indossare e fotogenica.\n\nDisponibile in dorato o argentato. Taglia unica regolabile. Un gioiello per la testa che rende speciale ogni look.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "Stile",
+      "value": "Gioiello per la testa boho / catenina frontale"
+    },
+    {
+      "label": "Occasione",
+      "value": "Festival, boho, matrimonio, servizio fotografico editoriale"
+    },
+    {
+      "label": "Cura",
+      "value": "Maneggiare con delicatezza. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La catenina frontale è regolabile?",
+      "answer": "Sì, è in taglia unica regolabile."
+    },
+    {
+      "question": "Per quali occasioni è adatta?",
+      "answer": "Per festival, matrimoni, servizi fotografici e look boho quotidiani."
+    }
+  ],
+  "metaTitle": "Catenina frontale boho in acciaio inox | Bodystrands",
+  "metaDescription": "Catenina frontale sottile in acciaio inox dorato o argentato. Gioiello regolabile per festival, matrimoni e look boho.",
+  "altText": "Catenina frontale boho dorata in acciaio inossidabile per festival",
+  "primaryKeyword": "catenina frontale",
+  "secondaryKeywords": [
+    "gioiello testa boho"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "c18c2c12064247e8"
+}

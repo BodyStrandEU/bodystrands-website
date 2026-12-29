@@ -1,0 +1,55 @@
+{
+  "locale": "pt",
+  "name": "Fio de testa boho minimalista",
+  "description": "Uma joia de cabeça leve e delicada que cai sobre a testa. Disponível em dourado ou prateado para casamentos, festivais e looks boémios do dia a dia.",
+  "fullDescription": "Um fio fino desenha um arco suspenso sobre a testa, fixado discretamente de lado para se manter no lugar durante todo o dia. Leve, fácil de usar e fotogénico.\n\nDisponível em dourado ou prateado. Tamanho único ajustável. Uma joia de cabeça que torna qualquer look especial.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Joia de cabeça boho / fio de testa"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Festival, boho, casamento, sessão fotográfica editorial"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Manusear com cuidado. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "O fio de testa é ajustável?",
+      "answer": "Sim, tem um tamanho único ajustável."
+    },
+    {
+      "question": "Em que ocasiões se pode usar?",
+      "answer": "Em festivais, casamentos, sessões fotográficas e looks boémios do dia a dia."
+    }
+  ],
+  "metaTitle": "Fio de testa boho em aço inoxidável | Bodystrands",
+  "metaDescription": "Fio fino de testa em aço inoxidável dourado ou prateado. Joia de cabeça ajustável para festivais, casamentos e looks boho.",
+  "altText": "Fio de testa boho dourado em aço inoxidável para festivais",
+  "primaryKeyword": "fio de testa",
+  "secondaryKeywords": [
+    "joia de cabeça boho"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "c18c2c12064247e8"
+}

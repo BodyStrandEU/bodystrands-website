@@ -1,0 +1,55 @@
+{
+  "locale": "it",
+  "name": "Catenina snake per occhiali",
+  "description": "Catenina minimalista per occhiali in acciaio inossidabile dorato o argentato. Un modo elegante per tenere gli occhiali sempre a portata di mano.",
+  "fullDescription": "Niente perline né decorazioni: solo una catenina sottile ben rifinita con anellini in gomma regolabili che si adattano a qualsiasi montatura. Semplice ed elegante da portare come una collana quando indossi gli occhiali.\n\nDisponibile in acciaio inossidabile dorato o argentato. Leggera e resistente all'ossidazione.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile"
+    },
+    {
+      "label": "Finiture",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "Stile",
+      "value": "Catenina minimalista per occhiali"
+    },
+    {
+      "label": "Attacco",
+      "value": "Anellini in gomma regolabili con cursori metallici"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si applica la catenina?",
+      "answer": "Con anellini in gomma regolabili e cursori metallici sulle aste degli occhiali."
+    },
+    {
+      "question": "La catenina è pesante?",
+      "answer": "No, la catenina sottile in acciaio inox è leggera e resistente all'ossidazione."
+    }
+  ],
+  "metaTitle": "Catenina snake per occhiali in acciaio inox | Bodystrands",
+  "metaDescription": "Catenina minimalista per occhiali in acciaio inox dorato o argentato, con anellini regolabili per occhiali da vista e da sole.",
+  "altText": "Catenina minimalista dorata per occhiali in acciaio inossidabile, gioiello artigianale portoghese",
+  "primaryKeyword": "catenina per occhiali",
+  "secondaryKeywords": [
+    "catena occhiali acciaio"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "dbd1a123edf015b7"
+}

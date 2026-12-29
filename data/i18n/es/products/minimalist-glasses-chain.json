@@ -1,0 +1,55 @@
+{
+  "locale": "es",
+  "name": "Cadena serpiente para gafas",
+  "description": "Cadena minimalista para gafas de acero inoxidable en dorado o plateado. Una forma elegante de tener tus gafas siempre a mano.",
+  "fullDescription": "Sin cuentas ni adornos: solo una cadena fina bien elaborada con anillas de goma ajustables que se adaptan a cualquier montura. Sencilla y elegante para llevarla como collar cuando tienes las gafas puestas.\n\nDisponible en acero inoxidable dorado o plateado. Ligera y resistente al deslustre.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabados",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena minimalista para gafas"
+    },
+    {
+      "label": "Sujeción",
+      "value": "Anillas de goma ajustables con reguladores metálicos"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo se coloca la cadena?",
+      "answer": "Con anillas de goma ajustables y reguladores metálicos en las patillas de las gafas."
+    },
+    {
+      "question": "¿Pesa mucho?",
+      "answer": "No, la cadena fina de acero inoxidable es ligera y resistente al deslustre."
+    }
+  ],
+  "metaTitle": "Cadena serpiente para gafas de acero inoxidable | Bodystrands",
+  "metaDescription": "Cadena minimalista para gafas de acero inoxidable dorado o plateado, con anillas ajustables para gafas graduadas y de sol.",
+  "altText": "Cadena minimalista dorada para gafas de acero inoxidable, joyería artesanal portuguesa",
+  "primaryKeyword": "cadena para gafas",
+  "secondaryKeywords": [
+    "cordón gafas acero inoxidable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "dbd1a123edf015b7"
+}

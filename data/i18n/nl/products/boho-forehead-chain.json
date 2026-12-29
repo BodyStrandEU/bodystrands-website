@@ -1,0 +1,55 @@
+{
+  "locale": "nl",
+  "name": "Minimalistische boho voorhoofdketting",
+  "description": "Een luchtig, subtiel hoofdsieraad dat over het voorhoofd valt. Goud- of zilverkleurig voor bruiloften, festivals en dagelijkse boho-outfits.",
+  "fullDescription": "Een fijne ketting vormt een zwevende boog over het voorhoofd en wordt discreet aan de zijkanten bevestigd om de hele dag op zijn plaats te blijven. Licht, moeiteloos en fotogeniek.\n\nVerkrijgbaar in goud- of zilverkleur. Eén verstelbare maat. Een hoofdsieraad dat elke look bijzonder maakt.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Stijl",
+      "value": "Boho hoofdsieraad / voorhoofdketting"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Festival, boho, bruiloft, editorial"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Voorzichtig behandelen. Bewaar in een luchtdichte verpakking."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is de voorhoofdketting verstelbaar?",
+      "answer": "Ja, het sieraad heeft één verstelbare maat."
+    },
+    {
+      "question": "Voor welke gelegenheden is het geschikt?",
+      "answer": "Voor festivals, bruiloften, fotoshoots en dagelijkse boho-looks."
+    }
+  ],
+  "metaTitle": "Boho voorhoofdketting van roestvrij staal | Bodystrands",
+  "metaDescription": "Fijne verstelbare voorhoofdketting van roestvrij staal in goud- of zilverkleur. Een boho hoofdsieraad voor festivals en bruiloften.",
+  "altText": "Goudkleurige boho voorhoofdketting van roestvrij staal voor festivals",
+  "primaryKeyword": "voorhoofdketting",
+  "secondaryKeywords": [
+    "boho hoofdsieraad"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "c18c2c12064247e8"
+}

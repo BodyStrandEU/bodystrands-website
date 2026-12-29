@@ -1,0 +1,55 @@
+{
+  "locale": "de",
+  "name": "Schlichte Boho-Stirnkette",
+  "description": "Filigraner Kopfschmuck, der sich in einem Bogen über die Stirn legt. In Gold- oder Silberton für Hochzeiten, Festivals und alltägliche Boho-Looks.",
+  "fullDescription": "Eine feine Kette bildet einen schwebenden Bogen über der Stirn und wird dezent an den Seiten befestigt, damit sie den ganzen Tag an Ort und Stelle bleibt. Leicht, unkompliziert und besonders fotogen.\n\nGold- oder silberfarben erhältlich. Verstellbare Einheitsgröße. Ein Kopfschmuck, der jeden Look besonders macht.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Stil",
+      "value": "Boho-Kopfschmuck / Stirnkette"
+    },
+    {
+      "label": "Anlass",
+      "value": "Festival, Boho, Hochzeit, Editorial"
+    },
+    {
+      "label": "Pflege",
+      "value": "Vorsichtig behandeln. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist die Stirnkette verstellbar?",
+      "answer": "Ja, sie hat eine verstellbare Einheitsgröße."
+    },
+    {
+      "question": "Für welche Anlässe eignet sie sich?",
+      "answer": "Für Festivals, Hochzeiten, Fotoshootings und alltägliche Boho-Looks."
+    }
+  ],
+  "metaTitle": "Boho Stirnkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Filigrane Stirnkette aus Edelstahl in Gold- oder Silberton. Verstellbarer Kopfschmuck für Festivals, Hochzeiten und Boho-Looks.",
+  "altText": "Goldfarbene Boho-Stirnkette aus Edelstahl für Festivals und Boho-Looks",
+  "primaryKeyword": "Stirnkette",
+  "secondaryKeywords": [
+    "Boho Kopfschmuck"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "c18c2c12064247e8"
+}

@@ -1,0 +1,55 @@
+{
+  "locale": "es",
+  "name": "Cadena de frente boho minimalista",
+  "description": "Una joya para la cabeza ligera y delicada que cae sobre la frente. Disponible en dorado o plateado para bodas, festivales y looks bohemios cotidianos.",
+  "fullDescription": "Una cadena fina dibuja un arco flotante sobre la frente y se sujeta discretamente a los lados para mantenerse en su sitio todo el día. Ligera, fácil de llevar y fotogénica.\n\nDisponible en dorado o plateado. Talla única ajustable. Una joya para la cabeza que transforma cualquier conjunto.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Joya de cabeza boho / cadena para la frente"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Festival, boho, boda, sesión editorial"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Manipular con cuidado. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿La cadena de frente es ajustable?",
+      "answer": "Sí, es de talla única ajustable."
+    },
+    {
+      "question": "¿Para qué ocasiones es adecuada?",
+      "answer": "Para festivales, bodas, sesiones de fotos y looks bohemios cotidianos."
+    }
+  ],
+  "metaTitle": "Cadena de frente boho de acero inoxidable | Bodystrands",
+  "metaDescription": "Cadena fina para la frente de acero inoxidable dorado o plateado. Joya ajustable para festivales, bodas y looks boho.",
+  "altText": "Cadena boho dorada para la frente de acero inoxidable, para festivales",
+  "primaryKeyword": "cadena para la frente",
+  "secondaryKeywords": [
+    "joya de cabeza boho"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "c18c2c12064247e8"
+}

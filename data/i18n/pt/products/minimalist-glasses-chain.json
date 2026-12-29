@@ -1,0 +1,55 @@
+{
+  "locale": "pt",
+  "name": "Fio serpente para óculos",
+  "description": "Fio minimalista para óculos em aço inoxidável dourado ou prateado. Uma forma elegante de ter os óculos sempre à mão.",
+  "fullDescription": "Sem contas nem adornos, apenas um fio fino bem acabado, com argolas de borracha ajustáveis que se adaptam a qualquer armação. Simples e elegante para usar como colar quando tem os óculos postos.\n\nDisponível em aço inoxidável dourado ou prateado. Leve e resistente ao escurecimento.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamentos",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Fio minimalista para óculos"
+    },
+    {
+      "label": "Fixação",
+      "value": "Argolas de borracha ajustáveis com reguladores metálicos"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como se coloca o fio?",
+      "answer": "Com argolas de borracha ajustáveis e reguladores metálicos nas hastes dos óculos."
+    },
+    {
+      "question": "O fio é pesado?",
+      "answer": "Não, o fio fino de aço inoxidável é leve e resistente ao escurecimento."
+    }
+  ],
+  "metaTitle": "Fio serpente para óculos em aço inoxidável | Bodystrands",
+  "metaDescription": "Fio minimalista para óculos em aço inoxidável dourado ou prateado com argolas ajustáveis, para óculos graduados e de sol.",
+  "altText": "Fio minimalista dourado para óculos em aço inoxidável, joia artesanal portuguesa",
+  "primaryKeyword": "fio para óculos",
+  "secondaryKeywords": [
+    "corrente óculos aço inoxidável"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "dbd1a123edf015b7"
+}

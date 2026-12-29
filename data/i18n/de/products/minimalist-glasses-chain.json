@@ -1,0 +1,55 @@
+{
+  "locale": "de",
+  "name": "Schlangenkette für Brillen",
+  "description": "Minimalistische Brillenkette aus Edelstahl in Gold- oder Silberton. Ein eleganter, unkomplizierter Brillenhalter für jeden Tag.",
+  "fullDescription": "Keine Perlen, keine Verzierungen – nur eine feine Kette mit verstellbaren Gummischlaufen, die zu jedem Brillengestell passen. Schlicht und elegant genug, um bei aufgesetzter Brille wie eine Halskette getragen zu werden.\n\nIn gold- oder silberfarbenem Edelstahl erhältlich. Leicht und anlaufbeständig.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Ausführungen",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Stil",
+      "value": "Minimalistische Brillenkette"
+    },
+    {
+      "label": "Befestigung",
+      "value": "Verstellbare Gummischlaufen mit Metallreglern"
+    },
+    {
+      "label": "Pflege",
+      "value": "Sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wird die Kette befestigt?",
+      "answer": "Mit verstellbaren Gummischlaufen und Metallreglern an den Brillenbügeln."
+    },
+    {
+      "question": "Ist die Brillenkette schwer?",
+      "answer": "Nein, die feine Edelstahlkette ist leicht und anlaufbeständig."
+    }
+  ],
+  "metaTitle": "Brillenkette Schlangenkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Minimalistische Brillenkette aus Edelstahl in Gold- oder Silberton. Mit verstellbaren Gummischlaufen für Brillen und Sonnenbrillen.",
+  "altText": "Goldfarbene Edelstahl-Brillenkette im minimalistischen Stil, handgefertigtes portugiesisches Schmuckdesign",
+  "primaryKeyword": "Brillenkette Edelstahl",
+  "secondaryKeywords": [
+    "Sonnenbrillenkette"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "dbd1a123edf015b7"
+}

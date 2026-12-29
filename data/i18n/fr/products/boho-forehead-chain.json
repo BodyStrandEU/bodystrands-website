@@ -1,0 +1,55 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de front bohème minimaliste",
+  "description": "Un bijou de tête aérien et discret qui dessine un arc sur le front. Disponible en doré ou argenté pour les mariages, les festivals et les tenues bohèmes du quotidien.",
+  "fullDescription": "Une chaîne fine dessine un arc flottant sur le front et se fixe discrètement sur les côtés pour rester en place toute la journée. Légère, facile à porter et photogénique.\n\nDisponible en doré ou argenté. Taille unique réglable. Un bijou de tête qui donne du caractère à chaque tenue.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Style",
+      "value": "Bijou de tête bohème / chaîne de front"
+    },
+    {
+      "label": "Occasion",
+      "value": "Festival, bohème, mariage, séance photo éditoriale"
+    },
+    {
+      "label": "Entretien",
+      "value": "Manipuler délicatement. Ranger dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La chaîne de front est-elle réglable ?",
+      "answer": "Oui, elle est proposée en taille unique réglable."
+    },
+    {
+      "question": "À quelles occasions la porter ?",
+      "answer": "Lors de festivals, de mariages, de séances photo ou avec un look bohème au quotidien."
+    }
+  ],
+  "metaTitle": "Chaîne de front bohème en acier inoxydable | Bodystrands",
+  "metaDescription": "Chaîne de front fine en acier inoxydable doré ou argenté. Bijou de tête réglable pour les festivals, les mariages et les tenues bohèmes.",
+  "altText": "Chaîne de front bohème dorée en acier inoxydable pour les festivals",
+  "primaryKeyword": "chaîne de front",
+  "secondaryKeywords": [
+    "bijou de tête bohème"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "c18c2c12064247e8"
+}

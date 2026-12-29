@@ -1,0 +1,55 @@
+{
+  "locale": "nl",
+  "name": "Slangenketting voor brillen",
+  "description": "Minimalistisch brillenkoord van roestvrij staal in goud- of zilverkleur. Houd je bril binnen handbereik zonder in te leveren op stijl.",
+  "fullDescription": "Geen kralen of versieringen, alleen een fijne, mooi afgewerkte ketting met verstelbare rubberen lusjes die op elk montuur passen. Eenvoudig en elegant genoeg om als halsketting te dragen terwijl je je bril op hebt.\n\nVerkrijgbaar in goud- of zilverkleurig roestvrij staal. Licht en bestand tegen verkleuring.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Afwerkingen",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Stijl",
+      "value": "Minimalistische brillenketting"
+    },
+    {
+      "label": "Bevestiging",
+      "value": "Verstelbare rubberen lusjes met metalen schuifjes"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Veeg voorzichtig af met een zachte doek. Bewaar luchtdicht."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe bevestig ik de brillenketting?",
+      "answer": "Met verstelbare rubberen lusjes en metalen schuifjes aan de brillenpoten."
+    },
+    {
+      "question": "Is de ketting zwaar?",
+      "answer": "Nee, de fijne ketting van roestvrij staal is licht en bestand tegen verkleuring."
+    }
+  ],
+  "metaTitle": "Minimalistische brillenketting van RVS | Bodystrands",
+  "metaDescription": "Minimalistische brillenketting van roestvrij staal in goud- of zilverkleur met verstelbare lusjes voor brillen en zonnebrillen.",
+  "altText": "Goudkleurige minimalistische RVS-brillenketting, handgemaakt Portugees sieradenontwerp",
+  "primaryKeyword": "brillenketting RVS",
+  "secondaryKeywords": [
+    "zonnebrilkoord"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "dbd1a123edf015b7"
+}

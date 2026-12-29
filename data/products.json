@@ -14711,5 +14711,126 @@
       "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/aca3a256eccd51f604870a358f10bdc3/downloads/default.mp4",
       "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/aca3a256eccd51f604870a358f10bdc3/downloads/default.mp4"
     }
+  },
+  {
+    "id": "herringbone-belly-chain",
+    "name": "Herringbone Belly Chain",
+    "price": 25,
+    "currency": "EUR",
+    "category": "Belly Chains",
+    "description": "A smooth, flat 2.5 mm herringbone waist chain in gold or silver tone stainless steel. Choose your extender length or a custom fit for bikini styling, summer outfits and everyday layering.",
+    "fullDescription": "Add a polished touch to your waist with this flat herringbone belly chain. Its wider 2.5 mm profile creates a distinctive, sleek snake-chain look without overwhelming your outfit. Wear it with swimwear, a crop top, low-rise trousers or a summer dress. Choose gold tone or silver tone stainless steel.\n\nSize & Fit\nThe base chain is 71 cm (28 in). Choose Small (+10 cm, 71–81 cm), Medium (+20 cm, 71–91 cm), or Large (+30 cm, 71–101 cm). Measure around exactly where you want the chain to sit, whether at the waist or lower on the hips. Select Custom Size and enter your measurement in cm or inches for a tailored fit.\n\nCare\nWipe gently with a soft cloth after wear. Avoid sharp bends and store flat in a dry place.\n\nEach order includes one belly chain in your selected finish and size. Some styling images are AI-assisted; original product photos are included.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold tone or silver tone"
+      },
+      {
+        "label": "Width",
+        "value": "2.5 mm"
+      },
+      {
+        "label": "Base chain",
+        "value": "71 cm (28 in)"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp with adjustable extender chain"
+      },
+      {
+        "label": "Small",
+        "value": "71–81 cm · +10 cm extender"
+      },
+      {
+        "label": "Medium",
+        "value": "71–91 cm · +20 cm extender"
+      },
+      {
+        "label": "Large",
+        "value": "71–101 cm · +30 cm extender"
+      },
+      {
+        "label": "Custom Sizing",
+        "value": "Choose Custom Size and enter your waist or hip measurement in cm or inches."
+      },
+      {
+        "label": "Care",
+        "value": "Wipe with a soft cloth, avoid sharp bends and store flat."
+      },
+      {
+        "label": "Shipping",
+        "value": "Dispatches within 1–2 business days"
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is a herringbone belly chain?",
+        "answer": "This smooth, flat stainless steel waist chain has a 2.5 mm herringbone profile. It is available in gold tone and silver tone."
+      },
+      {
+        "question": "Which size should I choose?",
+        "answer": "Measure around your waist or hips where you want the chain to sit. Small adjusts from 71–81 cm, Medium from 71–91 cm, and Large from 71–101 cm."
+      },
+      {
+        "question": "Can I order a custom length?",
+        "answer": "Yes. Choose Custom Size and enter your measurement in cm or inches. We will tailor the chain to your measurement."
+      },
+      {
+        "question": "How should I care for the chain?",
+        "answer": "Wipe gently with a soft cloth, avoid sharp bends, and store flat in a dry place."
+      }
+    ],
+    "images": [
+      "/images/products/herringbone-belly-chain-07-gold-front.webp"
+    ],
+    "gallery": [
+      "/images/products/herringbone-belly-chain-07-gold-front.webp",
+      "/images/products/herringbone-belly-chain-02-silver-hero.webp",
+      "/images/products/herringbone-belly-chain-03-gold-resort-styling-mockup.webp",
+      "/images/products/herringbone-belly-chain-06-silver-casual-styling-mockup.webp",
+      "/images/products/herringbone-belly-chain-04-size-guide.webp",
+      "/images/products/herringbone-belly-chain-05-clasp-extension-detail.webp",
+      "/images/products/herringbone-belly-chain-01-gold-hero.webp",
+      "/images/products/herringbone-belly-chain-08-silver-closeup.webp"
+    ],
+    "variants": [
+      "Gold Tone",
+      "Silver Tone"
+    ],
+    "variantGroups": [
+      {
+        "label": "Size",
+        "type": "options",
+        "options": [
+          "Small Extender · +10 cm (71–81 cm)",
+          "Medium Extender · +20 cm (71–91 cm)",
+          "Large Extender · +30 cm (71–101 cm)",
+          "Custom Size (add your measurement below)"
+        ],
+        "optionPrices": {
+          "Small Extender · +10 cm (71–81 cm)": 0,
+          "Medium Extender · +20 cm (71–91 cm)": 1.5,
+          "Large Extender · +30 cm (71–101 cm)": 3,
+          "Custom Size (add your measurement below)": 3
+        }
+      }
+    ],
+    "variantHeroes": {
+      "Gold Tone": "/images/products/herringbone-belly-chain-07-gold-front.webp",
+      "Silver Tone": "/images/products/herringbone-belly-chain-02-silver-hero.webp"
+    },
+    "infographicImages": [
+      "/images/products/herringbone-belly-chain-04-size-guide.webp"
+    ],
+    "sizeGuideImage": "/images/products/herringbone-belly-chain-04-size-guide.webp",
+    "featured": false,
+    "active": true,
+    "tailoredFitAvailable": true,
+    "altText": "Flat 2.5 mm herringbone belly chain in gold and silver tone stainless steel with adjustable waist or hip sizing",
+    "dateAdded": "2026-12-29T04:42:54Z"
   }
 ]

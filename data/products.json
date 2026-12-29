@@ -14832,5 +14832,100 @@
     "tailoredFitAvailable": true,
     "altText": "Flat 2.5 mm herringbone belly chain in gold and silver tone stainless steel with adjustable waist or hip sizing",
     "dateAdded": "2026-12-29T04:42:54Z"
+  },
+  {
+    "id": "dragonfly-back-necklace",
+    "name": "Dragonfly Back Necklace",
+    "price": 40,
+    "currency": "EUR",
+    "category": "Back Chains",
+    "description": "Reversible gold or silver dragonfly back necklace with a delicate stainless steel mirror-link chain. Wear it as a backdrop or front lariat.",
+    "fullDescription": "One necklace, two ways to wear it. Our handcrafted dragonfly back necklace drapes elegantly down an open-back dress, or turn it around for a long front lariat. The detailed dragonfly charm hangs from a delicate 2 mm mirror-link chain, perfect for weddings, evening wear and special occasions.\n\nSimply slip the continuous loop over your head — no lobster clasp or extension. Available in gold-tone or silver-tone stainless steel. The neck loop is approximately 66 cm (26 in), with a 15.5 cm (6.1 in) drop chain, excluding the 50 × 35 mm dragonfly charm. Measure around your head to check the slip-on loop fits comfortably.\n\nNeed a different length? Message us after ordering and we will tailor it to your measurements at no extra cost. Wipe gently with a soft cloth and store in an airtight container when not in use.\n\nMade to order and dispatched in 1–2 business days.\n\nPhoto note: Some images are AI-generated mockups to illustrate styling and fit. Each piece is hand-assembled by us using the pictured chain and charm.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel (gold tone or silver tone)"
+      },
+      {
+        "label": "Chain",
+        "value": "2 mm mirror-link chain"
+      },
+      {
+        "label": "Neck loop",
+        "value": "Approx. 66 cm (26 in), slip-on fit"
+      },
+      {
+        "label": "Drop chain",
+        "value": "15.5 cm (6.1 in), excluding charm"
+      },
+      {
+        "label": "Dragonfly charm",
+        "value": "50 mm wide × 35 mm high"
+      },
+      {
+        "label": "Closure",
+        "value": "Clasp-free continuous loop"
+      },
+      {
+        "label": "Style",
+        "value": "Reversible back necklace and front lariat"
+      },
+      {
+        "label": "Custom fit",
+        "value": "Message us after ordering for free tailoring"
+      },
+      {
+        "label": "Shipping",
+        "value": "Made to order; dispatches within 1–2 business days"
+      }
+    ],
+    "images": [
+      "/images/products/a3fd0a27-524b-4ec3-b272-e932afc22196-01-Gold-Back-Hero.png"
+    ],
+    "gallery": [
+      "/images/products/a3fd0a27-524b-4ec3-b272-e932afc22196-01-Gold-Back-Hero.png",
+      "/images/products/5c4efc7f-66f0-4e72-a038-84eb5f68a5b7-02-Gold-Front.png",
+      "/images/products/c0a732c2-6e37-46ac-af4f-e2c1c889d071-03-Silver-Back.png",
+      "/images/products/cdeda50d-900b-4be5-b874-531549b6ef81-04-Silver-Front.png",
+      "/images/products/745340c3-dc13-40a1-a386-d643a02931e1-05-Gold-and-Silver-Full-Necklaces.png",
+      "/images/products/60b833a6-461f-4250-a934-419c241447f6-07-Two-Way-Styling-and-Size-Guide.png"
+    ],
+    "variantHeroes": {
+      "Gold Tone": "/images/products/a3fd0a27-524b-4ec3-b272-e932afc22196-01-Gold-Back-Hero.png",
+      "Silver Tone": "/images/products/c0a732c2-6e37-46ac-af4f-e2c1c889d071-03-Silver-Back.png"
+    },
+    "variantVideos": {
+      "Gold Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/4141689d8b27819422d623d608b8d11c/downloads/default.mp4",
+      "Silver Tone": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/4141689d8b27819422d623d608b8d11c/downloads/default.mp4"
+    },
+    "featured": false,
+    "variants": [
+      "Gold Tone",
+      "Silver Tone"
+    ],
+    "active": true,
+    "giftTags": [
+      "bridal"
+    ],
+    "altText": "Reversible dragonfly back necklace in gold or silver stainless steel with a fine mirror-link chain and long drop for open-back dresses",
+    "faq": [
+      {
+        "question": "What is the Dragonfly Back Necklace made of?",
+        "answer": "Material: Stainless steel (gold tone or silver tone)"
+      },
+      {
+        "question": "Can I request a custom fit?",
+        "answer": "Message us after ordering for free tailoring"
+      },
+      {
+        "question": "How does this piece fasten?",
+        "answer": "Closure: Clasp-free continuous loop"
+      },
+      {
+        "question": "Can I wear this dragonfly necklace at the front and back?",
+        "answer": "Yes. Slip the continuous 66 cm neck loop over your head and turn the Y-drop around. Wear the dragonfly down your back with an open-back dress or at the front as a long lariat. The drop chain is 15.5 cm before the charm."
+      }
+    ],
+    "dateAdded": "2026-12-29T22:45:26.038Z"
   }
 ]

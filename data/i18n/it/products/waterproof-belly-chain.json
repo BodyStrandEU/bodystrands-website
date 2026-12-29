@@ -1,0 +1,68 @@
+{
+  "locale": "it",
+  "name": "Catenina da vita resistente all’acqua",
+  "description": "Catenina da vita in acciaio inox dorato o argentato, resistente all’acqua e all’ossidazione, con tre misure regolabili.",
+  "fullDescription": "Una catenina da vita versatile, ideale con un bikini o un abito estivo. La catena base misura 71 cm (28 pollici); scegli una prolunga a maglie aperte piccola, media o grande per adattarla. Acciaio inox dorato o argentato, resistente all’acqua e all’ossidazione.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox (resistente all’acqua e all’ossidazione)"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "Catena base",
+      "value": "71 cm (28 pollici)"
+    },
+    {
+      "label": "Piccola",
+      "value": "71–81 cm (28–31,9 pollici)"
+    },
+    {
+      "label": "Media",
+      "value": "71–91 cm (28–35,8 pollici)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28–39,4 pollici)"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire con un panno morbido e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come scelgo la misura?",
+      "answer": "Misura la zona dove vuoi indossarla. Piccola: 71–81 cm; media: 71–91 cm; grande: 71–100 cm."
+    },
+    {
+      "question": "È resistente all’acqua?",
+      "answer": "Sì, è in acciaio inox resistente all’acqua e all’ossidazione."
+    }
+  ],
+  "metaTitle": "Catenina da vita resistente all’acqua | Bodystrands",
+  "metaDescription": "Catenina da vita in acciaio inox dorato o argentato, resistente all’acqua. Tre misure regolabili da 71 a 100 cm per bikini e look estivi.",
+  "altText": "Catenina da vita resistente all’acqua — Acciaio inox (resistente all’acqua e all’ossidazione); Dorato o argentato",
+  "primaryKeyword": "catenina da vita resistente all’acqua",
+  "secondaryKeywords": [
+    "Catenina da vita resistente all’acqua"
+  ],
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Piccola 71 cm (28\") - 81 cm (31.9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Media 71 cm (28\") - 91 cm (35.8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71 cm (28\") - 100 cm (39.4\")",
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "be22f0fac332d2aa"
+}

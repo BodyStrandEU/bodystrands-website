@@ -1,0 +1,71 @@
+{
+  "locale": "fr",
+  "name": "Chaîne d’épaule de mariée à trois rangs",
+  "description": "Bijou d’épaule délicat en acier inoxydable doré ou argenté, fixé directement à une bretelle de robe ou de soutien-gorge.",
+  "fullDescription": "Trois chaînes fines drapent délicatement le haut du bras. Fixez le bijou à votre bretelle de robe ou de soutien-gorge grâce au fermoir mousqueton ou à l’épingle de sûreté ornée de perles, au choix. Léger et souple, il vous accompagne de la cérémonie à la première danse. Fabriqué à la main en acier inoxydable résistant au ternissement, doré ou argenté.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable de qualité"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Finition dorée ou argentée"
+    },
+    {
+      "label": "Fixation",
+      "value": "Fermoir mousqueton ou épingle de sûreté ornée de perles"
+    },
+    {
+      "label": "Rang supérieur",
+      "value": "28,0 cm (11 po)"
+    },
+    {
+      "label": "Rang intermédiaire",
+      "value": "31,8 cm (12,5 po)"
+    },
+    {
+      "label": "Rang inférieur",
+      "value": "35,6 cm (14 po)"
+    },
+    {
+      "label": "Ajustement sur mesure",
+      "value": "Envoyez-nous vos mesures après la commande : ajustement gratuit."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux et ranger dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment fixer le bijou d’épaule ?",
+      "answer": "Sur une bretelle de robe ou de soutien-gorge, avec un mousqueton ou une épingle de sûreté perlée."
+    },
+    {
+      "question": "Puis-je demander une autre longueur ?",
+      "answer": "Oui, envoyez vos mesures après la commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Chaîne d’épaule de mariée à trois rangs | Bodystrands",
+  "metaDescription": "Bijou d’épaule de mariage en acier inoxydable, doré ou argenté. Trois rangs, deux types de fixation et ajustement sur mesure gratuit.",
+  "altText": "Chaîne d’épaule de mariée à trois rangs — Acier inoxydable de qualité; Finition dorée ou argentée",
+  "primaryKeyword": "chaîne d’épaule de mariée",
+  "secondaryKeywords": [
+    "Chaîne d’épaule de mariée à trois rangs"
+  ],
+  "groupLabels": {
+    "Attachment": "Fixation"
+  },
+  "optionLabels": {
+    "Lobster Clasp": "Fermoir mousqueton",
+    "Pearl Safety Pin": "Épingle de sûreté perlée",
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "2064504b6e11b7bf"
+}

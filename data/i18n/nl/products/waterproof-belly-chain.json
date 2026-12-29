@@ -1,0 +1,68 @@
+{
+  "locale": "nl",
+  "name": "Waterbestendige buikketting",
+  "description": "Een eenvoudige waterbestendige, aanslagbestendige buikketting van goud- of zilverkleurig roestvrij staal, in drie verstelbare maten.",
+  "fullDescription": "Een veelzijdige tailleketting, mooi bij een bikini of zomerjurk. De basisketting is 71 cm (28 inch); kies een kleine, middelgrote of grote verlenging met open schakels voor de juiste pasvorm. Van waterbestendig, aanslagbestendig roestvrij staal in goud- of zilverkleur.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal (waterbestendig en aanslagbestendig)"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Basisketting",
+      "value": "71 cm (28 inch)"
+    },
+    {
+      "label": "Klein",
+      "value": "71–81 cm (28–31,9 inch)"
+    },
+    {
+      "label": "Middel",
+      "value": "71–91 cm (28–35,8 inch)"
+    },
+    {
+      "label": "Groot",
+      "value": "71–100 cm (28–39,4 inch)"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Voorzichtig afnemen met een zachte doek en luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maat past mij?",
+      "answer": "Meet waar je de ketting wilt dragen. Klein: 71–81 cm, middel: 71–91 cm, groot: 71–100 cm."
+    },
+    {
+      "question": "Is de buikketting waterbestendig?",
+      "answer": "Ja, de ketting is van waterbestendig en aanslagbestendig roestvrij staal."
+    }
+  ],
+  "metaTitle": "Waterbestendige buikketting van RVS | Bodystrands",
+  "metaDescription": "Waterbestendige buikketting van goud- of zilverkleurig roestvrij staal. Drie verstelbare maten van 71 tot 100 cm voor bikini en zomer.",
+  "altText": "Waterbestendige buikketting — Roestvrij staal (waterbestendig en aanslagbestendig); Goud- of zilverkleurig",
+  "primaryKeyword": "waterbestendige buikketting",
+  "secondaryKeywords": [
+    "Waterbestendige buikketting"
+  ],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71 cm (28\") - 81 cm (31.9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Middel 71 cm (28\") - 91 cm (35.8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groot 71 cm (28\") - 100 cm (39.4\")",
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "be22f0fac332d2aa"
+}

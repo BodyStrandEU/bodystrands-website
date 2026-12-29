@@ -1,0 +1,71 @@
+{
+  "locale": "it",
+  "name": "Catenina da spalla da sposa a tre fili",
+  "description": "Gioiello da spalla delicato in acciaio inox dorato o argentato, da fissare direttamente alla spallina dell’abito o del reggiseno.",
+  "fullDescription": "Tre fili sottili scendono lungo la parte superiore del braccio. Fissa la catenina alla spallina dell’abito o del reggiseno con un moschettone oppure una spilla da balia con perle, a scelta. Leggera e flessibile, accompagna ogni movimento dalla cerimonia al primo ballo. Realizzata a mano in acciaio inox di qualità resistente all’ossidazione, dorato o argentato.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox di qualità"
+    },
+    {
+      "label": "Colori",
+      "value": "Finitura dorata o argentata"
+    },
+    {
+      "label": "Fissaggio",
+      "value": "Moschettone o spilla da balia con perle"
+    },
+    {
+      "label": "Filo superiore",
+      "value": "28,0 cm (11 pollici)"
+    },
+    {
+      "label": "Filo centrale",
+      "value": "31,8 cm (12,5 pollici)"
+    },
+    {
+      "label": "Filo inferiore",
+      "value": "35,6 cm (14 pollici)"
+    },
+    {
+      "label": "Misura personalizzata",
+      "value": "Inviaci le misure dopo l’ordine: adattamento gratuito."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si fissa la catenina alla spalla?",
+      "answer": "Alla spallina dell’abito o del reggiseno tramite moschettone o spilla da balia con perle."
+    },
+    {
+      "question": "Posso richiedere una misura diversa?",
+      "answer": "Sì, inviaci le misure dopo l’ordine: l’adattamento è gratuito."
+    }
+  ],
+  "metaTitle": "Catenina da spalla da sposa a tre fili | Bodystrands",
+  "metaDescription": "Gioiello da spalla da sposa in acciaio inox dorato o argentato, con tre fili, due tipi di fissaggio e adattamento su misura gratuito.",
+  "altText": "Catenina da spalla da sposa a tre fili — Acciaio inox di qualità; Finitura dorata o argentata",
+  "primaryKeyword": "catenina da spalla da sposa",
+  "secondaryKeywords": [
+    "Catenina da spalla da sposa a tre fili"
+  ],
+  "groupLabels": {
+    "Attachment": "Fissaggio"
+  },
+  "optionLabels": {
+    "Lobster Clasp": "Moschettone",
+    "Pearl Safety Pin": "Spilla da balia con perle",
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "2064504b6e11b7bf"
+}

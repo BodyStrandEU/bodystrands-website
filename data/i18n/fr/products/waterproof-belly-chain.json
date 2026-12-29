@@ -1,0 +1,68 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille résistante à l’eau",
+  "description": "Une chaîne de taille résistante à l’eau et au ternissement en acier inoxydable doré ou argenté, avec trois tailles réglables.",
+  "fullDescription": "Une chaîne de ventre polyvalente, aussi jolie sur un bikini qu’avec une robe d’été. La chaîne de base mesure 71 cm (28 po) et se complète d’une rallonge à maillons ouverts, petite, moyenne ou grande. Acier inoxydable doré ou argenté, résistant à l’eau et au ternissement.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable (résistant à l’eau et au ternissement)"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Chaîne de base",
+      "value": "71 cm (28 po)"
+    },
+    {
+      "label": "Petite",
+      "value": "71–81 cm (28–31,9 po)"
+    },
+    {
+      "label": "Moyenne",
+      "value": "71–91 cm (28–35,8 po)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28–39,4 po)"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux et ranger dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment choisir la taille ?",
+      "answer": "Mesurez là où vous porterez la chaîne. Petite : 71–81 cm, moyenne : 71–91 cm, grande : 71–100 cm."
+    },
+    {
+      "question": "La chaîne résiste-t-elle à l’eau ?",
+      "answer": "Oui, elle est en acier inoxydable résistant à l’eau et au ternissement."
+    }
+  ],
+  "metaTitle": "Chaîne de taille résistante à l’eau | Bodystrands",
+  "metaDescription": "Chaîne de taille en acier inoxydable doré ou argenté, résistante à l’eau. Trois tailles réglables de 71 à 100 cm pour vos tenues d’été.",
+  "altText": "Chaîne de taille résistante à l’eau — Acier inoxydable (résistant à l’eau et au ternissement); Doré ou argenté",
+  "primaryKeyword": "chaîne de taille résistante à l’eau",
+  "secondaryKeywords": [
+    "Chaîne de taille résistante à l’eau"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Petite 71 cm (28\") - 81 cm (31.9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Moyenne 71 cm (28\") - 91 cm (35.8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71 cm (28\") - 100 cm (39.4\")",
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "be22f0fac332d2aa"
+}

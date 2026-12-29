@@ -1,0 +1,71 @@
+{
+  "locale": "de",
+  "name": "Schulterkette mit drei Bögen",
+  "description": "Zarte Brautschmuck-Schulterkette aus Edelstahl in Gold- oder Silberton, die direkt an Kleid oder BH befestigt wird.",
+  "fullDescription": "Drei feine Kettenbögen schmücken den Oberarm. Befestige die Kette mit einem Karabinerverschluss oder einer Perlensicherheitsnadel direkt am Träger deines Kleides oder BHs. Leicht und beweglich, begleitet sie dich vom Ja-Wort bis zum ersten Tanz. Handgefertigt aus hochwertigem, anlaufbeständigem Edelstahl in Gold- oder Silberton.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Hochwertiger Edelstahl"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold- oder silberfarben"
+    },
+    {
+      "label": "Befestigung",
+      "value": "Karabinerverschluss oder Perlensicherheitsnadel"
+    },
+    {
+      "label": "Oberer Bogen",
+      "value": "28,0 cm (11 Zoll)"
+    },
+    {
+      "label": "Mittlerer Bogen",
+      "value": "31,8 cm (12,5 Zoll)"
+    },
+    {
+      "label": "Unterer Bogen",
+      "value": "35,6 cm (14 Zoll)"
+    },
+    {
+      "label": "Maßanfertigung",
+      "value": "Schreib uns nach der Bestellung; wir passen die Kette kostenlos deinen Maßen an."
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit einem weichen Tuch abwischen und luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wird die Schulterkette befestigt?",
+      "answer": "Am Kleid- oder BH-Träger, wahlweise mit Karabiner oder Perlensicherheitsnadel."
+    },
+    {
+      "question": "Kann ich die Länge anpassen lassen?",
+      "answer": "Ja. Sende uns nach der Bestellung deine Maße; wir passen sie kostenlos an."
+    }
+  ],
+  "metaTitle": "Braut-Schulterkette mit drei Bögen | Bodystrands",
+  "metaDescription": "Schulterkette zur Hochzeit aus Edelstahl mit drei Kettenbögen, gold- oder silberfarben. Zwei Befestigungen zur Wahl, kostenlose Anpassung.",
+  "altText": "Schulterkette mit drei Bögen — Hochwertiger Edelstahl; Gold- oder silberfarben",
+  "primaryKeyword": "Schulterkette zur Hochzeit",
+  "secondaryKeywords": [
+    "Schulterkette mit drei Bögen"
+  ],
+  "groupLabels": {
+    "Attachment": "Befestigung"
+  },
+  "optionLabels": {
+    "Lobster Clasp": "Karabinerverschluss",
+    "Pearl Safety Pin": "Perlensicherheitsnadel",
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "2064504b6e11b7bf"
+}

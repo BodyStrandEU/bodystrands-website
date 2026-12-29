@@ -1,0 +1,68 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura resistente al agua",
+  "description": "Cadena de cintura sencilla de acero inoxidable dorado o plateado, resistente al agua y al deslustre, con tres tallas ajustables.",
+  "fullDescription": "Una cadena de cintura versátil que queda igual de bien con un bikini que con un vestido de verano. La base mide 71 cm (28 pulgadas) y puedes elegir una extensión de eslabones abiertos pequeña, mediana o grande. Acero inoxidable dorado o plateado, resistente al agua y al deslustre.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Cadena base",
+      "value": "71 cm (28 pulgadas)"
+    },
+    {
+      "label": "Pequeña",
+      "value": "71–81 cm (28–31,9 pulgadas)"
+    },
+    {
+      "label": "Mediana",
+      "value": "71–91 cm (28–35,8 pulgadas)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28–39,4 pulgadas)"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar con un paño suave y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Mide la zona en la que quieras llevarla. Pequeña: 71–81 cm; mediana: 71–91 cm; grande: 71–100 cm."
+    },
+    {
+      "question": "¿Es resistente al agua?",
+      "answer": "Sí, está hecha de acero inoxidable resistente al agua y al deslustre."
+    }
+  ],
+  "metaTitle": "Cadena de cintura resistente al agua | Bodystrands",
+  "metaDescription": "Cadena de cintura de acero inoxidable dorado o plateado, resistente al agua. Tres tallas ajustables de 71 a 100 cm para bikini y verano.",
+  "altText": "Cadena de cintura resistente al agua — Acero inoxidable (resistente al agua y al deslustre); Dorado o plateado",
+  "primaryKeyword": "cadena de cintura resistente al agua",
+  "secondaryKeywords": [
+    "Cadena de cintura resistente al agua"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequeña 71 cm (28\") - 81 cm (31.9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mediana 71 cm (28\") - 91 cm (35.8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71 cm (28\") - 100 cm (39.4\")",
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "be22f0fac332d2aa"
+}

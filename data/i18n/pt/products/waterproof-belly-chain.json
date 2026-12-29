@@ -1,0 +1,68 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura resistente à água",
+  "description": "Corrente de cintura simples em aço inoxidável dourado ou prateado, resistente à água e à oxidação, com três tamanhos ajustáveis.",
+  "fullDescription": "Uma corrente de cintura versátil, perfeita com um biquíni ou vestido de verão. A corrente base mede 71 cm (28 polegadas); escolhe uma extensão pequena, média ou grande de elos abertos para ajustar o comprimento. Em aço inoxidável dourado ou prateado, resistente à água e à oxidação.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável (resistente à água e à oxidação)"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Corrente base",
+      "value": "71 cm (28 polegadas)"
+    },
+    {
+      "label": "Pequena",
+      "value": "71–81 cm (28–31,9 polegadas)"
+    },
+    {
+      "label": "Média",
+      "value": "71–91 cm (28–35,8 polegadas)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28–39,4 polegadas)"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio e guardar num recipiente hermético."
+    },
+    {
+      "label": "Expedição",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como escolho o tamanho?",
+      "answer": "Mede a zona onde queres usar a corrente. Pequena: 71–81 cm; média: 71–91 cm; grande: 71–100 cm."
+    },
+    {
+      "question": "A corrente é resistente à água?",
+      "answer": "Sim, é feita de aço inoxidável resistente à água e à oxidação."
+    }
+  ],
+  "metaTitle": "Corrente de cintura resistente à água | Bodystrands",
+  "metaDescription": "Corrente de cintura em aço inoxidável dourado ou prateado, resistente à água. Três tamanhos ajustáveis de 71 a 100 cm para biquíni e verão.",
+  "altText": "Corrente de cintura resistente à água — Aço inoxidável (resistente à água e à oxidação); Dourado ou prateado",
+  "primaryKeyword": "corrente de cintura resistente à água",
+  "secondaryKeywords": [
+    "Corrente de cintura resistente à água"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequena 71 cm (28\") - 81 cm (31.9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Média 71 cm (28\") - 91 cm (35.8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71 cm (28\") - 100 cm (39.4\")",
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "be22f0fac332d2aa"
+}

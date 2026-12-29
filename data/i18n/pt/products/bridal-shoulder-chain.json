@@ -1,0 +1,71 @@
+{
+  "locale": "pt",
+  "name": "Corrente de ombro de noiva com três fios",
+  "description": "Joia de ombro delicada em aço inoxidável dourado ou prateado, fixada diretamente à alça do vestido ou do soutien.",
+  "fullDescription": "Três fios finos caem suavemente sobre a parte superior do braço. Prende a joia à alça do vestido ou do soutien com um fecho de mosquetão ou um alfinete de dama com pérolas, à escolha. Leve e flexível, acompanha os teus movimentos da cerimónia à primeira dança. Feita à mão em aço inoxidável de qualidade resistente à oxidação, dourado ou prateado.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável de qualidade"
+    },
+    {
+      "label": "Cores",
+      "value": "Acabamento dourado ou prateado"
+    },
+    {
+      "label": "Fixação",
+      "value": "Fecho de mosquetão ou alfinete de dama com pérolas"
+    },
+    {
+      "label": "Fio superior",
+      "value": "28,0 cm (11 polegadas)"
+    },
+    {
+      "label": "Fio intermédio",
+      "value": "31,8 cm (12,5 polegadas)"
+    },
+    {
+      "label": "Fio inferior",
+      "value": "35,6 cm (14 polegadas)"
+    },
+    {
+      "label": "Ajuste personalizado",
+      "value": "Envia-nos as medidas após a encomenda; ajustamos a corrente sem custo adicional."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio e guardar num recipiente hermético."
+    },
+    {
+      "label": "Expedição",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como se fixa a corrente de ombro?",
+      "answer": "À alça do vestido ou do soutien, com mosquetão ou alfinete de dama com pérolas."
+    },
+    {
+      "question": "Posso pedir outra medida?",
+      "answer": "Sim, envia-nos as tuas medidas após a encomenda; o ajuste é gratuito."
+    }
+  ],
+  "metaTitle": "Corrente de ombro de noiva com três fios | Bodystrands",
+  "metaDescription": "Joia de ombro para casamento em aço inoxidável dourado ou prateado. Três fios, duas formas de fixação e ajuste personalizado gratuito.",
+  "altText": "Corrente de ombro de noiva com três fios — Aço inoxidável de qualidade; Acabamento dourado ou prateado",
+  "primaryKeyword": "corrente de ombro de noiva",
+  "secondaryKeywords": [
+    "Corrente de ombro de noiva com três fios"
+  ],
+  "groupLabels": {
+    "Attachment": "Fixação"
+  },
+  "optionLabels": {
+    "Lobster Clasp": "Fecho de mosquetão",
+    "Pearl Safety Pin": "Alfinete de dama com pérolas",
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "2064504b6e11b7bf"
+}

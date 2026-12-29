@@ -1,0 +1,71 @@
+{
+  "locale": "nl",
+  "name": "Bruids schouderketting met drie strengen",
+  "description": "Subtiel schoudersieraad van goud- of zilverkleurig roestvrij staal, rechtstreeks te bevestigen aan een jurk- of bh-bandje.",
+  "fullDescription": "Drie fijne kettingen vallen soepel over je bovenarm. Bevestig het sieraad aan het bandje van je jurk of bh met een karabijnsluiting of veiligheidsspeld met parels, naar keuze. Licht en flexibel, van de ceremonie tot de eerste dans. Handgemaakt van hoogwaardig, aanslagbestendig roestvrij staal in goud- of zilverkleur.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Hoogwaardig roestvrij staal"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Bevestiging",
+      "value": "Karabijnsluiting of veiligheidsspeld met parels"
+    },
+    {
+      "label": "Bovenste streng",
+      "value": "28,0 cm (11 inch)"
+    },
+    {
+      "label": "Middelste streng",
+      "value": "31,8 cm (12,5 inch)"
+    },
+    {
+      "label": "Onderste streng",
+      "value": "35,6 cm (14 inch)"
+    },
+    {
+      "label": "Maatwerk",
+      "value": "Stuur ons na je bestelling je maten; we passen de ketting kosteloos aan."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Voorzichtig afnemen met een zachte doek en luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe bevestig ik de schouderketting?",
+      "answer": "Aan het bandje van je jurk of bh, met een karabijnsluiting of veiligheidsspeld met parels."
+    },
+    {
+      "question": "Kan ik een andere maat aanvragen?",
+      "answer": "Ja, stuur na je bestelling je maten; we passen de ketting kosteloos aan."
+    }
+  ],
+  "metaTitle": "Bruids schouderketting met drie strengen | Bodystrands",
+  "metaDescription": "Schoudersieraad voor je bruiloft van goud- of zilverkleurig roestvrij staal. Drie strengen, twee bevestigingen en gratis maatwerk.",
+  "altText": "Bruids schouderketting met drie strengen — Hoogwaardig roestvrij staal; Goud- of zilverkleurig",
+  "primaryKeyword": "bruids schouderketting",
+  "secondaryKeywords": [
+    "Bruids schouderketting met drie strengen"
+  ],
+  "groupLabels": {
+    "Attachment": "Bevestiging"
+  },
+  "optionLabels": {
+    "Lobster Clasp": "Karabijnsluiting",
+    "Pearl Safety Pin": "Veiligheidsspeld met parels",
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "2064504b6e11b7bf"
+}

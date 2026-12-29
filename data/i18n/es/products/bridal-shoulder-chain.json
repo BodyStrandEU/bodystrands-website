@@ -1,0 +1,71 @@
+{
+  "locale": "es",
+  "name": "Cadena de hombro de novia de tres vueltas",
+  "description": "Joya de hombro delicada de acero inoxidable dorado o plateado, que se sujeta directamente al tirante del vestido o sujetador.",
+  "fullDescription": "Tres cadenas finas caen suavemente sobre la parte superior del brazo. Sujétalas al tirante del vestido o del sujetador con un cierre de mosquetón o un imperdible con perlas, a elegir. Ligera y flexible, acompaña cada movimiento desde la ceremonia hasta el primer baile. Hecha a mano en acero inoxidable de calidad resistente al deslustre, dorado o plateado.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable de calidad"
+    },
+    {
+      "label": "Colores",
+      "value": "Acabado dorado o plateado"
+    },
+    {
+      "label": "Sujeción",
+      "value": "Mosquetón o imperdible con perlas"
+    },
+    {
+      "label": "Caída superior",
+      "value": "28,0 cm (11 pulgadas)"
+    },
+    {
+      "label": "Caída central",
+      "value": "31,8 cm (12,5 pulgadas)"
+    },
+    {
+      "label": "Caída inferior",
+      "value": "35,6 cm (14 pulgadas)"
+    },
+    {
+      "label": "Ajuste personalizado",
+      "value": "Envíanos tus medidas después del pedido; ajustamos la cadena sin coste adicional."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo se coloca la cadena de hombro?",
+      "answer": "Se sujeta al tirante del vestido o del sujetador con mosquetón o imperdible con perlas."
+    },
+    {
+      "question": "¿Se puede ajustar a mis medidas?",
+      "answer": "Sí. Envíanos tus medidas después del pedido; el ajuste no tiene coste adicional."
+    }
+  ],
+  "metaTitle": "Cadena de hombro para novia de tres vueltas | Bodystrands",
+  "metaDescription": "Joya de hombro para boda en acero inoxidable dorado o plateado. Tres caídas, dos tipos de sujeción y ajuste personalizado gratuito.",
+  "altText": "Cadena de hombro de novia de tres vueltas — Acero inoxidable de calidad; Acabado dorado o plateado",
+  "primaryKeyword": "cadena de hombro para novia",
+  "secondaryKeywords": [
+    "Cadena de hombro de novia de tres vueltas"
+  ],
+  "groupLabels": {
+    "Attachment": "Sujeción"
+  },
+  "optionLabels": {
+    "Lobster Clasp": "Mosquetón",
+    "Pearl Safety Pin": "Imperdible con perlas",
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "2064504b6e11b7bf"
+}

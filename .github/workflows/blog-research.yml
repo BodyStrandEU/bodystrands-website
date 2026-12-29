@@ -1,9 +1,14 @@
-name: Blog Keyword Research (weekly)
+name: Keyword research paid manual fallback (owner approval required)
 
 on:
-  schedule:
-    - cron: "0 5 * * 1"  # Mondays only (weekly, user decision Nov 17, 2026), 6am Portugal — before the 7am blog run
+  # The Dot now handles the weekly research with no paid Anthropic API calls.
+  # This legacy fallback can only run after explicit owner approval for that run.
   workflow_dispatch:
+    inputs:
+      confirm_paid_fallback:
+        description: "Gio explicitly approved this one paid Anthropic research fallback"
+        type: boolean
+        default: false
 
 concurrency:
   group: blog-generator
@@ -11,6 +16,7 @@ concurrency:
 
 jobs:
   research:
+    if: ${{ inputs.confirm_paid_fallback == true }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -36,6 +42,7 @@ jobs:
       - name: Research trending search queries
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CONFIRM_PAID_RESEARCH: "true"
         run: node scripts/research-blog-keywords.mjs
 
       # Owner gets every run's trends and product gaps by email (user request, Oct 8, 2026).

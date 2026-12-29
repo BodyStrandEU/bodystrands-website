@@ -157,6 +157,12 @@ ${findings}`,
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
 
 async function main() {
+  // Retained only as an explicitly approved manual paid fallback. Protect direct
+  // CLI invocation as well as the disabled schedule: no API work on default runs.
+  if (process.env.CONFIRM_PAID_RESEARCH !== "true") {
+    console.log("Paid research is disabled by default; Dot handles the weekly research. Explicit owner approval is required for a manual fallback.");
+    return;
+  }
   if (!process.env.ANTHROPIC_API_KEY) {
     console.log("ANTHROPIC_API_KEY not set — skipping keyword research.");
     return;

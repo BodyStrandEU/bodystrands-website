@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { CARRIERS, type CarrierId } from "@/lib/tracking";
+import { CARRIERS, isValidTrackingNumber, normalizeTrackingNumber, resolveTrackingCarrier } from "@/lib/tracking";
 
 type Order = {
   id: string;
@@ -21,10 +21,6 @@ type Order = {
   reviewRequestedAt: string | null;
   refundedAmount: number;
 };
-
-// Most orders ship via DHL Germany right now, so default new entries to that
-// instead of leaving 17track to guess the carrier (it's guessed wrong before).
-const DEFAULT_CARRIER: CarrierId = "dhl-de";
 
 const COUNTRY_FLAG: Record<string, string> = {
   FR:"🇫🇷",GB:"🇬🇧",DE:"🇩🇪",IT:"🇮🇹",ES:"🇪🇸",NL:"🇳🇱",PT:"🇵🇹",BE:"🇧🇪",PL:"🇵🇱",SE:"🇸🇪",
@@ -70,9 +66,9 @@ export default function OrdersPage() {
   }
 
   async function sendTracking(orderId: string, existingNumber: string | null, existingCarrier: string | null) {
-    const num = (tracking[orderId] ?? existingNumber ?? "").trim();
-    const car = carrier[orderId] ?? existingCarrier ?? DEFAULT_CARRIER;
-    if (!num) return;
+    const num = normalizeTrackingNumber(tracking[orderId] ?? existingNumber ?? "");
+    const car = resolveTrackingCarrier(carrier[orderId] ?? existingCarrier, num);
+    if (!isValidTrackingNumber(num)) { setError(p => ({ ...p, [orderId]: "Enter a valid tracking number." })); return; }
     setSending(p => ({ ...p, [orderId]: true }));
     setError(p => ({ ...p, [orderId]: "" }));
     try {
@@ -86,6 +82,7 @@ export default function OrdersPage() {
         setError(p => ({ ...p, [orderId]: d.error ?? "Failed" }));
       } else {
         setSent(p => ({ ...p, [orderId]: true }));
+        setTracking(p => ({ ...p, [orderId]: num }));
         setOrders(prev => prev.map(o => o.id === orderId ? { ...o, trackingNumber: num, trackingSentAt: new Date().toISOString(), trackingCarrier: car } : o));
       }
     } catch {
@@ -185,7 +182,7 @@ export default function OrdersPage() {
               const flag = order.address ? (COUNTRY_FLAG[order.address.country] ?? "🌍") : "—";
               const shipped = !!(order.trackingNumber || sent[order.id]);
               const currentTracking = tracking[order.id] ?? order.trackingNumber ?? "";
-              const currentCarrier = carrier[order.id] ?? order.trackingCarrier ?? DEFAULT_CARRIER;
+              const currentCarrier = resolveTrackingCarrier(carrier[order.id] ?? order.trackingCarrier, currentTracking);
               const refundLeft = Math.round((order.amount - order.refundedAmount) * 100) / 100;
               const fullyRefunded = refundLeft <= 0;
 
@@ -216,7 +213,7 @@ export default function OrdersPage() {
                             color: shipped ? "#A0622A" : "var(--admin-muted)",
                           }}
                         >
-                          {shipped ? "Shipped" : "Pending"}
+                          {shipped ? "Tracking ready" : "Pending"}
                         </span>
                       </div>
 
@@ -234,7 +231,7 @@ export default function OrdersPage() {
                         <div style={{ background: "#FBF2EC", border: "1px solid #E8B4A8", padding: "0.5rem 0.75rem", marginBottom: "0.5rem" }}>
                           <p style={{ fontSize: "0.65rem", fontWeight: 700, color: "#A0622A", marginBottom: order.giftNote ? "0.2rem" : 0 }}>🎁 Gift wrap requested</p>
                           {order.giftNote && (
-                            <p style={{ fontSize: "0.65rem", color: "var(--admin-text)", whiteSpace: "pre-wrap" }}>"{order.giftNote}"</p>
+                            <p style={{ fontSize: "0.65rem", color: "var(--admin-text)", whiteSpace: "pre-wrap" }}>&quot;{order.giftNote}&quot;</p>
                           )}
                         </div>
                       )}
@@ -286,7 +283,7 @@ export default function OrdersPage() {
                       </select>
                       <button
                         onClick={() => sendTracking(order.id, order.trackingNumber, order.trackingCarrier)}
-                        disabled={sending[order.id] || !currentTracking.trim()}
+                        disabled={sending[order.id] || !isValidTrackingNumber(currentTracking)}
                         className="w-full py-2 transition-colors disabled:opacity-40"
                         style={{
                           background: "#A0622A",
@@ -295,13 +292,13 @@ export default function OrdersPage() {
                           letterSpacing: "0.22em",
                           textTransform: "uppercase",
                           border: "none",
-                          cursor: sending[order.id] || !currentTracking.trim() ? "default" : "pointer",
+                          cursor: sending[order.id] || !isValidTrackingNumber(currentTracking) ? "default" : "pointer",
                         }}
                       >
                         {sending[order.id] ? "Sending…" : shipped ? "Resend Tracking Email" : "Send Tracking Email"}
                       </button>
                       {sent[order.id] && (
-                        <p style={{ fontSize: "0.6rem", color: "#A0622A", letterSpacing: "0.02em" }}>✓ Tracking email sent</p>
+                        <p style={{ fontSize: "0.6rem", color: "#A0622A", letterSpacing: "0.02em" }}>✓ Tracking email accepted by email provider</p>
                       )}
                       {error[order.id] && (
                         <p style={{ fontSize: "0.6rem", color: "#f87171", letterSpacing: "0.02em" }}>{error[order.id]}</p>

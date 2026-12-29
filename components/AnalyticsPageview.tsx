@@ -12,7 +12,8 @@ export default function AnalyticsPageview() {
       gtag("event", "page_view", {
         page_path: pathname,
         page_title: document.title,
-        page_location: window.location.href,
+        // Do not include recipient parcel identifiers in analytics.
+        page_location: pathname === "/track" ? `${window.location.origin}/track` : window.location.href,
       });
     }
   }, [pathname]);

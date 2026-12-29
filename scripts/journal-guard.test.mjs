@@ -1,0 +1,18 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {cadence,prepareJournal} from "./prepare-journal-post.mjs";
+const posts=[{slug:"existing",title:"Existing",topic:"old topic",date:"2026-12-28",content:["unchanged legacy block"]}];
+const products=[{id:"actual",name:"Actual",category:"Belly Chains",price:25,images:["/images/actual.webp"]},{id:"inactive",active:false}];
+const redirects=[{source:"/blog/retired"}];
+const today="2027-01-04";
+const draft={date:today,slug:"new-guide",title:"New guide to jewellery",topic:"new topic",excerpt:"A useful guide",category:"Style Guide",tags:["jewellery","fit"],featuredProductIds:["actual"],content:[{type:"heading",text:"Section one"},{type:"paragraph",text:"<a href=\"/shop/actual\">Actual</a> "+ "synthetic fixture words ".repeat(80)},{type:"heading",text:"Section two"},{type:"paragraph",text:"synthetic fixture words ".repeat(50)}],faq:[{question:"One?",answer:"Answer one."},{question:"Two?",answer:"Answer two."}]};
+const input=(patch={})=>({posts,products,redirects,draft:{...draft,...patch},today});
+test("UTC calendar dates permit exactly seven days",()=>{assert.equal(cadence(posts,"2027-01-03").eligible,false);assert.equal(cadence(posts,today).eligible,true)});
+test("append retains every old record and derives current product fields",()=>{const r=prepareJournal(input());assert.deepEqual(r.slice(1),posts);assert.equal(r[0].featuredProducts[0].url,"/shop/actual");assert.equal(r[0].researchModel,"dot");assert.equal(posts.length,1)});
+test("reject reused or redirected slug",()=>{for(const slug of ["existing","retired"])assert.throws(()=>prepareJournal(input({slug})),/Slug/)});
+test("reject competing exact normalized topic",()=>assert.throws(()=>prepareJournal(input({topic:"OLD—TOPIC!"})),/Duplicate/));
+test("reject bad title and invalid date",()=>{assert.throws(()=>prepareJournal(input({title:"x".repeat(75)})),/title/);assert.throws(()=>prepareJournal(input({date:"2027-01-05"})),/date/)});
+test("reject inactive product and unsafe HTML",()=>{assert.throws(()=>prepareJournal(input({featuredProductIds:["inactive"]})),/active/);const content=[...draft.content,{type:"paragraph",text:"<img src=x onerror=alert(1)>"}];assert.throws(()=>prepareJournal(input({content})),/markup/)});
+test("reject broken internal links",()=>{const content=[...draft.content,{type:"paragraph",text:'<a href="/shop/missing">Missing</a>'}];assert.throws(()=>prepareJournal(input({content})),/inactive product/)});
+test("reject unlinked featured product",()=>{const content=draft.content.map(b=>({...b,text:b.text.replace('<a href="/shop/actual">Actual</a>',"Actual")}));assert.throws(()=>prepareJournal(input({content})),/explicit relevant link/)});
+test("reject bad HTML in FAQ and duplicate tags",()=>{assert.throws(()=>prepareJournal(input({faq:[{question:"Test?",answer:"<script>bad</script>"},{question:"Next?",answer:"Answer"}]})),/markup/);assert.throws(()=>prepareJournal(input({tags:["Fit","fit"]})),/tags/)});

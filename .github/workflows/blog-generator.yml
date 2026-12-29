@@ -1,15 +1,12 @@
-name: Blog Post Generator (Mon/Wed/Fri)
+name: Journal paid manual fallback (owner approval required)
 
 on:
-  # 3 posts a week, Mon/Wed/Fri (user decision Nov 17, 2026: daily showed no extra clicks,
-  # 152 of 170 blog pages had none, and daily volume risks looking like scaled content).
-  # The script still caps at 1 post per UTC day.
-  schedule:
-    - cron: "0 7 * * 1,3,5"    # 8am Portugal
+  # No schedule. Dot now publishes one researched article per week.
+  # Legacy callers cannot trigger an API charge without explicit confirmation.
   workflow_dispatch:
     inputs:
-      force:
-        description: "Write a post now, even if one went out in the last 2 days"
+      confirm_paid_fallback:
+        description: "Gio explicitly approved this one paid Anthropic fallback"
         type: boolean
         default: false
 
@@ -19,6 +16,7 @@ concurrency:
 
 jobs:
   generate:
+    if: ${{ inputs.confirm_paid_fallback == true }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -43,13 +41,15 @@ jobs:
           node-version: "20"
           cache: "npm"
 
+      - name: Check weekly publication cadence
+        id: cadence
+        run: node --input-type=module -e 'import {cadence} from "./scripts/prepare-journal-post.mjs"; import {readFileSync} from "node:fs"; const c=cadence(JSON.parse(readFileSync("data/blog-posts.json","utf8")),new Date().toISOString().slice(0,10)); if (!c.eligible) {console.error("Next eligible UTC date:",c.next);process.exit(1)}'
       - name: Install dependencies
         run: npm ci
 
       - name: Generate blog post
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          FORCE: ${{ inputs.force && '1' || '0' }}
         run: node scripts/generate-blog-post.mjs
 
       - name: Commit and push

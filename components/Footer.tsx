@@ -104,7 +104,7 @@ export default function Footer() {
             <span className="w-full md:w-auto text-center text-[0.5rem] tracking-[0.15em] uppercase text-[#E8B4A8]/40 whitespace-nowrap">
               <T k="ftSecure" />
             </span>
-            {["VISA", "MASTERCARD", "AMEX", "APPLE PAY", "GOOGLE PAY"].map((brand) => (
+            {["VISA", "MASTERCARD", "AMEX", "APPLE PAY", "GOOGLE PAY", "PAYPAL"].map((brand) => (
               <span
                 key={brand}
                 className="text-[0.45rem] tracking-[0.08em] font-light border border-[#E8B4A8]/20 text-[#E8B4A8]/35 px-1.5 py-0.5 rounded-sm whitespace-nowrap"

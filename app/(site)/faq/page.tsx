@@ -92,7 +92,7 @@ const FAQ_GROUPS: FaqGroup[] = [
     items: [
       {
         question: "What payment methods do you accept?",
-        answer: "We accept all major cards (Visa, Mastercard, Amex), Apple Pay, and Google Pay through our secure Stripe checkout.",
+        answer: "We accept all major cards (Visa, Mastercard, Amex), Apple Pay, and Google Pay through our secure Stripe checkout. PayPal is also available for eligible currencies and locations.",
       },
       {
         question: "Do prices show in my local currency?",

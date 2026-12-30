@@ -14929,5 +14929,109 @@
     ],
     "dateAdded": "2026-12-29T22:45:26.038Z",
     "fastShipNA": true
+  },
+  {
+    "id": "dragonfly-lariat-necklace",
+    "name": "Dragonfly Y Lariat Necklace",
+    "price": 40,
+    "currency": "EUR",
+    "category": "Necklaces",
+    "description": "Adjustable dragonfly Y lariat necklace in gold or silver stainless steel. A fine mirror-link chain, choker fit and long pendant drop for plunging necklines.",
+    "fullDescription": "A delicate dragonfly lariat necklace designed to sit close to the neck with a long Y-shaped drop. The fine mirror-link chain catches the light with each movement, while the detailed dragonfly pendant drapes down the front of your chest. Style it with a plunging neckline, open blouse, V-neck dress or your favorite evening look.\n\nHand-assembled in your choice of gold or silver tone stainless steel with an adjustable lobster clasp closure. The necklace is 38 cm (15 in) with a 5 cm (2 in) extender, adjustable up to 43 cm. The Y drop chain is 20 cm (7.9 in), excluding the 50 × 35 mm dragonfly charm.\n\nNeed a different length? Send us your preferred neck and drop measurements after ordering and we will tailor it at no extra cost. Made to order and dispatched within 1–2 business days.\n\nCare: Wipe gently with a soft cloth after each wear. Some images are AI-assisted styling mockups; each piece is hand-assembled by us using the pictured chain and charm.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel (gold tone or silver tone)"
+      },
+      {
+        "label": "Chain",
+        "value": "2 mm mirror-link chain"
+      },
+      {
+        "label": "Necklace length",
+        "value": "38 cm (15 in) + 5 cm (2 in) extender; adjustable 38–43 cm"
+      },
+      {
+        "label": "Drop chain",
+        "value": "20 cm (7.9 in), excluding charm"
+      },
+      {
+        "label": "Dragonfly charm",
+        "value": "50 mm wide × 35 mm high"
+      },
+      {
+        "label": "Closure",
+        "value": "Lobster clasp with adjustable extender"
+      },
+      {
+        "label": "Style",
+        "value": "Front-only Y-drop lariat necklace"
+      },
+      {
+        "label": "Custom fit",
+        "value": "Free tailoring; send your preferred neck and drop measurements"
+      },
+      {
+        "label": "Shipping",
+        "value": "Made to order; dispatched within 1–2 business days"
+      }
+    ],
+    "images": [
+      "/images/products/dragonfly-lariat-01-gold-brown.jpg"
+    ],
+    "gallery": [
+      "/images/products/dragonfly-lariat-01-gold-brown.jpg",
+      "/images/products/dragonfly-lariat-02-silver.jpg",
+      "/images/products/dragonfly-lariat-03-flatlay.jpg",
+      "/images/products/dragonfly-lariat-04-size-guide.jpg",
+      "/images/products/dragonfly-lariat-05-pendant.jpg",
+      "/images/products/dragonfly-lariat-06-chain.jpg",
+      "/images/products/dragonfly-lariat-07-tailoring.jpg",
+      "/images/products/dragonfly-lariat-08-gift.jpg",
+      "/images/products/dragonfly-lariat-09-packaging.jpg",
+      "/images/products/dragonfly-lariat-10-brand.jpg",
+      "/images/products/dragonfly-lariat-11-real-chain.jpg"
+    ],
+    "variantHeroes": {
+      "Gold Tone": "/images/products/dragonfly-lariat-01-gold-brown.jpg",
+      "Silver Tone": "/images/products/dragonfly-lariat-02-silver.jpg"
+    },
+    "variants": [
+      "Gold Tone",
+      "Silver Tone"
+    ],
+    "video": "/images/products/dragonfly-lariat-product-video.mp4",
+    "featured": false,
+    "active": true,
+    "fastShipNA": true,
+    "tailoredFitAvailable": true,
+    "infographicImages": [
+      "/images/products/dragonfly-lariat-04-size-guide.jpg",
+      "/images/products/dragonfly-lariat-07-tailoring.jpg",
+      "/images/products/dragonfly-lariat-08-gift.jpg",
+      "/images/products/dragonfly-lariat-09-packaging.jpg",
+      "/images/products/dragonfly-lariat-10-brand.jpg"
+    ],
+    "sizeGuideImage": "/images/products/dragonfly-lariat-04-size-guide.jpg",
+    "altText": "Adjustable stainless steel dragonfly Y lariat necklace with fine mirror-link chain, 20 cm drop and gold or silver finish",
+    "faq": [
+      {
+        "question": "What is the Dragonfly Y Lariat Necklace made of?",
+        "answer": "Stainless steel in gold or silver tone, with a fine 2 mm mirror-link chain."
+      },
+      {
+        "question": "How long is the necklace and drop?",
+        "answer": "The neckline adjusts from 38 to 43 cm with a 5 cm extender. The drop chain measures 20 cm from the Y junction, excluding the 50 × 35 mm dragonfly charm."
+      },
+      {
+        "question": "How does the lariat fasten?",
+        "answer": "It fastens with a lobster clasp at the back of the neck. This design is made to be worn at the front."
+      },
+      {
+        "question": "Can I order a custom fit?",
+        "answer": "Yes. Send us your preferred neck and drop measurements when ordering or afterwards, and we will tailor it free of charge."
+      }
+    ],
+    "dateAdded": "2026-12-30T20:22:15.537345Z"
   }
 ]

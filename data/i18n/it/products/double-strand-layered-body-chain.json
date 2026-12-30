@@ -1,0 +1,71 @@
+{
+  "locale": "it",
+  "name": "Catena corpo doppia a strati",
+  "description": "Indossa questa delicata catena corpo sopra un bikini in spiaggia o sopra un top o un vestito durante tutto l’anno. La realizzo a mano con un doppio girocollo da cui scendono due catene verticali fino a una catena di vita a strati: collana e gioiello da vita in un unico pezzo, con profondità.",
+  "fullDescription": "Acciaio inox dorato o argentato resistente all’acqua e all’ossidazione, da indossare in acqua o per uscire.\n\nGuida alle taglie\nCollo: base fissa, 38 cm + prolunga da 8 cm\nVita: base fissa + prolunga; taglia in base alla lunghezza della prolunga:\nS – +10 cm\nM – +14 cm\nL – +18 cm\nXL – +23 cm\n\nVestibilità: il girocollo si adatta alla maggior parte dei colli. Misura la vita dove vuoi indossare la catena e scegli la taglia più vicina; la prolunga permette di regolarla.\n\nSu misura: scrivimi dopo l’ordine se desideri una misura specifica; la adatterò gratuitamente.\n\nCura: pulisci delicatamente con un panno morbido dopo ogni utilizzo. Conserva in un contenitore ermetico.\n\nSpedizione: entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, perciò possono esserci lievi variazioni.",
+  "metaTitle": "Catena corpo doppia a strati | Bodystrands",
+  "metaDescription": "Catena corpo in acciaio inox dorato o argentato resistente all’acqua, doppio girocollo, due catene verticali e catena da vita a strati.",
+  "altText": "Catena corpo dorata in acciaio inox con doppio girocollo e catena di vita a strati, gioiello resistente all’acqua per spiaggia e festival",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox dorato o argentato resistente all’acqua e all’ossidazione; maglia specchiata da 2,2 mm"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato, argentato"
+    },
+    {
+      "label": "Strati",
+      "value": "Doppio girocollo, due catene verticali, catena di vita a strati"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Moschettone e prolunga sia al collo che alla vita"
+    },
+    {
+      "label": "Resistente ad acqua e sudore",
+      "value": "Sì, adatta ad acqua, sole e uso quotidiano"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido dopo ogni utilizzo. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedita entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si indossa questa catena corpo?",
+      "answer": "Il doppio girocollo scende in due catene verticali fino alla catena di vita a strati. Da indossare sopra bikini, top o vestito."
+    },
+    {
+      "question": "Come scelgo la taglia?",
+      "answer": "Il collo misura 38 cm + 8 cm di prolunga. Misura la vita nel punto desiderato e scegli S, M, L o XL con prolunga da 10, 14, 18 o 23 cm. Adattamento gratuito su richiesta."
+    },
+    {
+      "question": "Posso indossarla in acqua?",
+      "answer": "Sì, l’acciaio inox è resistente all’acqua, al sudore e all’ossidazione."
+    }
+  ],
+  "primaryKeyword": "catena corpo doppia",
+  "secondaryKeywords": [
+    "catena vita girocollo",
+    "body chain bikini"
+  ],
+  "groupLabels": {
+    "Finish": "Finitura",
+    "Waist Size": "Taglia vita"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato",
+    "S — +10cm extension": "S — +10 cm prolunga",
+    "M — +14cm extension": "M — +14 cm prolunga",
+    "L — +18cm extension": "L — +18 cm prolunga",
+    "XL — +23cm extension": "XL — +23 cm prolunga"
+  },
+  "sourceHash": "43e0e6213e23b41a"
+}

@@ -1,0 +1,71 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps double rang",
+  "description": "Portez cette délicate chaîne de corps sur un bikini à la plage ou par-dessus un haut ou une robe toute l’année. Je l’assemble à la main : un ras-de-cou double se prolonge par deux chaînes verticales puis une chaîne de taille superposée. Un collier et un bijou de taille en une seule pièce, avec du relief.",
+  "fullDescription": "En acier inoxydable doré ou argenté, résistant à l’eau et au ternissement : à porter pour nager ou sortir.\n\nGuide des tailles\nCou : base fixe de 38 cm + rallonge de 8 cm\nTaille : base fixe + rallonge, selon la longueur de rallonge :\nS – +10 cm\nM – +14 cm\nL – +18 cm\nXL – +23 cm\n\nConseil de taille : le collier convient à la plupart des tours de cou. Mesurez le tour de taille à l’endroit où vous souhaitez porter la chaîne et choisissez la taille la plus proche ; la rallonge permet d’ajuster la coupe.\n\nSur mesure : écrivez-moi après la commande si vous souhaitez une mesure précise ; je l’adapterai gratuitement.\n\nEntretien : essuyez délicatement avec un chiffon doux après chaque port. Rangez dans un contenant hermétique.\n\nExpédition : sous 1 à 2 jours ouvrés.\n\nChaque bijou étant fabriqué à la main, de légères variations sont possibles.",
+  "metaTitle": "Chaîne de corps double rang | Bodystrands",
+  "metaDescription": "Chaîne de corps en acier inoxydable doré ou argenté, double ras-de-cou, deux chaînes verticales et chaîne de taille superposée ajustable.",
+  "altText": "Chaîne de corps dorée en acier inoxydable avec double ras-de-cou et bijou de taille superposé, bijou résistant à l’eau pour plage et festival",
+  "specs": [
+    {
+      "label": "Matériau",
+      "value": "Acier inoxydable doré ou argenté, résistant à l’eau et au ternissement ; maille miroir de 2,2 mm"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré, argenté"
+    },
+    {
+      "label": "Rangs",
+      "value": "Ras-de-cou double, deux chaînes verticales, chaîne de taille superposée"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Mousqueton + rallonge au cou et à la taille"
+    },
+    {
+      "label": "Résiste à l’eau et à la transpiration",
+      "value": "Oui, adapté à l’eau, au soleil et au port quotidien"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez délicatement avec un chiffon doux après chaque port. Rangez dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédié sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment porter cette chaîne de corps ?",
+      "answer": "Le ras-de-cou double rejoint la chaîne de taille superposée par deux chaînes verticales. À porter sur un bikini, un haut ou une robe."
+    },
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Le cou mesure 38 cm + 8 cm de rallonge. Mesurez votre taille à l’endroit souhaité puis choisissez l’une des rallonges S 10 cm, M 14 cm, L 18 cm ou XL 23 cm. Adaptation gratuite sur demande."
+    },
+    {
+      "question": "Puis-je la porter dans l’eau ?",
+      "answer": "Oui, l’acier inoxydable résiste à l’eau, à la transpiration et au ternissement."
+    }
+  ],
+  "primaryKeyword": "chaîne de corps double rang",
+  "secondaryKeywords": [
+    "chaîne de taille ras-de-cou",
+    "bijou de corps bikini"
+  ],
+  "groupLabels": {
+    "Finish": "Finition",
+    "Waist Size": "Tour de taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "S — +10cm extension": "S — +10 cm rallonge",
+    "M — +14cm extension": "M — +14 cm rallonge",
+    "L — +18cm extension": "L — +18 cm rallonge",
+    "XL — +23cm extension": "XL — +23 cm rallonge"
+  },
+  "sourceHash": "43e0e6213e23b41a"
+}

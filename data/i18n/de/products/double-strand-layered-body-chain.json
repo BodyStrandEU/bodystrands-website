@@ -1,0 +1,71 @@
+{
+  "locale": "de",
+  "name": "Doppelte mehrlagige Körperkette",
+  "description": "Trage diese zarte Körperkette am Strand über dem Bikini oder das ganze Jahr über Top oder Kleid. Ich fertige sie von Hand: Ein doppellagiger Choker führt in zwei senkrechten Strängen hinunter zu einer mehrlagigen Bauchkette – Hals- und Bauchkette in einem, mit spürbarer Tiefe statt eines flachen Strangs.",
+  "fullDescription": "Aus wasserfestem, anlaufbeständigem Edelstahl in Gold- oder Silberton – zum Schwimmen und Ausgehen.\n\nGrößenübersicht\nHals: feste Basis, 38 cm + 8 cm Verlängerung\nTaille: feste Basis + Verlängerung; Größe je nach Verlängerung:\nS – +10 cm\nM – +14 cm\nL – +18 cm\nXL – +23 cm\n\nPassform: Die Halskette passt den meisten Halsgrößen. Miss an der Taille, wo die Kette sitzen soll, und wähle die nächstpassende Größe; die Verlängerung ermöglicht die Anpassung.\n\nMaßanfertigung: Schreib mir nach der Bestellung, wenn du ein konkretes Maß benötigst. Ich passe sie kostenlos an.\n\nPflege: Nach jedem Tragen vorsichtig mit einem weichen Tuch abwischen und luftdicht aufbewahren.\n\nVersand: Versand in 1–2 Werktagen.\n\nDa jedes Stück von Hand gefertigt wird, können kleine Abweichungen auftreten.",
+  "metaTitle": "Doppelte mehrlagige Körperkette | Bodystrands",
+  "metaDescription": "Wasserfeste Körperkette aus Edelstahl in Gold oder Silber, doppelter Choker, zwei senkrechte Stränge und verstellbare mehrlagige Bauchkette.",
+  "altText": "Goldfarbene mehrlagige Edelstahl-Körperkette mit doppeltem Choker und Bauchkette, wasserfestes Körperschmuck-Harness für Strand und Festival",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Wasserfester, anlaufbeständiger gold- oder silberfarbener Edelstahl; 2,2 mm Spiegelgliederkette"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold, Silber"
+    },
+    {
+      "label": "Lagen",
+      "value": "Doppellagiger Choker, zwei senkrechte Stränge, mehrlagige Bauchkette"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss + Verlängerungskette an Hals und Taille"
+    },
+    {
+      "label": "Wasser- und schweißfest",
+      "value": "Ja – geeignet für Wasser, Sonne und Alltag"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand in 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wird die Körperkette getragen?",
+      "answer": "Der doppelte Choker geht über zwei vertikale Ketten in eine mehrlagige Bauchkette über; passend zu Bikini, Top oder Kleid."
+    },
+    {
+      "question": "Wie wähle ich die passende Größe?",
+      "answer": "Der Hals misst 38 cm plus 8 cm Verlängerung. Miss die gewünschte Stelle an der Taille; S, M, L und XL haben Verlängerungen von 10, 14, 18 und 23 cm. Individuelle Anpassung ist kostenlos möglich."
+    },
+    {
+      "question": "Kann die Körperkette nass werden?",
+      "answer": "Ja, sie besteht aus wasser- und schweißfestem, anlaufbeständigem Edelstahl."
+    }
+  ],
+  "primaryKeyword": "mehrlagige Körperkette",
+  "secondaryKeywords": [
+    "Bauchkette mit Choker",
+    "Körperkette Bikini"
+  ],
+  "groupLabels": {
+    "Finish": "Ausführung",
+    "Waist Size": "Taillengröße"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "S — +10cm extension": "S — +10 cm Verlängerung",
+    "M — +14cm extension": "M — +14 cm Verlängerung",
+    "L — +18cm extension": "L — +18 cm Verlängerung",
+    "XL — +23cm extension": "XL — +23 cm Verlängerung"
+  },
+  "sourceHash": "43e0e6213e23b41a"
+}

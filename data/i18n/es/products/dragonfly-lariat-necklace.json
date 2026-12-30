@@ -1,0 +1,76 @@
+{
+  "locale": "es",
+  "name": "Collar en Y de libélula",
+  "description": "Collar en Y ajustable con libélula en acero inoxidable dorado o plateado. Cadena fina de eslabones espejo, ajuste tipo gargantilla y caída larga para escotes.",
+  "fullDescription": "Este delicado collar en Y con libélula se lleva cerca del cuello y cae por delante en una Y alargada. Los eslabones espejo reflejan la luz con cada movimiento, mientras el detallado colgante de libélula adorna el escote. Combínalo con un escote pronunciado, una blusa abierta, un vestido de cuello en V o tu look de noche favorito.\n\nEnsamblado a mano en acero inoxidable dorado o plateado, con cierre de mosquetón ajustable. El collar mide 38 cm (15 pulg.) con una extensión de 5 cm (2 pulg.), ajustable hasta 43 cm. La caída de la Y mide 20 cm (7,9 pulg.), sin contar la libélula de 50 × 35 mm.\n\n¿Necesitas otra longitud? Envíanos las medidas de cuello y caída después del pedido y lo ajustaremos sin coste. Hecho bajo pedido y enviado en 1–2 días laborables.\n\nCuidado: limpia suavemente con un paño suave después de cada uso. Algunas imágenes son simulaciones de estilo asistidas por IA; ensamblamos cada pieza a mano con la cadena y el colgante que se muestran.",
+  "metaTitle": "Collar en Y de libélula en acero inoxidable | Bodystrands",
+  "metaDescription": "Collar de libélula en Y dorado o plateado, ajustable de 38 a 43 cm, cadena fina y caída de 20 cm para escotes pronunciados.",
+  "altText": "Collar ajustable en Y de libélula de acero inoxidable con cadena de eslabones espejo, caída de 20 cm y acabado dorado o plateado",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (dorado o plateado)"
+    },
+    {
+      "label": "Cadena",
+      "value": "Eslabones espejo de 2 mm"
+    },
+    {
+      "label": "Longitud del collar",
+      "value": "38 cm (15 pulg.) + extensión de 5 cm (2 pulg.); ajustable 38–43 cm"
+    },
+    {
+      "label": "Caída de la cadena",
+      "value": "20 cm (7,9 pulg.), sin el colgante"
+    },
+    {
+      "label": "Colgante libélula",
+      "value": "50 mm de ancho × 35 mm de alto"
+    },
+    {
+      "label": "Cierre",
+      "value": "Mosquetón con extensión ajustable"
+    },
+    {
+      "label": "Estilo",
+      "value": "Collar en Y para llevar solo por delante"
+    },
+    {
+      "label": "Ajuste a medida",
+      "value": "Ajuste gratuito; indica las medidas de cuello y caída deseadas"
+    },
+    {
+      "label": "Envío",
+      "value": "Hecho bajo pedido; enviado en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿De qué material es el collar en Y de libélula?",
+      "answer": "Acero inoxidable dorado o plateado con cadena fina de eslabones espejo de 2 mm."
+    },
+    {
+      "question": "¿Cuánto miden el collar y la caída?",
+      "answer": "Se ajusta de 38 a 43 cm con una extensión de 5 cm. La caída desde la unión de la Y mide 20 cm, sin contar la libélula de 50 × 35 mm."
+    },
+    {
+      "question": "¿Cómo se cierra?",
+      "answer": "Con un mosquetón en la nuca. Está diseñado para llevarse por delante."
+    },
+    {
+      "question": "¿Puedo pedirlo a medida?",
+      "answer": "Sí. Indica tus medidas de cuello y caída al hacer el pedido o después; lo adaptamos gratuitamente."
+    }
+  ],
+  "primaryKeyword": "collar en Y libélula",
+  "secondaryKeywords": [
+    "collar largo para escote",
+    "collar libélula acero inoxidable"
+  ],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "68a907c877f3b275"
+}

@@ -1,0 +1,71 @@
+{
+  "locale": "es",
+  "name": "Cadena corporal doble en capas",
+  "description": "Lleva esta delicada cadena corporal sobre el bikini en la playa o sobre una camiseta o un vestido todo el año. La hago a mano con una doble gargantilla que baja en dos cadenas verticales hasta una cadena de cintura en capas: collar y joya de cintura en una pieza, con volumen y profundidad.",
+  "fullDescription": "Fabricada en acero inoxidable dorado o plateado resistente al agua y al deslustre: para nadar o salir.\n\nGuía de tallas\nCuello: base fija de 38 cm + extensión de 8 cm\nCintura: base fija + extensión, talla según la longitud de la extensión:\nS – +10 cm\nM – +14 cm\nL – +18 cm\nXL – +23 cm\n\nAjuste: el collar se adapta a la mayoría de cuellos. Mide la cintura donde quieras llevar la cadena y elige la talla más cercana; la extensión permite ajustar la medida.\n\nA medida: si necesitas una medida específica, escríbeme después del pedido y la adaptaré sin coste.\n\nCuidado: limpia delicadamente con un paño suave después de cada uso. Guarda en un recipiente hermético.\n\nEnvío: en 1–2 días laborables.\n\nComo cada pieza está hecha a mano, puede haber pequeñas variaciones.",
+  "metaTitle": "Cadena corporal doble en capas | Bodystrands",
+  "metaDescription": "Cadena corporal de acero inoxidable dorado o plateado resistente al agua, doble gargantilla, dos cadenas verticales y cintura ajustable en capas.",
+  "altText": "Cadena corporal dorada en acero inoxidable con doble gargantilla y cadena de cintura superpuesta, joya resistente al agua para playa y festivales",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado o plateado resistente al agua y al deslustre; eslabones espejo de 2,2 mm"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado, plateado"
+    },
+    {
+      "label": "Capas",
+      "value": "Doble gargantilla, dos cadenas verticales y cadena de cintura en capas"
+    },
+    {
+      "label": "Cierre",
+      "value": "Mosquetón + cadena de extensión en cuello y cintura"
+    },
+    {
+      "label": "Resistente al agua y sudor",
+      "value": "Sí, apta para agua, sol y uso diario"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpia delicadamente con un paño suave después de cada uso. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo se lleva esta cadena corporal?",
+      "answer": "La doble gargantilla baja en dos cadenas verticales hasta la joya de cintura en capas. Puedes llevarla con bikini, camiseta o vestido."
+    },
+    {
+      "question": "¿Cómo elijo mi talla?",
+      "answer": "El cuello mide 38 cm más 8 cm de extensión. Mide la cintura en el punto elegido y selecciona S, M, L o XL con 10, 14, 18 o 23 cm de extensión. Ajuste gratuito disponible."
+    },
+    {
+      "question": "¿Se puede mojar?",
+      "answer": "Sí, el acero inoxidable resiste al agua, sudor y deslustre."
+    }
+  ],
+  "primaryKeyword": "cadena corporal doble",
+  "secondaryKeywords": [
+    "cadena de cintura y gargantilla",
+    "joya corporal bikini"
+  ],
+  "groupLabels": {
+    "Finish": "Acabado",
+    "Waist Size": "Talla de cintura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "S — +10cm extension": "S — +10 cm extensión",
+    "M — +14cm extension": "M — +14 cm extensión",
+    "L — +18cm extension": "L — +18 cm extensión",
+    "XL — +23cm extension": "XL — +23 cm extensión"
+  },
+  "sourceHash": "43e0e6213e23b41a"
+}

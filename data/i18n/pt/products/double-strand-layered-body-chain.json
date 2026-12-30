@@ -1,0 +1,71 @@
+{
+  "locale": "pt",
+  "name": "Corrente de corpo dupla em camadas",
+  "description": "Use esta delicada corrente de corpo sobre um biquíni na praia ou sobre um top ou vestido durante todo o ano. Faço-a à mão com uma gargantilha dupla que desce em duas correntes verticais até uma corrente de cintura em camadas: colar e joia de cintura numa só peça, com profundidade.",
+  "fullDescription": "Aço inoxidável dourado ou prateado resistente à água e ao escurecimento, para nadar ou sair.\n\nGuia de tamanhos\nPescoço: base fixa, 38 cm + extensão de 8 cm\nCintura: base fixa + extensão; tamanho conforme a extensão:\nS – +10 cm\nM – +14 cm\nL – +18 cm\nXL – +23 cm\n\nAjuste: o colar serve a maioria dos pescoços. Meça a cintura onde quer usar a corrente e selecione o tamanho mais próximo; a extensão permite fazer o ajuste.\n\nÀ medida: se precisar de uma medida específica, envie-me uma mensagem após a encomenda; adaptarei gratuitamente.\n\nCuidados: limpe delicadamente com um pano macio após cada utilização. Guarde num recipiente hermético.\n\nExpedição: em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem existir pequenas variações.",
+  "metaTitle": "Corrente de corpo dupla em camadas | Bodystrands",
+  "metaDescription": "Corrente de corpo em aço inoxidável dourado ou prateado resistente à água, gargantilha dupla, duas correntes verticais e cintura em camadas.",
+  "altText": "Corrente de corpo dourada em aço inoxidável com gargantilha dupla e corrente de cintura em camadas, joia resistente à água para praia e festivais",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado ou prateado resistente à água e ao escurecimento; corrente de elos espelhados de 2,2 mm"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado, prateado"
+    },
+    {
+      "label": "Camadas",
+      "value": "Gargantilha dupla, duas correntes verticais, corrente de cintura em camadas"
+    },
+    {
+      "label": "Fecho",
+      "value": "Mosquetão + extensão no pescoço e na cintura"
+    },
+    {
+      "label": "Resistente à água e ao suor",
+      "value": "Sim, adequada para água, sol e uso diário"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpe delicadamente com um pano macio após cada utilização. Guarde num recipiente hermético."
+    },
+    {
+      "label": "Expedição",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como se usa esta corrente de corpo?",
+      "answer": "A gargantilha dupla desce por duas correntes verticais até à corrente de cintura em camadas. Use sobre biquíni, top ou vestido."
+    },
+    {
+      "question": "Como escolho o tamanho?",
+      "answer": "O pescoço mede 38 cm + extensão de 8 cm. Meça a cintura no ponto pretendido e escolha S, M, L ou XL com 10, 14, 18 ou 23 cm de extensão. Adaptação gratuita disponível."
+    },
+    {
+      "question": "Pode ser usada na água?",
+      "answer": "Sim, o aço inoxidável é resistente à água, suor e escurecimento."
+    }
+  ],
+  "primaryKeyword": "corrente de corpo dupla",
+  "secondaryKeywords": [
+    "corrente de cintura gargantilha",
+    "joia de corpo biquíni"
+  ],
+  "groupLabels": {
+    "Finish": "Acabamento",
+    "Waist Size": "Tamanho da cintura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "S — +10cm extension": "S — +10 cm extensão",
+    "M — +14cm extension": "M — +14 cm extensão",
+    "L — +18cm extension": "L — +18 cm extensão",
+    "XL — +23cm extension": "XL — +23 cm extensão"
+  },
+  "sourceHash": "43e0e6213e23b41a"
+}

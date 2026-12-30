@@ -1,0 +1,75 @@
+{
+  "locale": "es",
+  "name": "Tobillera tenis de circonitas",
+  "description": "Tobillera tenis dorada con circonitas de 2 mm blancas, rojas o rosas. Acero inoxidable resistente al agua, 21 + 5 cm, cierre de mosquetón.",
+  "fullDescription": "Una fila continua de circonitas redondas brilla alrededor del tobillo como una pulsera tenis. Elige blanco transparente para un brillo clásico, rojo o rosa a juego con el vestido, las sandalias o el esmalte. Llévala con vestido de novia, vestido de verano, vaqueros y zapatillas o bañador. El acero inoxidable dorado resiste al agua, al sudor y al deslustre, en el mar, la ducha o la pista de baile.\n\nLas circonitas cúbicas (CZ) son piedras de laboratorio con brillo similar al diamante, no diamantes auténticos.\n\nLongitud base de 21 cm (8,3″) más extensión de 5 cm (2″), hasta 26 cm (10,2″). Mide alrededor del hueso del tobillo con una cinta flexible o una tira de papel y añade unos 1 cm. Si necesitas otra medida, elige talla personalizada y anota el contorno de tu tobillo; el ajuste es gratuito.\n\nLimpiar suavemente con un paño suave después de cada uso y guardar seca en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza se elabora a mano; puede presentar pequeñas variaciones. Los colores pueden variar según la pantalla.\n\nAlgunas imágenes de estilismo se han generado con IA. Todas nuestras joyas están hechas íntegramente a mano por nosotros.",
+  "metaTitle": "Tobillera tenis de circonitas | Bodystrands",
+  "metaDescription": "Tobillera tenis dorada con circonitas de 2 mm blancas, rojas o rosas. Acero inoxidable resistente al agua, 21 + 5 cm, cierre de mosquetón.",
+  "altText": "Tobillera tenis de circonitas – Blanco transparente / Rojo / Rosa",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado (resistente al agua)"
+    },
+    {
+      "label": "Piedras",
+      "value": "Circonitas cúbicas (CZ) redondas"
+    },
+    {
+      "label": "Colores de las piedras",
+      "value": "Blanco transparente / Rojo / Rosa"
+    },
+    {
+      "label": "Anchura",
+      "value": "2 mm"
+    },
+    {
+      "label": "Longitud",
+      "value": "21 cm (8.3″) + 5 cm (2″) = 26 cm (10.2″)"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón con cadena extensora"
+    },
+    {
+      "label": "Talla personalizada",
+      "value": "Indica el contorno de tobillo al comprar – ajuste gratuito"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Novia, boda, boda en la playa, dama de honor, diario"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso y guardar seca en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto mide la tobillera?",
+      "answer": "Longitud base de 21 cm (8,3″) más extensión de 5 cm (2″), hasta 26 cm (10,2″). Mide alrededor del hueso del tobillo con una cinta flexible o una tira de papel y añade unos 1 cm. Si necesitas otra medida, elige talla personalizada y anota el contorno de tu tobillo; el ajuste es gratuito."
+    },
+    {
+      "question": "¿Son diamantes auténticos?",
+      "answer": "Las circonitas cúbicas (CZ) son piedras de laboratorio con brillo similar al diamante, no diamantes auténticos."
+    }
+  ],
+  "primaryKeyword": "Tobillera tenis de circonitas",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Talla",
+    "Stone Color": "Colores de las piedras"
+  },
+  "optionLabels": {
+    "White": "Blanco transparente",
+    "Red": "Rojo",
+    "Pink": "Rosa",
+    "Standard — 21 cm + 5 cm extension (26 cm total)": "Estándar – 21 cm + 5 cm (26 cm)",
+    "Custom Size (add your ankle measurement below)": "Talla personalizada (indica abajo el contorno de tu tobillo)"
+  },
+  "sourceHash": "27a1d1e2833825ca"
+}

@@ -1,0 +1,57 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps croisée à maillons miroir",
+  "description": "Chaîne de corps dorée ou argentée, faite main en acier inoxydable à maillons miroir de 2,2 mm. Résiste à l’eau et au ternissement, 79–102 cm.",
+  "fullDescription": "La chaîne à maillons miroir de 2,2 mm capte la lumière à chaque mouvement. Fine et délicate, elle est assez solide pour le quotidien. En acier inoxydable résistant au ternissement et à l’eau, elle se porte à la piscine, à la plage ou sous la douche sans perdre son éclat ni laisser de traces vertes sur la peau. Associez-la à un bikini, un crop top, une robe d’été ou un jean taille basse.\n\nMatière: Chaîne en acier inoxydable à maillons miroir de 2,2 mm (résistante à l’eau et au ternissement)\nFinition: Doré ou argenté\nTaille: Réglable de 79 à 102 cm (31″–40″), ou sur mesure\nFermeture: Fermoir mousqueton et chaînes de rallonge derrière la taille\n\nPour une autre taille, choisissez « Sur mesure » puis indiquez vos mesures dans le champ facultatif prévu à cet effet.\n\nEssuyez délicatement avec un chiffon doux. Rangez dans un contenant hermétique.\n\nExpédition sous 1 à 2 jours ouvrés\n\nChaque pièce est faite à la main ; de légères variations sont possibles. Certaines photos de mise en situation sont générées par IA. Chaque bijou est entièrement fabriqué à la main par nos soins.",
+  "metaTitle": "Chaîne de corps croisée à maillons miroir | Bodystrands",
+  "metaDescription": "Chaîne de corps dorée ou argentée, faite main en acier inoxydable à maillons miroir de 2,2 mm. Résiste à l’eau et au ternissement, 79–102 cm.",
+  "altText": "Chaîne de corps croisée à maillons miroir",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Chaîne en acier inoxydable à maillons miroir de 2,2 mm (résistante à l’eau et au ternissement)"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Taille",
+      "value": "Réglable de 79 à 102 cm (31″–40″), ou sur mesure"
+    },
+    {
+      "label": "Fermeture",
+      "value": "Fermoir mousqueton et chaînes de rallonge derrière la taille"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez délicatement avec un chiffon doux. Rangez dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Réglable de 79 à 102 cm (31″–40″), ou sur mesure. Pour une autre taille, choisissez « Sur mesure » puis indiquez vos mesures dans le champ facultatif prévu à cet effet."
+    },
+    {
+      "question": "La chaîne de corps résiste-t-elle à l’eau ?",
+      "answer": "La chaîne à maillons miroir de 2,2 mm capte la lumière à chaque mouvement. Fine et délicate, elle est assez solide pour le quotidien. En acier inoxydable résistant au ternissement et à l’eau, elle se porte à la piscine, à la plage ou sous la douche sans perdre son éclat ni laisser de traces vertes sur la peau. Associez-la à un bikini, un crop top, une robe d’été ou un jean taille basse."
+    }
+  ],
+  "primaryKeyword": "Chaîne de corps croisée à maillons miroir",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Standard — adjustable 79–102 cm (31\"–40\")": "Standard – réglable de 79 à 102 cm (31″–40″)",
+    "Custom Size (add your measurements below)": "Sur mesure (indiquez vos mesures ci-dessous)"
+  },
+  "sourceHash": "07f44688d0181a29"
+}

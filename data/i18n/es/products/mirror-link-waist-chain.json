@@ -1,0 +1,57 @@
+{
+  "locale": "es",
+  "name": "Cadena corporal cruzada de eslabones espejo",
+  "description": "Cadena corporal dorada o plateada artesanal de acero inoxidable con eslabones espejo de 2,2 mm. Resistente al agua y al deslustre, 79–102 cm.",
+  "fullDescription": "Los eslabones espejo de 2,2 mm tienen un acabado luminoso que capta la luz con cada movimiento. La cadena es delicada pero resistente para el uso diario. El acero inoxidable resiste el agua y el deslustre; puedes llevarla en la piscina, en la playa o en la ducha sin que pierda su color ni deje marcas verdes en la piel. Combina con bikini, top corto, vestido de verano o vaqueros de tiro bajo.\n\nMaterial: Cadena de eslabones espejo de acero inoxidable de 2,2 mm (resistente al agua y al deslustre)\nAcabado: Dorado o plateado\nAjuste: Regulable de 79 a 102 cm (31″–40″), o a medida\nCierre: Mosquetón con cadenas de extensión detrás de la cintura\n\nSi necesitas otra talla, selecciona « A medida » e introduce tus medidas en el campo opcional.\n\nLimpia suavemente con un paño suave. Guarda en un recipiente hermético.\n\nEnvío en 1–2 días laborables\n\nCada pieza está hecha a mano; puede haber pequeñas variaciones. Algunas imágenes de estilo están generadas con IA. Cada joya está hecha totalmente a mano por nosotros.",
+  "metaTitle": "Cadena corporal cruzada de eslabones espejo | Bodystrands",
+  "metaDescription": "Cadena corporal dorada o plateada artesanal de acero inoxidable con eslabones espejo de 2,2 mm. Resistente al agua y al deslustre, 79–102 cm.",
+  "altText": "Cadena corporal cruzada de eslabones espejo",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Cadena de eslabones espejo de acero inoxidable de 2,2 mm (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Regulable de 79 a 102 cm (31″–40″), o a medida"
+    },
+    {
+      "label": "Cierre",
+      "value": "Mosquetón con cadenas de extensión detrás de la cintura"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpia suavemente con un paño suave. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Regulable de 79 a 102 cm (31″–40″), o a medida. Si necesitas otra talla, selecciona « A medida » e introduce tus medidas en el campo opcional."
+    },
+    {
+      "question": "¿La cadena corporal es resistente al agua?",
+      "answer": "Los eslabones espejo de 2,2 mm tienen un acabado luminoso que capta la luz con cada movimiento. La cadena es delicada pero resistente para el uso diario. El acero inoxidable resiste el agua y el deslustre; puedes llevarla en la piscina, en la playa o en la ducha sin que pierda su color ni deje marcas verdes en la piel. Combina con bikini, top corto, vestido de verano o vaqueros de tiro bajo."
+    }
+  ],
+  "primaryKeyword": "Cadena corporal cruzada de eslabones espejo",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Standard — adjustable 79–102 cm (31\"–40\")": "Estándar – regulable 79–102 cm (31″–40″)",
+    "Custom Size (add your measurements below)": "A medida (indica tus medidas abajo)"
+  },
+  "sourceHash": "07f44688d0181a29"
+}

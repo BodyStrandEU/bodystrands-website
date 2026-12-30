@@ -5,3 +5,6 @@
 # rather than deleted, since removing them is a broader cleanup decision.
 images/products/**/*.mp4
 images/products/**/*.mov
+
+# This approved product demo is an active 1.97 MB asset, below the 25 MB limit.
+!images/products/dragonfly-lariat-product-video.mp4

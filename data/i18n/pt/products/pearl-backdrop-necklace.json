@@ -1,0 +1,53 @@
+{
+  "locale": "pt",
+  "name": "Colar de costas com pendentes de pérolas",
+  "description": "Uma joia de costas de noiva romântica e leve, com pérolas que descem ao longo da coluna. Em tom dourado ou prateado.",
+  "fullDescription": "Os pendentes de pérolas descem delicadamente pelas costas, realçando vestidos de noiva, vestidos de noite com costas abertas e conjuntos de damas de honor.\n\nFeito à mão em aço inoxidável com detalhes de pérolas, em acabamento dourado ou prateado. Ajustável: envia-nos as tuas medidas após a encomenda e ajustamos o colar sem custo adicional.",
+  "metaTitle": "Colar de costas com pérolas para noiva | Bodystrands",
+  "metaDescription": "Colar de costas em aço inoxidável com pérolas para casamentos e vestidos de costas abertas. Dourado ou prateado, ajuste gratuito.",
+  "altText": "Colar de costas com pendentes de pérolas para vestidos de costas abertas",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável com detalhes de pérolas"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Colar de costas de noiva com pérolas"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Casamento, cerimónia, eventos formais"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evitar perfumes e loções. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que acabamentos estão disponíveis?",
+      "answer": "Dourado ou prateado, em aço inoxidável com detalhes de pérolas."
+    },
+    {
+      "question": "É possível ajustar o colar de costas?",
+      "answer": "Sim, envia-nos as tuas medidas após a encomenda e ajustamo-lo gratuitamente."
+    }
+  ],
+  "primaryKeyword": "Colar de costas com pérolas para noiva",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "06e9ffd9b801415c"
+}

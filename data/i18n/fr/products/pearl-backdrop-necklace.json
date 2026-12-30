@@ -1,0 +1,53 @@
+{
+  "locale": "fr",
+  "name": "Collier de dos à pampilles de perles",
+  "description": "Un bijou de dos de mariage romantique et léger, dont les perles descendent le long de la colonne vertébrale. En finition dorée ou argentée.",
+  "fullDescription": "Des pampilles de perles retombent délicatement le long du dos, pour sublimer les robes de mariée dos nu, les robes du soir et les tenues de demoiselles d’honneur.\n\nFabriqué à la main en acier inoxydable avec des accents de perles, finition dorée ou argentée. Ajustable : envoyez-nous vos mesures après la commande et nous adapterons le bijou gratuitement.",
+  "metaTitle": "Collier de dos en perles pour robe de mariée | Bodystrands",
+  "metaDescription": "Collier de dos en acier inoxydable et perles pour mariage et robe dos nu. Doré ou argenté, ajustement sur mesure gratuit.",
+  "altText": "Collier de dos à pampilles de perles pour robe dos nu",
+  "specs": [
+    {
+      "label": "Matériau",
+      "value": "Acier inoxydable avec accents de perles"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Style",
+      "value": "Collier de dos de mariée avec perles"
+    },
+    {
+      "label": "Occasion",
+      "value": "Mariage, cérémonie, tenue habillée"
+    },
+    {
+      "label": "Entretien",
+      "value": "Éviter les parfums et lotions. Conserver dans une boîte hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles finitions sont disponibles ?",
+      "answer": "Dorée ou argentée, en acier inoxydable avec des perles."
+    },
+    {
+      "question": "Peut-on ajuster le collier de dos ?",
+      "answer": "Oui, envoyez-nous vos mesures après la commande : nous l’adaptons gratuitement."
+    }
+  ],
+  "primaryKeyword": "Collier de dos en perles pour robe de mariée",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "06e9ffd9b801415c"
+}

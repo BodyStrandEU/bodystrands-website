@@ -1,0 +1,70 @@
+{
+  "locale": "de",
+  "name": "Bauchkette mit Schmetterlingsanhänger",
+  "description": "Feine, verspielte Bauchkette aus wasser- und anlaufbeständigem Edelstahl mit Schmetterlingsanhänger in deiner Wunschfarbe.",
+  "fullDescription": "Die 71 cm (28″) lange Basiskette hat eine Verlängerung aus offenen Gliedern für eine verstellbare Passform von S (71–81 cm) bis L (71–100 cm). Der Schmetterling fängt das Licht ein, ob zum Bikini oder Sommerkleid.\n\nWähle Rosa, Blau, Weiß, Lila oder Gelb. Der Edelstahl ist wasser- und anlaufbeständig für den Alltag und Strand.",
+  "metaTitle": "Bauchkette mit Schmetterling aus Edelstahl | Bodystrands",
+  "metaDescription": "Verstellbare Bauchkette mit farbigem Schmetterling aus wasser- und anlaufbeständigem Edelstahl. Fünf Farben, drei Größen 71–100 cm.",
+  "altText": "Feine Bauchkette mit farbigem Schmetterlingsanhänger",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl (wasser- und anlaufbeständig)"
+    },
+    {
+      "label": "Basiskette",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Klein",
+      "value": "71–81 cm (28″–31.9″)"
+    },
+    {
+      "label": "Mittel",
+      "value": "71–91 cm (28″–35.8″)"
+    },
+    {
+      "label": "Groß",
+      "value": "71–100 cm (28″–39.4″)"
+    },
+    {
+      "label": "Schmetterlingsfarben",
+      "value": "Rosa, Blau, Weiß, Lila, Gelb"
+    },
+    {
+      "label": "Pflege",
+      "value": "Vorsichtig mit weichem Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größen gibt es?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm. Die Basiskette ist 71 cm lang."
+    },
+    {
+      "question": "Welche Farben hat der Anhänger?",
+      "answer": "Rosa, Blau, Weiß, Lila oder Gelb."
+    }
+  ],
+  "primaryKeyword": "Bauchkette mit Schmetterling aus Edelstahl",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Design": "Design",
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Pink Butterfly": "Rosa Schmetterling",
+    "Blue Butterfly": "Blauer Schmetterling",
+    "White Butterfly": "Weißer Schmetterling",
+    "Purple Butterfly": "Lila Schmetterling",
+    "Yellow Butterfly": "Gelber Schmetterling",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28″–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mittel 71–91 cm (28″–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groß 71–100 cm (28″–39.4″)"
+  },
+  "sourceHash": "3bee721bea4c24e2"
+}

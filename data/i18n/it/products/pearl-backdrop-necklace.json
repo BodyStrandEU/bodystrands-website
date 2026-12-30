@@ -1,0 +1,53 @@
+{
+  "locale": "it",
+  "name": "Collana da schiena con pendenti di perle",
+  "description": "Un gioiello da sposa romantico e leggerissimo, con perle che scendono lungo la schiena. Disponibile in finitura dorata o argentata.",
+  "fullDescription": "I pendenti di perle scendono delicatamente lungo la schiena, valorizzando abiti da sposa, abiti da sera con schiena scoperta e look da damigella.\n\nRealizzata a mano in acciaio inossidabile con dettagli di perle, in finitura dorata o argentata. Vestibilità regolabile: invia le tue misure dopo l’ordine e la adatteremo senza costi aggiuntivi.",
+  "metaTitle": "Collana da schiena con perle per sposa | Bodystrands",
+  "metaDescription": "Collana da schiena in acciaio inox con perle per matrimonio e abiti scollati sulla schiena. Dorata o argentata, adattamento gratuito.",
+  "altText": "Collana da schiena con pendenti di perle per abito con schiena scoperta",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile con dettagli di perle"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "Stile",
+      "value": "Collana da schiena da sposa con perle"
+    },
+    {
+      "label": "Occasione",
+      "value": "Matrimonio, cerimonia, eventi formali"
+    },
+    {
+      "label": "Cura",
+      "value": "Evitare profumi e lozioni. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali finiture sono disponibili?",
+      "answer": "Dorata o argentata, in acciaio inossidabile con dettagli di perle."
+    },
+    {
+      "question": "È possibile adattare la collana da schiena?",
+      "answer": "Sì, inviaci le tue misure dopo l’ordine e la adatteremo gratuitamente."
+    }
+  ],
+  "primaryKeyword": "Collana da schiena con perle per sposa",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "06e9ffd9b801415c"
+}

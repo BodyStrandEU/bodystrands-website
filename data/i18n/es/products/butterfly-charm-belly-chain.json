@@ -1,0 +1,70 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura con colgante de mariposa",
+  "description": "Una cadena de cintura fina y alegre de acero inoxidable resistente al agua y al deslustre, con una mariposa del color que prefieras.",
+  "fullDescription": "La cadena base de 71 cm (28″) cuenta con un alargador de eslabones abiertos para ajustar desde S (71–81 cm) hasta L (71–100 cm). La mariposa capta la luz tanto con un bikini como con un vestido de verano.\n\nElige rosa, azul, blanco, morado o amarillo. El acero inoxidable resiste el agua y el deslustre, para el día a día y la playa.",
+  "metaTitle": "Cadena de cintura mariposa de acero inoxidable | Bodystrands",
+  "metaDescription": "Cadena de cintura ajustable con mariposa de color en acero inoxidable resistente al agua y al deslustre. Cinco colores y tres tallas 71–100 cm.",
+  "altText": "Cadena de cintura fina con colgante de mariposa de color",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Cadena base",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Pequeña",
+      "value": "71–81 cm (28″–31.9″)"
+    },
+    {
+      "label": "Mediana",
+      "value": "71–91 cm (28″–35.8″)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28″–39.4″)"
+    },
+    {
+      "label": "Colores de mariposa",
+      "value": "Rosa, azul, blanco, morado, amarillo"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Se envía en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué tallas hay disponibles?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm. La cadena base mide 71 cm."
+    },
+    {
+      "question": "¿Qué colores de mariposa puedo elegir?",
+      "answer": "Rosa, azul, blanco, morado o amarillo."
+    }
+  ],
+  "primaryKeyword": "Cadena de cintura mariposa de acero inoxidable",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Design": "Diseño",
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Pink Butterfly": "Mariposa rosa",
+    "Blue Butterfly": "Mariposa azul",
+    "White Butterfly": "Mariposa blanca",
+    "Purple Butterfly": "Mariposa morada",
+    "Yellow Butterfly": "Mariposa amarilla",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequeña 71–81 cm (28″–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mediana 71–91 cm (28″–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28″–39.4″)"
+  },
+  "sourceHash": "3bee721bea4c24e2"
+}

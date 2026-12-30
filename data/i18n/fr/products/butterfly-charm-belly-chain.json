@@ -1,0 +1,70 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille avec pendentif papillon",
+  "description": "Une fine chaîne de taille ludique en acier inoxydable résistant à l’eau et au ternissement, avec un papillon de la couleur de votre choix.",
+  "fullDescription": "La chaîne de base de 71 cm (28″) possède une rallonge à maillons ouverts pour un ajustement de S (71–81 cm) à L (71–100 cm). Le papillon capte la lumière, sur un bikini ou une robe d’été.\n\nChoisissez un papillon rose, bleu, blanc, violet ou jaune. L’acier inoxydable résiste à l’eau et au ternissement, au quotidien comme à la plage.",
+  "metaTitle": "Chaîne de taille papillon en acier inoxydable | Bodystrands",
+  "metaDescription": "Chaîne de taille réglable avec papillon coloré en acier inoxydable résistant à l’eau et au ternissement. Cinq couleurs, trois tailles 71–100 cm.",
+  "altText": "Chaîne de taille fine avec pendentif papillon coloré",
+  "specs": [
+    {
+      "label": "Matériau",
+      "value": "Acier inoxydable (résistant à l’eau et au ternissement)"
+    },
+    {
+      "label": "Chaîne de base",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Petit",
+      "value": "71–81 cm (28″–31.9″)"
+    },
+    {
+      "label": "Moyen",
+      "value": "71–91 cm (28″–35.8″)"
+    },
+    {
+      "label": "Grand",
+      "value": "71–100 cm (28″–39.4″)"
+    },
+    {
+      "label": "Couleurs du papillon",
+      "value": "Rose, bleu, blanc, violet, jaune"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux. Conserver dans une boîte hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles tailles sont disponibles ?",
+      "answer": "S : 71–81 cm, M : 71–91 cm, L : 71–100 cm. La chaîne de base mesure 71 cm."
+    },
+    {
+      "question": "Quelles couleurs de papillon sont disponibles ?",
+      "answer": "Rose, bleu, blanc, violet ou jaune."
+    }
+  ],
+  "primaryKeyword": "Chaîne de taille papillon en acier inoxydable",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Design": "Modèle",
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Pink Butterfly": "Papillon rose",
+    "Blue Butterfly": "Papillon bleu",
+    "White Butterfly": "Papillon blanc",
+    "Purple Butterfly": "Papillon violet",
+    "Yellow Butterfly": "Papillon jaune",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Petit 71–81 cm (28″–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Moyen 71–91 cm (28″–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grand 71–100 cm (28″–39.4″)"
+  },
+  "sourceHash": "3bee721bea4c24e2"
+}

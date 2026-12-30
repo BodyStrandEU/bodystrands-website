@@ -1,0 +1,53 @@
+{
+  "locale": "de",
+  "name": "Perlen-Rückenkette mit Anhängern",
+  "description": "Eine romantische, federleichte Braut-Rückenkette mit Perlen, die entlang der Wirbelsäule fällt. In Gold- oder Silberton.",
+  "fullDescription": "Feine Perlenanhänger fallen sanft über den Rücken und schmücken rückenfreie Brautkleider, Abendkleider und Brautjungfern-Outfits.\n\nHandgefertigt aus Edelstahl mit Perlenakzenten in Gold- oder Silberton. Verstellbare Passform: Sende uns nach der Bestellung deine Maße, wir passen die Kette kostenlos an.",
+  "metaTitle": "Perlen Rückenkette für rückenfreie Brautkleider | Bodystrands",
+  "metaDescription": "Handgefertigte Perlen-Rückenkette aus Edelstahl für Hochzeit und Abendkleid. Gold- oder Silberton, kostenlose Größenanpassung.",
+  "altText": "Rückenkette mit Perlenanhängern für rückenfreie Kleider",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl mit Perlenakzenten"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold- oder Silberton"
+    },
+    {
+      "label": "Stil",
+      "value": "Braut-Rückenkette mit Perlen"
+    },
+    {
+      "label": "Anlass",
+      "value": "Hochzeit, Brautmode, festlich"
+    },
+    {
+      "label": "Pflege",
+      "value": "Parfüm und Lotionen vermeiden. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "In welchen Farben gibt es die Kette?",
+      "answer": "In Gold- oder Silberton aus Edelstahl mit Perlenakzenten."
+    },
+    {
+      "question": "Kann die Rückenkette angepasst werden?",
+      "answer": "Ja, sende uns nach der Bestellung deine Maße. Wir passen sie kostenlos an."
+    }
+  ],
+  "primaryKeyword": "Perlen Rückenkette für rückenfreie Brautkleider",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "06e9ffd9b801415c"
+}

@@ -1,0 +1,53 @@
+{
+  "locale": "nl",
+  "name": "Rugketting met parelhangers",
+  "description": "Een romantisch, lichtgewicht bruidssieraad met parels die langs de rug vallen. Verkrijgbaar in goud- of zilverkleur.",
+  "fullDescription": "Fijne parelhangers vallen zacht langs de rug en maken een trouwjurk met open rug, avondjurk of bruidsmeisjesoutfit compleet.\n\nMet de hand gemaakt van roestvrij staal met parelaccenten in goud- of zilverkleur. Verstelbare pasvorm: stuur ons na je bestelling je maten en wij passen de ketting gratis aan.",
+  "metaTitle": "Parelrugketting voor een trouwjurk met open rug | Bodystrands",
+  "metaDescription": "Handgemaakte rugketting van roestvrij staal met parels voor bruiloft en avondjurk. Goud- of zilverkleurig, gratis op maat.",
+  "altText": "Rugketting met parelhangers voor een jurk met open rug",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal met parelaccenten"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleur"
+    },
+    {
+      "label": "Stijl",
+      "value": "Bruidsrugketting met parels"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Bruiloft, bruidsmode, formeel"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Vermijd parfum en lotions. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke kleuren zijn verkrijgbaar?",
+      "answer": "Goud- of zilverkleurig roestvrij staal met parelaccenten."
+    },
+    {
+      "question": "Kan de rugketting op maat worden gemaakt?",
+      "answer": "Ja, stuur ons na je bestelling je maten. Wij passen de ketting gratis aan."
+    }
+  ],
+  "primaryKeyword": "Parelrugketting voor een trouwjurk met open rug",
+  "secondaryKeywords": [],
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "06e9ffd9b801415c"
+}

@@ -1,0 +1,70 @@
+{
+  "locale": "nl",
+  "name": "Buikketting met vlinderbedel",
+  "description": "Een fijne, speelse tailleketting van water- en aanslagbestendig roestvrij staal met een vlinderbedel in jouw favoriete kleur.",
+  "fullDescription": "De basisketting van 71 cm (28″) heeft een verlengketting met open schakels voor een verstelbare pasvorm van S (71–81 cm) tot L (71–100 cm). De vlinder vangt het licht, bij een bikini of zomerjurk.\n\nKies uit roze, blauw, wit, paars of geel. Het roestvrij staal is water- en aanslagbestendig voor dagelijks gebruik en stranddagen.",
+  "metaTitle": "Buikketting met vlinder van roestvrij staal | Bodystrands",
+  "metaDescription": "Verstelbare tailleketting met kleurige vlinder van water- en aanslagbestendig roestvrij staal. Vijf kleuren, drie maten 71–100 cm.",
+  "altText": "Fijne buikketting met gekleurde vlinderbedel",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal (water- en aanslagbestendig)"
+    },
+    {
+      "label": "Basisketting",
+      "value": "71 cm (28″)"
+    },
+    {
+      "label": "Klein",
+      "value": "71–81 cm (28″–31.9″)"
+    },
+    {
+      "label": "Medium",
+      "value": "71–91 cm (28″–35.8″)"
+    },
+    {
+      "label": "Groot",
+      "value": "71–100 cm (28″–39.4″)"
+    },
+    {
+      "label": "Vlinderkleuren",
+      "value": "Roze, blauw, wit, paars, geel"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Veeg voorzichtig af met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maten zijn verkrijgbaar?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm. De basisketting is 71 cm lang."
+    },
+    {
+      "question": "Welke kleuren heeft de vlinderbedel?",
+      "answer": "Roze, blauw, wit, paars of geel."
+    }
+  ],
+  "primaryKeyword": "Buikketting met vlinder van roestvrij staal",
+  "secondaryKeywords": [],
+  "groupLabels": {
+    "Design": "Ontwerp",
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Pink Butterfly": "Roze vlinder",
+    "Blue Butterfly": "Blauwe vlinder",
+    "White Butterfly": "Witte vlinder",
+    "Purple Butterfly": "Paarse vlinder",
+    "Yellow Butterfly": "Gele vlinder",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28″–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Medium 71–91 cm (28″–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groot 71–100 cm (28″–39.4″)"
+  },
+  "sourceHash": "3bee721bea4c24e2"
+}

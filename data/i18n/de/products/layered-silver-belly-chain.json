@@ -1,0 +1,62 @@
+{
+  "locale": "de",
+  "name": "Mehrreihige silberplattierte Bauchkette",
+  "description": "Minimalistischer Taillenschmuck mit mehreren feinen Strängen aus silberplattiertem Edelstahl, verstellbar für Sommerlooks.",
+  "fullDescription": "Mehrere feine silberfarbene Stränge liegen in fließenden Lagen um die Taille und kommen von vorne und von der Seite schön zur Geltung. Trage sie einzeln oder mit einer einreihigen Kette für einen auffälligeren Look.\n\nSilberplattierter Edelstahl. Wasser- und anlaufbeständig. Drei Verlängerungsgrößen: S (71–81 cm, 28–31,9 Zoll), M (71–91 cm, 28–35,8 Zoll) oder L (71–100 cm, 28–39,4 Zoll).",
+  "metaTitle": "Mehrreihige silberplattierte Bauchkette | Bodystrands",
+  "metaDescription": "Feine mehrreihige Bauchkette aus silberplattiertem Edelstahl. Wasserbeständig und verstellbar in drei Größen von 71 bis 100 cm.",
+  "altText": "Feine mehrreihige silberplattierte Bauchkette aus Edelstahl",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Silberplattierter Edelstahl (wasserbeständig)"
+    },
+    {
+      "label": "Stil",
+      "value": "Mehrreihige Bauchkette"
+    },
+    {
+      "label": "Klein",
+      "value": "71–81 cm (28–31,9 Zoll)"
+    },
+    {
+      "label": "Mittel",
+      "value": "71–91 cm (28–35,8 Zoll)"
+    },
+    {
+      "label": "Groß",
+      "value": "71–100 cm (28–39,4 Zoll)"
+    },
+    {
+      "label": "Pflege",
+      "value": "Vorsichtig mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand in 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größen gibt es?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "Aus welchem Material besteht die Kette?",
+      "answer": "Silberplattierter Edelstahl, wasser- und anlaufbeständig."
+    }
+  ],
+  "primaryKeyword": "silberplattierte mehrreihige Bauchkette",
+  "secondaryKeywords": [
+    "feine silberne Taillenkette"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mittel 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groß 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "c91ebbdd9620a6d7"
+}

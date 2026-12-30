@@ -1,0 +1,62 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura multicamada banhada a prata",
+  "description": "Joia minimalista para a cintura com várias correntes finas em aço inoxidável banhado a prata, ajustável para conjuntos de verão.",
+  "fullDescription": "Várias correntes finas prateadas sobrepõem-se na cintura com um efeito fluido, bonito de frente e de lado. Usa-a sozinha ou combina-a com uma corrente simples para um visual mais marcante.\n\nAço inoxidável banhado a prata, resistente à água e ao escurecimento. Três tamanhos com extensão: S (71–81 cm, 28–31,9 pol.), M (71–91 cm, 28–35,8 pol.) ou L (71–100 cm, 28–39,4 pol.).",
+  "metaTitle": "Corrente de cintura multicamada banhada a prata | Bodystrands",
+  "metaDescription": "Corrente de cintura fina multicamada em aço inoxidável banhado a prata. Resistente à água, três tamanhos ajustáveis de 71 a 100 cm.",
+  "altText": "Corrente de cintura fina multicamada em aço inoxidável banhado a prata",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável banhado a prata (resistente à água)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente de cintura multicamada"
+    },
+    {
+      "label": "Pequeno",
+      "value": "71–81 cm (28–31,9 pol.)"
+    },
+    {
+      "label": "Médio",
+      "value": "71–91 cm (28–35,8 pol.)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28–39,4 pol.)"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com pano macio. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanhos estão disponíveis?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "De que material é feita?",
+      "answer": "Aço inoxidável banhado a prata, resistente à água e ao escurecimento."
+    }
+  ],
+  "primaryKeyword": "corrente cintura multicamada banhada a prata",
+  "secondaryKeywords": [
+    "joia cintura prateada fina"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequeno 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Médio 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "c91ebbdd9620a6d7"
+}

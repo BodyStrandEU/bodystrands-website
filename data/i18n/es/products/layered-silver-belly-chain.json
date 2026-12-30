@@ -1,0 +1,62 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura multicapa chapada en plata",
+  "description": "Joya minimalista de cintura con varias cadenas finas de acero inoxidable chapado en plata, ajustable para looks de verano.",
+  "fullDescription": "Varias cadenas finas plateadas se superponen a la cintura con un efecto fluido, bonito tanto de frente como de perfil. Llévala sola o combínala con una cadena sencilla para un estilo más llamativo.\n\nAcero inoxidable chapado en plata, resistente al agua y al deslustre. Tres tallas con extensión: S (71–81 cm, 28–31,9 pulgadas), M (71–91 cm, 28–35,8 pulgadas) o L (71–100 cm, 28–39,4 pulgadas).",
+  "metaTitle": "Cadena de cintura multicapa chapada en plata | Bodystrands",
+  "metaDescription": "Cadena fina de cintura multicapa de acero inoxidable chapado en plata. Resistente al agua, tres tallas ajustables de 71 a 100 cm.",
+  "altText": "Cadena de cintura delicada de varias capas en acero inoxidable chapado en plata",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable chapado en plata (resistente al agua)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena de cintura de varias capas"
+    },
+    {
+      "label": "Pequeña",
+      "value": "71–81 cm (28–31,9 pulgadas)"
+    },
+    {
+      "label": "Mediana",
+      "value": "71–91 cm (28–35,8 pulgadas)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28–39,4 pulgadas)"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpia suavemente con un paño suave. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "En 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué tallas hay disponibles?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "¿De qué material está hecha?",
+      "answer": "Acero inoxidable chapado en plata, resistente al agua y al deslustre."
+    }
+  ],
+  "primaryKeyword": "cadena cintura multicapa chapada en plata",
+  "secondaryKeywords": [
+    "joya cintura plateada fina"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequeña 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mediana 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "c91ebbdd9620a6d7"
+}

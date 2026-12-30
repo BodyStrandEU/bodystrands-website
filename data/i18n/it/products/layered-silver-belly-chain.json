@@ -1,0 +1,62 @@
+{
+  "locale": "it",
+  "name": "Catena da vita multifilo placcata argento",
+  "description": "Gioiello minimalista da vita a più fili sottili in acciaio inox placcato argento, regolabile per look estivi.",
+  "fullDescription": "Più fili argentati sottili si sovrappongono sulla vita con un effetto fluido, bello sia di fronte sia di profilo. Indossala da sola o abbinala a una catena a filo singolo per un look più deciso.\n\nAcciaio inox placcato argento, resistente all'acqua e all'ossidazione. Tre misure con prolunga: S (71–81 cm, 28–31,9 pollici), M (71–91 cm, 28–35,8 pollici) o L (71–100 cm, 28–39,4 pollici).",
+  "metaTitle": "Catena da vita multifilo placcata argento | Bodystrands",
+  "metaDescription": "Catena da vita sottile multifilo in acciaio inox placcato argento. Resistente all'acqua, tre misure regolabili da 71 a 100 cm.",
+  "altText": "Catena da vita sottile multifilo in acciaio inox placcato argento",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox placcato argento (resistente all'acqua)"
+    },
+    {
+      "label": "Stile",
+      "value": "Catena da vita multifilo"
+    },
+    {
+      "label": "Piccola",
+      "value": "71–81 cm (28–31,9 pollici)"
+    },
+    {
+      "label": "Media",
+      "value": "71–91 cm (28–35,8 pollici)"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28–39,4 pollici)"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali misure sono disponibili?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "Di che materiale è fatta?",
+      "answer": "Acciaio inox placcato argento, resistente all'acqua e all'ossidazione."
+    }
+  ],
+  "primaryKeyword": "catena vita multifilo placcata argento",
+  "secondaryKeywords": [
+    "gioiello vita argentato sottile"
+  ],
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Piccola 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Media 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "c91ebbdd9620a6d7"
+}

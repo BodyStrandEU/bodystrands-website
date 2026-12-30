@@ -1,0 +1,62 @@
+{
+  "locale": "nl",
+  "name": "Meerlaagse verzilverde buikketting",
+  "description": "Minimalistische tailleketting met meerdere fijne strengen van verzilverd roestvrij staal, verstelbaar voor zomerse outfits.",
+  "fullDescription": "Meerdere fijne zilverkleurige strengen vallen in vloeiende lagen rond de taille, mooi zichtbaar van voren en opzij. Draag de ketting solo of combineer hem met een enkele ketting voor een opvallender effect.\n\nVerzilverd roestvrij staal. Water- en aanslagbestendig. Drie maten met verlengketting: S (71–81 cm, 28–31,9 inch), M (71–91 cm, 28–35,8 inch) of L (71–100 cm, 28–39,4 inch).",
+  "metaTitle": "Meerlaagse verzilverde buikketting | Bodystrands",
+  "metaDescription": "Fijne meerlaagse buikketting van verzilverd RVS. Waterbestendig en verstelbaar in drie maten van 71 tot 100 cm.",
+  "altText": "Fijne meerlaagse verzilverde buikketting van roestvrij staal",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Verzilverd roestvrij staal (waterbestendig)"
+    },
+    {
+      "label": "Stijl",
+      "value": "Meerlaagse buikketting"
+    },
+    {
+      "label": "Klein",
+      "value": "71–81 cm (28–31,9 inch)"
+    },
+    {
+      "label": "Medium",
+      "value": "71–91 cm (28–35,8 inch)"
+    },
+    {
+      "label": "Groot",
+      "value": "71–100 cm (28–39,4 inch)"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Veeg voorzichtig met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maten zijn beschikbaar?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "Van welk materiaal is de ketting?",
+      "answer": "Verzilverd roestvrij staal, water- en aanslagbestendig."
+    }
+  ],
+  "primaryKeyword": "meerlaagse verzilverde buikketting",
+  "secondaryKeywords": [
+    "fijne zilverkleurige tailleketting"
+  ],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Medium 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groot 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "c91ebbdd9620a6d7"
+}

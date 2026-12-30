@@ -1,0 +1,62 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de taille multirangs argentée",
+  "description": "Bijou de taille minimaliste en acier inoxydable plaqué argent, à plusieurs rangs fins et réglables pour les tenues estivales.",
+  "fullDescription": "Plusieurs chaînes fines argentées se superposent à la taille, créant un effet fluide qui ressort aussi bien de face que de profil. Portez-la seule ou avec une chaîne à un seul rang pour un look plus affirmé.\n\nAcier inoxydable plaqué argent, résistant à l'eau et au ternissement. Trois tailles avec rallonge : S (71–81 cm, 28–31,9 po), M (71–91 cm, 28–35,8 po) ou L (71–100 cm, 28–39,4 po).",
+  "metaTitle": "Chaîne de taille multirangs plaquée argent | Bodystrands",
+  "metaDescription": "Chaîne de taille fine multirangs en acier inoxydable plaqué argent. Résistante à l'eau, trois tailles réglables de 71 à 100 cm.",
+  "altText": "Chaîne de taille délicate multirangs en acier inoxydable plaqué argent",
+  "specs": [
+    {
+      "label": "Matériau",
+      "value": "Acier inoxydable plaqué argent (résistant à l'eau)"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne de taille multirangs"
+    },
+    {
+      "label": "Petit",
+      "value": "71–81 cm (28–31,9 po)"
+    },
+    {
+      "label": "Moyen",
+      "value": "71–91 cm (28–35,8 po)"
+    },
+    {
+      "label": "Grand",
+      "value": "71–100 cm (28–39,4 po)"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez doucement avec un chiffon doux. Rangez dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles tailles sont disponibles ?",
+      "answer": "S : 71–81 cm, M : 71–91 cm, L : 71–100 cm."
+    },
+    {
+      "question": "De quel matériau est-elle faite ?",
+      "answer": "Acier inoxydable plaqué argent, résistant à l'eau et au ternissement."
+    }
+  ],
+  "primaryKeyword": "chaîne de taille multirangs plaquée argent",
+  "secondaryKeywords": [
+    "bijou de taille argenté fin"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Petit 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Moyen 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grand 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "c91ebbdd9620a6d7"
+}

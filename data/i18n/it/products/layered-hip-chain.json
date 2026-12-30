@@ -1,0 +1,61 @@
+{
+  "locale": "it",
+  "name": "Catena da fianchi multifilo",
+  "description": "Catena da fianchi e vita a più fili, dorata o argentata, un accessorio d'impatto per festival, spiaggia e look estivi.",
+  "fullDescription": "Più fili delicati si sovrappongono sulla vita e sui fianchi, creando un effetto fluido che accompagna i movimenti. Ideale a un festival, in spiaggia o sopra il costume da bagno.\n\nIn acciaio inox dorato o argentato, resistente all'acqua e all'ossidazione, da indossare per tutta la stagione. Scegli la misura regolabile al momento dell'acquisto.",
+  "metaTitle": "Catena da fianchi multifilo in acciaio inox | Bodystrands",
+  "metaDescription": "Catena da fianchi multifilo dorata o argentata per spiaggia e festival. Tre misure regolabili da 71 a 100 cm.",
+  "altText": "Catena da fianchi multifilo in acciaio inox argentato per festival e spiaggia",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox argentato (resistente all'acqua e all'ossidazione)"
+    },
+    {
+      "label": "Stile",
+      "value": "Catena da fianchi e vita multifilo"
+    },
+    {
+      "label": "Occasione",
+      "value": "Festival, spiaggia, estate"
+    },
+    {
+      "label": "Vestibilità",
+      "value": "Regolabile"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci delicatamente con un panno morbido. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali misure sono disponibili?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "Posso indossare la catena in spiaggia?",
+      "answer": "Sì, l'acciaio inox è resistente all'acqua e all'ossidazione."
+    }
+  ],
+  "primaryKeyword": "catena da fianchi multifilo",
+  "secondaryKeywords": [
+    "catena vita festival",
+    "gioiello fianchi spiaggia"
+  ],
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Piccola 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Media 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "d5c33080c932d839"
+}

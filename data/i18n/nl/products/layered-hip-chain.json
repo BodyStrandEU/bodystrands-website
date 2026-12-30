@@ -1,0 +1,61 @@
+{
+  "locale": "nl",
+  "name": "Meerlaagse heupketting",
+  "description": "Meerlaagse goud- of zilverkleurige heup- en tailleketting, een opvallend accessoire voor festivals, het strand en zomerse outfits.",
+  "fullDescription": "Meerdere fijne strengen vallen in laagjes rond de taille en heupen, voor een vloeiend effect dat met je meebeweegt. Mooi op een festival, op het strand of over badkleding.\n\nVan goud- of zilverkleurig roestvrij staal, water- en aanslagbestendig, gemaakt om het hele seizoen te dragen. Kies bij het afrekenen je verstelbare maat.",
+  "metaTitle": "Meerlaagse heupketting van RVS | Bodystrands",
+  "metaDescription": "Meerlaagse heupketting voor festival en strand in goud- of zilverkleur. Drie verstelbare maten van 71 tot 100 cm.",
+  "altText": "Zilverkleurige meerlaagse RVS heupketting voor strand en festival",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Zilverkleurig roestvrij staal (water- en aanslagbestendig)"
+    },
+    {
+      "label": "Stijl",
+      "value": "Meerlaagse heup- en tailleketting"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Festival, strand, zomer"
+    },
+    {
+      "label": "Pasvorm",
+      "value": "Verstelbaar"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Veeg voorzichtig met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maten zijn beschikbaar?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "Kan ik de ketting op het strand dragen?",
+      "answer": "Ja, het roestvrij staal is water- en aanslagbestendig."
+    }
+  ],
+  "primaryKeyword": "meerlaagse heupketting",
+  "secondaryKeywords": [
+    "festival tailleketting",
+    "heupsieraad strand"
+  ],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Medium 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groot 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "d5c33080c932d839"
+}

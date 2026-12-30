@@ -1,0 +1,61 @@
+{
+  "locale": "es",
+  "name": "Cadena de cadera de varias vueltas",
+  "description": "Cadena de cadera y cintura de varias vueltas, dorada o plateada, un accesorio llamativo para festivales, playa y looks de verano.",
+  "fullDescription": "Varias cadenas delicadas caen sobre la cintura y la cadera, creando un efecto fluido en capas que acompaña tus movimientos. Ideal para festivales, la playa o sobre un bañador.\n\nAcero inoxidable dorado o plateado resistente al agua y al deslustre, para llevar durante toda la temporada. Elige tu talla ajustable al hacer el pedido.",
+  "metaTitle": "Cadena de cadera de varias vueltas | Bodystrands",
+  "metaDescription": "Cadena de cadera y cintura de varias vueltas dorada o plateada para playa y festivales. Tres tallas ajustables de 71 a 100 cm.",
+  "altText": "Cadena de cadera plateada de acero inoxidable de varias vueltas para playa y festivales",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable plateado (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena de cadera y cintura de varias vueltas"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Festival, playa, verano"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustable"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpia suavemente con un paño suave. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "En 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué tallas hay disponibles?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "¿Puedo llevarla en la playa?",
+      "answer": "Sí, el acero inoxidable es resistente al agua y al deslustre."
+    }
+  ],
+  "primaryKeyword": "cadena de cadera varias vueltas",
+  "secondaryKeywords": [
+    "cadena cintura festival",
+    "joya cadera playa"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequeña 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mediana 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "d5c33080c932d839"
+}

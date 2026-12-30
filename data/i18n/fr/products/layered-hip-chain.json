@@ -1,0 +1,61 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de hanches multirangs",
+  "description": "Chaîne de hanches et de taille à plusieurs rangs, dorée ou argentée, un bijou phare pour les festivals, la plage et les tenues estivales.",
+  "fullDescription": "Plusieurs chaînes délicates se superposent à la taille et sur les hanches, créant un effet fluide qui accompagne vos mouvements. Elle se porte aussi bien en festival, à la plage que par-dessus un maillot de bain.\n\nEn acier inoxydable doré ou argenté, résistant à l'eau et au ternissement, conçu pour être porté toute la saison. Choisissez votre taille réglable lors de la commande.",
+  "metaTitle": "Chaîne de hanches multirangs en acier inox | Bodystrands",
+  "metaDescription": "Chaîne de hanches à plusieurs rangs pour la plage et les festivals, dorée ou argentée. Trois tailles réglables de 71 à 100 cm.",
+  "altText": "Chaîne de hanches multirangs en acier inoxydable argenté pour festival et plage",
+  "specs": [
+    {
+      "label": "Matériau",
+      "value": "Acier inoxydable argenté (résistant à l'eau et au ternissement)"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne de hanches et de taille multirangs"
+    },
+    {
+      "label": "Occasion",
+      "value": "Festival, plage, été"
+    },
+    {
+      "label": "Ajustement",
+      "value": "Réglable"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyez délicatement avec un chiffon doux. Rangez dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles sont les tailles disponibles ?",
+      "answer": "S : 71–81 cm, M : 71–91 cm, L : 71–100 cm."
+    },
+    {
+      "question": "Puis-je porter cette chaîne à la plage ?",
+      "answer": "Oui, l'acier inoxydable résiste à l'eau et au ternissement."
+    }
+  ],
+  "primaryKeyword": "chaîne de hanches multirangs",
+  "secondaryKeywords": [
+    "bijou de taille festival",
+    "chaîne de hanches plage"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Petit 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Moyen 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grand 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "d5c33080c932d839"
+}

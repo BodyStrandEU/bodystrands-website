@@ -1,0 +1,61 @@
+{
+  "locale": "de",
+  "name": "Mehrreihige Hüftkette",
+  "description": "Mehrreihige Hüft- und Bauchkette in Silber- oder Goldton, ein auffälliges Accessoire für Festival, Strand und Sommeroutfits.",
+  "fullDescription": "Mehrere feine Ketten legen sich in fließenden Lagen um Taille und Hüfte und bewegen sich mit dir. Ideal auf einem Festival, am Strand oder über dem Badeanzug.\n\nAus Edelstahl in Silber- oder Goldton, wasser- und anlaufbeständig, für die ganze Saison. Wähle die verstellbare Größe beim Kauf.",
+  "metaTitle": "Mehrreihige Hüftkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Mehrreihige Hüftkette für Festival und Strand in Gold- oder Silberton. Drei verstellbare Größen von 71 bis 100 cm.",
+  "altText": "Mehrreihige silberfarbene Hüftkette aus Edelstahl für Festival und Strand",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Silberfarbener Edelstahl (wasser- und anlaufbeständig)"
+    },
+    {
+      "label": "Stil",
+      "value": "Mehrreihige Hüft- und Bauchkette"
+    },
+    {
+      "label": "Anlass",
+      "value": "Festival, Strand, Sommer"
+    },
+    {
+      "label": "Passform",
+      "value": "Verstellbar"
+    },
+    {
+      "label": "Pflege",
+      "value": "Vorsichtig mit weichem Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größen gibt es?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "Kann ich die Kette am Strand tragen?",
+      "answer": "Ja, die Kette aus Edelstahl ist wasser- und anlaufbeständig."
+    }
+  ],
+  "primaryKeyword": "mehrreihige Hüftkette",
+  "secondaryKeywords": [
+    "Festival Bauchkette",
+    "Hüftschmuck Edelstahl"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mittel 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groß 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "d5c33080c932d839"
+}

@@ -1,0 +1,61 @@
+{
+  "locale": "pt",
+  "name": "Corrente para anca de várias voltas",
+  "description": "Corrente para anca e cintura de várias voltas, dourada ou prateada, um acessório marcante para festivais, praia e conjuntos de verão.",
+  "fullDescription": "Várias correntes delicadas sobrepõem-se na cintura e na anca, criando um efeito fluido que acompanha os teus movimentos. Ideal num festival, na praia ou por cima de um fato de banho.\n\nEm aço inoxidável dourado ou prateado, resistente à água e ao escurecimento, pensado para usar durante toda a estação. Escolhe o tamanho ajustável ao finalizar a compra.",
+  "metaTitle": "Corrente para anca de várias voltas | Bodystrands",
+  "metaDescription": "Corrente para anca e cintura de várias voltas dourada ou prateada para a praia e festivais. Três tamanhos ajustáveis de 71 a 100 cm.",
+  "altText": "Corrente de anca de várias voltas em aço inoxidável prateado para festivais e praia",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável prateado (resistente à água e ao escurecimento)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente para anca e cintura de várias voltas"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Festival, praia, verão"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustável"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanhos estão disponíveis?",
+      "answer": "S: 71–81 cm, M: 71–91 cm, L: 71–100 cm."
+    },
+    {
+      "question": "Posso usar a corrente na praia?",
+      "answer": "Sim, o aço inoxidável é resistente à água e ao escurecimento."
+    }
+  ],
+  "primaryKeyword": "corrente anca várias voltas",
+  "secondaryKeywords": [
+    "corrente cintura festival",
+    "joia para anca"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequeno 71–81 cm (28–31.9″)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Médio 71–91 cm (28–35.8″)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28–39.4″)"
+  },
+  "sourceHash": "d5c33080c932d839"
+}

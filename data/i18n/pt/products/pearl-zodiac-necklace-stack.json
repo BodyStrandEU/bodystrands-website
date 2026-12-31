@@ -1,0 +1,91 @@
+{
+  "locale": "pt",
+  "name": "Conjunto de colares de pérolas e signo do zodíaco",
+  "description": "Dois colares para um visual de três camadas: um choker duplo de pérolas de vidro e corrente delicada, com um colar longo de signo sem fecho. Usa-os juntos ou separados.",
+  "fullDescription": "Dois colares que, juntos, criam três camadas. O choker duplo combina uma corrente de pérolas de vidro e uma corrente de elos delicados, fechadas com um único mosquetão. O segundo colar é uma corrente contínua de 66 cm que se coloca pela cabeça, sem fecho, com um pequeno medalhão gravado com o signo do zodíaco. Usa-os juntos ou separados no ginásio, na piscina, no duche ou para sair.\n\nAmbos são de aço inoxidável de tom dourado ou prateado; as pérolas do choker são pérolas de imitação em vidro. Resistem à água e ao suor e são adequados para o sol e para o dia a dia. O choker mede 35 cm com extensor de 6 cm (ajustável de 35 a 41 cm) e assenta perto da clavícula. O colar de signo tem comprimento fixo de 66 cm, tamanho único.\n\nEscolhe um dos doze signos e o acabamento. Para o choker, mede a base do pescoço e acrescenta 1–2 cm para maior conforto. Se precisares de outra medida de choker, escreve-nos antes da encomenda; fazemos o ajuste gratuitamente. O colar de signo sem fecho tem comprimento fixo e não pode ser ajustado.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.\n\nNota sobre as fotografias: algumas imagens foram geradas por IA para mostrar a joia em uso. Cada peça é totalmente feita à mão por nós.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Tom dourado ou prateado"
+    },
+    {
+      "label": "Design",
+      "value": "Dois colares: choker duplo de pérolas e corrente delicada + colar de signo em corrente contínua"
+    },
+    {
+      "label": "Pérolas",
+      "value": "Pérolas de imitação em vidro"
+    },
+    {
+      "label": "Comprimento do choker",
+      "value": "35 cm (13,8″) + extensor de 6 cm (2,4″)"
+    },
+    {
+      "label": "Fecho do choker",
+      "value": "Fecho de mosquetão"
+    },
+    {
+      "label": "Comprimento do colar de signo",
+      "value": "66 cm (26″), corrente contínua sem fecho"
+    },
+    {
+      "label": "Signo do zodíaco",
+      "value": "Escolhe entre os doze signos na encomenda"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao suor",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso usar os colares separados?",
+      "answer": "Sim, o choker duplo e o colar de signo de 66 cm são dois artigos independentes."
+    },
+    {
+      "question": "Os dois colares são ajustáveis?",
+      "answer": "O choker ajusta de 35 a 41 cm e pode ser feito à medida gratuitamente antes da encomenda. O colar de signo de 66 cm sem fecho tem comprimento fixo."
+    }
+  ],
+  "metaTitle": "Conjunto colares pérolas e signo do zodíaco | Bodystrands",
+  "metaDescription": "Dois colares: choker com pérolas de vidro 35–41 cm e medalhão de signo 66 cm. Aço inoxidável dourado ou prateado.",
+  "altText": "Conjunto de colares dourados em aço inoxidável com choker de pérolas de vidro e medalhão de signo gravado",
+  "primaryKeyword": "conjunto colares pérolas signo zodíaco",
+  "groupLabels": {
+    "Zodiac Sign": "Signo do zodíaco",
+    "Finish": "Acabamento"
+  },
+  "optionLabels": {
+    "Aries (3.21-4.19)": "Carneiro (21/03–19/04)",
+    "Taurus (4.20-5.20)": "Touro (20/04–20/05)",
+    "Gemini (5.21-6.20)": "Gémeos (21/05–20/06)",
+    "Cancer (6.21-7.22)": "Caranguejo (21/06–22/07)",
+    "Leo (7.23-8.22)": "Leão (23/07–22/08)",
+    "Virgo (8.23-9.22)": "Virgem (23/08–22/09)",
+    "Libra (9.23-10.22)": "Balança (23/09–22/10)",
+    "Scorpio(10.23-11.21)": "Escorpião (23/10–21/11)",
+    "Sagit. (11.22-12.21)": "Sagitário (22/11–21/12)",
+    "Capricorn 12.22-1.19": "Capricórnio (22/12–19/01)",
+    "Aquarius (1.20-2.18)": "Aquário (20/01–18/02)",
+    "Pisces (2.19-3.20)": "Peixes (19/02–20/03)",
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "d0260918598ce5a1"
+}

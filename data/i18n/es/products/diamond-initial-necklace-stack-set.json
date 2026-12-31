@@ -1,0 +1,98 @@
+{
+  "locale": "es",
+  "name": "Set de collares con inicial pavé",
+  "description": "Una gargantilla doble fina bajo una cadena de eslabones tipo clip con tu inicial engastada en piedras brillantes. Set personalizado de acero inoxidable dorado resistente al agua.",
+  "fullDescription": "Dos collares, un conjunto superpuesto que personalizas con tu inicial. Una delicada gargantilla doble combina con una cadena de eslabones ovalados tipo clip, rematada con tu letra en pavé de piedras brillantes. Llévalos juntos para lograr tres capas o por separado para un estilo más sencillo.\n\nEl set contiene dos collares de acero inoxidable dorado. La cadena tipo clip tiene eslabones ovalados alargados de 4,5 mm de ancho, mide 48 cm y lleva cierre de barra y anilla. La gargantilla combina una cadena de eslabones de 1,5 mm y una cadena de eslabones espejo de 2 mm, con longitud base de 35 cm y alargador de 6 cm (35–41 cm ajustables) y cierre de mosquetón. Elige cualquier letra de A a Z. Los dos collares resisten el agua y el sudor y son aptos para el sol y el uso diario.\n\nLa gargantilla queda más alta, con la cadena tipo clip justo debajo. Mide la base del cuello y un poco más abajo, donde prefieras que caiga la cadena larga, dejando margen de comodidad. Si necesitas otras medidas, escríbenos antes de hacer el pedido; lo ajustaremos gratis.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.\n\nNota sobre las fotos: algunas imágenes se han generado con IA para mostrar la joya puesta. Todas las piezas están hechas a mano por nosotros.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado"
+    },
+    {
+      "label": "Contenido del set",
+      "value": "1 collar tipo clip con inicial + 1 gargantilla doble (se venden juntos)"
+    },
+    {
+      "label": "Cadena tipo clip",
+      "value": "Eslabones ovalados alargados, 4,5 mm de ancho, 48 cm de largo"
+    },
+    {
+      "label": "Cadenas de la gargantilla",
+      "value": "Cadena de eslabones de 1,5 mm y cadena de eslabones espejo de 2 mm"
+    },
+    {
+      "label": "Talla de la gargantilla",
+      "value": "35 cm de base + alargador de 6 cm (35–41 cm ajustables)"
+    },
+    {
+      "label": "Colgante",
+      "value": "Colgante de inicial pavé con piedras brillantes, de A a Z"
+    },
+    {
+      "label": "Cierres",
+      "value": "Cierre de barra y anilla (collar tipo clip), mosquetón con alargador (gargantilla)"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al sudor",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué iniciales se pueden elegir?",
+      "answer": "Todas las letras de A a Z. Cada letra está engastada con piedras brillantes en pavé."
+    },
+    {
+      "question": "¿Cuánto miden los collares?",
+      "answer": "La cadena tipo clip mide 48 cm y la gargantilla se ajusta de 35 a 41 cm. Escríbenos antes del pedido si necesitas otras medidas; el ajuste es gratuito."
+    }
+  ],
+  "metaTitle": "Set de collares con inicial personalizada | Bodystrands",
+  "metaDescription": "Gargantilla doble 35–41 cm y cadena tipo clip 48 cm con inicial pavé A–Z. Acero inoxidable dorado resistente al agua.",
+  "altText": "Set de collares de acero inoxidable dorado con gargantilla doble, cadena tipo clip e inicial pavé",
+  "primaryKeyword": "set collares inicial personalizada",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "1bc05c294bd8d98a"
+}

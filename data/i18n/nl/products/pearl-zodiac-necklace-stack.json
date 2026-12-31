@@ -1,0 +1,91 @@
+{
+  "locale": "nl",
+  "name": "Parel- en sterrenbeeld kettingset",
+  "description": "Twee kettingen voor een look met drie laagjes: een dubbele choker met glaskralen en fijne ketting, plus een lange sterrenbeeldketting zonder sluiting. Samen of apart te dragen.",
+  "fullDescription": "Twee kettingen die samen drie laagjes vormen. De dubbele choker bestaat uit een parelketting en fijne ankerschakelketting, samen gesloten met één karabijnsluiting. Daarnaast krijg je een aparte lange sterrenbeeldketting met een klein gegraveerd schijfje; de gesloten lus van 66 cm trek je over je hoofd, zonder sluiting. Draag ze samen of apart, naar de sportschool, het zwembad, onder de douche of naar een etentje.\n\nBeide sieraden zijn van goud- of zilverkleurig roestvrij staal; de imitatieparels zijn glas. Ze zijn water- en zweetbestendig en geschikt voor zon en dagelijks gebruik. De choker is 35 cm met een verlenging van 6 cm (verstelbaar van 35 tot 41 cm) en ligt bij het sleutelbeen. De sterrenbeeldketting is een gesloten lus met vaste lengte van 66 cm, één maat.\n\nKies een van de twaalf sterrenbeelden en de afwerking. Meet voor de choker de onderkant van je hals en tel 1–2 cm op voor bewegingsruimte. Neem vóór je bestelling contact op als je een andere chokerlengte wilt; we maken die gratis op maat. De vaste sterrenbeeldketting kan niet worden aangepast.\n\nNa het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.\n\nDoordat elk sieraad met de hand wordt gemaakt, kunnen er kleine verschillen zijn.\n\nFototoelichting: enkele beelden zijn met AI gegenereerd om het sieraad gedragen te tonen. Elk sieraad wordt volledig door ons met de hand gemaakt.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Ontwerp",
+      "value": "Twee kettingen: dubbele parel- en ankerschakelchoker + gesloten sterrenbeeldketting"
+    },
+    {
+      "label": "Parels",
+      "value": "Imitatieparels van glas"
+    },
+    {
+      "label": "Lengte choker",
+      "value": "35 cm (13,8″) + verlenging 6 cm (2,4″)"
+    },
+    {
+      "label": "Sluiting choker",
+      "value": "Karabijnsluiting"
+    },
+    {
+      "label": "Lengte sterrenbeeldketting",
+      "value": "66 cm (26″), gesloten lus zonder sluiting"
+    },
+    {
+      "label": "Sterrenbeeld",
+      "value": "Kies uit alle 12 sterrenbeelden bij het bestellen"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Zweetbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik de kettingen los dragen?",
+      "answer": "Ja, de dubbele choker en de sterrenbeeldketting van 66 cm zijn twee losse sieraden."
+    },
+    {
+      "question": "Zijn beide kettingen verstelbaar?",
+      "answer": "De choker is 35–41 cm verstelbaar. Een andere chokerlengte maken we vóór bestelling gratis op maat. De sterrenbeeldketting van 66 cm is vast en niet verstelbaar."
+    }
+  ],
+  "metaTitle": "Parel sterrenbeeld kettingset van RVS | Bodystrands",
+  "metaDescription": "Set van twee kettingen: glaskralen-choker 35–41 cm en sterrenbeeldhanger 66 cm. Waterbestendig goud- of zilverkleurig RVS.",
+  "altText": "Goudkleurige RVS kettingset met glaskralen-choker en gegraveerde sterrenbeeldhanger",
+  "primaryKeyword": "sterrenbeeld kettingset parels",
+  "groupLabels": {
+    "Zodiac Sign": "Sterrenbeeld",
+    "Finish": "Afwerking"
+  },
+  "optionLabels": {
+    "Aries (3.21-4.19)": "Ram (21/03–19/04)",
+    "Taurus (4.20-5.20)": "Stier (20/04–20/05)",
+    "Gemini (5.21-6.20)": "Tweelingen (21/05–20/06)",
+    "Cancer (6.21-7.22)": "Kreeft (21/06–22/07)",
+    "Leo (7.23-8.22)": "Leeuw (23/07–22/08)",
+    "Virgo (8.23-9.22)": "Maagd (23/08–22/09)",
+    "Libra (9.23-10.22)": "Weegschaal (23/09–22/10)",
+    "Scorpio(10.23-11.21)": "Schorpioen (23/10–21/11)",
+    "Sagit. (11.22-12.21)": "Boogschutter (22/11–21/12)",
+    "Capricorn 12.22-1.19": "Steenbok (22/12–19/01)",
+    "Aquarius (1.20-2.18)": "Waterman (20/01–18/02)",
+    "Pisces (2.19-3.20)": "Vissen (19/02–20/03)",
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "d0260918598ce5a1"
+}

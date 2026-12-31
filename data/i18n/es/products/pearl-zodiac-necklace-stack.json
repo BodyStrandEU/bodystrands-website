@@ -1,0 +1,91 @@
+{
+  "locale": "es",
+  "name": "Set de collares de perlas y signo del zodiaco",
+  "description": "Dos collares para un efecto de tres capas: una gargantilla doble de perlas de vidrio y cadena fina, junto a un collar zodiacal largo sin cierre. Llévalos juntos o por separado.",
+  "fullDescription": "Dos collares que juntos crean un efecto de tres capas. La gargantilla doble combina una cadena de perlas de vidrio con una fina cadena de eslabones, cerradas con un solo mosquetón. El segundo collar tiene una pequeña medalla grabada con tu signo del zodiaco y una cadena cerrada de 66 cm que se pasa por la cabeza sin cierre. Llévalos juntos o por separado al gimnasio, a la piscina, en la ducha o para salir.\n\nAmbos están hechos de acero inoxidable dorado o plateado, con perlas de imitación de vidrio en la gargantilla. Resisten el agua y el sudor y son adecuados para el sol y el uso diario. La gargantilla mide 35 cm con alargador de 6 cm (ajustable de 35 a 41 cm) y se asienta a la altura de la clavícula. El collar zodiacal es una cadena cerrada de longitud fija de 66 cm, talla única.\n\nElige uno de los doce signos del zodiaco y el acabado. Mide la base del cuello y añade 1–2 cm de margen para la gargantilla. Si necesitas otra longitud de gargantilla, escríbenos antes de realizar el pedido: la adaptaremos gratis. El collar zodiacal sin cierre tiene longitud fija y no se puede redimensionar.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.\n\nNota sobre las fotos: algunas imágenes se han generado con IA para mostrar la joya puesta. Todas las piezas están hechas a mano por nosotros.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Tono dorado o plateado"
+    },
+    {
+      "label": "Diseño",
+      "value": "Set de dos collares: gargantilla doble de perlas y cadena fina + collar zodiacal de cadena cerrada"
+    },
+    {
+      "label": "Perlas",
+      "value": "Perlas de imitación de vidrio"
+    },
+    {
+      "label": "Longitud de la gargantilla",
+      "value": "35 cm (13,8″) + alargador de 6 cm (2,4″)"
+    },
+    {
+      "label": "Cierre de la gargantilla",
+      "value": "Cierre de mosquetón"
+    },
+    {
+      "label": "Longitud del collar zodiacal",
+      "value": "66 cm (26″), cadena cerrada sin cierre"
+    },
+    {
+      "label": "Signo del zodiaco",
+      "value": "Elige entre los doce signos al hacer el pedido"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al sudor",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo llevar los collares por separado?",
+      "answer": "Sí, la gargantilla doble y el collar zodiacal de 66 cm son dos piezas independientes."
+    },
+    {
+      "question": "¿Son ajustables ambos collares?",
+      "answer": "La gargantilla se ajusta de 35 a 41 cm y podemos hacerla a medida gratis antes del pedido. El collar zodiacal de 66 cm sin cierre tiene longitud fija."
+    }
+  ],
+  "metaTitle": "Set de collares de perlas y zodiaco | Bodystrands",
+  "metaDescription": "Set de dos collares: gargantilla de perlas de vidrio 35–41 cm y medalla zodiacal 66 cm. Acero inoxidable dorado o plateado.",
+  "altText": "Set de collares de acero inoxidable dorado con gargantilla de perlas de vidrio y medalla zodiacal grabada",
+  "primaryKeyword": "collares perlas signo zodiaco",
+  "groupLabels": {
+    "Zodiac Sign": "Signo del zodiaco",
+    "Finish": "Acabado"
+  },
+  "optionLabels": {
+    "Aries (3.21-4.19)": "Aries (21/03–19/04)",
+    "Taurus (4.20-5.20)": "Tauro (20/04–20/05)",
+    "Gemini (5.21-6.20)": "Géminis (21/05–20/06)",
+    "Cancer (6.21-7.22)": "Cáncer (21/06–22/07)",
+    "Leo (7.23-8.22)": "Leo (23/07–22/08)",
+    "Virgo (8.23-9.22)": "Virgo (23/08–22/09)",
+    "Libra (9.23-10.22)": "Libra (23/09–22/10)",
+    "Scorpio(10.23-11.21)": "Escorpio (23/10–21/11)",
+    "Sagit. (11.22-12.21)": "Sagitario (22/11–21/12)",
+    "Capricorn 12.22-1.19": "Capricornio (22/12–19/01)",
+    "Aquarius (1.20-2.18)": "Acuario (20/01–18/02)",
+    "Pisces (2.19-3.20)": "Piscis (19/02–20/03)",
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "d0260918598ce5a1"
+}

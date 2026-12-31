@@ -1,0 +1,91 @@
+{
+  "locale": "fr",
+  "name": "Parure de colliers perles et signe astrologique",
+  "description": "Deux colliers pour un effet trois rangs : un ras-du-cou double en perles de verre et chaîne fine, associé à un collier long avec médaille astrologique sans fermoir. À porter ensemble ou séparément.",
+  "fullDescription": "Deux colliers à superposer pour un effet trois rangs. Le ras-du-cou à deux chaînes associe une rangée de perles de verre et une fine chaîne forçat, à attacher ensemble avec un seul fermoir mousqueton. Le collier astrologique long est une chaîne fermée de 66 cm qui s’enfile par la tête, sans fermoir, et porte une petite médaille de signe astrologique gravé. Portez les deux ensemble ou séparément, à la salle de sport, à la piscine, sous la douche ou pour sortir.\n\nLes deux bijoux sont en acier inoxydable doré ou argenté, avec des perles d’imitation en verre sur le ras-du-cou. Ils résistent à l’eau et à la transpiration pour le soleil et le quotidien. Le ras-du-cou mesure 35 cm plus 6 cm de rallonge (réglable de 35 à 41 cm), près des clavicules. Le collier astrologique mesure 66 cm, longueur fixe et taille unique.\n\nChoisissez parmi les 12 signes astrologiques et sélectionnez la finition. Pour le ras-du-cou, mesurez la base du cou et ajoutez 1–2 cm de marge confortable. Pour une autre longueur du ras-du-cou, écrivez-nous avant la commande : nous le réaliserons sur mesure gratuitement. Le collier astrologique sans fermoir ne peut pas être redimensionné.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.\n\nNote sur les photos : certaines images ont été générées par IA pour montrer le bijou porté. Chaque pièce est entièrement fabriquée à la main par nos soins.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Design",
+      "value": "Set de deux colliers : ras-du-cou double en perles et chaîne forçat + collier astrologique en boucle fermée"
+    },
+    {
+      "label": "Perles",
+      "value": "Perles d’imitation en verre"
+    },
+    {
+      "label": "Longueur du ras-du-cou",
+      "value": "35 cm (13,8″) + rallonge de 6 cm (2,4″)"
+    },
+    {
+      "label": "Fermoir du ras-du-cou",
+      "value": "Fermoir mousqueton"
+    },
+    {
+      "label": "Longueur du collier astrologique",
+      "value": "66 cm (26″) en boucle fermée, sans fermoir"
+    },
+    {
+      "label": "Signe astrologique",
+      "value": "Au choix parmi les 12 signes lors de la commande"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste à la transpiration",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on porter les colliers séparément ?",
+      "answer": "Oui, le double ras-du-cou et le collier astrologique de 66 cm sont deux bijoux indépendants."
+    },
+    {
+      "question": "Les deux longueurs sont-elles réglables ?",
+      "answer": "Le ras-du-cou est réglable de 35 à 41 cm et peut être réalisé sur mesure gratuitement avant commande. Le collier astrologique sans fermoir est de longueur fixe (66 cm)."
+    }
+  ],
+  "metaTitle": "Colliers perles et signe astrologique | Bodystrands",
+  "metaDescription": "Deux colliers à superposer : ras-du-cou en perles de verre 35–41 cm et médaille astrologique 66 cm. Acier inoxydable doré ou argenté.",
+  "altText": "Parure de colliers dorés en acier inoxydable avec perles de verre et médaille astrologique gravée",
+  "primaryKeyword": "colliers perles signe astrologique",
+  "groupLabels": {
+    "Zodiac Sign": "Signe astrologique",
+    "Finish": "Finition"
+  },
+  "optionLabels": {
+    "Aries (3.21-4.19)": "Bélier (21/03–19/04)",
+    "Taurus (4.20-5.20)": "Taureau (20/04–20/05)",
+    "Gemini (5.21-6.20)": "Gémeaux (21/05–20/06)",
+    "Cancer (6.21-7.22)": "Cancer (21/06–22/07)",
+    "Leo (7.23-8.22)": "Lion (23/07–22/08)",
+    "Virgo (8.23-9.22)": "Vierge (23/08–22/09)",
+    "Libra (9.23-10.22)": "Balance (23/09–22/10)",
+    "Scorpio(10.23-11.21)": "Scorpion (23/10–21/11)",
+    "Sagit. (11.22-12.21)": "Sagittaire (22/11–21/12)",
+    "Capricorn 12.22-1.19": "Capricorne (22/12–19/01)",
+    "Aquarius (1.20-2.18)": "Verseau (20/01–18/02)",
+    "Pisces (2.19-3.20)": "Poissons (19/02–20/03)",
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "d0260918598ce5a1"
+}

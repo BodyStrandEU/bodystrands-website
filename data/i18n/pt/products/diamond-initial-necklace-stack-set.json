@@ -1,0 +1,98 @@
+{
+  "locale": "pt",
+  "name": "Conjunto de colares com inicial em pavé",
+  "description": "Um choker duplo delicado sob uma corrente paperclip com a tua inicial em pavé de pedras brilhantes. Conjunto personalizado em aço inoxidável dourado resistente à água.",
+  "fullDescription": "Dois colares, um conjunto harmonioso personalizado com a tua inicial. Um choker duplo delicado combina com uma corrente paperclip marcante, rematada com a tua letra em pavé de pedras brilhantes. Usa-os juntos para o efeito de três correntes ou separados para um estilo mais simples.\n\nO conjunto inclui dois colares de aço inoxidável dourado. A corrente paperclip tem elos ovais alongados de 4,5 mm de largura, mede 48 cm e tem fecho em T. O choker duplo combina uma corrente de elos de 1,5 mm e outra de elos espelhados de 2 mm, com base de 35 cm, extensor de 6 cm (35–41 cm ajustáveis) e fecho de mosquetão. Escolhe a tua letra de A a Z. Resistem à água e ao suor e são adequados para o sol e o dia a dia.\n\nO choker assenta mais acima e a corrente paperclip cai logo abaixo. Mede a base do pescoço e um pouco mais abaixo, onde pretendes que a corrente maior fique, deixando espaço para conforto. Para outras medidas, escreve-nos antes da encomenda; ajustamos os colares gratuitamente.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.\n\nNota sobre as fotografias: algumas imagens foram geradas por IA para mostrar a joia em uso. Cada peça é totalmente feita à mão por nós.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado"
+    },
+    {
+      "label": "Conteúdo do conjunto",
+      "value": "1 colar paperclip com inicial + 1 choker duplo (vendidos em conjunto)"
+    },
+    {
+      "label": "Corrente paperclip",
+      "value": "Elos ovais alongados, 4,5 mm de largura, 48 cm de comprimento"
+    },
+    {
+      "label": "Correntes do choker",
+      "value": "Corrente de elos de 1,5 mm e corrente de elos espelhados de 2 mm"
+    },
+    {
+      "label": "Tamanho do choker",
+      "value": "Base de 35 cm + extensor de 6 cm (35–41 cm ajustáveis)"
+    },
+    {
+      "label": "Pendente",
+      "value": "Pendente com inicial em pavé de pedras brilhantes, A–Z"
+    },
+    {
+      "label": "Fechos",
+      "value": "Fecho em T (paperclip), mosquetão com extensor (choker)"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao suor",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que iniciais posso escolher?",
+      "answer": "Todas as letras de A a Z estão disponíveis, cada uma em pavé de pedras brilhantes."
+    },
+    {
+      "question": "Qual é o comprimento dos colares?",
+      "answer": "A paperclip mede 48 cm e o choker ajusta de 35 a 41 cm. Se precisares de outras medidas, escreve-nos antes da encomenda; o ajuste é gratuito."
+    }
+  ],
+  "metaTitle": "Conjunto de colares com inicial personalizada | Bodystrands",
+  "metaDescription": "Choker duplo 35–41 cm e corrente paperclip 48 cm com inicial pavé A–Z. Aço inoxidável dourado resistente à água.",
+  "altText": "Conjunto de colares dourados em aço inoxidável com choker duplo, corrente paperclip e inicial em pavé de pedras",
+  "primaryKeyword": "conjunto colares inicial personalizada",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "1bc05c294bd8d98a"
+}

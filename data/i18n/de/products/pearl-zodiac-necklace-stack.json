@@ -1,0 +1,91 @@
+{
+  "locale": "de",
+  "name": "Perlen- und Sternzeichen-Kettenset",
+  "description": "Zwei Halsketten im dreilagigen Look: ein doppelter Choker mit Glasperlen und feiner Ankerkette sowie eine lange Sternzeichenkette ohne Verschluss. Zusammen oder einzeln tragbar.",
+  "fullDescription": "Zwei Halsketten, die zusammen wie drei aussehen. Der bereits doppellagige Choker kombiniert eine feine Ankerkette mit einer Glasperlenkette und wird mit nur einem Karabinerverschluss geschlossen. Dazu kommt eine separate lange Halskette mit eingraviertem Sternzeichen-Plättchen. Die 66 cm lange, geschlossene Kettenschlaufe lässt sich einfach über den Kopf ziehen und braucht keinen Verschluss. Kombiniere beide für den dreilagigen Look oder trag sie einzeln, beim Sport, im Pool, unter der Dusche oder zum Abendessen.\n\nBeide Schmuckstücke bestehen aus Edelstahl, wahlweise gold- oder silberfarben; die Perlen sind Imitationsperlen aus Glas. Beide sind wasser- und schweißfest und für Sonne und täglichen Gebrauch geeignet. Der Choker misst 35 cm plus 6 cm Verlängerung und sitzt mit 35–41 cm eng am Schlüsselbein. Die Sternzeichenkette hat eine feste Länge von 66 cm (Einheitsgröße).\n\nWähle eines der zwölf Sternzeichen und deine gewünschte Farbe. Miss für den Choker den Umfang an der Halsbasis und gib 1–2 cm für angenehme Bewegungsfreiheit hinzu. Benötigst du eine andere Chokerlänge, schreib uns vor der Bestellung; wir fertigen sie kostenlos nach Maß. Die feste Sternzeichenkette kann nicht geändert werden.\n\nNach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.\n\nFotohinweis: Einige Bilder wurden mit KI erstellt, um das Schmuckstück getragen zu zeigen. Jedes Stück wird zu 100 % von uns handgefertigt.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farbe",
+      "value": "Gold- oder Silberton"
+    },
+    {
+      "label": "Design",
+      "value": "Zwei Halsketten: doppellagiger Choker aus Glasperlenkette und Ankerkette plus geschlossene Sternzeichenkette"
+    },
+    {
+      "label": "Perlen",
+      "value": "Imitationsperlen aus Glas"
+    },
+    {
+      "label": "Chokerlänge",
+      "value": "35 cm (13,8″) + 6 cm (2,4″) Verlängerung"
+    },
+    {
+      "label": "Chokerverschluss",
+      "value": "Karabinerverschluss"
+    },
+    {
+      "label": "Länge der Sternzeichenkette",
+      "value": "66 cm (26″), geschlossene Schlaufe ohne Verschluss"
+    },
+    {
+      "label": "Sternzeichen",
+      "value": "Alle zwölf Sternzeichen bei der Bestellung wählbar"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Schweißfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ich die Halsketten separat tragen?",
+      "answer": "Ja, der doppellagige Choker und die 66 cm lange Sternzeichenkette sind zwei separate Schmuckstücke."
+    },
+    {
+      "question": "Sind beide Ketten verstellbar?",
+      "answer": "Der Choker ist von 35 bis 41 cm verstellbar und kann vor Bestellung kostenlos angepasst werden. Die verschlusslose Sternzeichenkette hat eine feste Länge von 66 cm und ist nicht verstellbar."
+    }
+  ],
+  "metaTitle": "Perlen Sternzeichen Kettenset Edelstahl | Bodystrands",
+  "metaDescription": "Zwei Halsketten im dreilagigen Look: Glasperlen-Choker (35–41 cm) und Sternzeichenkette (66 cm). Edelstahl in Gold- oder Silberton, 12 Zeichen.",
+  "altText": "Goldfarbenes Edelstahl-Kettenset mit doppeltem Glasperlen-Choker und eingraviertem Sternzeichen-Plättchen",
+  "primaryKeyword": "Sternzeichen Kettenset Perlen",
+  "groupLabels": {
+    "Zodiac Sign": "Sternzeichen",
+    "Finish": "Farbe"
+  },
+  "optionLabels": {
+    "Aries (3.21-4.19)": "Widder (21.03–19.04)",
+    "Taurus (4.20-5.20)": "Stier (20.04–20.05)",
+    "Gemini (5.21-6.20)": "Zwillinge (21.05–20.06)",
+    "Cancer (6.21-7.22)": "Krebs (21.06–22.07)",
+    "Leo (7.23-8.22)": "Löwe (23.07–22.08)",
+    "Virgo (8.23-9.22)": "Jungfrau (23.08–22.09)",
+    "Libra (9.23-10.22)": "Waage (23.09–22.10)",
+    "Scorpio(10.23-11.21)": "Skorpion (23.10–21.11)",
+    "Sagit. (11.22-12.21)": "Schütze (22.11–21.12)",
+    "Capricorn 12.22-1.19": "Steinbock (22.12–19.01)",
+    "Aquarius (1.20-2.18)": "Wassermann (20.01–18.02)",
+    "Pisces (2.19-3.20)": "Fische (19.02–20.03)",
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "d0260918598ce5a1"
+}

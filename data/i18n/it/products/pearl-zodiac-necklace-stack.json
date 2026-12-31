@@ -1,0 +1,91 @@
+{
+  "locale": "it",
+  "name": "Set collane con perle e segno zodiacale",
+  "description": "Due collane per un effetto a tre strati: un girocollo doppio di perle in vetro e catenina sottile, insieme a una collana zodiacale lunga senza chiusura. Indossale insieme o separatamente.",
+  "fullDescription": "Due collane che insieme creano un effetto a tre strati. Il girocollo doppio abbina una catenina sottile a una collana di perle in vetro, da chiudere con un solo moschettone. La collana zodiacale lunga è un pezzo separato, con un piccolo medaglione inciso con il tuo segno e una catena chiusa da 66 cm, da infilare dalla testa senza chiusura. Indossale insieme o separatamente, in palestra, in piscina, sotto la doccia o a cena.\n\nEntrambe sono realizzate in acciaio inox color oro o argento; le perle del girocollo sono perle finte in vetro. Resistono all’acqua e al sudore e sono adatte al sole e all’uso quotidiano. Il girocollo misura 35 cm più prolunga da 6 cm (regolabile da 35 a 41 cm), vicino alla clavicola. La collana zodiacale ha una lunghezza fissa di 66 cm, taglia unica.\n\nScegli uno dei dodici segni zodiacali e la finitura. Misura la base del collo e aggiungi 1–2 cm di margine per la vestibilità del girocollo. Se desideri una lunghezza diversa, scrivici prima dell’ordine: realizzeremo il girocollo su misura gratuitamente. La collana zodiacale ad anello chiuso non può essere ridimensionata.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.\n\nNota sulle foto: alcune immagini sono generate con IA per mostrare il gioiello indossato. Ogni pezzo è realizzato interamente a mano da noi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Design",
+      "value": "Set di due collane: girocollo doppio di perle e catenina + collana zodiacale ad anello chiuso"
+    },
+    {
+      "label": "Perle",
+      "value": "Perle finte in vetro"
+    },
+    {
+      "label": "Lunghezza girocollo",
+      "value": "35 cm (13,8″) + prolunga da 6 cm (2,4″)"
+    },
+    {
+      "label": "Chiusura girocollo",
+      "value": "Chiusura a moschettone"
+    },
+    {
+      "label": "Lunghezza collana zodiacale",
+      "value": "66 cm (26″), anello chiuso senza chiusura"
+    },
+    {
+      "label": "Segno zodiacale",
+      "value": "Scegli tra tutti i dodici segni al momento dell’ordine"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente al sudore",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso indossare le collane separatamente?",
+      "answer": "Sì, il girocollo doppio e la collana zodiacale da 66 cm sono due gioielli separati."
+    },
+    {
+      "question": "Sono entrambe regolabili?",
+      "answer": "Il girocollo è regolabile da 35 a 41 cm; possiamo farlo su misura gratis prima dell’ordine. La collana zodiacale chiusa da 66 cm ha lunghezza fissa e non si può modificare."
+    }
+  ],
+  "metaTitle": "Set collane perle e segno zodiacale | Bodystrands",
+  "metaDescription": "Due collane: girocollo con perle in vetro 35–41 cm e medaglione zodiacale 66 cm. Acciaio inox color oro o argento.",
+  "altText": "Set di collane dorate in acciaio inox con girocollo di perle in vetro e medaglione zodiacale inciso",
+  "primaryKeyword": "set collane perle segno zodiacale",
+  "groupLabels": {
+    "Zodiac Sign": "Segno zodiacale",
+    "Finish": "Finitura"
+  },
+  "optionLabels": {
+    "Aries (3.21-4.19)": "Ariete (21/03–19/04)",
+    "Taurus (4.20-5.20)": "Toro (20/04–20/05)",
+    "Gemini (5.21-6.20)": "Gemelli (21/05–20/06)",
+    "Cancer (6.21-7.22)": "Cancro (21/06–22/07)",
+    "Leo (7.23-8.22)": "Leone (23/07–22/08)",
+    "Virgo (8.23-9.22)": "Vergine (23/08–22/09)",
+    "Libra (9.23-10.22)": "Bilancia (23/09–22/10)",
+    "Scorpio(10.23-11.21)": "Scorpione (23/10–21/11)",
+    "Sagit. (11.22-12.21)": "Sagittario (22/11–21/12)",
+    "Capricorn 12.22-1.19": "Capricorno (22/12–19/01)",
+    "Aquarius (1.20-2.18)": "Acquario (20/01–18/02)",
+    "Pisces (2.19-3.20)": "Pesci (19/02–20/03)",
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "d0260918598ce5a1"
+}

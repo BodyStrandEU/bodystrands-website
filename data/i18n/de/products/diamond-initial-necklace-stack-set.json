@@ -1,0 +1,98 @@
+{
+  "locale": "de",
+  "name": "Kettenset mit funkelnder Initiale",
+  "description": "Ein filigraner doppellagiger Choker und eine markante Paperclip-Kette mit deiner pavégefassten Initiale in Diamantoptik. Personalisiertes Kettenset aus wasserfestem goldfarbenem Edelstahl.",
+  "fullDescription": "Zwei Halsketten, ein abgestimmter Lagenlook mit deiner persönlichen Initiale. Ein zarter doppellagiger Choker sitzt über einer markanten Paperclip-Kette. Der Buchstabenanhänger ist mit funkelnden Steinen in Pavéfassung besetzt, die auf der goldfarbenen Kette besonders schön leuchten. Trag beide zusammen für den dreilagigen Effekt oder einzeln.\n\nDas Set enthält einen doppellagigen Choker und eine Initialen-Kette aus goldfarbenem Edelstahl. Die Paperclip-Kette mit länglichen ovalen Gliedern ist 4,5 mm breit und 48 cm lang; sie schließt mit einem Knebelverschluss. Der Choker besteht aus einer 1,5 mm Ankerkette und einer 2 mm Spiegelgliederkette; 35 cm Grundlänge plus 6 cm Verlängerung, verstellbar bis 41 cm, mit Karabinerverschluss. Wähle deinen Buchstaben von A bis Z. Wasser- und schweißfest, für Sonne und Alltag geeignet.\n\nDer Choker sitzt höher am Hals, die Paperclip-Kette fällt darunter. Miss den Umfang an der Halsbasis und weiter unten, wo die längere Kette sitzen soll, und plane etwas Spielraum ein. Für andere Maße schreib uns vor der Bestellung; wir passen das Set kostenlos an.\n\nNach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.\n\nFotohinweis: Einige Bilder wurden mit KI erstellt, um das Schmuckstück getragen zu zeigen. Jedes Stück wird zu 100 % von uns handgefertigt.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbener Edelstahl"
+    },
+    {
+      "label": "Setinhalt",
+      "value": "1 Paperclip-Initialenkette + 1 doppellagiger Choker (als Set)"
+    },
+    {
+      "label": "Paperclip-Kette",
+      "value": "Längliche ovale Paperclip-Glieder, 4,5 mm breit, 48 cm lang"
+    },
+    {
+      "label": "Chokerketten",
+      "value": "1,5 mm Ankerkette und 2 mm Spiegelgliederkette"
+    },
+    {
+      "label": "Chokergröße",
+      "value": "35 cm Grundlänge + 6 cm Verlängerung (35–41 cm)"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Pavégefasster Buchstabenanhänger in Diamantoptik, A–Z"
+    },
+    {
+      "label": "Verschlüsse",
+      "value": "Knebelverschluss (Paperclip-Kette), Karabinerverschluss mit Verlängerung (Choker)"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Schweißfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Buchstaben kann ich wählen?",
+      "answer": "Wähle deinen gewünschten Buchstaben von A bis Z. Der Anhänger ist mit funkelnden Steinen in Pavéfassung besetzt."
+    },
+    {
+      "question": "Welche Kettenlängen hat das Set?",
+      "answer": "Die Paperclip-Kette ist 48 cm lang, der Choker 35–41 cm. Für eine andere Länge schreib uns vor der Bestellung; die Anpassung ist kostenlos."
+    }
+  ],
+  "metaTitle": "Personalisiertes Kettenset mit Initiale | Bodystrands",
+  "metaDescription": "Zweilagiger Choker und 48 cm Paperclip-Kette mit Pavé-Initiale A–Z. Goldfarbener Edelstahl, wasserfest, 35–41 cm Choker.",
+  "altText": "Personalisiertes goldfarbenes Edelstahl-Kettenset mit doppeltem Choker, Paperclip-Kette und funkelnder Pavé-Initiale",
+  "primaryKeyword": "Kettenset Initiale",
+  "groupLabels": {
+    "Letter": "Buchstabe"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "1bc05c294bd8d98a"
+}

@@ -1,0 +1,98 @@
+{
+  "locale": "fr",
+  "name": "Parure de colliers avec initiale pavée",
+  "description": "Un ras-du-cou double délicat porté sous une chaîne trombone avec votre initiale pavée de pierres scintillantes. Parure personnalisée en acier inoxydable doré résistant à l’eau.",
+  "fullDescription": "Deux colliers, un effet superposé harmonieux, personnalisé avec votre initiale. Le ras-du-cou double et délicat s’associe à une chaîne trombone plus marquée, ornée de votre lettre pavée de pierres scintillantes. Portez-les ensemble pour un effet trois rangs ou séparément pour un look plus simple.\n\nLe set comprend deux colliers en acier inoxydable doré : une chaîne trombone à maillons ovales allongés de 4,5 mm, longueur 48 cm, avec fermoir en T, et un ras-du-cou double composé d’une chaîne forçat de 1,5 mm et d’une chaîne à maillons miroir de 2 mm. Ce ras-du-cou mesure 35 cm plus 6 cm de rallonge (35–41 cm réglables) et se ferme par un mousqueton. Choisissez votre initiale de A à Z. Les deux pièces résistent à l’eau et à la transpiration, pour le soleil et le quotidien.\n\nLe ras-du-cou se porte haut et la chaîne trombone retombe juste en dessous. Mesurez la base du cou puis un peu plus bas, où vous souhaitez que la chaîne longue se place, en laissant une marge de confort. Contactez-nous avant de commander si vous souhaitez une autre longueur ; l’ajustement est gratuit.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.\n\nNote sur les photos : certaines images ont été générées par IA pour montrer le bijou porté. Chaque pièce est entièrement fabriquée à la main par nos soins.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré"
+    },
+    {
+      "label": "Contenu du set",
+      "value": "1 collier trombone avec initiale + 1 ras-du-cou double (vendus ensemble)"
+    },
+    {
+      "label": "Chaîne trombone",
+      "value": "Maillons ovales allongés de 4,5 mm, longueur 48 cm"
+    },
+    {
+      "label": "Chaînes du ras-du-cou",
+      "value": "Chaîne forçat de 1,5 mm et chaîne à maillons miroir de 2 mm"
+    },
+    {
+      "label": "Taille du ras-du-cou",
+      "value": "35 cm + rallonge de 6 cm (réglable 35–41 cm)"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Pendentif initiale pavée de pierres scintillantes, A–Z"
+    },
+    {
+      "label": "Fermoirs",
+      "value": "Fermoir en T (chaîne trombone), mousqueton avec rallonge (ras-du-cou)"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste à la transpiration",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles initiales sont disponibles ?",
+      "answer": "Toutes les lettres de A à Z sont disponibles, chacune pavée de pierres scintillantes."
+    },
+    {
+      "question": "Quelles sont les longueurs ?",
+      "answer": "La chaîne trombone mesure 48 cm ; le ras-du-cou est réglable de 35 à 41 cm. Pour d’autres mesures, contactez-nous avant commande : l’ajustement est gratuit."
+    }
+  ],
+  "metaTitle": "Colliers personnalisés avec initiale pavée | Bodystrands",
+  "metaDescription": "Ras-du-cou double 35–41 cm et chaîne trombone 48 cm avec initiale pavée A–Z. Acier inoxydable doré résistant à l’eau.",
+  "altText": "Parure de colliers dorés en acier inoxydable avec ras-du-cou double, chaîne trombone et initiale pavée",
+  "primaryKeyword": "colliers initiale personnalisée",
+  "groupLabels": {
+    "Letter": "Lettre"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "1bc05c294bd8d98a"
+}

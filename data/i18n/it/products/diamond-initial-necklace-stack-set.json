@@ -1,0 +1,98 @@
+{
+  "locale": "it",
+  "name": "Set collane con iniziale pavé",
+  "description": "Un delicato girocollo doppio sotto una catena paperclip con la tua iniziale in pavé di pietre scintillanti. Un set personalizzato in acciaio inox dorato resistente all’acqua.",
+  "fullDescription": "Due collane, un look a strati personalizzato con la tua iniziale. Il girocollo doppio e delicato si abbina a una catena paperclip più marcata, impreziosita dalla tua lettera con pietre scintillanti in pavé. Indossale insieme per l’effetto a tre catene o separatamente per un look essenziale.\n\nIl set comprende due collane in acciaio inox dorato. La paperclip ha maglie ovali allungate larghe 4,5 mm, misura 48 cm e ha chiusura a T. Il girocollo abbina una catena sottile da 1,5 mm a una catena a maglie a specchio da 2 mm, con base da 35 cm, prolunga da 6 cm (35–41 cm regolabili) e chiusura a moschettone. Scegli la tua lettera da A a Z. Entrambe resistono all’acqua e al sudore, adatte al sole e all’uso quotidiano.\n\nIl girocollo si porta più in alto, la paperclip cade subito sotto. Misura la base del collo e un po’ più in basso dove vorresti che arrivasse la catena lunga, lasciando spazio per la comodità. Per altre misure scrivici prima dell’ordine; adatteremo gratuitamente le collane.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.\n\nNota sulle foto: alcune immagini sono generate con IA per mostrare il gioiello indossato. Ogni pezzo è realizzato interamente a mano da noi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox dorato"
+    },
+    {
+      "label": "Contenuto del set",
+      "value": "1 collana paperclip con iniziale + 1 girocollo doppio (venduti insieme)"
+    },
+    {
+      "label": "Catena paperclip",
+      "value": "Maglie ovali allungate, 4,5 mm di larghezza, 48 cm di lunghezza"
+    },
+    {
+      "label": "Catene del girocollo",
+      "value": "Catena sottile da 1,5 mm e catena a maglie a specchio da 2 mm"
+    },
+    {
+      "label": "Misura girocollo",
+      "value": "Base da 35 cm + prolunga da 6 cm (35–41 cm regolabili)"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Ciondolo con iniziale in pavé di pietre scintillanti, A–Z"
+    },
+    {
+      "label": "Chiusure",
+      "value": "Chiusura a T (paperclip), moschettone con prolunga (girocollo)"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente al sudore",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali iniziali posso scegliere?",
+      "answer": "Tutte le lettere da A a Z, ciascuna con pietre scintillanti in pavé."
+    },
+    {
+      "question": "Quali sono le lunghezze delle collane?",
+      "answer": "La paperclip misura 48 cm e il girocollo è regolabile da 35 a 41 cm. Per altre misure scrivici prima dell’ordine; l’adattamento è gratuito."
+    }
+  ],
+  "metaTitle": "Set collane con iniziale personalizzata | Bodystrands",
+  "metaDescription": "Girocollo doppio 35–41 cm e paperclip 48 cm con iniziale pavé A–Z. Acciaio inox dorato resistente all’acqua.",
+  "altText": "Set collane dorate in acciaio inox con girocollo doppio, catena paperclip e iniziale in pavé di pietre",
+  "primaryKeyword": "set collane iniziale personalizzata",
+  "groupLabels": {
+    "Letter": "Lettera"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "1bc05c294bd8d98a"
+}

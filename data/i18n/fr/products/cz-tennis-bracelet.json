@@ -1,0 +1,89 @@
+{
+  "locale": "fr",
+  "name": "Bracelet tennis en zirconia",
+  "description": "Une fine rangée continue de pierres rondes en zirconia de 2 mm autour du poignet. Sans pendentif, en blanc, rose ou rouge, de 14 à 23 cm avec rallonge de 4 cm.",
+  "fullDescription": "Un bracelet tennis pour celles qui aiment les bijoux scintillants et épurés. Une fine rangée continue de pierres rondes en zirconia de 2 mm entoure le poignet, sans breloque. Le blanc transparent donne un éclat classique façon diamant, le rose doux une touche romantique et le rouge une note audacieuse. Fabriqué à la main en acier inoxydable avec revêtement PVD or 18 carats, ce bracelet se porte seul ou superposé. Résistant à l’eau et au ternissement, il vous accompagne sous la douche, à la salle de sport ou sur la piste de danse.\n\nLes pierres sont de l’oxyde de zirconium cubique (CZ), fabriqué en laboratoire. Les pierres blanches évoquent le diamant sans être de vrais diamants ; les pierres roses et rouges sont également des zirconias colorés, et non des rubis ou saphirs naturels. Vous profitez ainsi d'un éclat précieux à prix abordable.\n\nChoisissez une longueur de base de 14 à 23 cm, par pas de 1 cm, chacune avec une rallonge de 4 cm : le modèle 14 cm s'ajuste jusqu’à 18 cm, le modèle 23 cm jusqu'à 27 cm. Mesurez votre poignet avec un mètre souple, ajoutez 1 cm et choisissez la taille la plus proche. Pour une longueur différente, contactez-nous après l’achat ; nous l’ajusterons gratuitement.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.\n\nNote sur les photos : certaines images ont été générées par IA pour montrer le bijou porté et mis en scène. Chaque pièce est entièrement fabriquée à la main par nos soins.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable avec revêtement PVD or 18 carats"
+    },
+    {
+      "label": "Pierres",
+      "value": "Oxyde de zirconium cubique (CZ), taille ronde, serti à griffes"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne tennis (rang continu de pierres serties)"
+    },
+    {
+      "label": "Couleurs des pierres",
+      "value": "Blanc / Rose / Rouge"
+    },
+    {
+      "label": "Largeur",
+      "value": "2 mm"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton"
+    },
+    {
+      "label": "Rallonge",
+      "value": "4 cm pour chaque taille (14 cm réglable jusqu’à 18 cm, 23 cm jusqu’à 27 cm)"
+    },
+    {
+      "label": "Tailles",
+      "value": "Longueur de base de 14 à 23 cm (par pas de 1 cm)"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "S’agit-il de véritables diamants ?",
+      "answer": "Non. Les pierres sont en zirconia cubique (CZ) de laboratoire, et non en diamant, rubis ou saphir naturel."
+    },
+    {
+      "question": "Comment choisir la taille ?",
+      "answer": "Mesurez votre poignet, ajoutez 1 cm et choisissez la longueur de base la plus proche, entre 14 et 23 cm. La rallonge mesure 4 cm. Nous pouvons aussi ajuster la longueur gratuitement après l’achat."
+    }
+  ],
+  "metaTitle": "Bracelet tennis en zirconia acier inoxydable | Bodystrands",
+  "metaDescription": "Bracelet tennis fin de 2 mm en zirconia blanc, rose ou rouge. Acier inoxydable PVD or 18 carats, résistant à l’eau, 14 à 23 cm + 4 cm.",
+  "altText": "Bracelet tennis doré de 2 mm en zirconia blanc, rose ou rouge, acier inoxydable PVD or 18 carats avec rallonge de 4 cm",
+  "primaryKeyword": "bracelet tennis zirconia",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "14 cm (adjusts to 18 cm)": "14 cm (réglable jusqu’à 18 cm)",
+    "15 cm (adjusts to 19 cm)": "15 cm (réglable jusqu’à 19 cm)",
+    "16 cm (adjusts to 20 cm)": "16 cm (réglable jusqu’à 20 cm)",
+    "17 cm (adjusts to 21 cm)": "17 cm (réglable jusqu’à 21 cm)",
+    "18 cm (adjusts to 22 cm)": "18 cm (réglable jusqu’à 22 cm)",
+    "19 cm (adjusts to 23 cm)": "19 cm (réglable jusqu’à 23 cm)",
+    "20 cm (adjusts to 24 cm)": "20 cm (réglable jusqu’à 24 cm)",
+    "21 cm (adjusts to 25 cm)": "21 cm (réglable jusqu’à 25 cm)",
+    "22 cm (adjusts to 26 cm)": "22 cm (réglable jusqu’à 26 cm)",
+    "23 cm (adjusts to 27 cm)": "23 cm (réglable jusqu’à 27 cm)",
+    "White": "Blanc",
+    "Pink": "Rose",
+    "Red": "Rouge"
+  },
+  "sourceHash": "76a0a4880a7a2260"
+}

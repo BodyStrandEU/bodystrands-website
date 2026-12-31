@@ -1,0 +1,89 @@
+{
+  "locale": "es",
+  "name": "Pulsera tenis de circonitas",
+  "description": "Una fina fila continua de circonitas redondas de 2 mm rodea la muñeca. Sin abalorios, en blanco, rosa o rojo; tallas de 14 a 23 cm con alargador de 4 cm.",
+  "fullDescription": "Una pulsera tipo tenis para quienes disfrutan del brillo sin complicaciones. Una fila continua de circonitas redondas de 2 mm rodea la muñeca, sin abalorios. El blanco transparente aporta el clásico brillo de diamante, el rosa suave un toque romántico y el rojo un acento atrevido. Hecha a mano en acero inoxidable con recubrimiento PVD de oro de 18 quilates, puedes llevarla sola o combinarla con otras pulseras. Resiste el agua y el deslustre; acompáñate de ella en la ducha, el gimnasio o la pista de baile.\n\nLas piedras son circonitas cúbicas (CZ) creadas en laboratorio. Las blancas imitan el brillo de los diamantes sin ser diamantes auténticos; las rosas y rojas son circonitas coloreadas, no rubíes ni zafiros naturales. Así consigues un brillo de piedra preciosa a un precio asequible.\n\nElige una longitud base de 14 a 23 cm en intervalos de 1 cm. Todas las tallas incluyen un alargador de 4 cm: la de 14 cm alcanza 18 cm y la de 23 cm alcanza 27 cm. Mide tu muñeca con una cinta flexible, añade 1 cm y elige la talla más próxima. El alargador permite un ajuste más holgado o combinar varias pulseras. Si necesitas otra longitud, escríbenos después de la compra y la ajustaremos gratis.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.\n\nNota sobre las fotos: algunas imágenes se han generado con IA para mostrar la joya puesta y combinada. Todas las piezas están hechas a mano por nosotros.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable con recubrimiento PVD de oro de 18 quilates"
+    },
+    {
+      "label": "Piedras",
+      "value": "Circonita cúbica (CZ), talla redonda, engaste de garras"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena tipo tenis (fila continua de piedras engastadas)"
+    },
+    {
+      "label": "Colores de las piedras",
+      "value": "Blanco / Rosa / Rojo"
+    },
+    {
+      "label": "Anchura",
+      "value": "2 mm"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón"
+    },
+    {
+      "label": "Alargador",
+      "value": "4 cm en cada talla (14 cm ajustable hasta 18 cm, 23 cm hasta 27 cm)"
+    },
+    {
+      "label": "Tallas",
+      "value": "Longitud base de 14 a 23 cm (intervalos de 1 cm)"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Son diamantes auténticos?",
+      "answer": "No, son circonitas cúbicas (CZ) creadas en laboratorio; no son diamantes, rubíes ni zafiros naturales."
+    },
+    {
+      "question": "¿Cómo elijo mi talla?",
+      "answer": "Mide la muñeca, suma 1 cm y elige la longitud base más cercana, de 14 a 23 cm. El alargador mide 4 cm. Podemos ajustar otras medidas gratis después de la compra."
+    }
+  ],
+  "metaTitle": "Pulsera tenis de circonitas en acero inoxidable | Bodystrands",
+  "metaDescription": "Pulsera tenis fina de 2 mm con circonitas blancas, rosas o rojas. Acero PVD oro 18 quilates, resistente al agua, 14–23 cm + 4 cm.",
+  "altText": "Pulsera tenis dorada de 2 mm con circonitas blancas, rosas o rojas en acero inoxidable PVD oro 18 quilates y alargador de 4 cm",
+  "primaryKeyword": "pulsera tenis circonitas",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "14 cm (adjusts to 18 cm)": "14 cm (ajustable hasta 18 cm)",
+    "15 cm (adjusts to 19 cm)": "15 cm (ajustable hasta 19 cm)",
+    "16 cm (adjusts to 20 cm)": "16 cm (ajustable hasta 20 cm)",
+    "17 cm (adjusts to 21 cm)": "17 cm (ajustable hasta 21 cm)",
+    "18 cm (adjusts to 22 cm)": "18 cm (ajustable hasta 22 cm)",
+    "19 cm (adjusts to 23 cm)": "19 cm (ajustable hasta 23 cm)",
+    "20 cm (adjusts to 24 cm)": "20 cm (ajustable hasta 24 cm)",
+    "21 cm (adjusts to 25 cm)": "21 cm (ajustable hasta 25 cm)",
+    "22 cm (adjusts to 26 cm)": "22 cm (ajustable hasta 26 cm)",
+    "23 cm (adjusts to 27 cm)": "23 cm (ajustable hasta 27 cm)",
+    "White": "Blanco",
+    "Pink": "Rosa",
+    "Red": "Rojo"
+  },
+  "sourceHash": "76a0a4880a7a2260"
+}

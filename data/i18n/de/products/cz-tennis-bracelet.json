@@ -1,0 +1,89 @@
+{
+  "locale": "de",
+  "name": "Zirkonia-Tennisarmband",
+  "description": "Eine durchgehende, nur 2 mm breite Reihe runder Zirkonia-Steine um das Handgelenk. Ohne Anhänger, in Weiß, Rosa oder Rot; 14–23 cm Grundlänge plus 4 cm Verlängerung.",
+  "fullDescription": "Ein filigranes Tennisarmband für alle, die funkelnden Schmuck schlicht mögen. Eine 2 mm breite, durchgehende Reihe runder, gefasster Zirkonia-Steine umschließt das Handgelenk. Klares Weiß sorgt für klassisches Funkeln in Diamantoptik, zartes Rosa für einen romantischen Farbakzent und Rot für einen kräftigen Akzent. Handgefertigt aus Edelstahl mit 18 Karat Gold-PVD-Beschichtung. Trag es einzeln oder mit anderen Armbändern – unter der Dusche, beim Sport oder auf der Tanzfläche. Das Armband ist wasserfest und anlaufbeständig.\n\nZu den Steinen: Kubischer Zirkonia (CZ) ist ein im Labor hergestellter Stein, kein Diamant. Rote und rosafarbene Steine sind ebenfalls gefärbte Zirkonia, keine natürlichen Rubine oder Saphire. So entsteht erschwinglicher Schmuck in funkelnder Edelsteinoptik.\n\nWähle eine Grundlänge zwischen 14 und 23 cm in 1-cm-Schritten. Jede Größe hat eine 4 cm lange Verlängerung: 14 cm lassen sich bis 18 cm, 23 cm bis 27 cm einstellen. Miss dein Handgelenk mit einem weichen Maßband und wähle die Größe, die deinem Maß plus 1 cm am nächsten kommt. Für einen anderen Umfang schreib uns nach dem Kauf; wir passen das Armband kostenlos an.\n\nNach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.\n\nFotohinweis: Einige Bilder wurden mit KI erstellt, um das Schmuckstück getragen und gestylt zu zeigen. Jedes Stück wird zu 100 % von uns handgefertigt.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl mit 18 Karat Gold-PVD-Beschichtung"
+    },
+    {
+      "label": "Steine",
+      "value": "Kubischer Zirkonia (CZ), rund geschliffen, in Krappenfassung"
+    },
+    {
+      "label": "Stil",
+      "value": "Tenniskette (durchgehende Kette mit eingefassten Steinen)"
+    },
+    {
+      "label": "Steinfarben",
+      "value": "Weiß / Rosa / Rot"
+    },
+    {
+      "label": "Breite",
+      "value": "2 mm"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss"
+    },
+    {
+      "label": "Verlängerung",
+      "value": "4 cm bei jeder Größe (14 cm verstellbar bis 18 cm, 23 cm bis 27 cm)"
+    },
+    {
+      "label": "Größen",
+      "value": "14 bis 23 cm Grundlänge (in 1-cm-Schritten)"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Sind die Steine echte Diamanten?",
+      "answer": "Nein. Es sind im Labor hergestellte kubische Zirkonia (CZ), keine Diamanten, Rubine oder Saphire."
+    },
+    {
+      "question": "Wie finde ich die richtige Größe?",
+      "answer": "Miss deinen Handgelenkumfang, addiere 1 cm und wähle die nächste Grundlänge zwischen 14 und 23 cm. Jede Größe hat eine 4 cm Verlängerung; andere Längen passen wir nach dem Kauf kostenlos an."
+    }
+  ],
+  "metaTitle": "Zirkonia Tennisarmband aus Edelstahl | Bodystrands",
+  "metaDescription": "Filigranes 2 mm Tennisarmband mit rundem Zirkonia in Weiß, Rosa oder Rot. 18 Karat Gold-PVD, wasserfest, 14–23 cm plus 4 cm.",
+  "altText": "Goldfarbenes 2 mm Zirkonia-Tennisarmband in Weiß, Rosa oder Rot aus Edelstahl mit 18 Karat Gold-PVD und 4 cm Verlängerung",
+  "primaryKeyword": "Zirkonia Tennisarmband",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "14 cm (adjusts to 18 cm)": "14 cm (verstellbar bis 18 cm)",
+    "15 cm (adjusts to 19 cm)": "15 cm (verstellbar bis 19 cm)",
+    "16 cm (adjusts to 20 cm)": "16 cm (verstellbar bis 20 cm)",
+    "17 cm (adjusts to 21 cm)": "17 cm (verstellbar bis 21 cm)",
+    "18 cm (adjusts to 22 cm)": "18 cm (verstellbar bis 22 cm)",
+    "19 cm (adjusts to 23 cm)": "19 cm (verstellbar bis 23 cm)",
+    "20 cm (adjusts to 24 cm)": "20 cm (verstellbar bis 24 cm)",
+    "21 cm (adjusts to 25 cm)": "21 cm (verstellbar bis 25 cm)",
+    "22 cm (adjusts to 26 cm)": "22 cm (verstellbar bis 26 cm)",
+    "23 cm (adjusts to 27 cm)": "23 cm (verstellbar bis 27 cm)",
+    "White": "Weiß",
+    "Pink": "Rosa",
+    "Red": "Rot"
+  },
+  "sourceHash": "76a0a4880a7a2260"
+}

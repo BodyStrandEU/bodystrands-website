@@ -1,0 +1,63 @@
+{
+  "locale": "de",
+  "name": "Silberne Bauchkette",
+  "description": "Schlichte silberfarbene Taillenkette aus wasserbeständigem Edelstahl, verstellbar in drei Größen. Minimalistischer Schmuck für Strand und Sommer.",
+  "fullDescription": "Eine puristische Kette ohne Anhänger, die die Taille betont. Der Edelstahl ist wasserfest und anlaufbeständig. Dank der Verlängerung mit offenen Gliedern lässt sich der Karabiner an verschiedenen Stellen einhängen.\n\nWasserfest und anlaufbeständig. Grundkette: 71 cm (28\"). Klein: 71–81 cm (28\"–31,9\") · Mittel: 71–91 cm (28\"–35,8\") · Groß: 71–100 cm (28\"–39,4\").",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Silberfarbener Edelstahl (wasserbeständig und anlaufbeständig)"
+    },
+    {
+      "label": "Grundkette",
+      "value": "71 cm (28\")"
+    },
+    {
+      "label": "Klein",
+      "value": "71–81 cm (28\"–31,9\")"
+    },
+    {
+      "label": "Mittel",
+      "value": "71–91 cm (28\"–35,8\")"
+    },
+    {
+      "label": "Groß",
+      "value": "71–100 cm (28\"–39,4\")"
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit einem weichen Tuch vorsichtig abwischen und luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie finde ich die richtige Größe?",
+      "answer": "Miss den Umfang dort, wo die Bauchkette sitzen soll. Wähle den passenden Bereich: 71–81, 71–91 oder 71–100 cm."
+    },
+    {
+      "question": "Wie wird die Kette verstellt?",
+      "answer": "Der Verschluss kann an verschiedenen Gliedern der Verlängerung eingehängt werden."
+    }
+  ],
+  "metaTitle": "Silberne Bauchkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Verstellbare silberfarbene Bauchkette aus wasserbeständigem Edelstahl. Schlichter Taillenschmuck für Strand und Alltag in drei Größen.",
+  "altText": "Silberne Bauchkette",
+  "primaryKeyword": "silberne Bauchkette",
+  "secondaryKeywords": [
+    "Taillenkette Silber",
+    "Bauchkette Edelstahl"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28\"–31,9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mittel 71–91 cm (28\"–35,8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groß 71–100 cm (28\"–39,4\")"
+  },
+  "sourceHash": "c12fca7115b5cae0"
+}

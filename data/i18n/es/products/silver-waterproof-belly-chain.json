@@ -1,0 +1,63 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura plateada",
+  "description": "Cadena de cintura minimalista de acero inoxidable plateado resistente al agua. Ajustable en tres tallas, ideal para la playa y el verano.",
+  "fullDescription": "Una cadena sencilla sin adornos que realza la cintura. El acero inoxidable resiste el agua y la pérdida de brillo. La extensión de eslabones abiertos permite cerrar la cadena en distintos puntos.\n\nTotalmente resistente al agua y al deslustre. Cadena base: 71 cm (28\"). Pequeña: 71–81 cm (28\"–31,9\") · Mediana: 71–91 cm (28\"–35,8\") · Grande: 71–100 cm (28\"–39,4\").",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable plateado (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Cadena base",
+      "value": "71 cm (28\")"
+    },
+    {
+      "label": "Pequeña",
+      "value": "71–81 cm (28\"–31,9\")"
+    },
+    {
+      "label": "Mediana",
+      "value": "71–91 cm (28\"–35,8\")"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28\"–39,4\")"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpiar suavemente con un paño blando y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo elijo mi talla?",
+      "answer": "Mide el contorno donde quieras llevar la cadena y elige 71–81, 71–91 o 71–100 cm."
+    },
+    {
+      "question": "¿Cómo se ajusta la cadena?",
+      "answer": "El cierre puede engancharse a distintos eslabones abiertos de la extensión."
+    }
+  ],
+  "metaTitle": "Cadena de cintura plateada de acero | Bodystrands",
+  "metaDescription": "Cadena de cintura plateada de acero inoxidable resistente al agua, ajustable en tres tallas. Una joya corporal minimalista para playa y uso diario.",
+  "altText": "Cadena de cintura plateada",
+  "primaryKeyword": "cadena de cintura plateada",
+  "secondaryKeywords": [
+    "cadena de barriga",
+    "joya corporal acero"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Pequeña 71–81 cm (28\"–31,9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Mediana 71–91 cm (28\"–35,8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28\"–39,4\")"
+  },
+  "sourceHash": "c12fca7115b5cae0"
+}

@@ -1,0 +1,86 @@
+{
+  "locale": "pt",
+  "name": "Corrente de ombros minimalista",
+  "description": "Joia corporal delicada para vestidos de noite, feita à mão em aço inoxidável dourado ou prateado. Quatro tamanhos à escolha.",
+  "fullDescription": "Uma corrente de linhas definidas e delicadas que desce do pescoço pelos ombros e peito, criando uma silhueta marcante. Ideal para vestidos de noite, despedidas de solteira e ocasiões formais. Disponível em dourado ou prateado.\n\nFeita à mão em aço inoxidável. Tamanhos: S — Corrente do pescoço 34,5 cm (13,6\") · Extensão 8 cm (3,1\") · Corrente dos ombros 51 cm (20,1\")\nM — Corrente do pescoço 35,5 cm (14\") · Extensão 9 cm (3,5\") · Corrente dos ombros 56 cm (22\")\nL — Corrente do pescoço 36,5 cm (14,4\") · Extensão 9 cm (3,5\") · Corrente dos ombros 60,5 cm (23,8\")\nXL — Corrente do pescoço 38 cm (15\") · Extensão 10 cm (3,9\") · Corrente dos ombros 65 cm (25,6\")\n\nEnvia-nos uma mensagem após a encomenda: ajustamos a medida sem custo adicional.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou Prateado"
+    },
+    {
+      "label": "Tamanhos",
+      "value": "S, M, L, XL"
+    },
+    {
+      "label": "S",
+      "value": "Corrente do pescoço 34,5 cm (13,6\") · Extensão 8 cm (3,1\") · Corrente dos ombros 51 cm (20,1\")"
+    },
+    {
+      "label": "M",
+      "value": "Corrente do pescoço 35,5 cm (14\") · Extensão 9 cm (3,5\") · Corrente dos ombros 56 cm (22\")"
+    },
+    {
+      "label": "L",
+      "value": "Corrente do pescoço 36,5 cm (14,4\") · Extensão 9 cm (3,5\") · Corrente dos ombros 60,5 cm (23,8\")"
+    },
+    {
+      "label": "XL",
+      "value": "Corrente do pescoço 38 cm (15\") · Extensão 10 cm (3,9\") · Corrente dos ombros 65 cm (25,6\")"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente de ombros / joia corporal"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Vestido de noite, despedida de solteira, ocasião formal"
+    },
+    {
+      "label": "Ajuste personalizado",
+      "value": "Envia-nos uma mensagem após a encomenda: ajustamos a medida sem custo adicional."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio e guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como escolho o tamanho?",
+      "answer": "Compara o perímetro do pescoço e a medida dos ombros com o guia S a XL. A corrente do pescoço tem uma extensão de 8 a 10 cm conforme o tamanho."
+    },
+    {
+      "question": "Posso pedir um ajuste personalizado?",
+      "answer": "Sim. Envia-nos as tuas medidas após a encomenda e adaptamos a joia sem custo adicional."
+    }
+  ],
+  "metaTitle": "Corrente de ombros em aço inoxidável | Bodystrands",
+  "metaDescription": "Corrente de ombros feita à mão em aço inoxidável dourado ou prateado. Joia corporal para vestidos de noite e ocasiões especiais em quatro tamanhos.",
+  "altText": "Corrente de ombros minimalista",
+  "primaryKeyword": "corrente de ombros",
+  "secondaryKeywords": [
+    "joia de ombros",
+    "corrente corporal vestido"
+  ],
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "S · 34.5 cm / 13.6\" neck": "S · Corrente do pescoço 34,5 cm (13,6\")",
+    "M · 35.5 cm / 14\" neck": "M · Corrente do pescoço 35,5 cm (14\")",
+    "L · 36.5 cm / 14.4\" neck": "L · Corrente do pescoço 36,5 cm (14,4\")",
+    "XL · 38 cm / 15\" neck": "XL · Corrente do pescoço 38 cm (15\")",
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "5e3d183e42fb4d17"
+}

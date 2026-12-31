@@ -1,0 +1,86 @@
+{
+  "locale": "es",
+  "name": "Cadena de hombros minimalista",
+  "description": "Joya corporal delicada para vestidos de noche, hecha a mano en acero inoxidable dorado o plateado. Cuatro tallas a elegir.",
+  "fullDescription": "Una pieza de líneas definidas y delicadas que cae desde el cuello sobre los hombros y el pecho, creando una silueta llamativa. Perfecta para vestidos de noche, despedidas de soltera y ocasiones formales. Disponible en dorado o plateado.\n\nHecha a mano en acero inoxidable. Tallas: S — Cadena del cuello 34,5 cm (13,6\") · Extensión 8 cm (3,1\") · Cadena del hombro 51 cm (20,1\")\nM — Cadena del cuello 35,5 cm (14\") · Extensión 9 cm (3,5\") · Cadena del hombro 56 cm (22\")\nL — Cadena del cuello 36,5 cm (14,4\") · Extensión 9 cm (3,5\") · Cadena del hombro 60,5 cm (23,8\")\nXL — Cadena del cuello 38 cm (15\") · Extensión 10 cm (3,9\") · Cadena del hombro 65 cm (25,6\")\n\nEscríbenos después del pedido: ajustamos la talla sin coste adicional.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o Plateado"
+    },
+    {
+      "label": "Tallas",
+      "value": "S, M, L, XL"
+    },
+    {
+      "label": "S",
+      "value": "Cadena del cuello 34,5 cm (13,6\") · Extensión 8 cm (3,1\") · Cadena del hombro 51 cm (20,1\")"
+    },
+    {
+      "label": "M",
+      "value": "Cadena del cuello 35,5 cm (14\") · Extensión 9 cm (3,5\") · Cadena del hombro 56 cm (22\")"
+    },
+    {
+      "label": "L",
+      "value": "Cadena del cuello 36,5 cm (14,4\") · Extensión 9 cm (3,5\") · Cadena del hombro 60,5 cm (23,8\")"
+    },
+    {
+      "label": "XL",
+      "value": "Cadena del cuello 38 cm (15\") · Extensión 10 cm (3,9\") · Cadena del hombro 65 cm (25,6\")"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena de hombros / joya corporal"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Vestido de noche, despedida de soltera, ocasión formal"
+    },
+    {
+      "label": "Ajuste a medida",
+      "value": "Escríbenos después del pedido: ajustamos la talla sin coste adicional."
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpiar suavemente con un paño blando y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo elijo mi talla?",
+      "answer": "Compara el contorno de cuello y las medidas de hombros con la guía de tallas S a XL. La cadena del cuello lleva una extensión de 8 a 10 cm según la talla."
+    },
+    {
+      "question": "¿Se puede ajustar a medida?",
+      "answer": "Sí. Envíanos tus medidas después del pedido y ajustaremos la joya sin coste adicional."
+    }
+  ],
+  "metaTitle": "Cadena de hombros de acero inoxidable | Bodystrands",
+  "metaDescription": "Cadena de hombros hecha a mano en acero inoxidable dorado o plateado. Joya corporal para vestidos de noche y ocasiones especiales en cuatro tallas.",
+  "altText": "Cadena de hombros minimalista",
+  "primaryKeyword": "cadena de hombros",
+  "secondaryKeywords": [
+    "joya de hombros",
+    "cadena corporal vestido"
+  ],
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "S · 34.5 cm / 13.6\" neck": "S · Cadena del cuello 34,5 cm (13,6\")",
+    "M · 35.5 cm / 14\" neck": "M · Cadena del cuello 35,5 cm (14\")",
+    "L · 36.5 cm / 14.4\" neck": "L · Cadena del cuello 36,5 cm (14,4\")",
+    "XL · 38 cm / 15\" neck": "XL · Cadena del cuello 38 cm (15\")",
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "5e3d183e42fb4d17"
+}

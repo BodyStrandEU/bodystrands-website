@@ -1,0 +1,63 @@
+{
+  "locale": "nl",
+  "name": "Zilverkleurige buikketting",
+  "description": "Minimalistische zilverkleurige tailleketting van waterbestendig roestvrij staal. Verstelbaar in drie maten, ideaal voor strand en zomer.",
+  "fullDescription": "Een eenvoudige ketting zonder versieringen die de taille subtiel benadrukt. Het roestvrij staal is waterbestendig en bestand tegen aanslag. Dankzij de verlenging met open schakels kun je de sluiting op verschillende punten bevestigen.\n\nVolledig waterbestendig en bestand tegen aanslag. Basisketting: 71 cm (28\"). Klein: 71–81 cm (28\"–31,9\") · Medium: 71–91 cm (28\"–35,8\") · Groot: 71–100 cm (28\"–39,4\").",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Zilverkleurig roestvrij staal (waterbestendig en bestand tegen aanslag)"
+    },
+    {
+      "label": "Basisketting",
+      "value": "71 cm (28\")"
+    },
+    {
+      "label": "Klein",
+      "value": "71–81 cm (28\"–31,9\")"
+    },
+    {
+      "label": "Medium",
+      "value": "71–91 cm (28\"–35,8\")"
+    },
+    {
+      "label": "Groot",
+      "value": "71–100 cm (28\"–39,4\")"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Voorzichtig afnemen met een zachte doek en luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe kies ik de juiste maat?",
+      "answer": "Meet je omtrek op de plek waar je de ketting wilt dragen. Kies 71–81, 71–91 of 71–100 cm."
+    },
+    {
+      "question": "Hoe verstel ik de ketting?",
+      "answer": "Bevestig de sluiting aan een van de open schakels van de verlenging."
+    }
+  ],
+  "metaTitle": "Zilverkleurige buikketting van RVS | Bodystrands",
+  "metaDescription": "Verstelbare zilverkleurige buikketting van waterbestendig roestvrij staal. Minimalistische tailleketting in drie maten voor strand en dagelijks gebruik.",
+  "altText": "Zilverkleurige buikketting",
+  "primaryKeyword": "zilverkleurige buikketting",
+  "secondaryKeywords": [
+    "zilveren tailleketting",
+    "buikketting RVS"
+  ],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Klein 71–81 cm (28\"–31,9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Medium 71–91 cm (28\"–35,8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Groot 71–100 cm (28\"–39,4\")"
+  },
+  "sourceHash": "c12fca7115b5cae0"
+}

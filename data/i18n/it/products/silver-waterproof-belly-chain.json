@@ -1,0 +1,63 @@
+{
+  "locale": "it",
+  "name": "Catena da vita argentata",
+  "description": "Catena da vita minimalista in acciaio inox argentato resistente all’acqua. Regolabile in tre taglie, ideale per la spiaggia e l’estate.",
+  "fullDescription": "Una catena essenziale senza decorazioni che valorizza la vita. L’acciaio inox resiste all’acqua e all’annerimento. La prolunga a maglie aperte permette di agganciare la chiusura in punti diversi.\n\nCompletamente resistente all’acqua e all’annerimento. Catena base: 71 cm (28\"). Piccola: 71–81 cm (28\"–31,9\") · Media: 71–91 cm (28\"–35,8\") · Grande: 71–100 cm (28\"–39,4\").",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox argentato (resistente all’acqua e all’annerimento)"
+    },
+    {
+      "label": "Catena base",
+      "value": "71 cm (28\")"
+    },
+    {
+      "label": "Piccola",
+      "value": "71–81 cm (28\"–31,9\")"
+    },
+    {
+      "label": "Media",
+      "value": "71–91 cm (28\"–35,8\")"
+    },
+    {
+      "label": "Grande",
+      "value": "71–100 cm (28\"–39,4\")"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come scelgo la taglia?",
+      "answer": "Misura la circonferenza nel punto in cui vuoi indossare la catena. Scegli 71–81, 71–91 o 71–100 cm."
+    },
+    {
+      "question": "Come si regola la catena?",
+      "answer": "La chiusura si aggancia a diverse maglie aperte della prolunga."
+    }
+  ],
+  "metaTitle": "Catena da vita argentata in acciaio | Bodystrands",
+  "metaDescription": "Catena da vita argentata in acciaio inox resistente all’acqua. Gioiello minimalista regolabile in tre taglie per la spiaggia e tutti i giorni.",
+  "altText": "Catena da vita argentata",
+  "primaryKeyword": "catena da vita argentata",
+  "secondaryKeywords": [
+    "catenina da pancia",
+    "gioiello corpo acciaio"
+  ],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "Small 71 cm (28\") - 81 cm (31.9\")": "Piccola 71–81 cm (28\"–31,9\")",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "Media 71–91 cm (28\"–35,8\")",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "Grande 71–100 cm (28\"–39,4\")"
+  },
+  "sourceHash": "c12fca7115b5cae0"
+}

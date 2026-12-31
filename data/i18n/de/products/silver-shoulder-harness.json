@@ -1,0 +1,86 @@
+{
+  "locale": "de",
+  "name": "Minimalistische Schulterkette",
+  "description": "Filigranes Schultergeschmeide für Abendkleider, aus handgefertigtem Edelstahl in Gold- oder Silberton. Vier Größen zur Auswahl.",
+  "fullDescription": "Eine klar geformte, dennoch zarte Kette, die vom Hals über die Schultern bis zur Brust fällt und eine markante Silhouette schafft. Ideal für Abendkleider, Junggesellinnenabschiede und festliche Anlässe. Erhältlich in Gold- oder Silberton.\n\nHandgefertigt aus Edelstahl. Größen: S — Halskette 34,5 cm (13,6\") · Verlängerung 8 cm (3,1\") · Schulterkette 51 cm (20,1\")\nM — Halskette 35,5 cm (14\") · Verlängerung 9 cm (3,5\") · Schulterkette 56 cm (22\")\nL — Halskette 36,5 cm (14,4\") · Verlängerung 9 cm (3,5\") · Schulterkette 60,5 cm (23,8\")\nXL — Halskette 38 cm (15\") · Verlängerung 10 cm (3,9\") · Schulterkette 65 cm (25,6\")\n\nSchreib uns nach der Bestellung – wir passen die Größe kostenlos an.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farben",
+      "value": "Goldfarben oder Silberfarben"
+    },
+    {
+      "label": "Größen",
+      "value": "S, M, L, XL"
+    },
+    {
+      "label": "S",
+      "value": "Halskette 34,5 cm (13,6\") · Verlängerung 8 cm (3,1\") · Schulterkette 51 cm (20,1\")"
+    },
+    {
+      "label": "M",
+      "value": "Halskette 35,5 cm (14\") · Verlängerung 9 cm (3,5\") · Schulterkette 56 cm (22\")"
+    },
+    {
+      "label": "L",
+      "value": "Halskette 36,5 cm (14,4\") · Verlängerung 9 cm (3,5\") · Schulterkette 60,5 cm (23,8\")"
+    },
+    {
+      "label": "XL",
+      "value": "Halskette 38 cm (15\") · Verlängerung 10 cm (3,9\") · Schulterkette 65 cm (25,6\")"
+    },
+    {
+      "label": "Stil",
+      "value": "Schulterkette / Körperschmuck"
+    },
+    {
+      "label": "Anlass",
+      "value": "Abendkleid, Junggesellinnenabschied, festliche Anlässe"
+    },
+    {
+      "label": "Individuelle Passform",
+      "value": "Schreib uns nach der Bestellung – wir passen die Größe kostenlos an."
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit einem weichen Tuch vorsichtig abwischen und luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wähle ich meine Größe?",
+      "answer": "Vergleiche Halsumfang und Schultermaß mit der Größentabelle S bis XL. Die Halskette hat je nach Größe eine 8–10 cm lange Verlängerung."
+    },
+    {
+      "question": "Kann ich die Kette anpassen lassen?",
+      "answer": "Ja. Teile uns deine Maße nach der Bestellung mit; wir passen die Kette kostenlos an."
+    }
+  ],
+  "metaTitle": "Schulterkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Filigrane Schulterkette aus Edelstahl in Gold- oder Silberton. Körperschmuck für Abendkleider und besondere Anlässe in vier Größen.",
+  "altText": "Minimalistische Schulterkette",
+  "primaryKeyword": "Schulterkette Edelstahl",
+  "secondaryKeywords": [
+    "Schultergeschmeide",
+    "Körperschmuck Abendkleid"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "S · 34.5 cm / 13.6\" neck": "S · Halskette 34,5 cm (13,6\")",
+    "M · 35.5 cm / 14\" neck": "M · Halskette 35,5 cm (14\")",
+    "L · 36.5 cm / 14.4\" neck": "L · Halskette 36,5 cm (14,4\")",
+    "XL · 38 cm / 15\" neck": "XL · Halskette 38 cm (15\")",
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "5e3d183e42fb4d17"
+}

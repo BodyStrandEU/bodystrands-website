@@ -1,0 +1,86 @@
+{
+  "locale": "it",
+  "name": "Catena da spalle minimalista",
+  "description": "Gioiello da corpo delicato per abiti da sera, realizzato a mano in acciaio inox dorato o argentato. Quattro taglie disponibili.",
+  "fullDescription": "Una catena dalla forma definita e al tempo stesso delicata, che scende dal collo lungo le spalle e sul petto. Ideale per abiti da sera, addii al nubilato e occasioni eleganti. Disponibile in dorato o argentato.\n\nRealizzata a mano in acciaio inox. Taglie: S — Catena al collo 34,5 cm (13,6\") · Prolunga 8 cm (3,1\") · Catena sulle spalle 51 cm (20,1\")\nM — Catena al collo 35,5 cm (14\") · Prolunga 9 cm (3,5\") · Catena sulle spalle 56 cm (22\")\nL — Catena al collo 36,5 cm (14,4\") · Prolunga 9 cm (3,5\") · Catena sulle spalle 60,5 cm (23,8\")\nXL — Catena al collo 38 cm (15\") · Prolunga 10 cm (3,9\") · Catena sulle spalle 65 cm (25,6\")\n\nScrivici dopo l’ordine: adattiamo la misura senza costi aggiuntivi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o Argentato"
+    },
+    {
+      "label": "Taglie",
+      "value": "S, M, L, XL"
+    },
+    {
+      "label": "S",
+      "value": "Catena al collo 34,5 cm (13,6\") · Prolunga 8 cm (3,1\") · Catena sulle spalle 51 cm (20,1\")"
+    },
+    {
+      "label": "M",
+      "value": "Catena al collo 35,5 cm (14\") · Prolunga 9 cm (3,5\") · Catena sulle spalle 56 cm (22\")"
+    },
+    {
+      "label": "L",
+      "value": "Catena al collo 36,5 cm (14,4\") · Prolunga 9 cm (3,5\") · Catena sulle spalle 60,5 cm (23,8\")"
+    },
+    {
+      "label": "XL",
+      "value": "Catena al collo 38 cm (15\") · Prolunga 10 cm (3,9\") · Catena sulle spalle 65 cm (25,6\")"
+    },
+    {
+      "label": "Stile",
+      "value": "Catena da spalle / gioiello da corpo"
+    },
+    {
+      "label": "Occasione",
+      "value": "Abito da sera, addio al nubilato, occasione formale"
+    },
+    {
+      "label": "Vestibilità su misura",
+      "value": "Scrivici dopo l’ordine: adattiamo la misura senza costi aggiuntivi."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come scelgo la taglia?",
+      "answer": "Confronta la circonferenza del collo e la misura delle spalle con la tabella da S a XL. La catena al collo ha una prolunga di 8–10 cm secondo la taglia."
+    },
+    {
+      "question": "È possibile adattare la misura?",
+      "answer": "Sì. Inviaci le tue misure dopo l’ordine; adatteremo il gioiello senza costi aggiuntivi."
+    }
+  ],
+  "metaTitle": "Catena da spalle in acciaio inox | Bodystrands",
+  "metaDescription": "Catena da spalle realizzata a mano in acciaio inox dorato o argentato. Gioiello da corpo per abiti da sera e occasioni speciali in quattro taglie.",
+  "altText": "Catena da spalle minimalista",
+  "primaryKeyword": "catena da spalle",
+  "secondaryKeywords": [
+    "gioiello spalle",
+    "catena corpo abito da sera"
+  ],
+  "groupLabels": {
+    "Size": "Taglia"
+  },
+  "optionLabels": {
+    "S · 34.5 cm / 13.6\" neck": "S · Catena al collo 34,5 cm (13,6\")",
+    "M · 35.5 cm / 14\" neck": "M · Catena al collo 35,5 cm (14\")",
+    "L · 36.5 cm / 14.4\" neck": "L · Catena al collo 36,5 cm (14,4\")",
+    "XL · 38 cm / 15\" neck": "XL · Catena al collo 38 cm (15\")",
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "5e3d183e42fb4d17"
+}

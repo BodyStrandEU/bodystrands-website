@@ -1,0 +1,86 @@
+{
+  "locale": "nl",
+  "name": "Minimalistische schouderketting",
+  "description": "Fijne schouderketting voor avondjurken, handgemaakt van goud- of zilverkleurig roestvrij staal. Verkrijgbaar in vier maten.",
+  "fullDescription": "Een verfijnd sieraad met een duidelijke vorm dat vanaf de hals over de schouders en langs de borst valt. Een mooi accent voor avondjurken, vrijgezellenfeesten en formele gelegenheden. Verkrijgbaar in goud- of zilverkleurig staal.\n\nHandgemaakt van roestvrij staal. Maten: S — Halsketting 34,5 cm (13,6\") · Verlenging 8 cm (3,1\") · Schouderketting 51 cm (20,1\")\nM — Halsketting 35,5 cm (14\") · Verlenging 9 cm (3,5\") · Schouderketting 56 cm (22\")\nL — Halsketting 36,5 cm (14,4\") · Verlenging 9 cm (3,5\") · Schouderketting 60,5 cm (23,8\")\nXL — Halsketting 38 cm (15\") · Verlenging 10 cm (3,9\") · Schouderketting 65 cm (25,6\")\n\nStuur ons na je bestelling een bericht; we passen de maat kosteloos aan.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goudkleurig of Zilverkleurig"
+    },
+    {
+      "label": "Maten",
+      "value": "S, M, L, XL"
+    },
+    {
+      "label": "S",
+      "value": "Halsketting 34,5 cm (13,6\") · Verlenging 8 cm (3,1\") · Schouderketting 51 cm (20,1\")"
+    },
+    {
+      "label": "M",
+      "value": "Halsketting 35,5 cm (14\") · Verlenging 9 cm (3,5\") · Schouderketting 56 cm (22\")"
+    },
+    {
+      "label": "L",
+      "value": "Halsketting 36,5 cm (14,4\") · Verlenging 9 cm (3,5\") · Schouderketting 60,5 cm (23,8\")"
+    },
+    {
+      "label": "XL",
+      "value": "Halsketting 38 cm (15\") · Verlenging 10 cm (3,9\") · Schouderketting 65 cm (25,6\")"
+    },
+    {
+      "label": "Stijl",
+      "value": "Schouderketting / lichaamssieraad"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Avondjurk, vrijgezellenfeest, formele gelegenheid"
+    },
+    {
+      "label": "Pasvorm op maat",
+      "value": "Stuur ons na je bestelling een bericht; we passen de maat kosteloos aan."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Voorzichtig afnemen met een zachte doek en luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe kies ik mijn maat?",
+      "answer": "Vergelijk je halsomtrek en schoudermaat met de maattabel S tot XL. De halsketting heeft afhankelijk van de maat een verlenging van 8–10 cm."
+    },
+    {
+      "question": "Kan ik de maat laten aanpassen?",
+      "answer": "Ja. Geef ons na je bestelling je maten door; we passen het sieraad kosteloos aan."
+    }
+  ],
+  "metaTitle": "Schouderketting van roestvrij staal | Bodystrands",
+  "metaDescription": "Fijne handgemaakte schouderketting in goud- of zilverkleurig roestvrij staal. Lichaamssieraad voor avondjurken, verkrijgbaar in vier maten.",
+  "altText": "Minimalistische schouderketting",
+  "primaryKeyword": "schouderketting",
+  "secondaryKeywords": [
+    "schoudersieraad",
+    "lichaamssieraad avondjurk"
+  ],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "S · 34.5 cm / 13.6\" neck": "S · Halsketting 34,5 cm (13,6\")",
+    "M · 35.5 cm / 14\" neck": "M · Halsketting 35,5 cm (14\")",
+    "L · 36.5 cm / 14.4\" neck": "L · Halsketting 36,5 cm (14,4\")",
+    "XL · 38 cm / 15\" neck": "XL · Halsketting 38 cm (15\")",
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "5e3d183e42fb4d17"
+}

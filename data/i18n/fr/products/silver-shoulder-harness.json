@@ -1,0 +1,86 @@
+{
+  "locale": "fr",
+  "name": "Bijou d’épaule minimaliste",
+  "description": "Chaîne de corps délicate pour robes de soirée, fabriquée à la main en acier inoxydable doré ou argenté. Quatre tailles au choix.",
+  "fullDescription": "Un bijou à la silhouette structurée et légère qui part du cou, épouse les épaules et descend le long du buste. Idéal pour les robes de soirée, les enterrements de vie de jeune fille et les occasions habillées. Disponible en doré ou argenté.\n\nFabriqué à la main en acier inoxydable. Tailles: S — Tour de cou 34,5 cm (13,6\") · Rallonge 8 cm (3,1\") · Chaîne d’épaule 51 cm (20,1\")\nM — Tour de cou 35,5 cm (14\") · Rallonge 9 cm (3,5\") · Chaîne d’épaule 56 cm (22\")\nL — Tour de cou 36,5 cm (14,4\") · Rallonge 9 cm (3,5\") · Chaîne d’épaule 60,5 cm (23,8\")\nXL — Tour de cou 38 cm (15\") · Rallonge 10 cm (3,9\") · Chaîne d’épaule 65 cm (25,6\")\n\nContactez-nous après la commande : nous adaptons la taille sans frais.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou Argenté"
+    },
+    {
+      "label": "Tailles",
+      "value": "S, M, L, XL"
+    },
+    {
+      "label": "S",
+      "value": "Tour de cou 34,5 cm (13,6\") · Rallonge 8 cm (3,1\") · Chaîne d’épaule 51 cm (20,1\")"
+    },
+    {
+      "label": "M",
+      "value": "Tour de cou 35,5 cm (14\") · Rallonge 9 cm (3,5\") · Chaîne d’épaule 56 cm (22\")"
+    },
+    {
+      "label": "L",
+      "value": "Tour de cou 36,5 cm (14,4\") · Rallonge 9 cm (3,5\") · Chaîne d’épaule 60,5 cm (23,8\")"
+    },
+    {
+      "label": "XL",
+      "value": "Tour de cou 38 cm (15\") · Rallonge 10 cm (3,9\") · Chaîne d’épaule 65 cm (25,6\")"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne d’épaule / bijou de corps"
+    },
+    {
+      "label": "Occasion",
+      "value": "Robe de soirée, enterrement de vie de jeune fille, occasion habillée"
+    },
+    {
+      "label": "Ajustement personnalisé",
+      "value": "Contactez-nous après la commande : nous adaptons la taille sans frais."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux et conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment choisir ma taille ?",
+      "answer": "Comparez le tour de cou et la mesure des épaules au guide S à XL. La chaîne de cou est munie d’une rallonge de 8 à 10 cm selon la taille."
+    },
+    {
+      "question": "Puis-je demander un ajustement ?",
+      "answer": "Oui, envoyez-nous vos mesures après la commande. Nous adaptons le bijou sans frais supplémentaires."
+    }
+  ],
+  "metaTitle": "Bijou d’épaule en acier inoxydable | Bodystrands",
+  "metaDescription": "Chaîne d’épaule délicate en acier inoxydable doré ou argenté. Bijou de corps pour robes de soirée et occasions habillées, quatre tailles.",
+  "altText": "Bijou d’épaule minimaliste",
+  "primaryKeyword": "bijou d’épaule",
+  "secondaryKeywords": [
+    "chaîne d’épaule",
+    "bijou de corps soirée"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "S · 34.5 cm / 13.6\" neck": "S · Tour de cou 34,5 cm (13,6\")",
+    "M · 35.5 cm / 14\" neck": "M · Tour de cou 35,5 cm (14\")",
+    "L · 36.5 cm / 14.4\" neck": "L · Tour de cou 36,5 cm (14,4\")",
+    "XL · 38 cm / 15\" neck": "XL · Tour de cou 38 cm (15\")",
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "5e3d183e42fb4d17"
+}

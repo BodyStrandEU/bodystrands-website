@@ -1,0 +1,71 @@
+{
+  "locale": "fr",
+  "name": "Bracelet en cristal avec étoile",
+  "description": "Un bracelet festif de perles de verre facettées rouges ou vertes, agrémenté d’une étoile en strass assortie.",
+  "fullDescription": "Rouge ou vert : les perles de verre facettées captent la lumière avec un éclat discret. Une étoile en strass assortie ajoute une touche festive. Portez-le avec une tenue de fête, associez-le à vos bijoux du quotidien ou offrez-le comme petite attention de Noël.\n\nFabriqué à la main avec de l’acier inoxydable pour conserver son éclat et résister au ternissement au-delà des fêtes.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Chaîne et fermoir en acier inoxydable, perles de verre cristal facettées, étoile en strass"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Rouge ou vert ; perles et étoile assorties"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton"
+    },
+    {
+      "label": "Imperméable et résistant au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Ajustement sur mesure",
+      "value": "Indiquez-nous vos mesures exactes avant de commander : nous réalisons le bracelet sur mesure sans supplément."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Choisissez une longueur de 14 à 23 cm. Pour une mesure particulière, contactez-nous avant de commander."
+    },
+    {
+      "question": "Quelles couleurs sont proposées ?",
+      "answer": "Rouge et vert, avec une étoile en strass de la même couleur."
+    }
+  ],
+  "metaTitle": "Bracelet cristal étoile | Bodystrands",
+  "metaDescription": "Bracelet festif en perles de verre cristal, rouge ou vert, avec étoile en strass et acier inoxydable. Dix longueurs, ajustement sur mesure.",
+  "altText": "Bracelet rouge et vert en cristal avec étoile en strass",
+  "primaryKeyword": "bracelet cristal étoile",
+  "secondaryKeywords": [
+    "bracelet perles de verre"
+  ],
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Red": "Rouge",
+    "Green": "Vert",
+    "14 cm (5.5\")": "14 cm (5,5\")",
+    "15 cm (5.9\")": "15 cm (5,9\")",
+    "16 cm (6.3\")": "16 cm (6,3\")",
+    "17 cm (6.7\")": "17 cm (6,7\")",
+    "18 cm (7.1\")": "18 cm (7,1\")",
+    "19 cm (7.5\")": "19 cm (7,5\")",
+    "20 cm (7.9\")": "20 cm (7,9\")",
+    "21 cm (8.3\")": "21 cm (8,3\")",
+    "22 cm (8.7\")": "22 cm (8,7\")",
+    "23 cm (9.1\")": "23 cm (9,1\")"
+  },
+  "sourceHash": "b8f4524b38dd269d"
+}

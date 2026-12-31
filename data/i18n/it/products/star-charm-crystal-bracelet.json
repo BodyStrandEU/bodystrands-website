@@ -1,0 +1,71 @@
+{
+  "locale": "it",
+  "name": "Bracciale di cristallo con stella",
+  "description": "Bracciale festivo con perle di vetro cristallo sfaccettate rosse o verdi e ciondolo a stella in strass abbinato.",
+  "fullDescription": "Rosso o verde: le perle di vetro cristallo sfaccettate catturano la luce con un luccichio discreto. La stella in strass dello stesso colore aggiunge un tocco festivo. Abbina il bracciale a un abito da festa o ai tuoi gioielli quotidiani, oppure regalalo come piccolo pensiero natalizio.\n\nRealizzato a mano con acciaio inossidabile, per mantenere la lucentezza e resistere all’ossidazione anche dopo le feste.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Catena e chiusura in acciaio inossidabile, perle di vetro cristallo sfaccettate, stella in strass"
+    },
+    {
+      "label": "Colori",
+      "value": "Rosso o verde, con perle e stella abbinate"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura a moschettone"
+    },
+    {
+      "label": "Impermeabile e resistente all’ossidazione",
+      "value": "Sì"
+    },
+    {
+      "label": "Vestibilità su misura",
+      "value": "Scrivici prima dell’ordine con la misura esatta: realizziamo il bracciale su misura senza costi aggiuntivi."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo l’uso. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale misura posso scegliere?",
+      "answer": "Scegli una lunghezza da 14 a 23 cm. Per misure speciali, scrivici prima dell’ordine."
+    },
+    {
+      "question": "Quali colori sono disponibili?",
+      "answer": "Rosso e verde, ciascuno con una stella in strass abbinata."
+    }
+  ],
+  "metaTitle": "Bracciale di cristallo con stella | Bodystrands",
+  "metaDescription": "Bracciale festivo con perle di vetro cristallo rosse o verdi, stella in strass e acciaio inox. Dieci lunghezze e adattamento su misura.",
+  "altText": "Bracciale rosso e verde di cristallo con stella in strass",
+  "primaryKeyword": "bracciale cristallo stella",
+  "secondaryKeywords": [
+    "bracciale perle di vetro"
+  ],
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Red": "Rosso",
+    "Green": "Verde",
+    "14 cm (5.5\")": "14 cm (5,5\")",
+    "15 cm (5.9\")": "15 cm (5,9\")",
+    "16 cm (6.3\")": "16 cm (6,3\")",
+    "17 cm (6.7\")": "17 cm (6,7\")",
+    "18 cm (7.1\")": "18 cm (7,1\")",
+    "19 cm (7.5\")": "19 cm (7,5\")",
+    "20 cm (7.9\")": "20 cm (7,9\")",
+    "21 cm (8.3\")": "21 cm (8,3\")",
+    "22 cm (8.7\")": "22 cm (8,7\")",
+    "23 cm (9.1\")": "23 cm (9,1\")"
+  },
+  "sourceHash": "b8f4524b38dd269d"
+}

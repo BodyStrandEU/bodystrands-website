@@ -1,0 +1,71 @@
+{
+  "locale": "de",
+  "name": "Kristallarmband mit Sternanhänger",
+  "description": "Ein festliches Armband aus facettierten roten oder grünen Glasperlen mit farblich passendem Strassstern.",
+  "fullDescription": "Rot oder Grün: Die facettierten Kristallglasperlen fangen das Licht mit einem dezenten Funkeln ein. Ein passender Strassstern setzt einen festlichen Akzent. Kombiniere das Armband zu einem festlichen Outfit, trage es mit deinem Alltagsschmuck oder verschenke es als kleine Aufmerksamkeit zu Weihnachten.\n\nHandgefertigt mit Edelstahl, damit es auch nach den Feiertagen glänzt und anlaufbeständig bleibt.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahlkette und -verschluss, facettierte Kristallglasperlen, Strassstern"
+    },
+    {
+      "label": "Farben",
+      "value": "Rot oder Grün; Perlen und Sternanhänger farblich abgestimmt"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss"
+    },
+    {
+      "label": "Wasserdicht und anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Individuelle Passform",
+      "value": "Schreib uns vor der Bestellung deine genauen Maße; wir fertigen das Armband ohne Aufpreis passend an."
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen vorsichtig mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größe passt mir?",
+      "answer": "Wähle die gewünschte Länge zwischen 14 und 23 cm. Für ein Sondermaß schreib uns vor der Bestellung."
+    },
+    {
+      "question": "Welche Farben gibt es?",
+      "answer": "Rot und Grün, jeweils mit farblich passendem Strassstern."
+    }
+  ],
+  "metaTitle": "Kristallarmband mit Sternanhänger | Bodystrands",
+  "metaDescription": "Festliches Kristallglasperlen-Armband in Rot oder Grün mit Strassstern und Edelstahl. Zehn Längen, individuelle Anpassung möglich.",
+  "altText": "Rotes und grünes Kristallarmband mit Strassstern",
+  "primaryKeyword": "Kristallarmband Stern",
+  "secondaryKeywords": [
+    "Armband mit Glasperlen"
+  ],
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Red": "Rot",
+    "Green": "Grün",
+    "14 cm (5.5\")": "14 cm (5,5\")",
+    "15 cm (5.9\")": "15 cm (5,9\")",
+    "16 cm (6.3\")": "16 cm (6,3\")",
+    "17 cm (6.7\")": "17 cm (6,7\")",
+    "18 cm (7.1\")": "18 cm (7,1\")",
+    "19 cm (7.5\")": "19 cm (7,5\")",
+    "20 cm (7.9\")": "20 cm (7,9\")",
+    "21 cm (8.3\")": "21 cm (8,3\")",
+    "22 cm (8.7\")": "22 cm (8,7\")",
+    "23 cm (9.1\")": "23 cm (9,1\")"
+  },
+  "sourceHash": "b8f4524b38dd269d"
+}

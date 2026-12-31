@@ -1,0 +1,65 @@
+{
+  "locale": "fr",
+  "name": "Bijou d’épaule à trois rangs de perles",
+  "description": "Trois rangs de perles délicats retombent sur le haut du bras pour personnaliser les robes à fines bretelles. Fixation modulable par épingle de sûreté à perle. Acier inoxydable doré ou argenté.",
+  "fullDescription": "Vous avez trouvé la robe et cherchez le détail qui la rendra unique ? Ce bijou d’épaule fait main dessine trois courbes délicates sur le haut du bras, pour une note romantique et personnalisée sur une robe à bretelles ou une robe nuisette.\n\nFixez-le où vous le souhaitez sur votre tenue grâce à l’épingle de sûreté ornée d’une perle. Acier inoxydable avec perles imitation, finition dorée ou argentée.\n\nLongueurs : rang supérieur 28,0 cm, intermédiaire 31,8 cm, inférieur 35,6 cm. Besoin d’une autre longueur ? Contactez-nous après la commande : l’ajustement est gratuit.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation et conserver dans un contenant hermétique. Expédition sous 1 à 2 jours ouvrés. Chaque pièce étant faite à la main, de légères variations peuvent exister.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable avec perles imitation, doré ou argenté"
+    },
+    {
+      "label": "Fixation",
+      "value": "Épingle de sûreté ornée d’une perle"
+    },
+    {
+      "label": "Chaîne supérieure",
+      "value": "28,0 cm"
+    },
+    {
+      "label": "Chaîne intermédiaire",
+      "value": "31,8 cm"
+    },
+    {
+      "label": "Chaîne inférieure",
+      "value": "35,6 cm"
+    },
+    {
+      "label": "Ajustement sur mesure",
+      "value": "Contactez-nous après la commande : nous ajustons la taille gratuitement."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment fixer ce bijou d’épaule ?",
+      "answer": "Piquez l’épingle de sûreté à perle à l’endroit souhaité sur votre tenue."
+    },
+    {
+      "question": "Puis-je demander une longueur différente ?",
+      "answer": "Oui, les rangs font 28,0, 31,8 et 35,6 cm. Contactez-nous après la commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Bijou d’épaule à perles trois rangs | Bodystrands",
+  "metaDescription": "Trois rangs de perles imitation pour robe à bretelles, acier inoxydable doré ou argenté, épingle de sûreté à perle. Ajustement gratuit.",
+  "altText": "Bijou d’épaule à trois rangs de perles imitation doré ou argenté",
+  "primaryKeyword": "bijou d’épaule perles",
+  "secondaryKeywords": [
+    "bijou mariage épaule"
+  ],
+  "groupLabels": {
+    "Color": "Couleur"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "86359686221e133d"
+}

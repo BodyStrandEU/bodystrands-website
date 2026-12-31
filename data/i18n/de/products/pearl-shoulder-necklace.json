@@ -1,0 +1,65 @@
+{
+  "locale": "de",
+  "name": "Schulterkette mit drei Perlensträngen",
+  "description": "Drei zarte Perlenketten fallen über den Oberarm und verleihen schlichten Träger- oder Slipkleidern eine romantische Note. Mit Perlensicherheitsnadel flexibel am Outfit befestigbar. Edelstahl in Gold- oder Silberton.",
+  "fullDescription": "Du hast das Kleid gefunden und suchst ein besonderes Detail? Diese handgefertigte Schulterkette fällt in drei zarten Bögen über den Oberarm und verleiht schlichten Träger- oder Slipkleidern eine romantische, individuelle Note.\n\nBefestige sie mit der Perlensicherheitsnadel an der gewünschten Stelle deines Outfits. Edelstahl mit Kunstperlen in Gold- oder Silberton.\n\nGrößen: obere Kette 28,0 cm, mittlere 31,8 cm, untere 35,6 cm. Andere Länge? Schreib uns nach der Bestellung; wir passen sie kostenlos an.\n\nNach jedem Tragen vorsichtig mit einem weichen Tuch abwischen und luftdicht aufbewahren. Versand innerhalb von 1–2 Werktagen. Da jedes Stück handgefertigt ist, können kleine Abweichungen auftreten.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl mit Kunstperlen in Gold- oder Silberton"
+    },
+    {
+      "label": "Befestigung",
+      "value": "Sicherheitsnadel mit Perle"
+    },
+    {
+      "label": "Obere Kette",
+      "value": "28,0 cm"
+    },
+    {
+      "label": "Mittlere Kette",
+      "value": "31,8 cm"
+    },
+    {
+      "label": "Untere Kette",
+      "value": "35,6 cm"
+    },
+    {
+      "label": "Individuelle Passform",
+      "value": "Schreib uns nach der Bestellung; wir passen die Größe kostenlos an."
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen vorsichtig mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wird die Schulterkette befestigt?",
+      "answer": "Mit einer Perlensicherheitsnadel am gewünschten Platz des Outfits."
+    },
+    {
+      "question": "Kann ich eine andere Länge bestellen?",
+      "answer": "Ja. Die drei Stränge messen 28,0, 31,8 und 35,6 cm; teile uns nach der Bestellung dein Wunschmaß mit."
+    }
+  ],
+  "metaTitle": "Perlen Schulterkette mit drei Strängen | Bodystrands",
+  "metaDescription": "Drei zarte Kunstperlenstränge aus Edelstahl für Träger- und Slipkleider. Gold- oder Silberton, flexibel mit Perlensicherheitsnadel befestigt.",
+  "altText": "Schulterkette mit drei Perlensträngen in Gold- oder Silberton",
+  "primaryKeyword": "Perlen Schulterkette",
+  "secondaryKeywords": [
+    "Brautschmuck Schulter"
+  ],
+  "groupLabels": {
+    "Color": "Farbe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "86359686221e133d"
+}

@@ -1,0 +1,71 @@
+{
+  "locale": "nl",
+  "name": "Kristallen armband met sterbedel",
+  "description": "Een feestelijke armband van gefacetteerde rode of groene glaskralen met een bijpassende strassster.",
+  "fullDescription": "Rood of groen: de gefacetteerde kristalglaskralen vangen het licht met een subtiele schittering. Een bijpassende strassster zorgt voor een feestelijk accent. Combineer de armband met een feestoutfit of je dagelijkse sieraden, of geef hem als klein kerstcadeau.\n\nHandgemaakt met roestvrij staal, zodat hij ook na de feestdagen mooi blijft glanzen en niet snel verkleurt.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrijstalen ketting en sluiting, gefacetteerde kristalglaskralen, strasssterbedel"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Rood of groen, met bijpassende sterbedel"
+    },
+    {
+      "label": "Sluiting",
+      "value": "Karabijnsluiting"
+    },
+    {
+      "label": "Waterdicht en verkleuringsbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pasvorm op maat",
+      "value": "Stuur ons vóór je bestelling je exacte maat; we maken de armband zonder meerprijs op maat."
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na elk gebruik voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maat kan ik kiezen?",
+      "answer": "Kies een lengte van 14 tot 23 cm. Neem vóór je bestelling contact op voor een afwijkende maat."
+    },
+    {
+      "question": "Welke kleuren zijn er?",
+      "answer": "Rood en groen, elk met een bijpassende strassster."
+    }
+  ],
+  "metaTitle": "Kristallen armband met sterbedel | Bodystrands",
+  "metaDescription": "Feestelijke armband van kristalglas in rood of groen met strassster en roestvrij staal. Tien lengtes en gratis maatwerk.",
+  "altText": "Rode en groene kristallen armband met strassster",
+  "primaryKeyword": "kristallen armband ster",
+  "secondaryKeywords": [
+    "armband glaskralen"
+  ],
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Red": "Rood",
+    "Green": "Groen",
+    "14 cm (5.5\")": "14 cm (5,5\")",
+    "15 cm (5.9\")": "15 cm (5,9\")",
+    "16 cm (6.3\")": "16 cm (6,3\")",
+    "17 cm (6.7\")": "17 cm (6,7\")",
+    "18 cm (7.1\")": "18 cm (7,1\")",
+    "19 cm (7.5\")": "19 cm (7,5\")",
+    "20 cm (7.9\")": "20 cm (7,9\")",
+    "21 cm (8.3\")": "21 cm (8,3\")",
+    "22 cm (8.7\")": "22 cm (8,7\")",
+    "23 cm (9.1\")": "23 cm (9,1\")"
+  },
+  "sourceHash": "b8f4524b38dd269d"
+}

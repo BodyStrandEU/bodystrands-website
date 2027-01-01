@@ -1,0 +1,55 @@
+{
+  "locale": "it",
+  "name": "Catena da vita incrociata",
+  "description": "Il tuo accessorio da festival: catena da vita boho incrociata dorata o argentata in acciaio inossidabile resistente all’acqua, con tre prolunghe per una vestibilità personalizzata.",
+  "fullDescription": "Una catena da vita versatile che segue i movimenti. In acciaio inossidabile dorato o argentato, con tre misure per una vestibilità comoda.\n\nFatta a mano e resistente all’acqua, per spiaggia, festival e piscina.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile (resistente all’acqua e all’ossidazione)"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 pollici)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 pollici)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 pollici)"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci con un panno morbido. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale misura scelgo?",
+      "answer": "In base alla circonferenza di vita o fianchi: S (71–81 cm), M (71–91 cm) o L (71–100 cm)."
+    },
+    {
+      "question": "Posso indossarla in spiaggia?",
+      "answer": "Sì, la catena in acciaio fatta a mano è resistente all’acqua."
+    }
+  ],
+  "metaTitle": "Catena da vita incrociata boho | Bodystrands",
+  "metaDescription": "Catena da vita incrociata in acciaio dorato o argentato resistente all’acqua. Tre misure per spiaggia e festival.",
+  "altText": "Catena da vita boho dorata in acciaio inossidabile",
+  "primaryKeyword": "catena da vita incrociata",
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "9b3f192bc81f2283"
+}

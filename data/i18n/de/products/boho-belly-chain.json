@@ -1,0 +1,55 @@
+{
+  "locale": "de",
+  "name": "Gekreuzte Bauchkette",
+  "description": "Dein Festivalbegleiter: eine gekreuzte Boho-Bauchkette in Gold- oder Silberton aus wasserfestem Edelstahl. Drei Verlängerungsoptionen sorgen für eine individuelle Passform.",
+  "fullDescription": "Diese vielseitige Bauchkette bewegt sich elegant um die Taille. Edelstahl in Silber- oder Goldton, mit drei Größen für bequemen Sitz.\n\nHandgefertigt und wasserfest: ideal für Strand, Festival und Pool.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl (wasserfest und anlaufbeständig)"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 Zoll)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 Zoll)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 Zoll)"
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit weichem Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größe passt mir?",
+      "answer": "Wähle je nach Taillen-/Hüftumfang S (71–81 cm), M (71–91 cm) oder L (71–100 cm)."
+    },
+    {
+      "question": "Kann ich sie am Strand tragen?",
+      "answer": "Ja, die handgefertigte Edelstahlkette ist wasserfest."
+    }
+  ],
+  "metaTitle": "Gekreuzte Boho-Bauchkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Gekreuzte Bauchkette in Gold oder Silber aus wasserfestem Edelstahl. Drei Größen für Festival, Strand und Sommer.",
+  "altText": "Goldfarbene Boho-Bauchkette aus Edelstahl",
+  "primaryKeyword": "gekreuzte Bauchkette",
+  "optionLabels": {
+    "Gold Tone": "Goldton",
+    "Silver Tone": "Silberton"
+  },
+  "sourceHash": "9b3f192bc81f2283"
+}

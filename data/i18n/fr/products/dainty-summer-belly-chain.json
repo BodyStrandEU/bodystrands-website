@@ -1,0 +1,51 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de ventre minimaliste",
+  "description": "Une chaîne de ventre fine dorée ou argentée en acier inoxydable résistant à l’eau. Une silhouette épurée pour les bikinis, les robes et les looks estivaux.",
+  "fullDescription": "Une chaîne fine à la taille, pour toutes les occasions. Acier inoxydable doré ou argenté, résistant à l’eau et au ternissement.\n\nÀ la piscine, à la mer, sous la douche ou au quotidien, elle conserve son éclat.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable (résistant à l’eau et au ternissement)"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne de ventre fine minimaliste"
+    },
+    {
+      "label": "Ajustement",
+      "value": "Réglable"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer avec un chiffon doux. Ranger hermétiquement."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1–2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La chaîne est-elle réglable ?",
+      "answer": "Oui, elle est réglable."
+    },
+    {
+      "question": "En quelles couleurs existe-t-elle ?",
+      "answer": "En acier inoxydable doré ou argenté."
+    }
+  ],
+  "metaTitle": "Chaîne de ventre fine minimaliste | Bodystrands",
+  "metaDescription": "Chaîne de ventre fine réglable en acier inoxydable doré ou argenté, résistante à l’eau, pour la plage et le quotidien.",
+  "altText": "Chaîne de ventre fine dorée en acier inoxydable",
+  "primaryKeyword": "chaîne de ventre fine",
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "c57c57f281b8d347"
+}

@@ -1,0 +1,55 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de ventre croisée",
+  "description": "Pour les festivals : chaîne de ventre bohème croisée dorée ou argentée, en acier inoxydable résistant à l’eau, avec trois options de rallonge pour un ajustement personnalisé.",
+  "fullDescription": "Cette chaîne de ventre polyvalente accompagne les mouvements de la taille. Acier inoxydable doré ou argenté et trois tailles pour un port confortable.\n\nFabriquée à la main et résistante à l’eau, pour la plage, les festivals et la piscine.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable (résistant à l’eau et au ternissement)"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 po)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 po)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 po)"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer avec un chiffon doux. Ranger hermétiquement."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1–2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Selon votre tour de taille ou de hanches : S (71–81 cm), M (71–91 cm) ou L (71–100 cm)."
+    },
+    {
+      "question": "Puis-je la porter à la plage ?",
+      "answer": "Oui, cette chaîne en acier inoxydable faite main résiste à l’eau."
+    }
+  ],
+  "metaTitle": "Chaîne de ventre croisée bohème | Bodystrands",
+  "metaDescription": "Chaîne de ventre croisée en acier inoxydable doré ou argenté. Résistante à l’eau, trois tailles pour la plage et les festivals.",
+  "altText": "Chaîne de ventre bohème dorée en acier inoxydable",
+  "primaryKeyword": "chaîne de ventre croisée",
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "9b3f192bc81f2283"
+}

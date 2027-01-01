@@ -1,0 +1,55 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura cruzada",
+  "description": "O teu acessório para festivais: corrente de cintura boho cruzada dourada ou prateada em aço inoxidável resistente à água, com três extensões para um ajuste personalizado.",
+  "fullDescription": "Uma corrente de cintura versátil que acompanha os movimentos. Aço inoxidável dourado ou prateado, com três tamanhos para um ajuste confortável.\n\nFeita à mão e resistente à água, para praia, festivais e piscina.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável (resistente à água e ao escurecimento)"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 polegadas)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 polegadas)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 polegadas)"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpe com pano macio. Guarde num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanho devo escolher?",
+      "answer": "Conforme o perímetro da cintura ou anca: S (71–81 cm), M (71–91 cm) ou L (71–100 cm)."
+    },
+    {
+      "question": "Posso usá-la na praia?",
+      "answer": "Sim, esta corrente de aço inoxidável feita à mão é resistente à água."
+    }
+  ],
+  "metaTitle": "Corrente de cintura cruzada boho | Bodystrands",
+  "metaDescription": "Corrente de cintura cruzada em aço inoxidável dourado ou prateado resistente à água. Três tamanhos para praia e festivais.",
+  "altText": "Corrente de cintura boho dourada em aço inoxidável",
+  "primaryKeyword": "corrente de cintura cruzada",
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "9b3f192bc81f2283"
+}

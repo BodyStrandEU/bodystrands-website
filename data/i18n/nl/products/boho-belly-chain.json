@@ -1,0 +1,55 @@
+{
+  "locale": "nl",
+  "name": "Gekruiste buikketting",
+  "description": "Je festivalsieraad: een gekruiste boho-buikketting van waterbestendig roestvrij staal in goud- of zilverkleur. Drie verlengopties voor een persoonlijke pasvorm.",
+  "fullDescription": "Een veelzijdige buikketting die mooi met de taille meebeweegt. Goud- of zilverkleurig roestvrij staal met drie maten voor een comfortabele pasvorm.\n\nHandgemaakt en waterbestendig, voor strand, festival en zwembad.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal (water- en aanslagbestendig)"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 inch)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 inch)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 inch)"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Veeg af met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maat kies ik?",
+      "answer": "Kies op basis van taille- of heupomtrek: S (71–81 cm), M (71–91 cm) of L (71–100 cm)."
+    },
+    {
+      "question": "Kan ik deze ketting op het strand dragen?",
+      "answer": "Ja, de handgemaakte RVS-ketting is waterbestendig."
+    }
+  ],
+  "metaTitle": "Gekruiste boho-buikketting van RVS | Bodystrands",
+  "metaDescription": "Gekruiste buikketting in goud- of zilverkleurig waterbestendig RVS. Drie maten, voor strand en festivals.",
+  "altText": "Goudkleurige boho-buikketting van RVS",
+  "primaryKeyword": "gekruiste buikketting",
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "9b3f192bc81f2283"
+}

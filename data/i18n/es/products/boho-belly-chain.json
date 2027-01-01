@@ -1,0 +1,55 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura cruzada",
+  "description": "Tu accesorio de festival: cadena de cintura bohemia cruzada dorada o plateada en acero inoxidable resistente al agua, con tres extensiones para un ajuste personalizado.",
+  "fullDescription": "Una cadena de cintura versátil que acompaña tus movimientos. Acero inoxidable dorado o plateado con tres tallas para un ajuste cómodo.\n\nHecha a mano y resistente al agua, para la playa, festivales y piscina.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 pulgadas)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 pulgadas)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 pulgadas)"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpiar con un paño suave. Guardar en recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla debo elegir?",
+      "answer": "Según el contorno de cintura o cadera: S (71–81 cm), M (71–91 cm) o L (71–100 cm)."
+    },
+    {
+      "question": "¿Puedo llevarla a la playa?",
+      "answer": "Sí, esta cadena de acero inoxidable hecha a mano es resistente al agua."
+    }
+  ],
+  "metaTitle": "Cadena de cintura cruzada boho | Bodystrands",
+  "metaDescription": "Cadena de cintura cruzada de acero inoxidable dorado o plateado resistente al agua. Tres tallas para playa y festivales.",
+  "altText": "Cadena de cintura bohemia dorada en acero inoxidable",
+  "primaryKeyword": "cadena de cintura cruzada",
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "9b3f192bc81f2283"
+}

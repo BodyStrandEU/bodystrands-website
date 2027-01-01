@@ -1,0 +1,51 @@
+{
+  "locale": "it",
+  "name": "Catena da vita minimalista",
+  "description": "Catena sottile da vita dorata o argentata in acciaio inossidabile resistente all’acqua. Un design semplice ed elegante per bikini, abiti e look estivi.",
+  "fullDescription": "Una catena sottile in vita per ogni occasione. Acciaio inossidabile dorato o argentato, resistente all’acqua e all’ossidazione.\n\nIn piscina, al mare, sotto la doccia e ogni giorno conserva la sua lucentezza.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile (resistente all’acqua e all’ossidazione)"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "Stile",
+      "value": "Catena da vita sottile minimalista"
+    },
+    {
+      "label": "Vestibilità",
+      "value": "Regolabile"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci con un panno morbido. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La catena è regolabile?",
+      "answer": "Sì, la vestibilità è regolabile."
+    },
+    {
+      "question": "In quali colori è disponibile?",
+      "answer": "In acciaio inossidabile dorato o argentato."
+    }
+  ],
+  "metaTitle": "Catena da vita sottile minimalista | Bodystrands",
+  "metaDescription": "Catena da vita sottile regolabile in acciaio dorato o argentato resistente all’acqua, per bikini, abiti e tutti i giorni.",
+  "altText": "Catena sottile da vita dorata minimalista in acciaio",
+  "primaryKeyword": "catena da vita sottile",
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "c57c57f281b8d347"
+}

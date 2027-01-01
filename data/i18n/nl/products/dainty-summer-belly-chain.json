@@ -1,0 +1,51 @@
+{
+  "locale": "nl",
+  "name": "Minimalistische buikketting",
+  "description": "Een fijne goud- of zilverkleurige buikketting van waterbestendig roestvrij staal. Een elegante, eenvoudige vorm voor bikini’s, jurken en zomerse outfits.",
+  "fullDescription": "Een fijne ketting rond de taille voor elke gelegenheid. Goud- of zilverkleurig RVS, water- en aanslagbestendig.\n\nVoor zwembad, zee, douche en elke dag: een subtiel sieraad dat zijn glans behoudt.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal (water- en aanslagbestendig)"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Stijl",
+      "value": "Minimalistische fijne buikketting"
+    },
+    {
+      "label": "Pasvorm",
+      "value": "Verstelbaar"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Veeg af met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is de buikketting verstelbaar?",
+      "answer": "Ja, de pasvorm is verstelbaar."
+    },
+    {
+      "question": "Welke kleuren zijn beschikbaar?",
+      "answer": "Goud- en zilverkleurig roestvrij staal."
+    }
+  ],
+  "metaTitle": "Minimalistische fijne buikketting | Bodystrands",
+  "metaDescription": "Fijne verstelbare buikketting van waterbestendig RVS, goud- of zilverkleurig. Voor bikini’s, jurken en dagelijks gebruik.",
+  "altText": "Fijne goudkleurige RVS-buikketting in minimalistische stijl",
+  "primaryKeyword": "fijne buikketting",
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "c57c57f281b8d347"
+}

@@ -1,0 +1,51 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura minimalista",
+  "description": "Corrente de cintura fina dourada ou prateada em aço inoxidável resistente à água. Um design simples e elegante para biquínis, vestidos e looks de verão.",
+  "fullDescription": "Uma corrente fina na cintura para qualquer ocasião. Aço inoxidável dourado ou prateado, resistente à água e ao escurecimento.\n\nNa piscina, no mar, no duche e no dia a dia, conserva o brilho.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável (resistente à água e ao escurecimento)"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente de cintura fina minimalista"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustável"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpe com pano macio. Guarde num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "A corrente é ajustável?",
+      "answer": "Sim, o ajuste é regulável."
+    },
+    {
+      "question": "Que cores estão disponíveis?",
+      "answer": "Aço inoxidável dourado ou prateado."
+    }
+  ],
+  "metaTitle": "Corrente de cintura fina minimalista | Bodystrands",
+  "metaDescription": "Corrente de cintura fina ajustável em aço inoxidável dourado ou prateado resistente à água, para biquínis, vestidos e o dia a dia.",
+  "altText": "Corrente de cintura fina dourada minimalista em aço inoxidável",
+  "primaryKeyword": "corrente de cintura fina",
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "c57c57f281b8d347"
+}

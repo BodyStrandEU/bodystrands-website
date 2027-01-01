@@ -1,0 +1,51 @@
+{
+  "locale": "de",
+  "name": "Minimalistische Bauchkette",
+  "description": "Eine feine, schlichte Bauchkette in Gold- oder Silberton aus wasserfestem Edelstahl. Passt zu Bikini, Kleid und sommerlichen Alltagslooks.",
+  "fullDescription": "Eine feine Kette an der Taille, ganz ohne besonderen Anlass. Silber- oder goldfarbener Edelstahl, wasserfest und anlaufbeständig.\n\nFür Pool, Meer, Dusche und den Alltag: ein dezent glänzender Begleiter.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl (wasserfest und anlaufbeständig)"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "Stil",
+      "value": "Minimalistische feine Bauchkette"
+    },
+    {
+      "label": "Passform",
+      "value": "Verstellbar"
+    },
+    {
+      "label": "Pflege",
+      "value": "Mit weichem Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist die Bauchkette verstellbar?",
+      "answer": "Ja, die Passform ist verstellbar."
+    },
+    {
+      "question": "In welchen Farben ist sie erhältlich?",
+      "answer": "In Gold- und Silberton aus Edelstahl."
+    }
+  ],
+  "metaTitle": "Minimalistische feine Bauchkette | Bodystrands",
+  "metaDescription": "Feine verstellbare Bauchkette aus wasserfestem Edelstahl in Gold oder Silber für Bikini, Kleider und den Alltag.",
+  "altText": "Feine goldfarbene Edelstahl-Bauchkette im minimalistischen Stil",
+  "primaryKeyword": "feine Bauchkette",
+  "optionLabels": {
+    "Gold Tone": "Goldton",
+    "Silver Tone": "Silberton"
+  },
+  "sourceHash": "c57c57f281b8d347"
+}

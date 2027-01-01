@@ -1,0 +1,51 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura minimalista",
+  "description": "Cadena de cintura fina dorada o plateada en acero inoxidable resistente al agua. Un diseño sencillo y elegante para bikinis, vestidos y looks de verano.",
+  "fullDescription": "Una cadena fina en la cintura para cualquier ocasión. Acero inoxidable dorado o plateado, resistente al agua y al deslustre.\n\nPara la piscina, el mar, la ducha y el día a día, conserva su brillo.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena de cintura fina minimalista"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustable"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpiar con un paño suave. Guardar en recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿La cadena es ajustable?",
+      "answer": "Sí, el ajuste es regulable."
+    },
+    {
+      "question": "¿Qué colores hay disponibles?",
+      "answer": "Acero inoxidable en tono dorado o plateado."
+    }
+  ],
+  "metaTitle": "Cadena de cintura fina minimalista | Bodystrands",
+  "metaDescription": "Cadena de cintura fina ajustable en acero inoxidable dorado o plateado resistente al agua, para bikinis, vestidos y el día a día.",
+  "altText": "Cadena de cintura fina dorada minimalista de acero inoxidable",
+  "primaryKeyword": "cadena fina de cintura",
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "c57c57f281b8d347"
+}

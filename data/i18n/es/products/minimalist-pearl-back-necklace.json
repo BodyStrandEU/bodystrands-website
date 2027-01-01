@@ -1,0 +1,55 @@
+{
+  "locale": "es",
+  "name": "Collar de espalda en V con perlas",
+  "description": "Un collar de espalda minimalista con perlas en tono dorado o plateado que cae con elegancia por la columna. Para escotes de espalda, desde vestidos de novia hasta el día a día.",
+  "fullDescription": "Una cadena de espalda sencilla con delicados detalles de perlas repartidos. Realza la espalda descubierta del vestido y añade un discreto toque luminoso.\n\nDisponible en acero inoxidable dorado o plateado. Longitud ajustable. Queda igual de bien con un vestido informal de verano que con uno de gala.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable con detalle de perlas"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Collar de espalda minimalista con perlas"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Novia, vestido de espalda descubierta, diario"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustable: se fija al vestido o prenda con elegantes imperdibles adornados con perlas"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Evitar perfumes y lociones. Guardar en recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo se fija el collar de espalda?",
+      "answer": "Se fija al vestido o a la prenda con elegantes imperdibles de perlas."
+    },
+    {
+      "question": "¿La longitud es ajustable?",
+      "answer": "Sí, la longitud es ajustable."
+    }
+  ],
+  "metaTitle": "Collar de espalda en V con perlas | Bodystrands",
+  "metaDescription": "Collar de espalda en V minimalista con perlas en acero inoxidable dorado o plateado. Ajustable, se fija al vestido con imperdibles de perlas.",
+  "altText": "Collar de espalda dorado minimalista de acero inoxidable y perlas para vestidos escotados",
+  "primaryKeyword": "collar espalda V perlas",
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "65fb2e624c583707"
+}

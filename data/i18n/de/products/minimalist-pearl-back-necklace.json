@@ -1,0 +1,55 @@
+{
+  "locale": "de",
+  "name": "V-förmige Perlen-Rückenkette",
+  "description": "Das elegante Detail für rückenfreie Kleidung: eine minimalistische Perlen-Rückenkette in Gold- oder Silberton, die an der Wirbelsäule entlang fällt, vom Brautkleid bis zum Alltag.",
+  "fullDescription": "Eine schlichte Rückenkette mit dezent verteilten Perlenakzenten. Sie lässt den offenen Rücken deines Kleides wirken und setzt einen sanft leuchtenden Akzent.\n\nEdelstahl in Gold- oder Silberton. Verstellbare Länge. Passt zum lässigen Sommerkleid genauso wie zum festlichen Abendkleid.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl mit Perlenakzent"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "Stil",
+      "value": "Minimalistische Perlen-Rückenkette"
+    },
+    {
+      "label": "Anlass",
+      "value": "Braut, rückenfreies Kleid, Alltag"
+    },
+    {
+      "label": "Passform",
+      "value": "Verstellbar – mit eleganten Sicherheitsnadeln mit Perlen am Kleid oder Oberteil befestigt"
+    },
+    {
+      "label": "Pflege",
+      "value": "Parfüm und Lotionen vermeiden. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wird die Rückenkette befestigt?",
+      "answer": "Mit eleganten Sicherheitsnadeln mit Perlen am Kleid oder Oberteil."
+    },
+    {
+      "question": "Ist die Länge verstellbar?",
+      "answer": "Ja, die Länge ist verstellbar."
+    }
+  ],
+  "metaTitle": "V-förmige Perlen-Rückenkette für Brautkleider | Bodystrands",
+  "metaDescription": "Minimalistische V-Rückenkette mit Perlenakzenten aus Edelstahl, Gold oder Silber. Verstellbar, mit Perlennadeln am Kleid befestigt.",
+  "altText": "Goldfarbene minimalistische Perlen-Rückenkette aus Edelstahl für offene Rücken",
+  "primaryKeyword": "V Rückenkette Perlen",
+  "optionLabels": {
+    "Gold Tone": "Goldton",
+    "Silver Tone": "Silberton"
+  },
+  "sourceHash": "65fb2e624c583707"
+}

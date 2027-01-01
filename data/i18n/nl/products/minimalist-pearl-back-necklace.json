@@ -1,0 +1,55 @@
+{
+  "locale": "nl",
+  "name": "V-vormige rugketting met parels",
+  "description": "Een minimalistische rugketting met parels in goud- of zilverkleur, die sierlijk over de ruggengraat valt. Voor open ruggen, van bruidsjurk tot dagelijkse outfit.",
+  "fullDescription": "Een eenvoudige rugketting met subtiel verdeelde parelaccenten. Laat de open rug van je jurk spreken en voeg een zacht glanzend detail toe.\n\nRoestvrij staal in goud- of zilverkleur. Verstelbare lengte. Past net zo mooi bij een zomerse jurk als bij een avondjurk.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal met parelaccent"
+    },
+    {
+      "label": "Kleuren",
+      "value": "Goud- of zilverkleurig"
+    },
+    {
+      "label": "Stijl",
+      "value": "Minimalistische rugketting met parels"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Bruid, jurk met open rug, dagelijks"
+    },
+    {
+      "label": "Pasvorm",
+      "value": "Verstelbaar – bevestigd aan jurk of top met elegante veiligheidsspelden met parels"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Vermijd parfum en lotions. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe bevestig ik de rugketting?",
+      "answer": "Met elegante veiligheidsspelden met parels aan je jurk of top."
+    },
+    {
+      "question": "Is de lengte verstelbaar?",
+      "answer": "Ja, de lengte is verstelbaar."
+    }
+  ],
+  "metaTitle": "V-vormige rugketting met parels | Bodystrands",
+  "metaDescription": "Minimalistische V-rugketting met parelaccenten van goud- of zilverkleurig RVS. Verstelbaar, met parelveiligheidsspelden aan kleding.",
+  "altText": "Minimalistische goudkleurige RVS rugketting met parels voor open rug",
+  "primaryKeyword": "V rugketting parels",
+  "optionLabels": {
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "65fb2e624c583707"
+}

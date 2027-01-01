@@ -1,0 +1,67 @@
+{
+  "locale": "it",
+  "name": "Choker rosario con croce di perle",
+  "description": "Una delicata catena di perline in stile rosario con una piccola croce composta da minuscole perle, all’altezza delle clavicole.",
+  "fullDescription": "Minuscole perle di vetro sono infilate singolarmente su una sottile catena di acciaio inossidabile, rifinita con una piccola croce di perle. Si posa delicatamente sulle clavicole. Fatta a mano con acciaio inossidabile sotto ogni perla e ogni maglia, mantiene la lucentezza, non scolorisce né si ossida e può essere indossata sotto la doccia. Indossala con un abito bianco a Capodanno, sotto un maglione nei mesi freddi, o regalala per prima comunione, battesimo o cresima. Un gioiello da portare anche dopo la cerimonia, per una figlia, figlioccia, nipote, sposa o damigella che desidera qualcosa di delicato e significativo.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Catena in acciaio inossidabile dorato (disponibile anche argentato)"
+    },
+    {
+      "label": "Perle",
+      "value": "Perle di vetro"
+    },
+    {
+      "label": "Pendente",
+      "value": "Pendente a croce con dettaglio di perle"
+    },
+    {
+      "label": "Design",
+      "value": "Catena a filo singolo di perle in stile rosario"
+    },
+    {
+      "label": "Lunghezza catena",
+      "value": "35 cm (13,8 pollici) + prolunga di 6 cm (2,4 pollici)"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura a moschettone"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulisci con un panno morbido dopo l’uso. Conserva in contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto è lungo il choker?",
+      "answer": "35 cm, con prolunga di 6 cm e chiusura a moschettone."
+    },
+    {
+      "question": "Le perle sono naturali?",
+      "answer": "Sono perle di vetro; la catena e le maglie sono in acciaio inossidabile."
+    },
+    {
+      "question": "Per quali occasioni è adatto?",
+      "answer": "Prima comunione, battesimo, cresima, matrimonio o quotidianità."
+    }
+  ],
+  "metaTitle": "Choker rosario con croce di perle | Bodystrands",
+  "metaDescription": "Choker rosario in acciaio inossidabile dorato o argentato con croce di perle di vetro. 35 + 6 cm, regalo per comunione o battesimo.",
+  "altText": "Choker rosario dorato in acciaio inossidabile con croce di perle",
+  "primaryKeyword": "choker rosario croce perle",
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "2db0e5c9cd8bdc72"
+}

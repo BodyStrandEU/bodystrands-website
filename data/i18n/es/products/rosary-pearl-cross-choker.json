@@ -1,0 +1,67 @@
+{
+  "locale": "es",
+  "name": "Gargantilla tipo rosario con cruz de perlas",
+  "description": "Una cadena delicada de cuentas tipo rosario con una pequeña cruz de diminutas perlas, situada a la altura de la clavícula.",
+  "fullDescription": "Pequeñas perlas de vidrio ensartadas individualmente en una fina cadena de acero inoxidable, rematada por una pequeña cruz de perlas. Se posa en la clavícula con un aire sencillo y delicado. Hecha a mano con acero inoxidable debajo de cada perla y eslabón para conservar el brillo, sin deslustre ni necesidad de quitarla para ducharte. Llévala con un vestido blanco en Año Nuevo, bajo un jersey en invierno, o regálala para la primera comunión, el bautizo o la confirmación. Una joya para seguir usando después de la ceremonia, para una hija, ahijada, nieta, novia o dama de honor que busque algo delicado y significativo.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Cadena de acero inoxidable dorado (también disponible en tono plateado)"
+    },
+    {
+      "label": "Perlas",
+      "value": "Perlas de vidrio"
+    },
+    {
+      "label": "Colgante",
+      "value": "Colgante de cruz con detalle de perlas"
+    },
+    {
+      "label": "Diseño",
+      "value": "Cadena de una sola vuelta de cuentas tipo rosario"
+    },
+    {
+      "label": "Longitud de la cadena",
+      "value": "35 cm (13,8 pulgadas) + extensión de 6 cm (2,4 pulgadas)"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Limpiar con un paño suave después de usar. Guardar en recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto mide la gargantilla?",
+      "answer": "35 cm con una extensión de 6 cm y cierre de mosquetón."
+    },
+    {
+      "question": "¿Son perlas naturales?",
+      "answer": "Son perlas de vidrio; la cadena y los eslabones son de acero inoxidable."
+    },
+    {
+      "question": "¿Para qué ocasiones sirve?",
+      "answer": "Primera comunión, bautizo, confirmación, boda o uso diario."
+    }
+  ],
+  "metaTitle": "Gargantilla rosario con cruz de perlas | Bodystrands",
+  "metaDescription": "Gargantilla tipo rosario en acero inoxidable dorado o plateado con cruz de perlas de vidrio. 35 + 6 cm, regalo de comunión o bautizo.",
+  "altText": "Gargantilla rosario dorada en acero inoxidable con cruz de perlas",
+  "primaryKeyword": "gargantilla cruz perlas rosario",
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "2db0e5c9cd8bdc72"
+}

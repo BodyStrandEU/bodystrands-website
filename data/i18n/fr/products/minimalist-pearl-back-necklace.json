@@ -1,0 +1,55 @@
+{
+  "locale": "fr",
+  "name": "Collier de dos en V avec perles",
+  "description": "Le détail idéal pour les dos nus : un collier de dos minimaliste orné de perles doré ou argenté, qui descend élégamment le long de la colonne, pour la mariée et le quotidien.",
+  "fullDescription": "Une chaîne de dos sobre avec quelques perles délicatement réparties. Elle met en valeur le dos nu de votre robe et ajoute une touche lumineuse.\n\nDisponible en acier inoxydable doré ou argenté. Longueur réglable. À porter aussi bien avec une robe d’été décontractée qu’avec une robe de soirée.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable avec détail en perles"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Style",
+      "value": "Collier de dos minimaliste à perles"
+    },
+    {
+      "label": "Occasion",
+      "value": "Mariage, robe dos nu, quotidien"
+    },
+    {
+      "label": "Ajustement",
+      "value": "Réglable : se fixe à votre robe ou haut par d’élégantes épingles de sûreté à perles"
+    },
+    {
+      "label": "Entretien",
+      "value": "Éviter les parfums et lotions. Ranger hermétiquement."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1–2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment fixer le collier de dos ?",
+      "answer": "Il se fixe à la robe ou au haut grâce aux épingles de sûreté ornées de perles."
+    },
+    {
+      "question": "La longueur est-elle réglable ?",
+      "answer": "Oui, la longueur est réglable."
+    }
+  ],
+  "metaTitle": "Collier de dos en V avec perles | Bodystrands",
+  "metaDescription": "Collier de dos en V minimaliste avec perles, en acier inoxydable doré ou argenté. Réglable, fixé à la robe par des épingles ornées de perles.",
+  "altText": "Collier de dos minimaliste doré en acier inoxydable avec perles pour robe dos nu",
+  "primaryKeyword": "collier de dos perles V",
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "65fb2e624c583707"
+}

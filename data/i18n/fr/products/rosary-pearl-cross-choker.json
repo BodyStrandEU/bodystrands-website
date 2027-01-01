@@ -1,0 +1,67 @@
+{
+  "locale": "fr",
+  "name": "Ras-de-cou chapelet avec croix en perles",
+  "description": "Une chaîne délicate façon chapelet avec de petites perles et une croix composée de minuscules perles, qui repose au niveau des clavicules.",
+  "fullDescription": "De minuscules perles de verre sont montées individuellement sur une chaîne fine en acier inoxydable, terminée par une petite croix en perles. Elle se pose délicatement au niveau des clavicules. Fabriquée à la main, en acier inoxydable sous chaque perle et chaque maillon : elle conserve son éclat, ne ternit pas et peut rester au cou sous la douche. Portez-la avec une robe blanche au Nouvel An, sous un pull en hiver, ou offrez-la pour une première communion, un baptême ou une confirmation. Un cadeau qui se porte encore après la cérémonie, pour une fille, une filleule, une petite-fille, une mariée ou une demoiselle d’honneur qui recherche un bijou délicat et symbolique.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Chaîne en acier inoxydable doré (également argenté)"
+    },
+    {
+      "label": "Perles",
+      "value": "Perles de verre"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Petite croix avec détail en perles"
+    },
+    {
+      "label": "Design",
+      "value": "Chaîne simple rang de perles façon chapelet"
+    },
+    {
+      "label": "Longueur de chaîne",
+      "value": "35 cm (13,8 po) + rallonge de 6 cm (2,4 po)"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton"
+    },
+    {
+      "label": "Résistance à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer avec un chiffon doux après le port. Ranger hermétiquement."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1–2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle est la longueur du collier ?",
+      "answer": "La chaîne fait 35 cm avec une rallonge de 6 cm et un fermoir mousqueton."
+    },
+    {
+      "question": "Les perles sont-elles naturelles ?",
+      "answer": "Ce sont des perles de verre ; la chaîne et ses maillons sont en acier inoxydable."
+    },
+    {
+      "question": "Pour quelles occasions ?",
+      "answer": "Première communion, baptême, confirmation, mariage ou au quotidien."
+    }
+  ],
+  "metaTitle": "Ras-de-cou chapelet croix en perles | Bodystrands",
+  "metaDescription": "Ras-de-cou chapelet en acier inoxydable doré ou argenté avec petite croix en perles de verre. 35 + 6 cm, cadeau de communion ou de baptême.",
+  "altText": "Ras-de-cou chapelet doré en acier inoxydable avec croix en perles",
+  "primaryKeyword": "ras-de-cou croix perles",
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "2db0e5c9cd8bdc72"
+}

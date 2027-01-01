@@ -1,0 +1,67 @@
+{
+  "locale": "de",
+  "name": "Rosario-Perlenchoker mit Kreuz",
+  "description": "Zarte Perlenkette im Rosenkranzstil mit einem kleinen Kreuz aus winzigen Perlen, das auf Höhe des Schlüsselbeins sitzt.",
+  "fullDescription": "Winzige Glasperlen sind einzeln an einer feinen Edelstahlkette befestigt, die von einem kleinen Kreuz aus Perlen ergänzt wird. Sie liegt schlicht und zart am Schlüsselbein. Handgefertigt mit Edelstahl unter jeder Perle und jedem Kettenglied; so bleibt die Kette glänzend, läuft nicht an und muss beim Duschen nicht abgelegt werden. Trage sie zum weißen Kleid an Silvester, im Winter unter einem Pullover oder verschenke sie zur Erstkommunion, Taufe oder Firmung: ein Schmuckstück, das auch danach gerne getragen wird. Für Tochter, Patentochter, Enkelin, Braut oder Brautjungfer, die etwas Zartes mit besonderer Bedeutung sucht.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbene Edelstahlkette (auch Silberton erhältlich)"
+    },
+    {
+      "label": "Perlen",
+      "value": "Glasperlen"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Kreuzanhänger mit Perlendetail"
+    },
+    {
+      "label": "Design",
+      "value": "Einreihige Perlenkette im Rosenkranzstil"
+    },
+    {
+      "label": "Kettenlänge",
+      "value": "35 cm (13,8 Zoll) + 6 cm (2,4 Zoll) Verlängerung"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen mit weichem Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Länge hat der Choker?",
+      "answer": "Die Kette ist 35 cm lang und mit einer 6 cm Verlängerung und einem Karabinerverschluss ausgestattet."
+    },
+    {
+      "question": "Sind es echte Perlen?",
+      "answer": "Die Perlen sind aus Glas; die Kette und ihre Glieder bestehen aus Edelstahl."
+    },
+    {
+      "question": "Zu welchen Anlässen eignet sie sich?",
+      "answer": "Zur Erstkommunion, Taufe, Firmung, Hochzeit oder für den Alltag."
+    }
+  ],
+  "metaTitle": "Rosenkranz Perlenchoker mit Kreuz | Bodystrands",
+  "metaDescription": "Zarter Perlenchoker mit kleinem Perlenkreuz aus Edelstahl, Gold- oder Silberton. 35 + 6 cm, ein Geschenk zur Kommunion, Taufe oder Firmung.",
+  "altText": "Goldfarbener Edelstahl-Perlenchoker im Rosenkranzstil mit Perlenkreuz",
+  "primaryKeyword": "Perlenchoker Kreuz",
+  "optionLabels": {
+    "Gold Tone": "Goldton",
+    "Silver Tone": "Silberton"
+  },
+  "sourceHash": "2db0e5c9cd8bdc72"
+}

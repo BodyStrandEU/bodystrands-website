@@ -1,0 +1,67 @@
+{
+  "locale": "pt",
+  "name": "Colar curto tipo terço com cruz de pérolas",
+  "description": "Um delicado colar de contas ao estilo de terço, com uma pequena cruz formada por minúsculas pérolas, junto às clavículas.",
+  "fullDescription": "Pequenas pérolas de vidro são enfiadas individualmente numa fina corrente de aço inoxidável, rematada por uma pequena cruz de pérolas. Assenta delicadamente junto às clavículas. Feito à mão com aço inoxidável por baixo de cada pérola e cada elo, conserva o brilho, não descolora nem escurece e pode ser usado no duche. Usa-o com um vestido branco na passagem de ano, por baixo de uma camisola no inverno ou oferece-o para a primeira comunhão, batismo ou crisma. Uma joia que se continua a usar após a cerimónia, para uma filha, afilhada, neta, noiva ou dama de honor que procura algo delicado e significativo.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Corrente de aço inoxidável dourado (também disponível em prateado)"
+    },
+    {
+      "label": "Pérolas",
+      "value": "Pérolas de vidro"
+    },
+    {
+      "label": "Pendente",
+      "value": "Pendente em cruz com detalhe de pérolas"
+    },
+    {
+      "label": "Design",
+      "value": "Corrente de uma fila de contas ao estilo de terço"
+    },
+    {
+      "label": "Comprimento da corrente",
+      "value": "35 cm (13,8 polegadas) + extensão de 6 cm (2,4 polegadas)"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho mosquetão"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar com pano macio após utilizar. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qual é o comprimento do colar?",
+      "answer": "35 cm, com extensão de 6 cm e fecho mosquetão."
+    },
+    {
+      "question": "As pérolas são naturais?",
+      "answer": "São pérolas de vidro; a corrente e os elos são de aço inoxidável."
+    },
+    {
+      "question": "Para que ocasiões é adequado?",
+      "answer": "Primeira comunhão, batismo, crisma, casamento ou dia a dia."
+    }
+  ],
+  "metaTitle": "Colar curto tipo terço com cruz de pérolas | Bodystrands",
+  "metaDescription": "Colar curto tipo terço em aço inoxidável dourado ou prateado com cruz de pérolas de vidro. 35 + 6 cm, presente de comunhão ou batismo.",
+  "altText": "Colar curto tipo terço dourado em aço inoxidável com cruz de pérolas",
+  "primaryKeyword": "colar terço cruz pérolas",
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "2db0e5c9cd8bdc72"
+}

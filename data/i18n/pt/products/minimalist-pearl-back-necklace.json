@@ -1,0 +1,55 @@
+{
+  "locale": "pt",
+  "name": "Colar de costas em V com pérolas",
+  "description": "Um colar de costas minimalista com pérolas em tom dourado ou prateado, que cai elegantemente ao longo da coluna. Para vestidos com costas abertas, de noiva ao dia a dia.",
+  "fullDescription": "Uma corrente de costas simples com discretos detalhes de pérolas distribuídos pelo colar. Realça as costas abertas do vestido com um toque luminoso e discreto.\n\nDisponível em aço inoxidável dourado ou prateado. Comprimento ajustável. Fica tão bem com um vestido de verão informal como com um vestido de gala.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável com detalhe de pérolas"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Colar de costas minimalista com pérolas"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Noiva, vestido de costas abertas, dia a dia"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustável – fixa-se ao vestido ou top com elegantes alfinetes-de-segurança com pérolas"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evitar perfumes e loções. Guardar em recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como se fixa o colar de costas?",
+      "answer": "Fixa-se ao vestido ou top com elegantes alfinetes-de-segurança com pérolas."
+    },
+    {
+      "question": "O comprimento é ajustável?",
+      "answer": "Sim, o comprimento é ajustável."
+    }
+  ],
+  "metaTitle": "Colar de costas em V com pérolas | Bodystrands",
+  "metaDescription": "Colar de costas em V minimalista com pérolas em aço inoxidável dourado ou prateado. Ajustável, fixa-se ao vestido com alfinetes de pérolas.",
+  "altText": "Colar de costas minimalista dourado em aço inoxidável com pérolas para vestidos abertos",
+  "primaryKeyword": "colar costas V pérolas",
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "65fb2e624c583707"
+}

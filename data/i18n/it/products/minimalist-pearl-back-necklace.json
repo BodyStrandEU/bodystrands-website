@@ -1,0 +1,55 @@
+{
+  "locale": "it",
+  "name": "Collana da schiena a V con perle",
+  "description": "Il dettaglio ideale per la schiena scoperta: una collana minimalista con perle dorata o argentata, che scende con eleganza lungo la spina dorsale. Per la sposa e il quotidiano.",
+  "fullDescription": "Una semplice catena da schiena con delicati dettagli di perle distribuiti lungo il gioiello. Valorizza la schiena scoperta dell’abito con un tocco luminoso e discreto.\n\nDisponibile in acciaio inossidabile dorato o argentato. Lunghezza regolabile. Adatta sia a un abito estivo informale sia a un abito da sera.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile con dettaglio di perle"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "Stile",
+      "value": "Collana da schiena minimalista con perle"
+    },
+    {
+      "label": "Occasione",
+      "value": "Sposa, abito con schiena scoperta, quotidiano"
+    },
+    {
+      "label": "Vestibilità",
+      "value": "Regolabile – si fissa all’abito o al top con eleganti spille da balia con perle"
+    },
+    {
+      "label": "Cura",
+      "value": "Evita profumi e lozioni. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si fissa la collana da schiena?",
+      "answer": "All’abito o al top con eleganti spille da balia con perle."
+    },
+    {
+      "question": "La lunghezza è regolabile?",
+      "answer": "Sì, la lunghezza è regolabile."
+    }
+  ],
+  "metaTitle": "Collana da schiena a V con perle | Bodystrands",
+  "metaDescription": "Collana da schiena a V minimalista con perle in acciaio dorato o argentato. Regolabile, si fissa all’abito con spille da balia con perle.",
+  "altText": "Collana da schiena minimalista dorata in acciaio con perle per abiti scollati",
+  "primaryKeyword": "collana schiena V perle",
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato"
+  },
+  "sourceHash": "65fb2e624c583707"
+}

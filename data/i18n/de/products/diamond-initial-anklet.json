@@ -1,0 +1,90 @@
+{
+  "locale": "de",
+  "name": "Doppellagiges Fußkettchen mit Initiale",
+  "description": "Goldfarbenes Fußkettchen mit zwei Lagen – flache Spiegelgliederkette über feiner Ankerkette und funkelnder Buchstabenanhänger aus Strass. Wasserfester Edelstahl.",
+  "fullDescription": "Zwei Ketten, ein Buchstabe. Die flache Spiegelgliederkette liegt über einer filigranen Ankerkette. An der unteren Kette hängt deine Initiale in funkelndem Strass. Das doppellagige Fußkettchen aus goldfarbenem Edelstahl ist wasserfest und anlaufbeständig: für Pool, Strand und Alltag.\n\nDie Grundlänge beträgt 21 cm plus 5 cm Verlängerung. Wenn du ein anderes Maß brauchst, schreib uns nach der Bestellung; wir passen es an.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldfarben"
+    },
+    {
+      "label": "Design",
+      "value": "Doppellagige Kette"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Strass-Buchstabe, Buchstabe wählbar"
+    },
+    {
+      "label": "Größe",
+      "value": "21 cm + 5 cm Verlängerung"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Buchstaben gibt es?",
+      "answer": "Alle Buchstaben von A bis Z stehen als Strass-Anhänger zur Verfügung."
+    },
+    {
+      "question": "Ist das Fußkettchen verstellbar?",
+      "answer": "Ja, 21 cm plus 5 cm Verlängerung. Für ein anderes Maß schreib uns nach der Bestellung."
+    }
+  ],
+  "metaTitle": "Doppellagiges Fußkettchen mit Initiale | Bodystrands",
+  "metaDescription": "Zweilagiges goldfarbenes Edelstahl-Fußkettchen mit Strass-Initiale A–Z. Spiegelglieder- und Ankerkette, wasserfest, 21–26 cm.",
+  "altText": "Goldfarbenes doppellagiges Edelstahl-Fußkettchen mit flacher Spiegelgliederkette, Ankerkette und Strass-Initiale",
+  "primaryKeyword": "Fußkettchen Initiale doppellagig",
+  "groupLabels": {
+    "Letter": "Buchstabe"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "d02b2247812cdd09"
+}

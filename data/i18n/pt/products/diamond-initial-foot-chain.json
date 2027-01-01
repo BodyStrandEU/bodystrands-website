@@ -1,0 +1,98 @@
+{
+  "locale": "pt",
+  "name": "Joia de pé personalizada com inicial e corrente de dedo",
+  "description": "Tornozeleira dupla ligada a uma corrente para o dedo do pé, com a tua inicial em strass. Aço inoxidável banhado a ouro de 18 quilates, resistente à água.",
+  "fullDescription": "Duas correntes rodeiam o tornozelo e estão ligadas a uma corrente para o dedo do pé. A tua inicial em strass fica pendurada na tornozeleira dupla; a corrente ligada desce pelo pé e forma uma argola em volta do dedo. Aço inoxidável de tom dourado, resistente à água e ao escurecimento, para a praia ou o uso diário.\n\nA tornozeleira mede 21 cm mais extensor de 6 cm e a corrente para o dedo mede 8 cm. As correntes de elos espelhados têm 1,5 e 2 mm de espessura. Escolhe uma letra de A a Z.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Tom dourado"
+    },
+    {
+      "label": "Design",
+      "value": "Tornozeleira dupla ligada a corrente para o dedo do pé"
+    },
+    {
+      "label": "Pendente",
+      "value": "Letra em strass, de A a Z"
+    },
+    {
+      "label": "Comprimento da tornozeleira",
+      "value": "21 cm + extensor ajustável de 6 cm"
+    },
+    {
+      "label": "Comprimento da corrente do dedo",
+      "value": "8 cm"
+    },
+    {
+      "label": "Espessura das correntes",
+      "value": "1,5 mm e 2 mm (elos espelhados)"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como se usa esta joia de pé?",
+      "answer": "Duas correntes rodeiam o tornozelo e uma corrente ligada forma uma argola em torno de um dedo do pé."
+    },
+    {
+      "question": "Quais são as dimensões?",
+      "answer": "A tornozeleira mede 21 cm mais extensor de 6 cm; a corrente para o dedo mede 8 cm."
+    }
+  ],
+  "metaTitle": "Joia de pé com corrente de dedo e inicial | Bodystrands",
+  "metaDescription": "Tornozeleira dupla 21–27 cm ligada a corrente de dedo 8 cm com inicial em strass A–Z. Aço inoxidável dourado resistente à água.",
+  "altText": "Joia de pé dourada em aço inoxidável com tornozeleira dupla, corrente para o dedo e inicial em strass",
+  "primaryKeyword": "joia pé corrente dedo inicial",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "22a249f324f71e51"
+}

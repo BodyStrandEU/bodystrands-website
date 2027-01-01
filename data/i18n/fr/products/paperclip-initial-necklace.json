@@ -1,0 +1,94 @@
+{
+  "locale": "fr",
+  "name": "Collier chaîne trombone avec initiale en strass",
+  "description": "Une chaîne trombone dorée et imposante avec votre initiale en strass suspendue au fermoir avant. Acier inoxydable hypoallergénique résistant à l’eau.",
+  "fullDescription": "Une chaîne trombone à maillons allongés, à la fois simple et affirmée. Le fermoir en T se place à l’avant, avec votre lettre en strass directement suspendue à celui-ci. Ce collier unisexe se porte seul ou superposé. Fabriqué en acier inoxydable avec revêtement PVD en or véritable 18 carats, il résiste à l’eau et au ternissement et est hypoallergénique. Choisissez votre lettre de A à Z.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Revêtement PVD en or véritable 18 carats"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Initiale en strass, lettre au choix de A à Z"
+    },
+    {
+      "label": "Longueur",
+      "value": "48 cm"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir en T (OT) sur le devant"
+    },
+    {
+      "label": "Hypoallergénique",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles lettres sont disponibles ?",
+      "answer": "Toutes les lettres de A à Z sont disponibles sous forme de pendentif en strass."
+    },
+    {
+      "question": "Quelle est la longueur du collier ?",
+      "answer": "48 cm. Le fermoir en T se trouve à l’avant et porte le pendentif initiale."
+    }
+  ],
+  "metaTitle": "Collier trombone avec initiale en strass | Bodystrands",
+  "metaDescription": "Collier trombone 48 cm avec lettre en strass A–Z au fermoir en T. Acier inoxydable PVD or véritable 18 carats, résistant à l’eau.",
+  "altText": "Collier doré chaîne trombone avec lettre en strass suspendue au fermoir en T",
+  "primaryKeyword": "collier trombone initiale strass",
+  "groupLabels": {
+    "Letter": "Lettre"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "69b007f1aa1af772"
+}

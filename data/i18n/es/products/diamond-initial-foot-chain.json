@@ -1,0 +1,98 @@
+{
+  "locale": "es",
+  "name": "Joya de pie personalizada con inicial y cadena de dedo",
+  "description": "Tobillera doble conectada a una cadena para el dedo del pie, con tu inicial de strass. Acero inoxidable chapado en oro de 18 quilates, resistente al agua.",
+  "fullDescription": "Dos cadenas rodean el tobillo y una cadena las conecta con el dedo del pie. Tu letra de strass cuelga de la tobillera doble; la cadena conectada recorre el empeine y forma una anilla alrededor del dedo. Hecha de acero inoxidable de tono dorado, resistente al agua y al deslustre, para la playa y el día a día.\n\nLa tobillera mide 21 cm con alargador de 6 cm y la cadena del dedo 8 cm. Las cadenas de eslabones espejo miden 1,5 y 2 mm de grosor. Elige una letra de A a Z.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Tono dorado"
+    },
+    {
+      "label": "Diseño",
+      "value": "Tobillera doble con cadena de dedo del pie conectada"
+    },
+    {
+      "label": "Colgante",
+      "value": "Letra de strass, de A a Z"
+    },
+    {
+      "label": "Longitud de la tobillera",
+      "value": "21 cm + alargador ajustable de 6 cm"
+    },
+    {
+      "label": "Longitud de la cadena del dedo",
+      "value": "8 cm"
+    },
+    {
+      "label": "Grosor de las cadenas",
+      "value": "1,5 mm y 2 mm (eslabones espejo)"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo se lleva esta joya de pie?",
+      "answer": "Dos cadenas rodean el tobillo y una cadena conectada forma una anilla alrededor de un dedo del pie."
+    },
+    {
+      "question": "¿Cuáles son sus medidas?",
+      "answer": "La tobillera mide 21 cm más alargador de 6 cm; la cadena del dedo mide 8 cm."
+    }
+  ],
+  "metaTitle": "Joya de pie con cadena de dedo e inicial | Bodystrands",
+  "metaDescription": "Tobillera doble 21–27 cm conectada a cadena de dedo 8 cm con inicial A–Z de strass. Acero inoxidable dorado resistente al agua.",
+  "altText": "Joya de pie dorada de acero inoxidable con tobillera doble, cadena de dedo e inicial de strass",
+  "primaryKeyword": "joya de pie cadena dedo inicial",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "22a249f324f71e51"
+}

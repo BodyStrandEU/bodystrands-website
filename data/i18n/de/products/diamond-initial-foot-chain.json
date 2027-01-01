@@ -1,0 +1,98 @@
+{
+  "locale": "de",
+  "name": "Personalisierte Fußkette mit Zehenkette und Initiale",
+  "description": "Doppelte Fußkette mit verbundener Zehenkette und deiner Initiale aus Strass. Wasserfester Edelstahl, goldfarben mit 18-karätiger Vergoldung.",
+  "fullDescription": "Zwei Wicklungen um den Knöchel, ein Schmuckstück für den ganzen Fuß. Dein personalisierter Strass-Buchstabe hängt an den beiden Ketten am Knöchel; eine einzelne verbundene Kette verläuft über den Fuß und bildet eine Schlaufe um die Zehe. Die Fußkette besteht aus wasserfestem und anlaufbeständigem Edelstahl in Goldton und eignet sich für Strand und Alltag.\n\nDie Fußkette misst 21 cm plus 6 cm Verlängerung, die Zehenkette 8 cm. Die Spiegelgliederketten sind 1,5 und 2 mm breit. Wähle einen Buchstaben von A bis Z.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldfarben"
+    },
+    {
+      "label": "Design",
+      "value": "Doppelte Fußkette mit verbundener Zehenkette"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Strass-Buchstabe, A–Z wählbar"
+    },
+    {
+      "label": "Länge der Fußkette",
+      "value": "21 cm + 6 cm verstellbare Verlängerung"
+    },
+    {
+      "label": "Länge der Zehenkette",
+      "value": "8 cm"
+    },
+    {
+      "label": "Kettenbreite",
+      "value": "1,5 mm und 2 mm (Spiegelglieder)"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie sind die Fuß- und Zehenkette verbunden?",
+      "answer": "Eine einzelne Kette verläuft von der doppelten Knöchelkette zum Zeh und bildet dort eine Schlaufe."
+    },
+    {
+      "question": "Welche Maße hat das Schmuckstück?",
+      "answer": "Die Fußkette misst 21 cm plus 6 cm Verlängerung; die verbundene Zehenkette ist 8 cm lang."
+    }
+  ],
+  "metaTitle": "Fußkette mit Zehenkette und Initiale Strass | Bodystrands",
+  "metaDescription": "Personalisierte doppelte Fußkette mit verbundener 8 cm Zehenkette und Strass-Initiale A–Z. Goldfarbener Edelstahl, 21–27 cm.",
+  "altText": "Goldfarbene doppelte Fußkette aus Edelstahl mit Zehenkette und Strass-Buchstabenanhänger",
+  "primaryKeyword": "Fußkette Zehenkette Initiale",
+  "groupLabels": {
+    "Letter": "Buchstabe"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "22a249f324f71e51"
+}

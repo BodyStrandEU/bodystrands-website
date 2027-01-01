@@ -1,0 +1,94 @@
+{
+  "locale": "it",
+  "name": "Collana paperclip con iniziale in strass",
+  "description": "Una collana paperclip dorata con la tua iniziale in strass appesa alla chiusura frontale. Acciaio inox ipoallergenico e resistente all’acqua.",
+  "fullDescription": "Una catena paperclip dalle maglie allungate, semplice e decisa al tempo stesso. La chiusura a T è sul davanti, con la lettera in strass appesa direttamente. Collana unisex da indossare da sola o a strati. Realizzata in acciaio inox con rivestimento PVD in vero oro 18 carati, ipoallergenica e resistente all’acqua e all’annerimento. Scegli una lettera da A a Z.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Rivestimento PVD in vero oro 18 carati"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Iniziale in strass, lettera a scelta da A a Z"
+    },
+    {
+      "label": "Lunghezza",
+      "value": "48 cm"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura frontale a T (OT)"
+    },
+    {
+      "label": "Ipoallergenico",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali lettere sono disponibili?",
+      "answer": "Tutte le lettere da A a Z, con ciondolo in strass."
+    },
+    {
+      "question": "Quanto è lunga la collana?",
+      "answer": "48 cm. La chiusura a T è sul davanti e sostiene il ciondolo con l’iniziale."
+    }
+  ],
+  "metaTitle": "Collana paperclip con iniziale in strass | Bodystrands",
+  "metaDescription": "Collana paperclip da 48 cm con iniziale in strass A–Z alla chiusura a T. Acciaio inox PVD oro 18 carati, resistente all’acqua.",
+  "altText": "Collana paperclip dorata con iniziale in strass appesa alla chiusura frontale a T",
+  "primaryKeyword": "collana paperclip iniziale strass",
+  "groupLabels": {
+    "Letter": "Lettera"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "69b007f1aa1af772"
+}

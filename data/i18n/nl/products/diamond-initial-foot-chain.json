@@ -1,0 +1,98 @@
+{
+  "locale": "nl",
+  "name": "Gepersonaliseerd voetsieraad met teenketting en initiaal",
+  "description": "Dubbele enkelketting met verbonden teenketting en je initiaal in strass. Waterbestendig roestvrij staal met goudkleurige 18-karaats vergulding.",
+  "fullDescription": "Twee kettingen om de enkel, verbonden met één ketting om de teen. Je persoonlijke strass-letter hangt aan de dubbele enkelketting; de enkele verbonden ketting loopt over je voet en vormt een lus om de teen. Het goudkleurige voetsieraad is van waterbestendig roestvrij staal en bestand tegen aanslag, voor strand en dagelijks gebruik.\n\nHet enkelbandje is 21 cm plus 6 cm verlenging, de teenketting 8 cm. De spiegelschakelkettingen zijn 1,5 en 2 mm dik. Kies een letter van A tot Z.\n\nNa het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.\n\nDoordat elk sieraad met de hand wordt gemaakt, kunnen er kleine verschillen zijn.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Goudkleurig"
+    },
+    {
+      "label": "Ontwerp",
+      "value": "Dubbele enkelketting + verbonden teenketting"
+    },
+    {
+      "label": "Hanger",
+      "value": "Strass-letter, kies A–Z"
+    },
+    {
+      "label": "Lengte enkelbandje",
+      "value": "21 cm + verstelbare verlenging van 6 cm"
+    },
+    {
+      "label": "Lengte teenketting",
+      "value": "8 cm"
+    },
+    {
+      "label": "Kettingdikte",
+      "value": "1,5 mm en 2 mm (spiegelschakels)"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Bestand tegen aanslag",
+      "value": "Ja"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe draag ik dit voetsieraad?",
+      "answer": "Twee kettingen lopen om de enkel en een verbonden ketting vormt een lus om de teen."
+    },
+    {
+      "question": "Wat zijn de afmetingen?",
+      "answer": "Het enkelbandje is 21 cm plus 6 cm verlenging; de teenketting is 8 cm lang."
+    }
+  ],
+  "metaTitle": "Voetsieraad teenketting en strass initiaal | Bodystrands",
+  "metaDescription": "Dubbel enkelbandje 21–27 cm met verbonden 8 cm teenketting en strass-initiaal A–Z. Waterbestendig goudkleurig RVS.",
+  "altText": "Goudkleurig RVS voetsieraad met dubbele enkelketting, teenketting en strass-letter",
+  "primaryKeyword": "voetsieraad teenketting initiaal",
+  "groupLabels": {
+    "Letter": "Letter"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "22a249f324f71e51"
+}

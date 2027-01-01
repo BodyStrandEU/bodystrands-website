@@ -1,0 +1,94 @@
+{
+  "locale": "nl",
+  "name": "Paperclipketting met strass-initiaal",
+  "description": "Opvallende goudkleurige paperclipketting met je strass-letterhanger aan de sluiting aan de voorkant. Waterbestendig, hypoallergeen RVS.",
+  "fullDescription": "Een eenvoudige maar opvallende paperclipketting met langwerpige schakels. De kapittelsluiting zit vooraan en je letterhanger met strass hangt er direct aan. Draag deze uniseks ketting solo of in laagjes. Gemaakt van roestvrij staal met PVD-coating van echt 18-karaats goud: hypoallergeen, waterbestendig en bestand tegen aanslag. Kies je letter van A tot Z.\n\nNa het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.\n\nDoordat elk sieraad met de hand wordt gemaakt, kunnen er kleine verschillen zijn.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Afwerking",
+      "value": "PVD-coating van echt 18-karaats goud"
+    },
+    {
+      "label": "Hanger",
+      "value": "Strass-letterhanger, A–Z naar keuze"
+    },
+    {
+      "label": "Lengte",
+      "value": "48 cm"
+    },
+    {
+      "label": "Sluiting",
+      "value": "Kapittelsluiting (OT) aan de voorkant"
+    },
+    {
+      "label": "Hypoallergeen",
+      "value": "Ja"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Bestand tegen aanslag",
+      "value": "Ja"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke letters kan ik kiezen?",
+      "answer": "Alle letters van A tot Z zijn beschikbaar als strass-hanger."
+    },
+    {
+      "question": "Hoe lang is de ketting?",
+      "answer": "48 cm. De kapittelsluiting zit aan de voorkant met de letterhanger eraan."
+    }
+  ],
+  "metaTitle": "Paperclipketting met strass initiaal | Bodystrands",
+  "metaDescription": "Goudkleurige paperclipketting 48 cm met strass-letter A–Z aan de kapittelsluiting. Waterbestendig RVS met 18-karaats goud-PVD.",
+  "altText": "Goudkleurige paperclipketting met strass-letterhanger aan de kapittelsluiting",
+  "primaryKeyword": "paperclipketting initiaal strass",
+  "groupLabels": {
+    "Letter": "Letter"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "69b007f1aa1af772"
+}

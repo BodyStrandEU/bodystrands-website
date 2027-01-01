@@ -1,0 +1,94 @@
+{
+  "locale": "pt",
+  "name": "Colar paperclip com inicial em strass",
+  "description": "Corrente paperclip dourada com a tua inicial em strass pendurada no fecho à frente. Aço inoxidável hipoalergénico e resistente à água.",
+  "fullDescription": "Uma corrente paperclip de elos alongados, simples e marcante ao mesmo tempo. O fecho em T fica à frente, com a letra em strass pendurada diretamente nele. Colar unissexo para usares sozinho ou em camadas. Feito em aço inoxidável com revestimento PVD de ouro verdadeiro de 18 quilates, hipoalergénico, resistente à água e ao escurecimento. Escolhe a tua letra de A a Z.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Revestimento PVD de ouro verdadeiro de 18 quilates"
+    },
+    {
+      "label": "Pendente",
+      "value": "Inicial em strass, letra à escolha de A a Z"
+    },
+    {
+      "label": "Comprimento",
+      "value": "48 cm"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho em T (OT) à frente"
+    },
+    {
+      "label": "Hipoalergénico",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que iniciais posso escolher?",
+      "answer": "Todas as letras de A a Z estão disponíveis."
+    },
+    {
+      "question": "Qual é o comprimento da corrente?",
+      "answer": "48 cm. O fecho em T fica à frente e é onde fica suspensa a letra."
+    }
+  ],
+  "metaTitle": "Colar paperclip com inicial em strass | Bodystrands",
+  "metaDescription": "Colar paperclip 48 cm com inicial em strass A–Z no fecho em T. Aço inoxidável PVD ouro 18 quilates, resistente à água.",
+  "altText": "Colar paperclip dourado com inicial em strass pendurada no fecho em T",
+  "primaryKeyword": "colar paperclip inicial strass",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "69b007f1aa1af772"
+}

@@ -1,0 +1,90 @@
+{
+  "locale": "pt",
+  "name": "Tornozeleira dupla com inicial em strass",
+  "description": "Tornozeleira dourada de duas camadas, corrente plana de elos espelhados sobre uma corrente delicada, com inicial em strass. Aço inoxidável resistente à água.",
+  "fullDescription": "Duas correntes, uma letra. Uma corrente plana de elos espelhados sobrepõe-se a uma corrente fina; a tua inicial em strass brilha na corrente inferior. Feita em aço inoxidável dourado resistente à água e ao escurecimento, para piscina, praia e dia a dia.\n\nComprimento base de 21 cm mais extensor de 5 cm. Precisas de outra medida? Escreve-nos após a encomenda e fazemos o ajuste.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Tom dourado"
+    },
+    {
+      "label": "Design",
+      "value": "Corrente dupla em camadas"
+    },
+    {
+      "label": "Pendente",
+      "value": "Letra em strass, à escolha"
+    },
+    {
+      "label": "Tamanho",
+      "value": "21 cm + extensor de 5 cm"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que iniciais posso escolher?",
+      "answer": "Todas as letras de A a Z."
+    },
+    {
+      "question": "A tornozeleira é ajustável?",
+      "answer": "Sim, mede 21 cm mais extensor de 5 cm. Para outra medida, escreve-nos após a encomenda."
+    }
+  ],
+  "metaTitle": "Tornozeleira dupla com inicial em strass | Bodystrands",
+  "metaDescription": "Tornozeleira dupla dourada em aço inoxidável com elos espelhados, corrente fina e inicial em strass A–Z. 21–26 cm, resistente à água.",
+  "altText": "Tornozeleira dupla dourada em aço inoxidável com elos espelhados, corrente delicada e inicial em strass",
+  "primaryKeyword": "tornozeleira dupla inicial strass",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "d02b2247812cdd09"
+}

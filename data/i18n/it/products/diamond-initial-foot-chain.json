@@ -1,0 +1,98 @@
+{
+  "locale": "it",
+  "name": "Gioiello da piede personalizzato con iniziale e catena al dito",
+  "description": "Cavigliera doppia collegata a una catena per il dito del piede, con iniziale in strass. Acciaio inox placcato oro 18 carati, resistente all’acqua.",
+  "fullDescription": "Due catene circondano la caviglia, collegate a una sola catena per il dito del piede. La tua iniziale in strass pende dalla doppia cavigliera; la catena collegata scende sul piede e forma un anello attorno al dito. Realizzata in acciaio inox color oro, resistente all’acqua e all’annerimento, per spiaggia e quotidianità.\n\nLa cavigliera misura 21 cm con prolunga da 6 cm, la catena per il dito 8 cm. Le catene a maglie a specchio sono da 1,5 e 2 mm. Scegli una lettera da A a Z.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro"
+    },
+    {
+      "label": "Design",
+      "value": "Cavigliera doppia collegata a una catena per il dito"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Lettera in strass, da A a Z"
+    },
+    {
+      "label": "Lunghezza cavigliera",
+      "value": "21 cm + prolunga regolabile da 6 cm"
+    },
+    {
+      "label": "Lunghezza catena per il dito",
+      "value": "8 cm"
+    },
+    {
+      "label": "Spessore catene",
+      "value": "1,5 mm e 2 mm (maglie a specchio)"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si indossa il gioiello?",
+      "answer": "Due catene circondano la caviglia, mentre la catena collegata prosegue sul piede e forma un anello attorno al dito."
+    },
+    {
+      "question": "Quali sono le misure?",
+      "answer": "La cavigliera è lunga 21 cm più prolunga da 6 cm; la catena per il dito misura 8 cm."
+    }
+  ],
+  "metaTitle": "Gioiello piede con catena al dito e iniziale | Bodystrands",
+  "metaDescription": "Cavigliera doppia 21–27 cm con catena al dito da 8 cm e iniziale in strass A–Z. Acciaio inox dorato resistente all’acqua.",
+  "altText": "Gioiello da piede dorato in acciaio inox con cavigliera doppia, catena al dito e iniziale in strass",
+  "primaryKeyword": "gioiello piede catena dito iniziale",
+  "groupLabels": {
+    "Letter": "Lettera"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "22a249f324f71e51"
+}

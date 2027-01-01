@@ -1,0 +1,90 @@
+{
+  "locale": "it",
+  "name": "Cavigliera doppia con iniziale in strass",
+  "description": "Cavigliera dorata a due strati, catena piatta a maglie a specchio su catenina sottile con iniziale in strass. Acciaio inox resistente all’acqua.",
+  "fullDescription": "Due catene, una lettera. Una catena piatta a maglie a specchio si sovrappone a una catenina sottile. La tua iniziale in strass pende dalla catena inferiore. Realizzata in acciaio inox dorato resistente all’acqua e all’annerimento, per piscina, spiaggia e tutti i giorni.\n\nLunghezza di base 21 cm più prolunga da 5 cm. Ti serve una misura diversa? Scrivici dopo l’ordine e la adatteremo.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro"
+    },
+    {
+      "label": "Design",
+      "value": "Catena doppia a strati"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Lettera in strass a scelta"
+    },
+    {
+      "label": "Misura",
+      "value": "21 cm + prolunga da 5 cm"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali lettere posso scegliere?",
+      "answer": "Tutte le lettere da A a Z."
+    },
+    {
+      "question": "La cavigliera è regolabile?",
+      "answer": "Sì, misura 21 cm più una prolunga da 5 cm. Per altre misure scrivici dopo l’ordine."
+    }
+  ],
+  "metaTitle": "Cavigliera doppia con iniziale in strass | Bodystrands",
+  "metaDescription": "Cavigliera doppia dorata in acciaio inox con catena a specchio, catenina sottile e iniziale in strass A–Z. 21–26 cm, resistente all’acqua.",
+  "altText": "Cavigliera doppia dorata in acciaio inox con catena a specchio, catenina e iniziale in strass",
+  "primaryKeyword": "cavigliera doppia iniziale strass",
+  "groupLabels": {
+    "Letter": "Lettera"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "d02b2247812cdd09"
+}

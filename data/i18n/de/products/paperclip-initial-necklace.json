@@ -1,0 +1,94 @@
+{
+  "locale": "de",
+  "name": "Paperclip-Halskette mit Strass-Initiale",
+  "description": "Markante goldfarbene Paperclip-Kette mit funkelndem Buchstabenanhänger direkt am vorderen Knebelverschluss. Wasserfester, hypoallergener Edelstahl.",
+  "fullDescription": "Eine schlichte und zugleich markante Paperclip-Kette mit länglichen Gliedern. Der Knebelverschluss sitzt vorne, und deine Initiale mit funkelndem Strass hängt direkt daran. Die Unisex-Halskette lässt sich allein oder im Lagenlook tragen. Edelstahl mit PVD-Vergoldung aus echtem 18-karätigem Gold, wasserfest, hypoallergen und anlaufbeständig. Wähle deinen Buchstaben von A bis Z.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "PVD-Vergoldung mit echtem 18-karätigem Gold"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Buchstabenanhänger aus Strass, A–Z wählbar"
+    },
+    {
+      "label": "Länge",
+      "value": "48 cm"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Vorderer Knebelverschluss (OT)"
+    },
+    {
+      "label": "Hypoallergen",
+      "value": "Ja"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Initiale kann ich wählen?",
+      "answer": "Alle Buchstaben von A bis Z sind verfügbar. Der Buchstabenanhänger ist mit Strass besetzt."
+    },
+    {
+      "question": "Wie lang ist die Kette und wo sitzt der Verschluss?",
+      "answer": "Die Kette ist 48 cm lang. Ihr Knebelverschluss sitzt vorne; daran hängt der Buchstabe."
+    }
+  ],
+  "metaTitle": "Paperclip Halskette mit Strass Initiale | Bodystrands",
+  "metaDescription": "Markante 48 cm Paperclip-Halskette mit Strassbuchstabe A–Z am Knebelverschluss. Wasserfester Edelstahl, 18-karätig PVD-vergoldet.",
+  "altText": "Goldfarbene Paperclip-Halskette mit funkelndem Strass-Buchstaben am vorderen Knebelverschluss",
+  "primaryKeyword": "Paperclip Halskette Initiale",
+  "groupLabels": {
+    "Letter": "Buchstabe"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "69b007f1aa1af772"
+}

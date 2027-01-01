@@ -1,0 +1,90 @@
+{
+  "locale": "es",
+  "name": "Tobillera doble con inicial de strass",
+  "description": "Tobillera dorada de dos capas con cadena de eslabones espejo sobre una cadena fina y una inicial de strass. Acero inoxidable resistente al agua.",
+  "fullDescription": "Dos cadenas, una letra. Una cadena plana de eslabones espejo se coloca encima de una fina cadena de eslabones. De la cadena inferior cuelga tu inicial de strass brillante. Hecha en acero inoxidable dorado resistente al agua y al deslustre, para la piscina, la playa o cada día.\n\nLongitud base de 21 cm más alargador de 5 cm. Si necesitas otra talla, escríbenos después de hacer el pedido y la ajustaremos.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Tono dorado"
+    },
+    {
+      "label": "Diseño",
+      "value": "Cadena de dos capas"
+    },
+    {
+      "label": "Colgante",
+      "value": "Letra de strass a elegir"
+    },
+    {
+      "label": "Talla",
+      "value": "21 cm + alargador de 5 cm"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué iniciales están disponibles?",
+      "answer": "Todas las letras de A a Z."
+    },
+    {
+      "question": "¿Se puede ajustar la tobillera?",
+      "answer": "Sí, tiene 21 cm más un alargador de 5 cm. Para otra talla, escríbenos después del pedido."
+    }
+  ],
+  "metaTitle": "Tobillera doble con inicial de strass | Bodystrands",
+  "metaDescription": "Tobillera doble dorada de acero inoxidable, eslabones espejo y cadena fina, con inicial de strass A–Z. Resistente al agua, 21–26 cm.",
+  "altText": "Tobillera doble dorada de acero inoxidable con eslabones espejo, cadena fina e inicial de strass",
+  "primaryKeyword": "tobillera doble inicial strass",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "d02b2247812cdd09"
+}

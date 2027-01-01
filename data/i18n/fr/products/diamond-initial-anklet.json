@@ -1,0 +1,90 @@
+{
+  "locale": "fr",
+  "name": "Bracelet de cheville double avec initiale en strass",
+  "description": "Une chaîne à maillons miroir au-dessus d’une fine chaîne forçat, avec votre initiale en strass. Bracelet de cheville doré en acier inoxydable résistant à l’eau.",
+  "fullDescription": "Deux chaînes, une lettre. Une chaîne plate à maillons miroir se superpose à une fine chaîne forçat et votre initiale en strass pend de la chaîne inférieure. En acier inoxydable doré résistant à l’eau et au ternissement, ce bracelet de cheville se porte à la piscine, à la plage ou au quotidien.\n\nLongueur de base : 21 cm plus 5 cm de rallonge. Besoin d’une autre taille ? Écrivez-nous après la commande et nous l’ajusterons.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré"
+    },
+    {
+      "label": "Design",
+      "value": "Chaîne à deux rangs"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Lettre en strass, initiale au choix"
+    },
+    {
+      "label": "Taille",
+      "value": "21 cm + 5 cm de rallonge"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles initiales sont proposées ?",
+      "answer": "Toutes les lettres de A à Z sont disponibles."
+    },
+    {
+      "question": "Le bracelet est-il réglable ?",
+      "answer": "Oui, il mesure 21 cm plus 5 cm de rallonge. Pour une autre taille, contactez-nous après la commande."
+    }
+  ],
+  "metaTitle": "Bracelet de cheville double avec initiale | Bodystrands",
+  "metaDescription": "Bracelet de cheville double en acier inoxydable doré, chaînes forçat et miroir, initiale strass A–Z. Résiste à l’eau, 21–26 cm.",
+  "altText": "Bracelet de cheville double doré en acier inoxydable, chaîne miroir, chaîne forçat et initiale en strass",
+  "primaryKeyword": "bracelet cheville double initiale",
+  "groupLabels": {
+    "Letter": "Lettre"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "d02b2247812cdd09"
+}

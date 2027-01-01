@@ -1,0 +1,98 @@
+{
+  "locale": "fr",
+  "name": "Bijou de pied personnalisé avec initiale et chaîne d’orteil",
+  "description": "Double bracelet de cheville relié à une chaîne d’orteil, avec votre initiale en strass. Acier inoxydable doré, plaqué or 18 carats et résistant à l’eau.",
+  "fullDescription": "Deux rangs autour de la cheville, reliés à une chaîne qui orne le pied. Votre initiale en strass pend des deux chaînes de cheville, tandis qu’une seule chaîne reliée descend sur le pied et forme une boucle autour de l’orteil. Fabriqué en acier inoxydable doré, ce bijou résiste à l’eau et au ternissement pour la plage et le quotidien.\n\nLe bracelet de cheville mesure 21 cm plus une rallonge de 6 cm ; la chaîne d’orteil mesure 8 cm. Les chaînes à maillons miroir ont une largeur de 1,5 et 2 mm. Choisissez votre lettre de A à Z.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré"
+    },
+    {
+      "label": "Design",
+      "value": "Double bracelet de cheville relié à une chaîne d’orteil"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Lettre en strass au choix de A à Z"
+    },
+    {
+      "label": "Longueur du bracelet de cheville",
+      "value": "21 cm + rallonge réglable de 6 cm"
+    },
+    {
+      "label": "Longueur de la chaîne d’orteil",
+      "value": "8 cm"
+    },
+    {
+      "label": "Épaisseur des chaînes",
+      "value": "1,5 mm et 2 mm (maillons miroir)"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment se porte le bijou de pied ?",
+      "answer": "Les deux chaînes entourent la cheville ; une chaîne reliée descend sur le pied et forme une boucle autour de l’orteil."
+    },
+    {
+      "question": "Quelles sont ses dimensions ?",
+      "answer": "Le bracelet de cheville mesure 21 cm plus 6 cm de rallonge, et la chaîne d’orteil mesure 8 cm."
+    }
+  ],
+  "metaTitle": "Bijou de pied personnalisé avec initiale strass | Bodystrands",
+  "metaDescription": "Double chaîne de cheville 21–27 cm reliée à une chaîne d’orteil 8 cm, initiale en strass A–Z. Acier inoxydable doré.",
+  "altText": "Bijou de pied doré en acier inoxydable, double chaîne de cheville et chaîne d’orteil avec initiale en strass",
+  "primaryKeyword": "bijou de pied initiale chaîne orteil",
+  "groupLabels": {
+    "Letter": "Lettre"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "22a249f324f71e51"
+}

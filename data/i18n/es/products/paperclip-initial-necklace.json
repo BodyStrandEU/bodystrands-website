@@ -1,0 +1,94 @@
+{
+  "locale": "es",
+  "name": "Collar de eslabones tipo clip con inicial de strass",
+  "description": "Cadena dorada de eslabones tipo clip con tu inicial de strass colgando del cierre delantero. Acero inoxidable hipoalergénico resistente al agua.",
+  "fullDescription": "Una cadena de eslabones ovalados tipo clip, sencilla y llamativa a la vez. El cierre de barra y anilla se coloca delante, con tu letra de strass suspendida directamente de él. Collar unisex para llevar solo o en capas. Hecho en acero inoxidable con recubrimiento PVD de oro auténtico de 18 quilates, hipoalergénico, resistente al agua y al deslustre. Elige una letra de A a Z.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Recubrimiento PVD de oro auténtico de 18 quilates"
+    },
+    {
+      "label": "Colgante",
+      "value": "Letra de strass a elegir de A a Z"
+    },
+    {
+      "label": "Longitud",
+      "value": "48 cm"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre delantero de barra y anilla (OT)"
+    },
+    {
+      "label": "Hipoalergénico",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué letras puedo elegir?",
+      "answer": "Todas las letras de A a Z están disponibles como colgante de strass."
+    },
+    {
+      "question": "¿Cuánto mide la cadena?",
+      "answer": "48 cm. El cierre de barra y anilla se sitúa en la parte delantera y sostiene la letra."
+    }
+  ],
+  "metaTitle": "Collar tipo clip con inicial de strass | Bodystrands",
+  "metaDescription": "Cadena tipo clip de 48 cm con inicial de strass A–Z en el cierre delantero. Acero inoxidable PVD oro 18 quilates resistente al agua.",
+  "altText": "Collar dorado de eslabones tipo clip con inicial de strass en el cierre de barra y anilla delantero",
+  "primaryKeyword": "collar cadena clip inicial strass",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "69b007f1aa1af772"
+}

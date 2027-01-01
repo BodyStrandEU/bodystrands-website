@@ -15033,5 +15033,81 @@
       }
     ],
     "dateAdded": "2026-12-30T20:22:15.537345Z"
+  },
+  {
+    "id": "gold-adjustable-teardrop-ring",
+    "name": "Gold Adjustable Teardrop Charm Ring",
+    "price": 30,
+    "currency": "EUR",
+    "category": "Rings",
+    "description": "A gold-tone adjustable stainless steel ring with a faceted clear crystal glass teardrop charm. Hand-assembled for bridal looks and everyday styling.",
+    "fullDescription": "A faceted clear crystal glass teardrop catches the light as it moves from a polished gold-tone band. Hand-assembled from jewelry components, this adjustable charm ring adds a little sparkle to everyday outfits, bridal looks and evening styling.\n\nThe charm measures approximately 17 × 10 mm (0.67 × 0.39 in), including its attachment loop. The overlapping band adjusts to fit: gently open the band to enlarge it or press the overlapping ends together to tighten it. Adjust gradually without excessive force.\n\nWipe gently with a soft cloth and store separately. Avoid harsh chemicals, perfume, prolonged soaking and forceful bending to protect the finish and crystal glass. One ring per order.\n\nPhoto note: Original photographs show the actual handmade ring. Additional AI-assisted lifestyle images and the sizing guide illustrate styling and fit.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Stainless steel and clear faceted crystal glass"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold tone"
+      },
+      {
+        "label": "Charm dimensions",
+        "value": "17 × 10 mm (0.67 × 0.39 in), including attachment loop"
+      },
+      {
+        "label": "Fit",
+        "value": "Adjustable overlapping band"
+      },
+      {
+        "label": "Care",
+        "value": "Avoid prolonged soaking, perfume, harsh chemicals and forceful bending. Wipe with a soft cloth."
+      },
+      {
+        "label": "Quantity",
+        "value": "One ring"
+      }
+    ],
+    "images": [
+      "/images/products/0ee522f4-3b3d-4654-87a7-b54a9bc8a7ed-01-editorial-hero.png"
+    ],
+    "gallery": [
+      "/images/products/0ee522f4-3b3d-4654-87a7-b54a9bc8a7ed-01-editorial-hero.png",
+      "/images/products/f7fa9a68-472b-48fc-b1a0-aaccac445cd3-02-real-closeup.jpg",
+      "/images/products/81ce7689-244e-441b-a4a3-bd2b8204f3ae-03-evening-styling.png",
+      "/images/products/e65cf12e-b515-4165-a903-95d19a2bd228-04-lifestyle-glass.png",
+      "/images/products/d6443d6c-7050-4436-8a34-c9ad04f55bdd-05-fit-dimensions.png",
+      "/images/products/f32a4ca8-5466-4ebd-8539-461f46e672ba-06-real-adjustable-band.jpg",
+      "/images/products/8b864dc4-f8dd-44bb-b988-5012447600ac-07-editorial-flatlay.png",
+      "/images/products/0c90c7b6-fa84-4966-96c0-337716143156-08-real-held-ring.jpg",
+      "/images/products/2f392114-9257-49d9-b19f-917e781f1f19-09-real-lifestyle.jpg"
+    ],
+    "video": "https://customer-1wo257ph6r7pq9d6.cloudflarestream.com/a39687e693d3c5ff2b4ecbb635f953c3/downloads/default.mp4",
+    "featured": false,
+    "active": true,
+    "giftTags": [
+      "bridal"
+    ],
+    "altText": "Gold-tone adjustable stainless steel ring with a faceted clear crystal glass teardrop dangle charm",
+    "sizeGuideImage": "/images/products/222ac850-d6c6-41ef-aace-33b1f1c80af2-05-fit-dimensions.png",
+    "faq": [
+      {
+        "question": "What is the Gold Adjustable Teardrop Charm Ring made of?",
+        "answer": "Material: Stainless steel and clear faceted crystal glass"
+      },
+      {
+        "question": "What size or fit is available?",
+        "answer": "The overlapping ring band is adjustable. Gently open or tighten it in small increments; refer to the size guide for the construction and charm dimensions."
+      },
+      {
+        "question": "How should I care for this piece?",
+        "answer": "Avoid prolonged soaking, perfume, harsh chemicals and forceful bending. Wipe with a soft cloth."
+      },
+      {
+        "question": "Is the teardrop charm a diamond?",
+        "answer": "No. The clear faceted charm is crystal glass in a gold-tone stainless steel setting, not a natural diamond or cubic zirconia."
+      }
+    ],
+    "dateAdded": "2027-01-01T02:24:12.633Z"
   }
 ]

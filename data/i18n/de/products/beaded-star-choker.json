@@ -1,0 +1,69 @@
+{
+  "locale": "de",
+  "name": "Perlen-Choker mit Sternanhänger",
+  "description": "Facettierte Glasperlen in Rot oder Grün und optional ein baumelnder Sternanhänger. Wasserfester, goldfarbener Edelstahlschmuck für die Festtage und darüber hinaus.",
+  "fullDescription": "Ein schlichter Choker mit facettierten Glasperlen in Rot oder Grün, wahlweise mit einem baumelnden Sternanhänger. Wähle deine Perlenfarbe und entscheide, ob du den Stern oder nur den puristischen Perlen-Choker möchtest. Goldfarbener Edelstahl, wasserfest und anlaufbeständig – ein dezenter festlicher Akzent, den du auch nach den Feiertagen tragen kannst.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farbe",
+      "value": "Goldfarben"
+    },
+    {
+      "label": "Perlen",
+      "value": "Facettiertes Glas, Rot oder Grün"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Optionaler Sternanhänger – Choker allein oder mit Stern"
+    },
+    {
+      "label": "Länge",
+      "value": "35 cm + 6 cm Verlängerung"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ich den Choker ohne den Stern bestellen?",
+      "answer": "Ja, du kannst den Choker allein oder mit Sternanhänger wählen."
+    },
+    {
+      "question": "Wie lang ist der Choker?",
+      "answer": "35 cm Grundlänge plus 6 cm Verlängerung."
+    }
+  ],
+  "metaTitle": "Perlen-Choker Rot Grün mit Sternanhänger | Bodystrands",
+  "metaDescription": "Choker mit facettierten Glasperlen in Rot oder Grün und optionalem Sternanhänger. Goldfarbener Edelstahl, wasserfest, 35–41 cm.",
+  "altText": "Roter oder grüner Choker aus Glasperlen mit optionalem Sternanhänger aus Edelstahl",
+  "primaryKeyword": "Perlen Choker Sternanhänger",
+  "groupLabels": {
+    "Color": "Farbe",
+    "Style": "Stil"
+  },
+  "optionLabels": {
+    "Red": "Rot",
+    "Green": "Grün",
+    "Choker Only": "Nur Choker",
+    "With Star Charm": "Mit Sternanhänger"
+  },
+  "sourceHash": "86c4cb11a485316b"
+}

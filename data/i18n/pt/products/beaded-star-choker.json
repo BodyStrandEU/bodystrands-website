@@ -1,0 +1,69 @@
+{
+  "locale": "pt",
+  "name": "Choker de contas com estrela",
+  "description": "Contas de vidro facetado em vermelho ou verde, com pendente de estrela opcional. Aço inoxidável dourado resistente à água, para um toque festivo discreto.",
+  "fullDescription": "Um choker de contas de vidro facetado vermelhas ou verdes, com uma estrela pendente se preferires. Escolhe a cor das contas e decide se queres a estrela ou apenas o choker para um estilo minimalista. Feito em aço inoxidável dourado resistente à água e ao escurecimento, dá um toque festivo durante todo o ano.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Cor",
+      "value": "Dourado"
+    },
+    {
+      "label": "Contas",
+      "value": "Vidro facetado, vermelho ou verde"
+    },
+    {
+      "label": "Pendente",
+      "value": "Estrela opcional – apenas choker ou com estrela"
+    },
+    {
+      "label": "Comprimento",
+      "value": "35 cm + extensor de 6 cm"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso encomendar o choker sem a estrela?",
+      "answer": "Sim, escolhe apenas o choker ou a versão com pendente de estrela."
+    },
+    {
+      "question": "Qual é o comprimento do choker?",
+      "answer": "35 cm mais extensor de 6 cm."
+    }
+  ],
+  "metaTitle": "Choker de contas vermelhas verdes e estrela | Bodystrands",
+  "metaDescription": "Choker de contas de vidro facetado vermelhas ou verdes com estrela opcional. Aço inoxidável dourado resistente à água, 35–41 cm.",
+  "altText": "Choker de contas de vidro vermelhas ou verdes com pendente de estrela opcional",
+  "primaryKeyword": "choker contas estrela",
+  "groupLabels": {
+    "Color": "Cor",
+    "Style": "Estilo"
+  },
+  "optionLabels": {
+    "Red": "Vermelho",
+    "Green": "Verde",
+    "Choker Only": "Apenas choker",
+    "With Star Charm": "Com pendente estrela"
+  },
+  "sourceHash": "86c4cb11a485316b"
+}

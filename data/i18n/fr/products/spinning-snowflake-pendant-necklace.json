@@ -1,0 +1,45 @@
+{
+  "locale": "fr",
+  "name": "Collier avec flocon de neige rotatif",
+  "description": "Un pendentif flocon de neige qui tourne librement, orné de zirconias scintillants sur un acier inoxydable plaqué or 18 carats. Un bijou ludique à faire tourner.",
+  "fullDescription": "Le flocon de neige tourne librement dans sa monture : un petit détail ludique à faire pivoter du bout des doigts. Il est serti de zirconias pour un éclat supplémentaire. L’acier inoxydable plaqué or 18 carats est conçu pour résister à la décoloration et au ternissement, avec les peaux sensibles à l’esprit.\n\nLa chaîne mesure 40 cm avec une rallonge de 5 cm, pour la porter près des clavicules ou légèrement plus bas, pendant les fêtes et au-delà.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable plaqué or 18 carats"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Pendentif flocon rotatif orné de zirconias"
+    },
+    {
+      "label": "Longueur",
+      "value": "Chaîne 40 cm + rallonge 5 cm"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le flocon de neige tourne-t-il vraiment ?",
+      "answer": "Oui, le pendentif pivote librement dans sa monture."
+    },
+    {
+      "question": "Quelle est la longueur de la chaîne ?",
+      "answer": "40 cm, plus une rallonge de 5 cm."
+    }
+  ],
+  "metaTitle": "Collier flocon de neige rotatif doré | Bodystrands",
+  "metaDescription": "Pendentif flocon de neige rotatif avec zirconias scintillants. Acier inoxydable plaqué or 18 carats, chaîne 40 cm + 5 cm.",
+  "altText": "Collier plaqué or 18 carats avec pendentif flocon de neige rotatif et zirconias",
+  "primaryKeyword": "collier flocon neige rotatif",
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "c8cc374a26f83003"
+}

@@ -1,0 +1,96 @@
+{
+  "locale": "es",
+  "name": "Pulsera doble con inicial brillante",
+  "description": "Una cadena fina de eslabones de 1,5 mm y otra de eslabones espejo de 2 mm, con una inicial de strass brillante. Acero inoxidable hecho a mano.",
+  "fullDescription": "Dos cadenas, una pulsera. Una fina cadena de eslabones de 1,5 mm se superpone a otra de eslabones espejo de 2 mm, unidas por una letra engastada en strass que destella con cada movimiento. Elige tu inicial y tu talla en los desplegables para una joya personal que puedes llevar a diario.\n\nHecha a mano en acero inoxidable dorado, resistente al agua y al deslustre. Cada talla lleva un alargador de 4 cm para ajustar la pulsera sin perder el efecto de dos capas. Un regalo personal para cumpleaños, fiestas y cualquier ocasión especial.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado"
+    },
+    {
+      "label": "Cadenas",
+      "value": "Cadena de eslabones de 1,5 mm + cadena de eslabones espejo de 2 mm"
+    },
+    {
+      "label": "Colgante",
+      "value": "Inicial de strass con efecto diamante, letra a elegir"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón con alargador de 4 cm"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué letras y tallas puedo elegir?",
+      "answer": "Cualquier letra de A a Z y longitudes base de 14 a 22 cm."
+    },
+    {
+      "question": "¿Cómo se ajusta la pulsera?",
+      "answer": "Todas las tallas tienen un mosquetón y alargador de 4 cm."
+    }
+  ],
+  "metaTitle": "Pulsera doble con inicial personalizada strass | Bodystrands",
+  "metaDescription": "Pulsera doble de acero inoxidable dorado, cadenas de 1,5 y 2 mm con inicial de strass A–Z. Resistente al agua, alargador de 4 cm.",
+  "altText": "Pulsera doble de acero inoxidable dorado con letra inicial de strass brillante",
+  "primaryKeyword": "pulsera doble inicial personalizada",
+  "groupLabels": {
+    "Letter": "Letra",
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z",
+    "14 cm": "14 cm",
+    "15 cm": "15 cm",
+    "16 cm": "16 cm",
+    "17 cm": "17 cm",
+    "18 cm": "18 cm",
+    "19 cm": "19 cm",
+    "20 cm": "20 cm",
+    "21 cm": "21 cm",
+    "22 cm": "22 cm"
+  },
+  "sourceHash": "f2fb436df1e39771"
+}

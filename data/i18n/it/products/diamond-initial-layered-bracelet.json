@@ -1,0 +1,96 @@
+{
+  "locale": "it",
+  "name": "Bracciale doppio con iniziale brillante",
+  "description": "Una catenina da 1,5 mm sovrapposta a una catena a maglie a specchio da 2 mm, con iniziale in strass scintillanti. Acciaio inox fatto a mano.",
+  "fullDescription": "Due catene, un solo bracciale. Una catenina sottile da 1,5 mm si sovrappone a una catena a maglie a specchio da 2 mm; le due si incontrano su una lettera con strass in pavé che catturano la luce ad ogni movimento. Scegli l’iniziale e la misura nei menu per un gioiello personale da indossare ogni giorno.\n\nRealizzato a mano in acciaio inox dorato, resistente all’acqua e all’annerimento. Ogni misura include una prolunga da 4 cm per regolare la vestibilità senza perdere l’effetto a due strati. Un regalo personalizzato per compleanni, feste e altre occasioni speciali.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox dorato"
+    },
+    {
+      "label": "Catene",
+      "value": "Catena sottile da 1,5 mm + catena a maglie a specchio da 2 mm"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Iniziale con strass effetto diamante, lettera a scelta"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura a moschettone con prolunga da 4 cm"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali lettere e misure posso scegliere?",
+      "answer": "Tutte le lettere da A a Z e le lunghezze base da 14 a 22 cm."
+    },
+    {
+      "question": "Come si regola il bracciale?",
+      "answer": "Ogni misura comprende un moschettone e una prolunga di 4 cm."
+    }
+  ],
+  "metaTitle": "Bracciale doppio con iniziale e strass | Bodystrands",
+  "metaDescription": "Bracciale doppio personalizzato in acciaio inox dorato, catene da 1,5 e 2 mm con iniziale in strass A–Z. Prolunga 4 cm.",
+  "altText": "Bracciale doppio dorato in acciaio inox con iniziale in strass scintillanti",
+  "primaryKeyword": "bracciale doppio iniziale personalizzata",
+  "groupLabels": {
+    "Letter": "Lettera",
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z",
+    "14 cm": "14 cm",
+    "15 cm": "15 cm",
+    "16 cm": "16 cm",
+    "17 cm": "17 cm",
+    "18 cm": "18 cm",
+    "19 cm": "19 cm",
+    "20 cm": "20 cm",
+    "21 cm": "21 cm",
+    "22 cm": "22 cm"
+  },
+  "sourceHash": "f2fb436df1e39771"
+}

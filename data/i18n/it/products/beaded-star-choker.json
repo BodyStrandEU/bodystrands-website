@@ -1,0 +1,69 @@
+{
+  "locale": "it",
+  "name": "Girocollo con perline e stella",
+  "description": "Perline in vetro sfaccettato rosso o verde, con ciondolo a stella opzionale. Acciaio inox dorato resistente all’acqua, per un tocco festivo discreto.",
+  "fullDescription": "Un girocollo con perline in vetro sfaccettato rosse o verdi, con una stellina pendente se la preferisci. Scegli il colore delle perline e decidi se aggiungere la stella o lasciare il girocollo essenziale. Realizzato in acciaio inox dorato resistente all’acqua e all’annerimento, regala un tocco festivo da indossare anche durante il resto dell’anno.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Colore",
+      "value": "Color oro"
+    },
+    {
+      "label": "Perline",
+      "value": "Vetro sfaccettato, rosso o verde"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Ciondolo a stella opzionale – solo girocollo o con stella"
+    },
+    {
+      "label": "Lunghezza",
+      "value": "35 cm + prolunga da 6 cm"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso ordinare il girocollo senza la stella?",
+      "answer": "Sì, puoi scegliere solo il girocollo o con il ciondolo a stella."
+    },
+    {
+      "question": "Quanto è lungo il girocollo?",
+      "answer": "35 cm più una prolunga di 6 cm."
+    }
+  ],
+  "metaTitle": "Girocollo perline rosse verdi con stella | Bodystrands",
+  "metaDescription": "Girocollo in perline di vetro sfaccettato rosse o verdi con stella opzionale. Acciaio inox dorato resistente all’acqua, 35–41 cm.",
+  "altText": "Girocollo di perline rosse o verdi in vetro e ciondolo a stella opzionale",
+  "primaryKeyword": "girocollo perline stella",
+  "groupLabels": {
+    "Color": "Colore",
+    "Style": "Stile"
+  },
+  "optionLabels": {
+    "Red": "Rosso",
+    "Green": "Verde",
+    "Choker Only": "Solo girocollo",
+    "With Star Charm": "Con ciondolo a stella"
+  },
+  "sourceHash": "86c4cb11a485316b"
+}

@@ -1,0 +1,96 @@
+{
+  "locale": "pt",
+  "name": "Pulseira dupla com inicial brilhante",
+  "description": "Uma corrente delicada de elos de 1,5 mm e outra de elos espelhados de 2 mm com inicial em strass cintilante. Aço inoxidável feito à mão.",
+  "fullDescription": "Duas correntes, uma pulseira. Uma corrente fina de elos de 1,5 mm sobrepõe-se a uma corrente de elos espelhados de 2 mm; unem-se numa letra com strass em pavé que brilha a cada movimento. Escolhe a inicial e o tamanho nos menus para uma joia pessoal que podes usar no dia a dia.\n\nFeita à mão em aço inoxidável dourado, resistente à água e ao escurecimento. Cada tamanho inclui um extensor de 4 cm para ajustar a pulseira sem perder o efeito de duas camadas. Um presente personalizado para aniversários, festas e outras ocasiões especiais.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado"
+    },
+    {
+      "label": "Correntes",
+      "value": "Corrente de elos de 1,5 mm + corrente de elos espelhados de 2 mm"
+    },
+    {
+      "label": "Pendente",
+      "value": "Inicial com strass em efeito diamante, letra à escolha"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho de mosquetão com extensor de 4 cm"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que letras e tamanhos posso escolher?",
+      "answer": "Todas as letras de A a Z e comprimentos base de 14 a 22 cm."
+    },
+    {
+      "question": "Como posso ajustar a pulseira?",
+      "answer": "Cada tamanho tem fecho de mosquetão e extensor de 4 cm."
+    }
+  ],
+  "metaTitle": "Pulseira dupla com inicial personalizada strass | Bodystrands",
+  "metaDescription": "Pulseira dupla personalizada de aço inoxidável dourado, 1,5 e 2 mm, com inicial em strass A–Z. Resistente à água, extensor 4 cm.",
+  "altText": "Pulseira dupla em aço inoxidável dourado com inicial em strass cintilante",
+  "primaryKeyword": "pulseira dupla inicial personalizada",
+  "groupLabels": {
+    "Letter": "Letra",
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z",
+    "14 cm": "14 cm",
+    "15 cm": "15 cm",
+    "16 cm": "16 cm",
+    "17 cm": "17 cm",
+    "18 cm": "18 cm",
+    "19 cm": "19 cm",
+    "20 cm": "20 cm",
+    "21 cm": "21 cm",
+    "22 cm": "22 cm"
+  },
+  "sourceHash": "f2fb436df1e39771"
+}

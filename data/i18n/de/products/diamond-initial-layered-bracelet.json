@@ -1,0 +1,96 @@
+{
+  "locale": "de",
+  "name": "Doppellagiges Initialen-Armband",
+  "description": "Zarte 1,5 mm Ankerkette und 2 mm Spiegelgliederkette, verbunden mit einem funkelnden Buchstabenanhänger aus Strass. Handgefertigter, anlaufbeständiger Edelstahl.",
+  "fullDescription": "Zwei Ketten, ein Armband. Eine feine 1,5 mm Ankerkette liegt über einer 2 mm Spiegelgliederkette. Beide treffen sich an einem Buchstabenanhänger mit pavégefasstem Strass in Diamantoptik. Wähle deinen Buchstaben und deine Größe in den Auswahlfeldern – ein persönliches Schmuckstück zum täglichen Tragen.\n\nHandgefertigt aus goldfarbenem Edelstahl, wasserfest und anlaufbeständig. Jede Größe hat eine integrierte 4 cm Verlängerung, sodass du die Passform anpassen kannst, ohne den Lagenlook zu verlieren. Ein persönliches Geschenk zum Geburtstag, zu Feiertagen oder zu besonderen Anlässen.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbener Edelstahl"
+    },
+    {
+      "label": "Ketten",
+      "value": "1,5 mm Ankerkette + 2 mm Spiegelgliederkette im Lagenlook"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Buchstabenanhänger aus Strass in Diamantoptik, Buchstabe wählbar"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss mit 4 cm Verlängerung"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Buchstaben und Größen kann ich wählen?",
+      "answer": "Alle Buchstaben von A bis Z und Grundlängen von 14 bis 22 cm stehen zur Auswahl."
+    },
+    {
+      "question": "Wie lässt sich das Armband verstellen?",
+      "answer": "Jede Größe hat einen Karabinerverschluss mit 4 cm Verlängerung."
+    }
+  ],
+  "metaTitle": "Doppellagiges Initialen-Armband mit Strass | Bodystrands",
+  "metaDescription": "Personalisiertes Edelstahl-Armband mit Initiale A–Z aus Strass und zwei goldfarbenen Ketten (1,5 und 2 mm). Wasserfest, 4 cm Verlängerung.",
+  "altText": "Goldfarbenes doppellagiges Edelstahl-Armband mit funkelnder Strass-Initiale",
+  "primaryKeyword": "Initialen Armband doppellagig",
+  "groupLabels": {
+    "Letter": "Buchstabe",
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z",
+    "14 cm": "14 cm",
+    "15 cm": "15 cm",
+    "16 cm": "16 cm",
+    "17 cm": "17 cm",
+    "18 cm": "18 cm",
+    "19 cm": "19 cm",
+    "20 cm": "20 cm",
+    "21 cm": "21 cm",
+    "22 cm": "22 cm"
+  },
+  "sourceHash": "f2fb436df1e39771"
+}

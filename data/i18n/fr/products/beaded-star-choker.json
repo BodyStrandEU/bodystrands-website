@@ -1,0 +1,69 @@
+{
+  "locale": "fr",
+  "name": "Collier ras-du-cou perles et étoile",
+  "description": "Un ras-du-cou en perles de verre facetté rouges ou vertes, avec une petite étoile en option. Acier inoxydable doré résistant à l’eau.",
+  "fullDescription": "Un collier ras-du-cou orné de perles de verre facetté rouges ou vertes, avec ou sans pendentif étoile selon votre préférence. Choisissez la couleur des perles et ajoutez l’étoile si vous le souhaitez, ou portez-le seul pour un style épuré. Fabriqué en acier inoxydable doré résistant à l’eau et au ternissement, il apporte une touche festive discrète toute l’année.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Couleur",
+      "value": "Doré"
+    },
+    {
+      "label": "Perles",
+      "value": "Verre facetté, rouge ou vert"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Pendentif étoile facultatif – ras-du-cou seul ou avec étoile"
+    },
+    {
+      "label": "Longueur",
+      "value": "35 cm + rallonge de 6 cm"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le pendentif étoile est-il facultatif ?",
+      "answer": "Oui, choisissez le ras-du-cou seul ou avec le pendentif étoile."
+    },
+    {
+      "question": "Quelle est la longueur du collier ?",
+      "answer": "35 cm plus une rallonge de 6 cm."
+    }
+  ],
+  "metaTitle": "Ras-du-cou perles rouges vertes et étoile | Bodystrands",
+  "metaDescription": "Ras-du-cou en perles de verre facetté rouges ou vertes, étoile en option. Acier inoxydable doré résistant à l’eau, 35–41 cm.",
+  "altText": "Collier ras-du-cou en perles rouges ou vertes et pendentif étoile en option",
+  "primaryKeyword": "ras du cou perles pendentif étoile",
+  "groupLabels": {
+    "Color": "Couleur",
+    "Style": "Style"
+  },
+  "optionLabels": {
+    "Red": "Rouge",
+    "Green": "Vert",
+    "Choker Only": "Ras-du-cou seul",
+    "With Star Charm": "Avec pendentif étoile"
+  },
+  "sourceHash": "86c4cb11a485316b"
+}

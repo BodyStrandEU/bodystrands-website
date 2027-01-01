@@ -1,0 +1,96 @@
+{
+  "locale": "nl",
+  "name": "Gelaagde armband met initiaal",
+  "description": "Fijne ankerschakelketting van 1,5 mm en spiegelschakelketting van 2 mm, samen met een schitterende strass letterhanger. Handgemaakt roestvrij staal.",
+  "fullDescription": "Twee kettingen, één armband. Een fijne ankerschakelketting van 1,5 mm ligt over een spiegelschakelketting van 2 mm; ze komen samen bij een initiaal bezet met fonkelende strasssteentjes. Kies je letter en maat in de keuzemenu’s voor een persoonlijk sieraad voor elke dag.\n\nMet de hand gemaakt van goudkleurig roestvrij staal, waterbestendig en bestand tegen aanslag. Elke maat heeft een geïntegreerde verlenging van 4 cm, zodat je de pasvorm kunt aanpassen zonder het gelaagde effect te verliezen. Een persoonlijk cadeau voor verjaardagen, feestdagen en andere bijzondere momenten.\n\nNa het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Goudkleurig roestvrij staal"
+    },
+    {
+      "label": "Kettingen",
+      "value": "Ankerschakelketting 1,5 mm + spiegelschakelketting 2 mm in laagjes"
+    },
+    {
+      "label": "Hanger",
+      "value": "Letterhanger met strass in diamantlook, kies je letter"
+    },
+    {
+      "label": "Sluiting",
+      "value": "Karabijnsluiting met verlenging van 4 cm"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Bestand tegen aanslag",
+      "value": "Ja"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke letters en maten zijn er?",
+      "answer": "Alle letters van A tot Z en basislengtes van 14 tot 22 cm."
+    },
+    {
+      "question": "Hoe verstel ik de armband?",
+      "answer": "Elke maat heeft een karabijnsluiting en 4 cm verlenging."
+    }
+  ],
+  "metaTitle": "Gelaagde armband met initiaal en strass | Bodystrands",
+  "metaDescription": "Gepersonaliseerde goudkleurige dubbele RVS-armband, 1,5 en 2 mm, met strass-initiaal A–Z. Waterbestendig, 4 cm verlenging.",
+  "altText": "Goudkleurige gelaagde RVS-armband met schitterende strass letterhanger",
+  "primaryKeyword": "gelaagde armband initiaal",
+  "groupLabels": {
+    "Letter": "Letter",
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z",
+    "14 cm": "14 cm",
+    "15 cm": "15 cm",
+    "16 cm": "16 cm",
+    "17 cm": "17 cm",
+    "18 cm": "18 cm",
+    "19 cm": "19 cm",
+    "20 cm": "20 cm",
+    "21 cm": "21 cm",
+    "22 cm": "22 cm"
+  },
+  "sourceHash": "f2fb436df1e39771"
+}

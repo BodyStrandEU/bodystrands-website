@@ -1,0 +1,69 @@
+{
+  "locale": "nl",
+  "name": "Kralenchoker met sterhanger",
+  "description": "Choker met rode of groene facetgeslepen glaskralen en optionele sterhanger. Goudkleurig waterbestendig roestvrij staal voor een subtiel feestelijk accent.",
+  "fullDescription": "Een kralenchoker in rood of groen, met een loshangend sterretje als je dat wilt. Kies de kleur van de facetgeslepen glaskralen en beslis of je de ster erbij wilt of de choker liever zonder hanger draagt. Gemaakt van goudkleurig roestvrij staal, waterbestendig en bestand tegen aanslag; geschikt voor de feestdagen en ook daarna.\n\nNa het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.\n\nDoordat elk sieraad met de hand wordt gemaakt, kunnen er kleine verschillen zijn.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Kleur",
+      "value": "Goudkleurig"
+    },
+    {
+      "label": "Kralen",
+      "value": "Facetgeslepen glas, rood of groen"
+    },
+    {
+      "label": "Hanger",
+      "value": "Optionele sterhanger – alleen choker of met ster"
+    },
+    {
+      "label": "Lengte",
+      "value": "35 cm + 6 cm verlenging"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Bestand tegen aanslag",
+      "value": "Ja"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik de choker zonder ster bestellen?",
+      "answer": "Ja, kies alleen de choker of de versie met sterhanger."
+    },
+    {
+      "question": "Hoe lang is de choker?",
+      "answer": "35 cm plus een verlenging van 6 cm."
+    }
+  ],
+  "metaTitle": "Rode groene kralenchoker met sterhanger | Bodystrands",
+  "metaDescription": "Choker met rode of groene facetgeslepen glaskralen, sterhanger optioneel. Goudkleurig waterbestendig RVS, 35–41 cm.",
+  "altText": "Rode of groene glaskralenchoker met optionele sterhanger",
+  "primaryKeyword": "kralenchoker sterhanger",
+  "groupLabels": {
+    "Color": "Kleur",
+    "Style": "Stijl"
+  },
+  "optionLabels": {
+    "Red": "Rood",
+    "Green": "Groen",
+    "Choker Only": "Alleen choker",
+    "With Star Charm": "Met sterhanger"
+  },
+  "sourceHash": "86c4cb11a485316b"
+}

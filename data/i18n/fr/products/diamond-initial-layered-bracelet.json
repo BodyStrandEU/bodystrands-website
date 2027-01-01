@@ -1,0 +1,96 @@
+{
+  "locale": "fr",
+  "name": "Bracelet double avec initiale scintillante",
+  "description": "Une fine chaîne forçat de 1,5 mm superposée à une chaîne à maillons miroir de 2 mm, ornée de votre initiale en strass. Acier inoxydable fait main.",
+  "fullDescription": "Deux chaînes, un seul bracelet. Une fine chaîne forçat de 1,5 mm est superposée à une chaîne à maillons miroir de 2 mm, reliées par une lettre pavée de strass qui scintille à chaque mouvement. Choisissez votre initiale et votre taille dans les menus déroulants, pour un bijou personnalisé à porter au quotidien.\n\nFabriqué à la main en acier inoxydable doré, il résiste à l’eau et au ternissement. Chaque taille comprend une rallonge intégrée de 4 cm pour ajuster le bracelet sans perdre l’effet superposé. Un cadeau personnel pour un anniversaire, les fêtes ou toute occasion spéciale.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré"
+    },
+    {
+      "label": "Chaînes",
+      "value": "Chaîne forçat 1,5 mm + chaîne à maillons miroir 2 mm superposées"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Initiale en strass effet diamant, lettre au choix"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton avec rallonge de 4 cm"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles lettres et tailles puis-je choisir ?",
+      "answer": "Toutes les lettres de A à Z et les longueurs de base de 14 à 22 cm sont disponibles."
+    },
+    {
+      "question": "Comment ajuster le bracelet ?",
+      "answer": "Chaque taille possède un fermoir mousqueton et une rallonge de 4 cm."
+    }
+  ],
+  "metaTitle": "Bracelet double initiale personnalisée strass | Bodystrands",
+  "metaDescription": "Bracelet personnalisé double chaîne dorée de 1,5 et 2 mm avec initiale en strass A–Z. Acier inoxydable résistant à l’eau, rallonge 4 cm.",
+  "altText": "Bracelet double doré en acier inoxydable avec initiale en strass scintillants",
+  "primaryKeyword": "bracelet double initiale personnalisée",
+  "groupLabels": {
+    "Letter": "Lettre",
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z",
+    "14 cm": "14 cm",
+    "15 cm": "15 cm",
+    "16 cm": "16 cm",
+    "17 cm": "17 cm",
+    "18 cm": "18 cm",
+    "19 cm": "19 cm",
+    "20 cm": "20 cm",
+    "21 cm": "21 cm",
+    "22 cm": "22 cm"
+  },
+  "sourceHash": "f2fb436df1e39771"
+}

@@ -1,0 +1,69 @@
+{
+  "locale": "es",
+  "name": "Gargantilla de cuentas con estrella",
+  "description": "Cuentas facetadas de vidrio en rojo o verde, con una estrella colgante opcional. Acero inoxidable dorado resistente al agua, para un toque festivo discreto.",
+  "fullDescription": "Una gargantilla con cuentas facetadas de vidrio rojas o verdes, con una estrella colgante si lo prefieres. Elige el color y decide si quieres la estrella o solo las cuentas para un aspecto minimalista. Hecha de acero inoxidable dorado resistente al agua y al deslustre, aporta un toque festivo sin excesos durante todo el año.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Color",
+      "value": "Dorado"
+    },
+    {
+      "label": "Cuentas",
+      "value": "Vidrio facetado, rojo o verde"
+    },
+    {
+      "label": "Colgante",
+      "value": "Estrella opcional – gargantilla sola o con estrella"
+    },
+    {
+      "label": "Longitud",
+      "value": "35 cm + alargador de 6 cm"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo pedirla sin la estrella?",
+      "answer": "Sí, puedes elegir solo la gargantilla o con colgante de estrella."
+    },
+    {
+      "question": "¿Cuánto mide la gargantilla?",
+      "answer": "35 cm más un alargador de 6 cm."
+    }
+  ],
+  "metaTitle": "Gargantilla de cuentas rojas verdes y estrella | Bodystrands",
+  "metaDescription": "Gargantilla de cuentas de vidrio facetado rojas o verdes, estrella opcional. Acero inoxidable dorado resistente al agua, 35–41 cm.",
+  "altText": "Gargantilla de cuentas de vidrio rojas o verdes con estrella opcional",
+  "primaryKeyword": "gargantilla cuentas estrella",
+  "groupLabels": {
+    "Color": "Color",
+    "Style": "Estilo"
+  },
+  "optionLabels": {
+    "Red": "Rojo",
+    "Green": "Verde",
+    "Choker Only": "Solo gargantilla",
+    "With Star Charm": "Con colgante de estrella"
+  },
+  "sourceHash": "86c4cb11a485316b"
+}

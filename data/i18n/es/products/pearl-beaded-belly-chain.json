@@ -1,0 +1,61 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura con detalles de perlas",
+  "description": "Cadena de cintura bohemia hecha a mano con cuentas de aspecto de perla de agua dulce sobre una fina cadena de acero inoxidable dorado, para la playa y el verano.",
+  "fullDescription": "Las pequeñas cuentas se distribuyen por la cadena siguiendo un patrón orgánico artesanal. Cada pieza es ligeramente distinta: las variaciones de tamaño y posición aportan su carácter hecho a mano.\n\nAcero inoxidable dorado o plateado. Tres extensiones: S 71–81 cm (28–31,9 pulgadas), M 71–91 cm (28–35,8 pulgadas) o L 71–100 cm (28–39,4 pulgadas).",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable con cuentas de perlas"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 pulgadas)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 pulgadas)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 pulgadas)"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Evitar perfumes y lociones. Limpiar con un paño suave."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla elijo?",
+      "answer": "S 71–81 cm, M 71–91 cm o L 71–100 cm."
+    },
+    {
+      "question": "¿En qué colores está disponible?",
+      "answer": "Dorado o plateado."
+    }
+  ],
+  "metaTitle": "Cadena de cintura boho con perlas | Bodystrands",
+  "metaDescription": "Cadena de cintura artesanal con perlas de acero inoxidable dorado o plateado. Tres tallas ajustables para la playa y el verano.",
+  "altText": "Cadena de cintura artesanal dorada de acero inoxidable con perlas",
+  "primaryKeyword": "cadena cintura perlas boho",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "S 71–81 cm (28–31,9 pulgadas)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "M 71–91 cm (28–35,8 pulgadas)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "L 71–100 cm (28–39,4 pulgadas)"
+  },
+  "sourceHash": "191c28f4062682c7"
+}

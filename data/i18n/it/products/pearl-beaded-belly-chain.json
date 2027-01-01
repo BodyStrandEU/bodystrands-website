@@ -1,0 +1,61 @@
+{
+  "locale": "it",
+  "name": "Catena da vita con dettagli di perle",
+  "description": "Catena da vita boho fatta a mano con perline dall’aspetto di perle d’acqua dolce su una sottile catena in acciaio inossidabile dorato per spiaggia ed estate.",
+  "fullDescription": "Piccole perle sono distribuite sulla catena sottile con un motivo organico artigianale. Ogni pezzo è un po’ diverso: la variazione di dimensione e posizione delle perle conferisce il carattere fatto a mano.\n\nAcciaio inossidabile dorato o argentato. Tre prolunghe: S 71–81 cm (28–31,9 pollici), M 71–91 cm (28–35,8 pollici) o L 71–100 cm (28–39,4 pollici).",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inossidabile con perline"
+    },
+    {
+      "label": "Colori",
+      "value": "Dorato o argentato"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 pollici)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 pollici)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 pollici)"
+    },
+    {
+      "label": "Cura",
+      "value": "Evita profumi e lozioni. Pulisci con un panno morbido."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale misura scelgo?",
+      "answer": "S 71–81 cm, M 71–91 cm o L 71–100 cm."
+    },
+    {
+      "question": "In quali colori è disponibile?",
+      "answer": "Dorato o argentato."
+    }
+  ],
+  "metaTitle": "Catena da vita boho con perle | Bodystrands",
+  "metaDescription": "Catena da vita sottile fatta a mano con perle, in acciaio dorato o argentato. Tre misure per spiaggia ed estate.",
+  "altText": "Catena da vita dorata fatta a mano in acciaio con perle",
+  "primaryKeyword": "catena vita perle boho",
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "S 71–81 cm (28–31,9 pollici)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "M 71–91 cm (28–35,8 pollici)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "L 71–100 cm (28–39,4 pollici)"
+  },
+  "sourceHash": "191c28f4062682c7"
+}

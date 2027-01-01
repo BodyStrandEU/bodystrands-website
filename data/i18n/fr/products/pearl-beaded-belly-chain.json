@@ -1,0 +1,61 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de ventre ornée de perles",
+  "description": "Chaîne de ventre bohème faite à la main, avec des perles façon eau douce sur une fine chaîne en acier inoxydable doré. Une touche lumineuse pour la plage et l’été.",
+  "fullDescription": "De petites perles sont réparties sur la fine chaîne selon un motif organique fait main. Chaque pièce est légèrement différente : les variations de taille et de placement font son charme artisanal.\n\nAcier inoxydable doré ou argenté. Trois rallonges : S 71–81 cm (28–31,9 po), M 71–91 cm (28–35,8 po) ou L 71–100 cm (28–39,4 po).",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable et perles"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 po)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 po)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 po)"
+    },
+    {
+      "label": "Entretien",
+      "value": "Éviter les parfums et lotions. Essuyer avec un chiffon doux."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1–2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "S 71–81 cm, M 71–91 cm ou L 71–100 cm."
+    },
+    {
+      "question": "En quelles couleurs existe-t-elle ?",
+      "answer": "En ton doré ou argenté."
+    }
+  ],
+  "metaTitle": "Chaîne de ventre bohème avec perles | Bodystrands",
+  "metaDescription": "Chaîne de ventre faite main ornée de perles, en acier inoxydable doré ou argenté. Trois tailles, pour la plage et l’été.",
+  "altText": "Chaîne de ventre dorée faite main en acier inoxydable avec perles",
+  "primaryKeyword": "chaîne de ventre perles bohème",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "S 71–81 cm (28–31,9 po)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "M 71–91 cm (28–35,8 po)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "L 71–100 cm (28–39,4 po)"
+  },
+  "sourceHash": "191c28f4062682c7"
+}

@@ -1,0 +1,47 @@
+{
+  "locale": "es",
+  "name": "Arnés joya corporal con perlas",
+  "description": "Cadena corporal artesanal con cuentas de aspecto de perla de agua dulce en acero inoxidable dorado. Un diseño delicado tipo bralette que envuelve el torso para la playa y la lencería.",
+  "fullDescription": "Los detalles de perlas dibujan una suave silueta de arnés sobre el cuerpo. Sobre un bikini, como accesorio de lencería o bajo un top transparente, aporta un efecto luminoso y con textura.\n\nHecho a mano en acero inoxidable dorado. Ajustable a distintas formas corporales.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado con detalles de perlas"
+    },
+    {
+      "label": "Estilo",
+      "value": "Arnés corporal de perlas / cadena bralette"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Playa, lencería, luna de miel, editorial"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Cuello ajustable 48–61 cm (18,9–24 pulgadas); cintura ajustable 79–102 cm (31,1–40,2 pulgadas)"
+    },
+    {
+      "label": "Cuidado",
+      "value": "Evitar perfumes y lociones. Limpiar con un paño suave."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué medidas son ajustables?",
+      "answer": "Cuello 48–61 cm y cintura 79–102 cm."
+    },
+    {
+      "question": "¿Cómo se lleva el arnés?",
+      "answer": "Sobre un bikini, con lencería o bajo un top transparente."
+    }
+  ],
+  "metaTitle": "Arnés corporal de perlas dorado | Bodystrands",
+  "metaDescription": "Arnés joya corporal con perlas en acero inoxidable dorado, ajustable en cuello y cintura. Para bikini y lencería.",
+  "altText": "Arnés corporal dorado de acero inoxidable con perlas",
+  "primaryKeyword": "arnés joya corporal perlas",
+  "sourceHash": "4d7633dd11d04bd4"
+}

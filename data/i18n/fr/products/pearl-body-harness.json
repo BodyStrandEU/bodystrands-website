@@ -1,0 +1,47 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps harnais à perles",
+  "description": "Chaîne de corps artisanale avec perles façon eau douce sur acier inoxydable doré. Une délicate silhouette de bralette qui entoure le buste, pour la plage et la lingerie.",
+  "fullDescription": "Les perles dessinent un harnais délicat autour du corps. Sur un bikini, avec de la lingerie ou sous un haut transparent, cette chaîne ajoute un détail lumineux et texturé.\n\nFabriquée à la main en acier inoxydable doré. Ajustable pour différentes morphologies.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré avec perles"
+    },
+    {
+      "label": "Style",
+      "value": "Harnais à perles / chaîne bralette"
+    },
+    {
+      "label": "Occasion",
+      "value": "Plage, lingerie, lune de miel, éditorial"
+    },
+    {
+      "label": "Ajustement",
+      "value": "Tour de cou réglable 48–61 cm (18,9–24 po) ; tour de taille réglable 79–102 cm (31,1–40,2 po)"
+    },
+    {
+      "label": "Entretien",
+      "value": "Éviter les parfums et lotions. Essuyer avec un chiffon doux."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1–2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles mesures sont réglables ?",
+      "answer": "Tour de cou 48–61 cm, tour de taille 79–102 cm."
+    },
+    {
+      "question": "Comment porter ce bijou de corps ?",
+      "answer": "Sur un bikini, avec de la lingerie ou sous un haut transparent."
+    }
+  ],
+  "metaTitle": "Chaîne de corps harnais à perles dorée | Bodystrands",
+  "metaDescription": "Bijou de corps harnais à perles en acier inoxydable doré. Tour de cou et de taille réglables, pour bikini et lingerie.",
+  "altText": "Chaîne de corps harnais dorée en acier inoxydable ornée de perles",
+  "primaryKeyword": "chaîne de corps harnais perles",
+  "sourceHash": "4d7633dd11d04bd4"
+}

@@ -1,0 +1,61 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura com detalhes de pérolas",
+  "description": "Corrente de cintura boho feita à mão, com contas de aspeto de pérolas de água doce numa fina corrente de aço inoxidável dourado, para praia e verão.",
+  "fullDescription": "Pequenas contas estão distribuídas pela corrente fina num padrão orgânico artesanal. Cada peça é ligeiramente diferente: a variação de tamanho e colocação das pérolas dá-lhe o caráter feito à mão.\n\nAço inoxidável dourado ou prateado. Três extensões: S 71–81 cm (28–31,9 polegadas), M 71–91 cm (28–35,8 polegadas), L 71–100 cm (28–39,4 polegadas).",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável com contas de pérolas"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "S",
+      "value": "71–81 cm (28–31,9 polegadas)"
+    },
+    {
+      "label": "M",
+      "value": "71–91 cm (28–35,8 polegadas)"
+    },
+    {
+      "label": "L",
+      "value": "71–100 cm (28–39,4 polegadas)"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evitar perfumes e loções. Limpar com pano macio."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanho escolho?",
+      "answer": "S 71–81 cm, M 71–91 cm ou L 71–100 cm."
+    },
+    {
+      "question": "Que cores estão disponíveis?",
+      "answer": "Dourado ou prateado."
+    }
+  ],
+  "metaTitle": "Corrente de cintura boho com pérolas | Bodystrands",
+  "metaDescription": "Corrente de cintura fina feita à mão com pérolas em aço inoxidável dourado ou prateado. Três tamanhos para praia e verão.",
+  "altText": "Corrente de cintura dourada artesanal em aço inoxidável com pérolas",
+  "primaryKeyword": "corrente cintura pérolas boho",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small 71 cm (28\") - 81 cm (31.9\")": "S 71–81 cm (28–31,9 polegadas)",
+    "Medium 71 cm (28\") - 91 cm (35.8\")": "M 71–91 cm (28–35,8 polegadas)",
+    "Large 71 cm (28\") - 100 cm (39.4\")": "L 71–100 cm (28–39,4 polegadas)"
+  },
+  "sourceHash": "191c28f4062682c7"
+}

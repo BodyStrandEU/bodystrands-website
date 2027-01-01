@@ -1,0 +1,47 @@
+{
+  "locale": "de",
+  "name": "Perlen-Körperkette im Bralette-Stil",
+  "description": "Handgefertigte Körperkette aus goldfarbenem Edelstahl mit Perlen in Süßwasserperlen-Optik. Das filigrane Bralette-Harness-Design umspielt den Oberkörper, für Strand und Lingerie.",
+  "fullDescription": "Perlenakzente zeichnen die weiche Harness-Silhouette nach. Über einem Bikini, als Lingerie-Accessoire oder unter einem transparenten Oberteil entsteht ein dezent leuchtender, texturierter Akzent.\n\nHandgefertigt aus goldfarbenem Edelstahl mit verstellbarer Passform für verschiedene Körperformen.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbener Edelstahl mit Perlenakzenten"
+    },
+    {
+      "label": "Stil",
+      "value": "Perlen-Harness / Bralette-Kette"
+    },
+    {
+      "label": "Anlass",
+      "value": "Strand, Lingerie, Flitterwochen, Editorial-Look"
+    },
+    {
+      "label": "Passform",
+      "value": "Hals verstellbar 48–61 cm (18,9–24 Zoll); Taille verstellbar 79–102 cm (31,1–40,2 Zoll)"
+    },
+    {
+      "label": "Pflege",
+      "value": "Parfüm und Lotionen vermeiden. Mit weichem Tuch abwischen."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Maße sind verstellbar?",
+      "answer": "Hals 48–61 cm und Taille 79–102 cm."
+    },
+    {
+      "question": "Wie trägt man die Körperkette?",
+      "answer": "Über einem Bikini, als Lingerie-Accessoire oder unter einem transparenten Oberteil."
+    }
+  ],
+  "metaTitle": "Goldfarbene Perlen-Körperkette Bralette | Bodystrands",
+  "metaDescription": "Verstellbare Perlen-Körperkette in goldfarbenem Edelstahl für Bikini, Lingerie und besondere Anlässe.",
+  "altText": "Goldfarbene Edelstahl-Körperkette mit Perlen im Harness-Stil",
+  "primaryKeyword": "Perlen Körperkette Bralette",
+  "sourceHash": "4d7633dd11d04bd4"
+}

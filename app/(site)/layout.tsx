@@ -1,4 +1,6 @@
 import Navbar from "@/components/Navbar";
+import { activeSale } from "@/lib/sale";
+import { holidayShippingActive } from "@/lib/holiday-shipping";
 import Footer from "@/components/Footer";
 import NewsletterBanner from "@/components/NewsletterBanner";
 import CookieConsent from "@/components/CookieConsent";
@@ -15,7 +17,7 @@ export default function SiteLayout({
 }) {
   return (
     <div className="min-h-screen flex flex-col">
-      <Navbar />
+      <Navbar initialSale={activeSale()} initialHolidayShipping={holidayShippingActive()} />
       <TrustBar />
       {/* PageTransition's transform-based animation must stay scoped to page content only —
           wrapping fixed-position chrome below (cookie banner, WhatsApp widget, popups) in it

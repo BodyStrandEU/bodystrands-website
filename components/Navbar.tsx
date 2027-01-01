@@ -10,8 +10,8 @@ import { useWishlist } from "@/lib/wishlist";
 import { useCurrency } from "@/lib/currency-context";
 import MobileMenu from "@/components/MobileMenu";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
-import { activeSale } from "@/lib/sale";
-import { holidayShippingActive } from "@/lib/holiday-shipping";
+import type { SalePhase } from "@/lib/sale";
+import SaleAnnouncement from "@/components/SaleAnnouncement";
 import { useSalesLive } from "@/components/SaleGate";
 import { useT } from "@/lib/i18n/useT";
 import { categoryHref } from "@/lib/i18n/links";
@@ -38,7 +38,7 @@ function WishlistIcon({ light }: { light?: boolean }) {
   );
 }
 
-export default function Navbar() {
+export default function Navbar({ initialSale, initialHolidayShipping }: { initialSale: SalePhase | null; initialHolidayShipping: boolean }) {
   // The homepage hero is now a light cream panel, not a dark full-bleed image behind the
   // nav — so nav text/icons should never switch to the light/white variant on this page.
   const overDarkHero = false;
@@ -126,41 +126,7 @@ export default function Navbar() {
   return (
     <>
     <header className="fixed top-0 left-0 right-0 z-50">
-      {/* Announcement bar — sale takes over the whole bar while a sitewide sale is on */}
-      {(() => {
-        const sale = activeSale();
-        return (
-          <div
-            className={`overflow-hidden transition-all duration-300 ${sale ? "bg-[#A0622A]" : "bg-[#2C2220]"} ${
-              scrolled ? "max-h-0 opacity-0" : sale ? "max-h-16 opacity-100" : "max-h-12 opacity-100"
-            }`}
-          >
-            {sale ? (
-              <Link href="/sales" className="block text-center py-3 px-4 text-[#FDF9F7]">
-                <span className="block text-[0.7rem] sm:text-[0.8rem] font-medium tracking-[0.18em] sm:tracking-[0.28em] uppercase">
-                  {sale.name}&nbsp;&nbsp;·&nbsp;&nbsp;{sale.percent}% off{sale.endLabel ? " storewide" : ""}
-                </span>
-                {sale.endLabel && (
-                  <span className="block text-[0.5rem] sm:text-[0.55rem] tracking-[0.2em] uppercase text-[#FDF9F7]/80 mt-0.5">
-                    Ends {sale.endLabel}&nbsp;&nbsp;·&nbsp;&nbsp;Shop the sale
-                  </span>
-                )}
-                {holidayShippingActive() && (
-                  <span className="block text-[0.5rem] sm:text-[0.55rem] tracking-[0.2em] uppercase text-[#FDF9F7]/90 mt-0.5">
-                    Holiday shipping&nbsp;&nbsp;·&nbsp;&nbsp;Orders ship in 1 business day
-                  </span>
-                )}
-              </Link>
-            ) : (
-              <p className="text-[0.52rem] tracking-[0.14em] sm:tracking-[0.22em] whitespace-nowrap uppercase text-[#E8B4A8]/70 text-center py-2.5 px-4">
-                Handmade&nbsp;&nbsp;·&nbsp;&nbsp;{holidayShippingActive() ? "Ships in 1 Business Day" : "Ships in 1–2 Days"}&nbsp;&nbsp;·&nbsp;&nbsp;
-                <span className="hidden sm:inline">{shippingLineFull}</span>
-                <span className="sm:hidden">{shippingLineShort}</span>
-              </p>
-            )}
-          </div>
-        );
-      })()}
+      <SaleAnnouncement initialSale={initialSale} initialHolidayShipping={initialHolidayShipping} scrolled={scrolled} locale={locale} shippingLineFull={shippingLineFull} shippingLineShort={shippingLineShort} />
 
       <div
         className={`transition-all duration-300 ${

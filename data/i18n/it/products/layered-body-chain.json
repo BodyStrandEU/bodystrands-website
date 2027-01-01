@@ -1,0 +1,57 @@
+{
+  "locale": "it",
+  "name": "Catena corpo multistrato",
+  "description": "Una catena corpo dorata versatile da indossare sotto un blazer, sopra un dolcevita o sulla pelle come gioiello estivo.",
+  "fullDescription": "Discreta sotto il risvolto del blazer, d'effetto sulla pelle in spiaggia: più catenine sottili avvolgono il busto formando un harness minimalista che si muove con te.\n\nRealizzata a mano in acciaio inox dorato. Vestibilità regolabile: scegli la prolunga al checkout. Resistente all'acqua e all'ossidazione, dall'ufficio al weekend.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox dorato (resistente all'acqua e all'ossidazione)"
+    },
+    {
+      "label": "Stile",
+      "value": "Catena corpo minimalista multistrato"
+    },
+    {
+      "label": "Occasione",
+      "value": "Quotidiano, ufficio, spiaggia, sera"
+    },
+    {
+      "label": "Vestibilità",
+      "value": "Regolabile con prolunghe"
+    },
+    {
+      "label": "Cura",
+      "value": "Passa delicatamente un panno morbido. Conserva in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quale misura scelgo?",
+      "answer": "Scegli una prolunga da +7, +14 o +23 cm."
+    },
+    {
+      "question": "Come posso indossarla?",
+      "answer": "Sopra un dolcevita, sotto un blazer o direttamente sulla pelle in spiaggia."
+    }
+  ],
+  "metaTitle": "Catena corpo multistrato in acciaio | Bodystrands",
+  "metaDescription": "Catena corpo multistrato sottile in acciaio inox dorato o argentato. Regolabile con tre prolunghe, perfetta dalla spiaggia alla città.",
+  "altText": "Catena corpo minimalista multistrato",
+  "primaryKeyword": "catena corpo multistrato",
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorato",
+    "Silver Tone": "Argentato",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" prolunga",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" prolunga",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" prolunga"
+  },
+  "sourceHash": "5087d789a9363b38"
+}

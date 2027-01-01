@@ -1,0 +1,57 @@
+{
+  "locale": "nl",
+  "name": "Meerlaagse lichaamsketting",
+  "description": "Een veelzijdige goudkleurige lichaamsketting voor onder een blazer, over een coltrui of als zomers sieraad op de huid.",
+  "fullDescription": "Subtiel onder de revers van een blazer en opvallend op de blote huid op het strand: meerdere fijne kettingen omsluiten de romp als een minimalistisch harnas dat met je meebeweegt.\n\nHandgemaakt van goudkleurig roestvrij staal. Verstelbaar: kies bij het afrekenen de gewenste verlenging. Waterbestendig en bestand tegen verkleuring, van kantoor tot weekend.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Goudkleurig roestvrij staal (waterbestendig en bestand tegen verkleuring)"
+    },
+    {
+      "label": "Stijl",
+      "value": "Minimalistische meerlaagse lichaamsketting"
+    },
+    {
+      "label": "Gelegenheid",
+      "value": "Dagelijks, kantoor, strand, avond"
+    },
+    {
+      "label": "Pasvorm",
+      "value": "Verstelbaar met verlengkettingen"
+    },
+    {
+      "label": "Verzorging",
+      "value": "Veeg voorzichtig af met een zachte doek. Bewaar luchtdicht."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maat kies ik?",
+      "answer": "Kies een verlenging van +7, +14 of +23 cm."
+    },
+    {
+      "question": "Hoe draag ik deze ketting?",
+      "answer": "Over een coltrui, onder een blazer of rechtstreeks op de huid op het strand."
+    }
+  ],
+  "metaTitle": "Meerlaagse lichaamsketting van staal | Bodystrands",
+  "metaDescription": "Fijne meerlaagse lichaamsketting van roestvrij staal in goud- of zilverkleur. Drie verlengingen voor een verstelbare pasvorm.",
+  "altText": "Minimalistische meerlaagse lichaamsketting",
+  "primaryKeyword": "meerlaagse lichaamsketting",
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goudkleur",
+    "Silver Tone": "Zilverkleur",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" verlenging",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" verlenging",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" verlenging"
+  },
+  "sourceHash": "5087d789a9363b38"
+}

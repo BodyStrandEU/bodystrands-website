@@ -1,0 +1,69 @@
+{
+  "locale": "fr",
+  "name": "Collier de dos croisé pour mariée",
+  "description": "Complète ta tenue de mariage dos nu avec un bijou doré ou argenté. Ce collier de dos ajustable descend élégamment le long de la colonne et accompagne robes dos nu et tenues ouvertes dans le dos.\n\nDimensions : boucle de cou de 64 cm (25,2 po), à enfiler sans fermoir. Tour de taille/hanches ajustable de 79 cm (31,1 po) à 102 cm (40,2 po). Choisis S (+7 cm / 2,8 po), M (+14 cm / 5,5 po) ou L (+23 cm / 9,1 po).",
+  "fullDescription": "Un bijou de dos classique en acier inoxydable doré ou argenté, épuré et élégant, adapté aux tenues dos nu. Trois rallonges permettent d'ajuster la longueur de la chute à ta robe.\n\nFabriqué à la main en acier inoxydable. Ajustable avec une rallonge S, M ou L. Envoie-nous tes mensurations après la commande pour un ajustement personnalisé.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Couleurs",
+      "value": "Doré ou argenté"
+    },
+    {
+      "label": "Rallonge S",
+      "value": "+7 cm (2,8 po)"
+    },
+    {
+      "label": "Rallonge M",
+      "value": "+14 cm (5,5 po)"
+    },
+    {
+      "label": "Rallonge L",
+      "value": "+23 cm (9,1 po)"
+    },
+    {
+      "label": "Occasion",
+      "value": "Mariée, mariage, robe dos nu"
+    },
+    {
+      "label": "Ajustement personnalisé",
+      "value": "Envoie-nous tes mensurations après la commande : ajustement sans supplément"
+    },
+    {
+      "label": "Entretien",
+      "value": "Éviter l'eau, les parfums et les lotions. Ranger dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le collier comporte-t-il un fermoir au cou ?",
+      "answer": "Non, la boucle de 64 cm s'enfile simplement."
+    },
+    {
+      "question": "Puis-je demander un ajustement sur mesure ?",
+      "answer": "Oui, sélectionne une rallonge adaptée à ton tour de taille ou de hanches, puis envoie-nous tes mesures après la commande."
+    }
+  ],
+  "metaTitle": "Collier de dos croisé pour mariée | Bodystrands",
+  "metaDescription": "Bijou de dos croisé en acier inoxydable doré ou argenté pour robe de mariée dos nu. Ajustable grâce aux rallonges, adaptation sur mesure offerte.",
+  "altText": "Collier de dos croisé pour robe de mariée dos nu",
+  "primaryKeyword": "collier de dos mariée",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" rallonge",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" rallonge",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" rallonge"
+  },
+  "sourceHash": "4cf48a36632f1d17"
+}

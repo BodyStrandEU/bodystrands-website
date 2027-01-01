@@ -1,0 +1,69 @@
+{
+  "locale": "de",
+  "name": "Gekreuzte Rückenkette für Brautkleider",
+  "description": "Vervollständige dein rückenfreies Hochzeitsoutfit in Gold- oder Silberton. Die verstellbare Braut-Rückenkette fällt elegant entlang der Wirbelsäule und passt zu Kleidern mit offenem Rücken.\n\nMaße: 64 cm (25,2 Zoll) Halsumfang zum Überstreifen, ohne Verschluss. Taillen-/Hüftumfang verstellbar von 79 cm (31,1 Zoll) bis 102 cm (40,2 Zoll). Wähle S (+7 cm / 2,8 Zoll), M (+14 cm / 5,5 Zoll) oder L (+23 cm / 9,1 Zoll).",
+  "fullDescription": "Ein klassisches Rückenketten-Design aus gold- oder silberfarbenem Edelstahl: schlicht, elegant und vielseitig für rückenfreie Kleidung. Mit drei Verlängerungen passt du die Falllänge deinem Kleid an.\n\nHandgefertigt aus Edelstahl. Wähle die Verlängerung S, M oder L. Teile uns nach der Bestellung deine Maße mit, damit wir die Passform individuell anpassen.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Farben",
+      "value": "Gold oder Silber"
+    },
+    {
+      "label": "Verlängerung S",
+      "value": "+7 cm (2,8\")"
+    },
+    {
+      "label": "Verlängerung M",
+      "value": "+14 cm (5,5\")"
+    },
+    {
+      "label": "Verlängerung L",
+      "value": "+23 cm (9,1\")"
+    },
+    {
+      "label": "Anlass",
+      "value": "Braut, Hochzeit, rückenfreies Kleid"
+    },
+    {
+      "label": "Individuelle Passform",
+      "value": "Schreib uns nach der Bestellung – Anpassung ohne Aufpreis"
+    },
+    {
+      "label": "Pflege",
+      "value": "Wasser, Parfüm und Lotionen vermeiden. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Brauche ich einen Verschluss am Hals?",
+      "answer": "Nein, der 64 cm lange Halsring wird einfach übergestreift."
+    },
+    {
+      "question": "Kann ich die Rückenkette anpassen lassen?",
+      "answer": "Ja. Wähle die Verlängerung passend zu deinem Taillen- oder Hüftumfang und teile uns nach Bestellung deine Maße mit."
+    }
+  ],
+  "metaTitle": "Gekreuzte Braut-Rückenkette | Bodystrands",
+  "metaDescription": "Gekreuzte Rückenkette für rückenfreie Brautkleider in Gold oder Silber. Verstellbar, zum Überstreifen und nach Wunsch kostenlos angepasst.",
+  "altText": "Gekreuzte Rückenkette für rückenfreie Kleider",
+  "primaryKeyword": "Rückenkette Brautkleid",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldton",
+    "Silver Tone": "Silberton",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" Verlängerung",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" Verlängerung",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" Verlängerung"
+  },
+  "sourceHash": "4cf48a36632f1d17"
+}

@@ -1,0 +1,57 @@
+{
+  "locale": "de",
+  "name": "Mehrreihige Körperkette",
+  "description": "Vielseitige goldfarbene Körperkette, die unter dem Blazer, über dem Rollkragenpullover oder als sommerliches Schmuckstück getragen werden kann.",
+  "fullDescription": "Dezent unter dem Revers eines Blazers und ausdrucksstark auf nackter Haut am Strand: Mehrere feine Ketten umschließen den Oberkörper in einer minimalistischen Harness-Silhouette, die sich mit dir bewegt.\n\nHandgefertigt aus goldfarbenem Edelstahl. Wähle die passende Verlängerung beim Bezahlen. Wasserfest und anlaufbeständig für Alltag und Freizeit.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbener Edelstahl (wasserfest und anlaufbeständig)"
+    },
+    {
+      "label": "Stil",
+      "value": "Mehrreihige minimalistische Körperkette"
+    },
+    {
+      "label": "Anlass",
+      "value": "Alltag, Büro, Strand, Abend"
+    },
+    {
+      "label": "Passform",
+      "value": "Verstellbar durch Verlängerungen"
+    },
+    {
+      "label": "Pflege",
+      "value": "Vorsichtig mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wähle ich die Größe?",
+      "answer": "Wähle eine Verlängerung von +7, +14 oder +23 cm."
+    },
+    {
+      "question": "Wie kann ich die Kette kombinieren?",
+      "answer": "Trage sie über einem Rollkragenpullover, unter einem Blazer oder am Strand auf der Haut."
+    }
+  ],
+  "metaTitle": "Mehrreihige Körperkette aus Edelstahl | Bodystrands",
+  "metaDescription": "Feine mehrreihige Körperkette aus Edelstahl in Gold- oder Silberton. Verstellbar mit drei Verlängerungen, für Strand, Büro und Abend.",
+  "altText": "Mehrreihige minimalistische Körperkette",
+  "primaryKeyword": "mehrreihige Körperkette",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldton",
+    "Silver Tone": "Silberton",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" Verlängerung",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" Verlängerung",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" Verlängerung"
+  },
+  "sourceHash": "5087d789a9363b38"
+}

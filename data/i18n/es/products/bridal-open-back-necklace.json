@@ -1,0 +1,69 @@
+{
+  "locale": "es",
+  "name": "Collar de espalda cruzado para novia",
+  "description": "Completa tu look nupcial de espalda descubierta en dorado o plateado. Este collar de espalda ajustable cae delicadamente a lo largo de la columna y acompaña vestidos con espalda abierta.\n\nMedidas: contorno de cuello de 64 cm (25,2 pulgadas), se coloca por la cabeza sin cierre. Contorno de cintura/cadera ajustable de 79 cm (31,1 pulgadas) a 102 cm (40,2 pulgadas). Elige S (+7 cm / 2,8 pulgadas), M (+14 cm / 5,5 pulgadas) o L (+23 cm / 9,1 pulgadas).",
+  "fullDescription": "Un diseño clásico de collar de espalda en acero inoxidable dorado o plateado, sencillo, elegante y versátil para prendas de espalda abierta. Tres extensiones permiten ajustar la caída al vestido.\n\nHecho a mano en acero inoxidable. Ajustable con extensión S, M o L. Envíanos tus medidas tras el pedido para personalizar el ajuste.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Colores",
+      "value": "Dorado o plateado"
+    },
+    {
+      "label": "Extensión S",
+      "value": "+7 cm (2,8 pulgadas)"
+    },
+    {
+      "label": "Extensión M",
+      "value": "+14 cm (5,5 pulgadas)"
+    },
+    {
+      "label": "Extensión L",
+      "value": "+23 cm (9,1 pulgadas)"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Novia, boda, vestido de espalda descubierta"
+    },
+    {
+      "label": "Ajuste a medida",
+      "value": "Envíanos tus medidas tras el pedido; ajuste sin coste adicional"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evita el agua, perfumes y lociones. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Tiene cierre en el cuello?",
+      "answer": "No, la parte de cuello de 64 cm se coloca por la cabeza."
+    },
+    {
+      "question": "¿Se puede ajustar a mis medidas?",
+      "answer": "Sí. Elige la extensión según tu cintura o cadera y envíanos tus medidas después del pedido."
+    }
+  ],
+  "metaTitle": "Collar de espalda cruzado para novia | Bodystrands",
+  "metaDescription": "Collar de espalda cruzado de acero inoxidable dorado o plateado para vestido de novia de espalda descubierta. Ajustable y adaptación a medida sin coste.",
+  "altText": "Collar de espalda cruzado para vestido de novia",
+  "primaryKeyword": "collar de espalda novia",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" extensión",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" extensión",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" extensión"
+  },
+  "sourceHash": "4cf48a36632f1d17"
+}

@@ -1,0 +1,57 @@
+{
+  "locale": "es",
+  "name": "Cadena corporal de varias vueltas",
+  "description": "Una cadena corporal dorada muy versátil para llevar bajo una americana, sobre un jersey de cuello alto o como joya de verano sobre la piel.",
+  "fullDescription": "Discreta bajo la solapa de una americana y llamativa sobre la piel en la playa: varias cadenas finas rodean el torso formando un arnés minimalista que se mueve contigo.\n\nHecha a mano en acero inoxidable dorado. Ajustable: elige la extensión al finalizar la compra. Resistente al agua y al deslustre, de la oficina al fin de semana.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado (resistente al agua y al deslustre)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena corporal minimalista de varias vueltas"
+    },
+    {
+      "label": "Ocasión",
+      "value": "Día a día, oficina, playa, noche"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustable con extensiones"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpia suavemente con un paño suave. Guarda en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Expedición en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué talla elijo?",
+      "answer": "Elige una extensión de +7, +14 o +23 cm."
+    },
+    {
+      "question": "¿Cómo puedo combinarla?",
+      "answer": "Sobre un jersey de cuello alto, bajo una americana o sobre la piel en la playa."
+    }
+  ],
+  "metaTitle": "Cadena corporal de varias vueltas | Bodystrands",
+  "metaDescription": "Cadena corporal fina de varias vueltas en acero inoxidable dorado o plateado. Tres extensiones para ajustar el calce, ideal para playa y ciudad.",
+  "altText": "Cadena corporal minimalista de varias vueltas",
+  "primaryKeyword": "cadena corporal de varias vueltas",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" extensión",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" extensión",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" extensión"
+  },
+  "sourceHash": "5087d789a9363b38"
+}

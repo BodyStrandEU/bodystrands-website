@@ -1,0 +1,69 @@
+{
+  "locale": "pt",
+  "name": "Colar de costas cruzado para noiva",
+  "description": "Completa o teu visual de noiva com costas descobertas em dourado ou prateado. Este colar de costas ajustável cai elegantemente ao longo da coluna e combina com vestidos de costas abertas.\n\nMedidas: volta do pescoço de 64 cm (25,2 polegadas), passa pela cabeça sem fecho. Cintura/anca ajustável de 79 cm (31,1 polegadas) a 102 cm (40,2 polegadas). Escolhe S (+7 cm / 2,8 polegadas), M (+14 cm / 5,5 polegadas) ou L (+23 cm / 9,1 polegadas).",
+  "fullDescription": "Um design clássico de colar de costas em aço inoxidável dourado ou prateado, simples, elegante e versátil para peças de costas abertas. Três extensões permitem ajustar a queda ao vestido.\n\nFeito à mão em aço inoxidável. Ajustável com extensão S, M ou L. Envia-nos as tuas medidas após a encomenda para um ajuste personalizado.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Cores",
+      "value": "Dourado ou prateado"
+    },
+    {
+      "label": "Extensão S",
+      "value": "+7 cm (2,8 polegadas)"
+    },
+    {
+      "label": "Extensão M",
+      "value": "+14 cm (5,5 polegadas)"
+    },
+    {
+      "label": "Extensão L",
+      "value": "+23 cm (9,1 polegadas)"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Noiva, casamento, vestido de costas descobertas"
+    },
+    {
+      "label": "Ajuste à medida",
+      "value": "Envia-nos as medidas após a encomenda: ajuste sem custo adicional"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Evita água, perfumes e loções. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Tem fecho no pescoço?",
+      "answer": "Não, a volta de 64 cm passa pela cabeça sem fecho."
+    },
+    {
+      "question": "Posso pedir um tamanho personalizado?",
+      "answer": "Sim. Escolhe a extensão para a cintura ou anca e envia-nos as medidas após a encomenda."
+    }
+  ],
+  "metaTitle": "Colar de costas cruzado para noiva | Bodystrands",
+  "metaDescription": "Colar de costas cruzado em aço inoxidável dourado ou prateado para vestido de noiva de costas descobertas. Ajustável e adaptação à medida gratuita.",
+  "altText": "Colar de costas cruzado para vestido de noiva",
+  "primaryKeyword": "colar de costas noiva",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" extensão",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" extensão",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" extensão"
+  },
+  "sourceHash": "4cf48a36632f1d17"
+}

@@ -1,0 +1,57 @@
+{
+  "locale": "pt",
+  "name": "Corrente corporal de várias voltas",
+  "description": "Uma corrente corporal dourada versátil para usar por baixo de um blazer, sobre uma camisola de gola alta ou diretamente na pele no verão.",
+  "fullDescription": "Discreta sob a lapela de um blazer e marcante sobre a pele na praia: várias correntes finas envolvem o tronco, formando uma silhueta minimalista tipo arnês que acompanha os teus movimentos.\n\nFeita à mão em aço inoxidável dourado. Ajustável: escolhe a extensão ao finalizar a compra. Resistente à água e ao escurecimento, do escritório ao fim de semana.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado (resistente à água e ao escurecimento)"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente corporal minimalista de várias voltas"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Dia a dia, escritório, praia, noite"
+    },
+    {
+      "label": "Ajuste",
+      "value": "Ajustável com extensões"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpa suavemente com um pano macio. Guarda num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Expedição em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanho devo escolher?",
+      "answer": "Escolhe uma extensão de +7, +14 ou +23 cm."
+    },
+    {
+      "question": "Como posso usar esta corrente?",
+      "answer": "Sobre uma camisola de gola alta, por baixo de um blazer ou diretamente na pele na praia."
+    }
+  ],
+  "metaTitle": "Corrente corporal de várias voltas | Bodystrands",
+  "metaDescription": "Corrente corporal fina de várias voltas em aço inoxidável dourado ou prateado. Ajustável com três extensões, da praia à cidade.",
+  "altText": "Corrente corporal minimalista de várias voltas",
+  "primaryKeyword": "corrente corporal várias voltas",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" extensão",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" extensão",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" extensão"
+  },
+  "sourceHash": "5087d789a9363b38"
+}

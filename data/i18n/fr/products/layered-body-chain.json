@@ -1,0 +1,57 @@
+{
+  "locale": "fr",
+  "name": "Chaîne de corps multirang",
+  "description": "Une chaîne de corps dorée polyvalente, à porter sous un blazer, sur un col roulé ou seule sur la peau en été.",
+  "fullDescription": "Discrète sous le revers d'un blazer, audacieuse à même la peau à la plage : plusieurs chaînes fines enveloppent le buste en dessinant un harnais minimaliste qui suit les mouvements du corps.\n\nFabriquée à la main en acier inoxydable doré. Coupe ajustable : sélectionne la rallonge à la commande. Résiste à l'eau et au ternissement, du bureau au week-end.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré (résiste à l'eau et au ternissement)"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne de corps multirang minimaliste"
+    },
+    {
+      "label": "Occasion",
+      "value": "Quotidien, bureau, plage, soirée"
+    },
+    {
+      "label": "Ajustement",
+      "value": "Ajustable grâce aux rallonges"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer doucement avec un chiffon doux. Ranger dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Choisis une rallonge de +7, +14 ou +23 cm."
+    },
+    {
+      "question": "Comment porter cette chaîne ?",
+      "answer": "Sur un col roulé, sous un blazer ou à même la peau à la plage."
+    }
+  ],
+  "metaTitle": "Chaîne de corps multirang en acier | Bodystrands",
+  "metaDescription": "Chaîne de corps multirang fine en acier inoxydable doré ou argenté. Trois rallonges pour s'ajuster à ta silhouette, de la plage au bureau.",
+  "altText": "Chaîne de corps multirang minimaliste",
+  "primaryKeyword": "chaîne de corps multirang",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small · +7 cm / 2.8\" extender": "S · +7 cm / 2,8\" rallonge",
+    "Medium · +14 cm / 5.5\" extender": "M · +14 cm / 5,5\" rallonge",
+    "Large · +23 cm / 9.1\" extender": "L · +23 cm / 9,1\" rallonge"
+  },
+  "sourceHash": "5087d789a9363b38"
+}

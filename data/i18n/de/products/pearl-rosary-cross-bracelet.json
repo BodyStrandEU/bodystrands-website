@@ -1,0 +1,80 @@
+{
+  "locale": "de",
+  "name": "Perlen-Rosenkranzarmband mit Kreuz",
+  "description": "Zartes Rosenkranzarmband mit Perlen und Kreuzanhänger aus Edelstahl in Gold- oder Silberoptik. Ein besonderes Geschenk zur Kommunion, Firmung oder Taufe.",
+  "fullDescription": "Handgefertigtes Armband mit einer Reihe feiner Perlen und einem passenden Kreuzanhänger, der mit kleinen Perlen besetzt ist. Schöner Begleiter zur Erstkommunion, Firmung oder im Alltag.\n\nMaterial: Edelstahl mit Perlen\nStil: Rosenkranzarmband aus Perlen mit Kreuzanhänger\nAnlass: Kommunion, Firmung, Taufe, Alltag\nPflege: Sanft mit weichem Tuch nach dem Tragen abwischen und luftdicht aufbewahren.\nVersand: Versand innerhalb von 1–2 Werktagen\nVerschluss: Karabinerverschluss mit 5 cm (2″) Verlängerung\nGröße: 14–23 cm (5.5″–9″) + 5 cm (2″) Verlängerung\nOberfläche: Goldoptik oder Silberoptik\nWasserfest: Ja\nAnlaufbeständig: Ja\n\nMiss den Handgelenkumfang; für eine andere Größe melde dich nach der Bestellung, wir passen das Armband kostenlos an.\n\nJedes Stück ist handgefertigt; leichte Abweichungen sind möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl mit Perlen"
+    },
+    {
+      "label": "Stil",
+      "value": "Rosenkranzarmband aus Perlen mit Kreuzanhänger"
+    },
+    {
+      "label": "Anlass",
+      "value": "Kommunion, Firmung, Taufe, Alltag"
+    },
+    {
+      "label": "Pflege",
+      "value": "Sanft mit weichem Tuch nach dem Tragen abwischen und luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss mit 5 cm (2″) Verlängerung"
+    },
+    {
+      "label": "Größe",
+      "value": "14–23 cm (5.5″–9″) + 5 cm (2″) Verlängerung"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldoptik oder Silberoptik"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Aus welchem Material besteht der Schmuck?",
+      "answer": "Edelstahl mit Perlen; Goldoptik oder Silberoptik."
+    },
+    {
+      "question": "Welche Größe passt?",
+      "answer": "14–23 cm (5.5″–9″) + 5 cm (2″) Verlängerung. Miss den Handgelenkumfang; für eine andere Größe melde dich nach der Bestellung, wir passen das Armband kostenlos an."
+    }
+  ],
+  "metaTitle": "Perlen-Rosenkranzarmband mit Kreuz | Bodystrands",
+  "metaDescription": "Zartes Rosenkranzarmband mit Perlen und Kreuzanhänger aus Edelstahl in Gold- oder Silberoptik. Ein besonderes Geschenk zur Kommunion, Firmung oder Taufe.",
+  "altText": "Perlen-Rosenkranzarmband mit Kreuz – Goldoptik / Silberoptik",
+  "primaryKeyword": "Rosenkranzarmband mit Kreuz",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Gold Tone": "Goldoptik",
+    "Silver Tone": "Silberoptik",
+    "14 CM (5.5\")": "14 cm (5.5\")",
+    "15 CM (5.9\")": "15 cm (5.9\")",
+    "16 CM (6.3\")": "16 cm (6.3\")",
+    "17 CM (6.7\")": "17 cm (6.7\")",
+    "18 CM (7.1\")": "18 cm (7.1\")",
+    "19 CM (7.5\")": "19 cm (7.5\")",
+    "20 CM (7.9\")": "20 cm (7.9\")",
+    "21 CM (8.3\")": "21 cm (8.3\")",
+    "22 CM (8.7\")": "22 cm (8.7\")",
+    "23 CM (9.1\")": "23 cm (9.1\")"
+  },
+  "sourceHash": "3e34bf46c79cd75f"
+}

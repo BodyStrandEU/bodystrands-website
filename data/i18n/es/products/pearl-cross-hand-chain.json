@@ -1,0 +1,60 @@
+{
+  "locale": "es",
+  "name": "Cadena de mano de perlas con cruz",
+  "description": "Cadena de mano de acero inoxidable con perlas, sobre el dorso de la mano. Una pequeña cruz de perlas cuelga junto a la muñeca.",
+  "fullDescription": "Joya hecha a mano para el día a día, las vacaciones, la piscina o los festivales. Combina con anillos y otras joyas; el acero inoxidable resiste el agua y el deslustre.\n\nMaterial: Acero inoxidable con perlas\nAcabado: Tono dorado o plateado\nDiseño: Cadena de mano de perlas con cruz de perlas colgante\nLongitud de pulsera: 16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)\nResistente al agua: Sí\nResistente al deslustre: Sí\nCuidados: Limpiar suavemente con un paño suave tras cada uso y guardar en un recipiente hermético.\nEnvío: Envío en 1–2 días laborables",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable con perlas"
+    },
+    {
+      "label": "Acabado",
+      "value": "Tono dorado o plateado"
+    },
+    {
+      "label": "Diseño",
+      "value": "Cadena de mano de perlas con cruz de perlas colgante"
+    },
+    {
+      "label": "Longitud de pulsera",
+      "value": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave tras cada uso y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿De qué material está hecha la joya?",
+      "answer": "Acero inoxidable con perlas; Tono dorado o plateado."
+    },
+    {
+      "question": "¿Cuánto mide la cadena de mano?",
+      "answer": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)."
+    }
+  ],
+  "metaTitle": "Cadena de mano de perlas con cruz | Bodystrands",
+  "metaDescription": "Cadena de mano de acero inoxidable con perlas, sobre el dorso de la mano. Una pequeña cruz de perlas cuelga junto a la muñeca.",
+  "altText": "Cadena de mano de perlas con cruz – Dorado / Plateado",
+  "primaryKeyword": "Cadena de mano perlas",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "11b628f5bdb04d83"
+}

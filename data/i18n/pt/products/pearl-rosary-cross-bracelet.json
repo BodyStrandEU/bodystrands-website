@@ -1,0 +1,80 @@
+{
+  "locale": "pt",
+  "name": "Pulseira terço de pérolas com cruz",
+  "description": "Pulseira terço delicada de pérolas e cruz em aço inoxidável dourado ou prateado. Um presente de comunhão, crisma ou batizado.",
+  "fullDescription": "Pulseira feita à mão com uma fila de pérolas delicadas e uma cruz decorada com pequenas pérolas a condizer. Para primeira comunhão, crisma ou uso diário.\n\nMaterial: Aço inoxidável com pérolas\nEstilo: Pulseira terço de pérolas com pendente em cruz\nOcasião: Comunhão, crisma, batizado, dia a dia\nCuidados: Limpar suavemente com um pano macio após cada utilização e guardar num recipiente hermético.\nEnvio: Envio em 1–2 dias úteis\nFecho: Fecho mosquetão com extensão de 5 cm (2″)\nTamanho: 14–23 cm (5.5″–9″) + extensão de 5 cm (2″)\nAcabamento: Tom dourado ou prateado\nResistente à água: Sim\nResistente ao escurecimento: Sim\n\nMeça o perímetro do pulso; para outro tamanho, contacte-nos após encomendar e ajustaremos gratuitamente.\n\nCada peça é feita à mão; podem existir pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável com pérolas"
+    },
+    {
+      "label": "Estilo",
+      "value": "Pulseira terço de pérolas com pendente em cruz"
+    },
+    {
+      "label": "Ocasião",
+      "value": "Comunhão, crisma, batizado, dia a dia"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização e guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho mosquetão com extensão de 5 cm (2″)"
+    },
+    {
+      "label": "Tamanho",
+      "value": "14–23 cm (5.5″–9″) + extensão de 5 cm (2″)"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Tom dourado ou prateado"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De que material é feita a joia?",
+      "answer": "Aço inoxidável com pérolas; Tom dourado ou prateado."
+    },
+    {
+      "question": "Que tamanho escolher?",
+      "answer": "14–23 cm (5.5″–9″) + extensão de 5 cm (2″). Meça o perímetro do pulso; para outro tamanho, contacte-nos após encomendar e ajustaremos gratuitamente."
+    }
+  ],
+  "metaTitle": "Pulseira terço de pérolas com cruz | Bodystrands",
+  "metaDescription": "Pulseira terço delicada de pérolas e cruz em aço inoxidável dourado ou prateado. Um presente de comunhão, crisma ou batizado.",
+  "altText": "Pulseira terço de pérolas com cruz – Dourado / Prateado",
+  "primaryKeyword": "Pulseira terço cruz",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "14 CM (5.5\")": "14 cm (5.5\")",
+    "15 CM (5.9\")": "15 cm (5.9\")",
+    "16 CM (6.3\")": "16 cm (6.3\")",
+    "17 CM (6.7\")": "17 cm (6.7\")",
+    "18 CM (7.1\")": "18 cm (7.1\")",
+    "19 CM (7.5\")": "19 cm (7.5\")",
+    "20 CM (7.9\")": "20 cm (7.9\")",
+    "21 CM (8.3\")": "21 cm (8.3\")",
+    "22 CM (8.7\")": "22 cm (8.7\")",
+    "23 CM (9.1\")": "23 cm (9.1\")"
+  },
+  "sourceHash": "3e34bf46c79cd75f"
+}

@@ -1,0 +1,80 @@
+{
+  "locale": "it",
+  "name": "Bracciale rosario di perle con croce",
+  "description": "Bracciale rosario delicato di perle con croce in acciaio inox color oro o argento. Un regalo per comunione, cresima o battesimo.",
+  "fullDescription": "Bracciale fatto a mano con un filo di perle delicate e una croce decorata da piccole perle coordinate. Da indossare alla prima comunione, alla cresima o ogni giorno.\n\nMateriale: Acciaio inox con perle\nStile: Bracciale rosario di perle con ciondolo a croce\nOccasione: Comunione, cresima, battesimo, uso quotidiano\nCura: Pulire delicatamente con un panno morbido dopo ogni utilizzo e conservare in un contenitore ermetico.\nSpedizione: Spedizione entro 1–2 giorni lavorativi\nChiusura: Chiusura a moschettone con estensione di 5 cm (2″)\nMisura: 14–23 cm (5.5″–9″) + estensione di 5 cm (2″)\nFinitura: Color oro o argento\nResistente all'acqua: Sì\nResistente all'ossidazione superficiale: Sì\n\nMisura la circonferenza del polso; per una misura diversa, contattaci dopo l'ordine e la adatteremo gratuitamente.\n\nOgni pezzo è fatto a mano; sono possibili lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox con perle"
+    },
+    {
+      "label": "Stile",
+      "value": "Bracciale rosario di perle con ciondolo a croce"
+    },
+    {
+      "label": "Occasione",
+      "value": "Comunione, cresima, battesimo, uso quotidiano"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura a moschettone con estensione di 5 cm (2″)"
+    },
+    {
+      "label": "Misura",
+      "value": "14–23 cm (5.5″–9″) + estensione di 5 cm (2″)"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro o argento"
+    },
+    {
+      "label": "Resistente all'acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all'ossidazione superficiale",
+      "value": "Sì"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Di quale materiale è fatto il gioiello?",
+      "answer": "Acciaio inox con perle; Color oro o argento."
+    },
+    {
+      "question": "Quale misura scegliere?",
+      "answer": "14–23 cm (5.5″–9″) + estensione di 5 cm (2″). Misura la circonferenza del polso; per una misura diversa, contattaci dopo l'ordine e la adatteremo gratuitamente."
+    }
+  ],
+  "metaTitle": "Bracciale rosario di perle con croce | Bodystrands",
+  "metaDescription": "Bracciale rosario delicato di perle con croce in acciaio inox color oro o argento. Un regalo per comunione, cresima o battesimo.",
+  "altText": "Bracciale rosario di perle con croce – Color oro / Color argento",
+  "primaryKeyword": "Bracciale rosario croce",
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "14 CM (5.5\")": "14 cm (5.5\")",
+    "15 CM (5.9\")": "15 cm (5.9\")",
+    "16 CM (6.3\")": "16 cm (6.3\")",
+    "17 CM (6.7\")": "17 cm (6.7\")",
+    "18 CM (7.1\")": "18 cm (7.1\")",
+    "19 CM (7.5\")": "19 cm (7.5\")",
+    "20 CM (7.9\")": "20 cm (7.9\")",
+    "21 CM (8.3\")": "21 cm (8.3\")",
+    "22 CM (8.7\")": "22 cm (8.7\")",
+    "23 CM (9.1\")": "23 cm (9.1\")"
+  },
+  "sourceHash": "3e34bf46c79cd75f"
+}

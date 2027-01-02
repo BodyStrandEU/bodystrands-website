@@ -1,0 +1,80 @@
+{
+  "locale": "fr",
+  "name": "Bracelet chapelet de perles avec croix",
+  "description": "Bracelet chapelet délicat à perles et croix en acier inoxydable doré ou argenté. Un cadeau de communion, confirmation ou baptême.",
+  "fullDescription": "Bracelet fait à la main, composé de perles délicates et d'une croix ornée de petites perles assorties. À porter lors d'une première communion, d'une confirmation ou au quotidien.\n\nMatière: Acier inoxydable avec perles\nStyle: Bracelet chapelet en perles avec pendentif croix\nOccasion: Communion, confirmation, baptême, quotidien\nEntretien: Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique.\nExpédition: Expédition sous 1 à 2 jours ouvrés\nFermoir: Fermoir mousqueton avec extension de 5 cm (2″)\nTaille: 14–23 cm (5.5″–9″) + extension de 5 cm (2″)\nFinition: Dorée ou argentée\nRésistant à l'eau: Oui\nRésistant au ternissement: Oui\n\nMesurez votre tour de poignet ; pour une autre taille, contactez-nous après la commande pour un ajustement gratuit.\n\nChaque pièce est faite à la main ; de légères variations sont possibles.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable avec perles"
+    },
+    {
+      "label": "Style",
+      "value": "Bracelet chapelet en perles avec pendentif croix"
+    },
+    {
+      "label": "Occasion",
+      "value": "Communion, confirmation, baptême, quotidien"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton avec extension de 5 cm (2″)"
+    },
+    {
+      "label": "Taille",
+      "value": "14–23 cm (5.5″–9″) + extension de 5 cm (2″)"
+    },
+    {
+      "label": "Finition",
+      "value": "Dorée ou argentée"
+    },
+    {
+      "label": "Résistant à l'eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résistant au ternissement",
+      "value": "Oui"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De quelle matière est fait le bijou ?",
+      "answer": "Acier inoxydable avec perles; Dorée ou argentée."
+    },
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "14–23 cm (5.5″–9″) + extension de 5 cm (2″). Mesurez votre tour de poignet ; pour une autre taille, contactez-nous après la commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Bracelet chapelet de perles avec croix | Bodystrands",
+  "metaDescription": "Bracelet chapelet délicat à perles et croix en acier inoxydable doré ou argenté. Un cadeau de communion, confirmation ou baptême.",
+  "altText": "Bracelet chapelet de perles avec croix – Doré / Argenté",
+  "primaryKeyword": "Bracelet chapelet croix",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "14 CM (5.5\")": "14 cm (5.5\")",
+    "15 CM (5.9\")": "15 cm (5.9\")",
+    "16 CM (6.3\")": "16 cm (6.3\")",
+    "17 CM (6.7\")": "17 cm (6.7\")",
+    "18 CM (7.1\")": "18 cm (7.1\")",
+    "19 CM (7.5\")": "19 cm (7.5\")",
+    "20 CM (7.9\")": "20 cm (7.9\")",
+    "21 CM (8.3\")": "21 cm (8.3\")",
+    "22 CM (8.7\")": "22 cm (8.7\")",
+    "23 CM (9.1\")": "23 cm (9.1\")"
+  },
+  "sourceHash": "3e34bf46c79cd75f"
+}

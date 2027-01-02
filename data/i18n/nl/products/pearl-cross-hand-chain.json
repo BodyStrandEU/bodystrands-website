@@ -1,0 +1,60 @@
+{
+  "locale": "nl",
+  "name": "Parelhandketting met kruis",
+  "description": "Handketting van roestvrij staal met parels, over de handrug. Een klein kruis met parels hangt bij de pols.",
+  "fullDescription": "Handgemaakt sieraad voor dagelijks gebruik, vakantie, zwembad of festivals. Combineer met ringen en andere sieraden. Het staal is bestand tegen water en aanslag.\n\nMateriaal: Roestvrij staal met parels\nAfwerking: Goudkleur of zilverkleur\nOntwerp: Handketting met parels en bungelende parelkruishanger\nArmbandlengte: 16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)\nWaterbestendig: Ja\nBestand tegen aanslag: Ja\nOnderhoud: Na het dragen voorzichtig afnemen met een zachte doek en luchtdicht bewaren.\nVerzending: Verzending binnen 1–2 werkdagen",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal met parels"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Goudkleur of zilverkleur"
+    },
+    {
+      "label": "Ontwerp",
+      "value": "Handketting met parels en bungelende parelkruishanger"
+    },
+    {
+      "label": "Armbandlengte",
+      "value": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Bestand tegen aanslag",
+      "value": "Ja"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek en luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Van welk materiaal is het sieraad gemaakt?",
+      "answer": "Roestvrij staal met parels; Goudkleur of zilverkleur."
+    },
+    {
+      "question": "Hoe lang is de handketting?",
+      "answer": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)."
+    }
+  ],
+  "metaTitle": "Parelhandketting met kruis | Bodystrands",
+  "metaDescription": "Handketting van roestvrij staal met parels, over de handrug. Een klein kruis met parels hangt bij de pols.",
+  "altText": "Parelhandketting met kruis – Goudkleur / Zilverkleur",
+  "primaryKeyword": "Parelhandketting",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleur",
+    "Silver Tone": "Zilverkleur"
+  },
+  "sourceHash": "11b628f5bdb04d83"
+}

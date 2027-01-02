@@ -1,0 +1,60 @@
+{
+  "locale": "de",
+  "name": "Perlen-Handkette mit Kreuz",
+  "description": "Handkette aus Edelstahl mit Perlen, die über den Handrücken verläuft. Am Handgelenk schwingt ein kleiner Kreuzanhänger mit Perlen.",
+  "fullDescription": "Handgefertigter Handschmuck für Alltag, Urlaub, Pool und Festivals. Gut mit Ringen und anderen Schmuckstücken kombinierbar; der Edelstahl ist wasser- und anlaufbeständig.\n\nMaterial: Edelstahl mit Perlen\nOberfläche: Goldoptik oder Silberoptik\nDesign: Handkette mit Perlen und beweglichem Perlenkreuz\nArmbandlänge: 16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)\nWasserfest: Ja\nAnlaufbeständig: Ja\nPflege: Sanft mit weichem Tuch nach dem Tragen abwischen und luftdicht aufbewahren.\nVersand: Versand innerhalb von 1–2 Werktagen",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl mit Perlen"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldoptik oder Silberoptik"
+    },
+    {
+      "label": "Design",
+      "value": "Handkette mit Perlen und beweglichem Perlenkreuz"
+    },
+    {
+      "label": "Armbandlänge",
+      "value": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Sanft mit weichem Tuch nach dem Tragen abwischen und luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Aus welchem Material besteht der Schmuck?",
+      "answer": "Edelstahl mit Perlen; Goldoptik oder Silberoptik."
+    },
+    {
+      "question": "Wie lang ist die Handkette?",
+      "answer": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)."
+    }
+  ],
+  "metaTitle": "Perlen-Handkette mit Kreuz | Bodystrands",
+  "metaDescription": "Handkette aus Edelstahl mit Perlen, die über den Handrücken verläuft. Am Handgelenk schwingt ein kleiner Kreuzanhänger mit Perlen.",
+  "altText": "Perlen-Handkette mit Kreuz – Goldoptik / Silberoptik",
+  "primaryKeyword": "Perlen Handkette",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldoptik",
+    "Silver Tone": "Silberoptik"
+  },
+  "sourceHash": "11b628f5bdb04d83"
+}

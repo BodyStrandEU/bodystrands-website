@@ -1,0 +1,60 @@
+{
+  "locale": "fr",
+  "name": "Bijou de main en perles avec croix",
+  "description": "Bijou de main en acier inoxydable et perles, passant sur le dos de la main. Une petite croix ornée de perles pend au poignet.",
+  "fullDescription": "Bijou fait à la main pour le quotidien, les vacances, la piscine ou les festivals. À associer aux bagues et autres bijoux. L'acier inoxydable résiste à l'eau et au ternissement.\n\nMatière: Acier inoxydable avec perles\nFinition: Dorée ou argentée\nMotif: Bijou de main perlé avec croix pendante ornée de perles\nLongueur du bracelet: 16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)\nRésistant à l'eau: Oui\nRésistant au ternissement: Oui\nEntretien: Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique.\nExpédition: Expédition sous 1 à 2 jours ouvrés",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable avec perles"
+    },
+    {
+      "label": "Finition",
+      "value": "Dorée ou argentée"
+    },
+    {
+      "label": "Motif",
+      "value": "Bijou de main perlé avec croix pendante ornée de perles"
+    },
+    {
+      "label": "Longueur du bracelet",
+      "value": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)"
+    },
+    {
+      "label": "Résistant à l'eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résistant au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De quelle matière est fait le bijou ?",
+      "answer": "Acier inoxydable avec perles; Dorée ou argentée."
+    },
+    {
+      "question": "Quelle est la longueur du bijou de main ?",
+      "answer": "16.5 cm (6.5″) + 4 cm (1.6″) · 16.5–20.5 cm (6.5″–8.1″)."
+    }
+  ],
+  "metaTitle": "Bijou de main en perles avec croix | Bodystrands",
+  "metaDescription": "Bijou de main en acier inoxydable et perles, passant sur le dos de la main. Une petite croix ornée de perles pend au poignet.",
+  "altText": "Bijou de main en perles avec croix – Doré / Argenté",
+  "primaryKeyword": "Bijou de main perles",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "11b628f5bdb04d83"
+}

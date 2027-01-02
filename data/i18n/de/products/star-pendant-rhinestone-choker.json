@@ -1,0 +1,55 @@
+{
+  "locale": "de",
+  "name": "Filigrane Stern-Choker-Halskette mit Strass",
+  "description": "Ein 11 mm großer Sternanhänger aus Strass an einer feinen goldfarbenen Spiegelgliederkette, die am Schlüsselbein sitzt. In Rot, Grün oder Weiß.",
+  "fullDescription": "Ein funkelnder 11 mm Sternanhänger hängt von einer filigranen goldfarbenen Spiegelgliederkette. Die Kette sitzt am Schlüsselbein und passt zu festlichen Anlässen ebenso wie zum Alltag. Wähle den Strassstern in Rot, Grün oder Weiß. Handgefertigter, wasserfester und anlaufbeständiger Edelstahl.\n\n35 cm Kette + 6 cm Verlängerung.\n\nSchreib uns nach dem Kauf, wenn du eine andere Länge brauchst; wir passen die Kette an.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldfarben"
+    },
+    {
+      "label": "Anhänger",
+      "value": "11 mm Sternanhänger aus Strass"
+    },
+    {
+      "label": "Länge",
+      "value": "35 cm Kette + 6 cm Verlängerung"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie groß ist der Stern?",
+      "answer": "Der Strass-Stern misst 11 mm und ist in Rot, Grün oder Weiß erhältlich."
+    },
+    {
+      "question": "Wie lang ist der Choker?",
+      "answer": "35 cm plus 6 cm Verlängerung. Für eine andere Länge schreib uns nach dem Kauf."
+    }
+  ],
+  "metaTitle": "Stern Choker Halskette mit Strass | Bodystrands",
+  "metaDescription": "Goldfarbene Spiegelgliederkette mit 11 mm Strassstern in Rot, Grün oder Weiß. Wasserfester Edelstahl, 35–41 cm.",
+  "altText": "Filigrane goldfarbene Edelstahl-Chokerkette mit kleinem Strassstern",
+  "primaryKeyword": "Stern Choker Halskette Strass",
+  "groupLabels": {
+    "Rhinestone Color": "Strassfarbe"
+  },
+  "optionLabels": {
+    "Red": "Rot",
+    "Green": "Grün",
+    "White": "Weiß"
+  },
+  "sourceHash": "e2be03e724823214"
+}

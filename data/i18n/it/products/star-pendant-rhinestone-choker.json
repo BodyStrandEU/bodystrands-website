@@ -1,0 +1,55 @@
+{
+  "locale": "it",
+  "name": "Girocollo sottile con stella in strass",
+  "description": "Stella in strass da 11 mm su una sottile catenina dorata a maglie a specchio, vicino alla clavicola. Strass rosso, verde o bianco.",
+  "fullDescription": "Una stellina scintillante da 11 mm pende da una delicata catena dorata a maglie a specchio. Il girocollo si appoggia vicino alla clavicola e si abbina agli abiti da festa e a quelli di tutti i giorni. Scegli strass rossi, verdi o bianchi. Realizzata a mano in acciaio inox resistente all’acqua e all’annerimento.\n\nCatena da 35 cm + prolunga da 6 cm.\n\nScrivici dopo l’acquisto se desideri un’altra lunghezza; adatteremo la collana.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Ciondolo a stella in strass da 11 mm"
+    },
+    {
+      "label": "Lunghezza",
+      "value": "Catena da 35 cm + prolunga da 6 cm"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto misura la stella?",
+      "answer": "11 mm, disponibile con strass rossi, verdi o bianchi."
+    },
+    {
+      "question": "Quanto è lungo il girocollo?",
+      "answer": "35 cm più prolunga da 6 cm. Scrivici dopo l’acquisto per una lunghezza diversa."
+    }
+  ],
+  "metaTitle": "Girocollo stella in strass acciaio inox | Bodystrands",
+  "metaDescription": "Catenina dorata a specchio con stella in strass 11 mm rossa, verde o bianca. Acciaio inox resistente all’acqua, 35–41 cm.",
+  "altText": "Girocollo dorato sottile in acciaio inox con stellina in strass",
+  "primaryKeyword": "girocollo stella strass",
+  "groupLabels": {
+    "Rhinestone Color": "Colore strass"
+  },
+  "optionLabels": {
+    "Red": "Rosso",
+    "Green": "Verde",
+    "White": "Bianco"
+  },
+  "sourceHash": "e2be03e724823214"
+}

@@ -1,0 +1,78 @@
+{
+  "locale": "it",
+  "name": "Collana doppia con iniziale in strass",
+  "description": "La tua iniziale in strass scintillanti su due delicate catene dorate, a maglie a specchio e sottili. Acciaio inox fatto a mano.",
+  "fullDescription": "Due catene per un gioiello personale. La catena dorata a maglie a specchio si sovrappone alla catenina sottile che porta la tua iniziale in strass. Scegli una lettera da A a Z, per un look discreto a strati e personalizzato. Realizzata a mano in acciaio inox resistente all’acqua e all’annerimento, per l’uso quotidiano.\n\nCatena da 35 cm + prolunga da 6 cm.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Ciondolo iniziale in strass (A–Z)"
+    },
+    {
+      "label": "Lunghezza",
+      "value": "Catena da 35 cm + prolunga da 6 cm"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali lettere posso scegliere?",
+      "answer": "Tutte le lettere da A a Z, con ciondolo in strass."
+    },
+    {
+      "question": "Quanto è lunga la collana?",
+      "answer": "35 cm più una prolunga da 6 cm, fino a 41 cm."
+    }
+  ],
+  "metaTitle": "Collana doppia iniziale personalizzata strass | Bodystrands",
+  "metaDescription": "Collana doppia dorata con iniziale in strass A–Z e catene a specchio e sottile. Acciaio inox resistente all’acqua, 35–41 cm.",
+  "altText": "Collana doppia dorata in acciaio inox con catenina a specchio e iniziale in strass",
+  "primaryKeyword": "collana doppia iniziale strass",
+  "groupLabels": {
+    "Letter": "Lettera"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "a493080256a75730"
+}

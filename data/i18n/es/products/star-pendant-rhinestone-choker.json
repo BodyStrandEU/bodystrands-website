@@ -1,0 +1,55 @@
+{
+  "locale": "es",
+  "name": "Gargantilla fina con estrella de strass",
+  "description": "Una estrella de strass de 11 mm en delicada cadena dorada de eslabones espejo a la altura de la clavícula. Strass rojo, verde o blanco.",
+  "fullDescription": "Una estrella brillante de 11 mm cuelga de una fina cadena dorada de eslabones espejo. La gargantilla queda a la altura de la clavícula y se puede llevar tanto en fiestas como a diario. Elige strass rojo, verde o blanco. Hecha a mano en acero inoxidable resistente al agua y al deslustre.\n\nCadena de 35 cm + alargador de 6 cm.\n\nSi necesitas otra longitud, escríbenos después de comprarla y la ajustaremos.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado"
+    },
+    {
+      "label": "Colgante",
+      "value": "Colgante de estrella de strass de 11 mm"
+    },
+    {
+      "label": "Longitud",
+      "value": "Cadena de 35 cm + alargador de 6 cm"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto mide la estrella?",
+      "answer": "11 mm, disponible en strass rojo, verde o blanco."
+    },
+    {
+      "question": "¿Cuánto mide la gargantilla?",
+      "answer": "35 cm más un alargador de 6 cm. Escríbenos después de la compra para otra longitud."
+    }
+  ],
+  "metaTitle": "Gargantilla estrella de strass acero inoxidable | Bodystrands",
+  "metaDescription": "Cadena dorada de eslabones espejo con estrella de strass 11 mm en rojo, verde o blanco. Acero inoxidable resistente al agua, 35–41 cm.",
+  "altText": "Gargantilla fina dorada de acero inoxidable con pequeña estrella de strass",
+  "primaryKeyword": "gargantilla estrella strass",
+  "groupLabels": {
+    "Rhinestone Color": "Color del strass"
+  },
+  "optionLabels": {
+    "Red": "Rojo",
+    "Green": "Verde",
+    "White": "Blanco"
+  },
+  "sourceHash": "e2be03e724823214"
+}

@@ -1,0 +1,78 @@
+{
+  "locale": "de",
+  "name": "Doppellagige Initialen-Halskette mit Strass",
+  "description": "Deine Initiale aus funkelndem Strass an einer feinen goldfarbenen Kombination aus Spiegelglieder- und Ankerkette. Handgefertigter Edelstahl.",
+  "fullDescription": "Ein persönliches Schmuckstück mit zwei feinen Ketten. Die goldfarbene Spiegelgliederkette sitzt über einer Ankerkette, an der deine Strass-Initiale hängt. Wähle einen Buchstaben von A bis Z für einen dezenten, individuellen Lagenlook. Handgefertigt aus wasserfestem, anlaufbeständigem Edelstahl für den Alltag.\n\n35 cm Kette + 6 cm Verlängerung.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldfarben"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Buchstabenanhänger aus Strass (A–Z)"
+    },
+    {
+      "label": "Länge",
+      "value": "35 cm Kette + 6 cm Verlängerung"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Buchstaben stehen zur Auswahl?",
+      "answer": "Alle Buchstaben von A bis Z sind verfügbar. Der Buchstabe ist mit Strass besetzt."
+    },
+    {
+      "question": "Wie lang ist die Kette?",
+      "answer": "35 cm Grundlänge plus 6 cm Verlängerung, also bis zu 41 cm."
+    }
+  ],
+  "metaTitle": "Doppellagige Initialen Halskette Strass | Bodystrands",
+  "metaDescription": "Personalisierte goldfarbene Halskette mit zwei Lagen und Strassbuchstabe A–Z. Wasserfester Edelstahl, 35–41 cm.",
+  "altText": "Goldfarbene doppellagige Edelstahl-Halskette mit feiner Spiegelgliederkette und Strass-Initiale",
+  "primaryKeyword": "Initialen Halskette Strass doppellagig",
+  "groupLabels": {
+    "Letter": "Buchstabe"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "a493080256a75730"
+}

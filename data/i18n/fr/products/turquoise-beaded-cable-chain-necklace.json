@@ -1,0 +1,45 @@
+{
+  "locale": "fr",
+  "name": "Collier chaîne forçat et perles émaillées turquoise",
+  "description": "Une fine chaîne forçat dorée en acier inoxydable, ponctuée de perles en émail couleur turquoise. Pour la plage, un mariage ou le quotidien.",
+  "fullDescription": "Une chaîne forçat fine réalisée à la main, avec des perles en émail couleur turquoise intégrées aux maillons dorés en acier inoxydable. Un détail délicat et original à porter à la plage, lors d’un mariage ou tous les jours. Résiste à l’eau et au ternissement.\n\nChaîne de 35 cm + rallonge de 6 cm.\n\nBesoin d’une autre longueur ? Écrivez-nous après la commande ; nous l’ajusterons gratuitement.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré"
+    },
+    {
+      "label": "Longueur",
+      "value": "Chaîne de 35 cm + rallonge de 6 cm"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Les perles sont-elles des pierres de turquoise ?",
+      "answer": "Non, les perles sont en émail couleur turquoise."
+    },
+    {
+      "question": "Peut-on ajuster la chaîne ?",
+      "answer": "35 cm plus 6 cm de rallonge. Contactez-nous après la commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Collier perles émaillées turquoise acier | Bodystrands",
+  "metaDescription": "Fine chaîne forçat dorée en acier inoxydable avec perles en émail couleur turquoise. Résiste à l’eau, 35 cm + rallonge 6 cm.",
+  "altText": "Collier fin en acier inoxydable doré avec perles en émail turquoise",
+  "primaryKeyword": "collier perles émail turquoise",
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "12b6a046434913aa"
+}

@@ -1,0 +1,78 @@
+{
+  "locale": "pt",
+  "name": "Colar duplo com inicial em strass",
+  "description": "A tua inicial em strass cintilante numa delicada combinação de corrente dourada de elos espelhados e corrente fina. Aço inoxidável feito à mão.",
+  "fullDescription": "Duas correntes para uma joia pessoal. Uma corrente dourada de elos espelhados sobrepõe-se a uma corrente fina que leva a tua inicial em strass cintilante. Escolhe uma letra de A a Z para um estilo discreto de duas camadas e personalizado. Feito à mão em aço inoxidável resistente à água e ao escurecimento, para o dia a dia.\n\nCorrente de 35 cm + extensor de 6 cm.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Dourado"
+    },
+    {
+      "label": "Pendente",
+      "value": "Pendente inicial em strass (A–Z)"
+    },
+    {
+      "label": "Comprimento",
+      "value": "Corrente de 35 cm + extensor de 6 cm"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que letras posso escolher?",
+      "answer": "Todas as letras de A a Z estão disponíveis como pendente em strass."
+    },
+    {
+      "question": "Qual é o comprimento do colar?",
+      "answer": "35 cm mais extensor de 6 cm, até 41 cm."
+    }
+  ],
+  "metaTitle": "Colar duplo com inicial personalizada strass | Bodystrands",
+  "metaDescription": "Colar duplo dourado com inicial em strass A–Z, elos espelhados e corrente fina. Aço inoxidável resistente à água, 35–41 cm.",
+  "altText": "Colar duplo dourado em aço inoxidável com elos espelhados e inicial em strass",
+  "primaryKeyword": "colar duplo inicial strass",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "a493080256a75730"
+}

@@ -1,0 +1,78 @@
+{
+  "locale": "fr",
+  "name": "Collier double avec initiale en strass",
+  "description": "Votre initiale en strass scintillants, associée à deux fines chaînes dorées, à maillons miroir et forçat. Acier inoxydable fait main.",
+  "fullDescription": "Un collier à deux rangs pour un bijou vraiment personnel. Une chaîne dorée à maillons miroir se superpose à une chaîne forçat qui porte votre initiale en strass. Choisissez votre lettre de A à Z pour un style délicat et personnalisé. Fabriqué à la main en acier inoxydable résistant à l’eau et au ternissement, pour le quotidien.\n\nChaîne de 35 cm + rallonge de 6 cm.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Pendentif initiale en strass (A–Z)"
+    },
+    {
+      "label": "Longueur",
+      "value": "Chaîne de 35 cm + rallonge de 6 cm"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles lettres sont disponibles ?",
+      "answer": "Toutes les lettres de A à Z, sous forme de pendentif en strass."
+    },
+    {
+      "question": "Quelle est la longueur du collier ?",
+      "answer": "35 cm plus une rallonge de 6 cm, soit jusqu’à 41 cm."
+    }
+  ],
+  "metaTitle": "Collier double initiale personnalisée strass | Bodystrands",
+  "metaDescription": "Collier double doré avec initiale en strass A–Z et chaînes miroir et forçat. Acier inoxydable résistant à l’eau, 35–41 cm.",
+  "altText": "Collier doré à deux rangs en acier inoxydable avec chaîne miroir et initiale en strass",
+  "primaryKeyword": "collier double initiale strass",
+  "groupLabels": {
+    "Letter": "Lettre"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "a493080256a75730"
+}

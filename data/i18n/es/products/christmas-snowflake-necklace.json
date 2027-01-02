@@ -1,0 +1,41 @@
+{
+  "locale": "es",
+  "name": "Collar fino con copo de nieve",
+  "description": "Un pequeño copo de nieve dorado en una delicada cadena de eslabones espejo. Sencillo, invernal y perfecto incluso después de las fiestas.",
+  "fullDescription": "Una delicada cadena de eslabones espejo de acero inoxidable hecha a mano con un pequeño colgante de copo de nieve en latón chapado en oro de 18 quilates, adornado con strass. Un motivo invernal discreto para el día a día, incluso después de las fiestas, con una cadena que conserva su color.\n\nCadena de 35 cm + alargador de 6 cm.\n\n¿Necesitas otra longitud? Escríbenos después de hacer el pedido; la ajustaremos gratis.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Cadena de acero inoxidable; copo de nieve de latón chapado en oro de 18 quilates"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado"
+    },
+    {
+      "label": "Colgante",
+      "value": "Colgante de copo de nieve con strass"
+    },
+    {
+      "label": "Longitud",
+      "value": "Cadena de 35 cm + alargador de 6 cm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿De qué material es el colgante?",
+      "answer": "El copo de nieve con strass es de latón chapado en oro de 18 quilates; la cadena es de acero inoxidable."
+    },
+    {
+      "question": "¿Puedo ajustar la longitud?",
+      "answer": "Sí, mide 35 cm más un alargador de 6 cm. Escríbenos tras el pedido para un ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Collar fino copo de nieve con strass | Bodystrands",
+  "metaDescription": "Cadena dorada de eslabones espejo con copo de nieve de strass en latón chapado en oro. 35 cm + alargador de 6 cm.",
+  "altText": "Collar fino dorado de acero inoxidable con copo de nieve de latón chapado en oro",
+  "primaryKeyword": "collar copo de nieve dorado",
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "ea7ff57ee6df47a5"
+}

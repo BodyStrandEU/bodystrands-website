@@ -1,0 +1,41 @@
+{
+  "locale": "de",
+  "name": "Filigrane Schneeflocken-Halskette",
+  "description": "Ein kleiner goldfarbener Schneeflockenanhänger an einer filigranen Spiegelgliederkette. Schlicht, winterlich und auch nach den Feiertagen tragbar.",
+  "fullDescription": "Handgefertigte, feine Spiegelgliederkette aus Edelstahl mit einem kleinen Schneeflockenanhänger aus 18-karätig vergoldetem Messing, verziert mit Strass. Ein dezentes winterliches Schmuckstück für den Alltag, das seine Farbe behält und auch nach den Feiertagen Freude macht.\n\n35 cm Kette + 6 cm Verlängerung.\n\nBenötigst du eine andere Länge? Schreib uns nach der Bestellung; wir passen die Länge kostenlos an.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahlkette; Schneeflockenanhänger aus 18-karätig vergoldetem Messing"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldfarben"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Schneeflockenanhänger aus Strass"
+    },
+    {
+      "label": "Länge",
+      "value": "35 cm Kette + 6 cm Verlängerung"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Aus welchem Material ist der Anhänger?",
+      "answer": "Der Strass-Schneeflockenanhänger besteht aus 18-karätig vergoldetem Messing; die Kette aus Edelstahl."
+    },
+    {
+      "question": "Kann die Länge angepasst werden?",
+      "answer": "Ja, 35 cm plus 6 cm Verlängerung. Für eine andere Länge schreib uns nach der Bestellung; die Anpassung ist kostenlos."
+    }
+  ],
+  "metaTitle": "Filigrane Schneeflocken Halskette mit Strass | Bodystrands",
+  "metaDescription": "Goldfarbene Spiegelgliederkette mit kleinem Strass-Schneeflockenanhänger aus vergoldetem Messing. 35 cm plus 6 cm Verlängerung.",
+  "altText": "Feine goldfarbene Edelstahl-Spiegelgliederkette mit vergoldetem Schneeflockenanhänger aus Messing",
+  "primaryKeyword": "Schneeflocken Halskette gold",
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "ea7ff57ee6df47a5"
+}

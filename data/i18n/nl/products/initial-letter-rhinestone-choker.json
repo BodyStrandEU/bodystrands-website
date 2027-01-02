@@ -1,0 +1,78 @@
+{
+  "locale": "nl",
+  "name": "Dubbele ketting met strass-initiaal",
+  "description": "Een persoonlijke strass-letterhanger aan een fijne goudkleurige combinatie van spiegel- en ankerschakels. Handgemaakt roestvrij staal.",
+  "fullDescription": "Twee kettingen voor een persoonlijk sieraad. Een goudkleurige spiegelschakelketting ligt boven een fijne ankerschakelketting waaraan je initiaal met fonkelende strass hangt. Kies een letter van A tot Z voor een subtiel gelaagd accent. Met de hand gemaakt van waterbestendig roestvrij staal dat bestand is tegen aanslag, voor dagelijks gebruik.\n\nKetting 35 cm + verlenging van 6 cm.\n\nNa het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.\n\nDoordat elk sieraad met de hand wordt gemaakt, kunnen er kleine verschillen zijn.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Goudkleurig"
+    },
+    {
+      "label": "Hanger",
+      "value": "Strass-letterhanger (A–Z)"
+    },
+    {
+      "label": "Lengte",
+      "value": "Ketting 35 cm + verlenging van 6 cm"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Bestand tegen aanslag",
+      "value": "Ja"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke letters kan ik kiezen?",
+      "answer": "Alle letters van A tot Z zijn beschikbaar als strass-hanger."
+    },
+    {
+      "question": "Hoe lang is de ketting?",
+      "answer": "35 cm plus 6 cm verlenging, tot 41 cm."
+    }
+  ],
+  "metaTitle": "Dubbele ketting met strass initiaal | Bodystrands",
+  "metaDescription": "Goudkleurige dubbele ketting met strass-initiaal A–Z, spiegel- en ankerschakels. Waterbestendig RVS, 35–41 cm.",
+  "altText": "Goudkleurige dubbele RVS-ketting met spiegelschakels, ankerschakels en strass-initiaal",
+  "primaryKeyword": "dubbele ketting initiaal strass",
+  "groupLabels": {
+    "Letter": "Letter"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "a493080256a75730"
+}

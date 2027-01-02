@@ -1,0 +1,55 @@
+{
+  "locale": "fr",
+  "name": "Collier ras-du-cou avec étoile en strass",
+  "description": "Une étoile en strass de 11 mm sur une fine chaîne dorée à maillons miroir, près des clavicules. Strass rouges, verts ou blancs.",
+  "fullDescription": "Une petite étoile scintillante de 11 mm suspendue à une chaîne dorée à maillons miroir. Placé près des clavicules, ce bijou délicat convient aussi bien aux fêtes qu’au quotidien. Choisissez des strass rouges, verts ou blancs. Fabriqué à la main en acier inoxydable résistant à l’eau et au ternissement.\n\nChaîne de 35 cm + rallonge de 6 cm.\n\nÉcrivez-nous après l’achat si vous souhaitez une autre longueur ; nous l’ajusterons.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Pendentif étoile en strass de 11 mm"
+    },
+    {
+      "label": "Longueur",
+      "value": "Chaîne de 35 cm + rallonge de 6 cm"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle est la taille de l’étoile ?",
+      "answer": "11 mm, en strass rouges, verts ou blancs."
+    },
+    {
+      "question": "Quelle est la longueur du collier ?",
+      "answer": "35 cm plus une rallonge de 6 cm. Contactez-nous après l’achat pour une autre longueur."
+    }
+  ],
+  "metaTitle": "Collier ras-du-cou étoile en strass | Bodystrands",
+  "metaDescription": "Chaîne dorée à maillons miroir et étoile en strass 11 mm rouge, verte ou blanche. Acier inoxydable résistant à l’eau, 35–41 cm.",
+  "altText": "Collier doré ras-du-cou en acier inoxydable avec petite étoile en strass",
+  "primaryKeyword": "ras du cou étoile strass",
+  "groupLabels": {
+    "Rhinestone Color": "Couleur des strass"
+  },
+  "optionLabels": {
+    "Red": "Rouge",
+    "Green": "Vert",
+    "White": "Blanc"
+  },
+  "sourceHash": "e2be03e724823214"
+}

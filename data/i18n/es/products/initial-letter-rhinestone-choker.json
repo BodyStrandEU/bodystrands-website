@@ -1,0 +1,78 @@
+{
+  "locale": "es",
+  "name": "Collar doble con inicial de strass",
+  "description": "Tu inicial de strass brillante en una delicada combinación de cadena dorada de eslabones espejo y cadena fina. Acero inoxidable hecho a mano.",
+  "fullDescription": "Dos cadenas para una joya personal. La cadena dorada de eslabones espejo cae sobre una cadena fina de eslabones que lleva tu inicial en strass brillante. Elige una letra de A a Z para un estilo de dos capas discreto y personalizado. Hecho a mano en acero inoxidable resistente al agua y al deslustre, ideal para el día a día.\n\nCadena de 35 cm + alargador de 6 cm.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado"
+    },
+    {
+      "label": "Colgante",
+      "value": "Colgante de inicial de strass (A–Z)"
+    },
+    {
+      "label": "Longitud",
+      "value": "Cadena de 35 cm + alargador de 6 cm"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué letras puedo elegir?",
+      "answer": "Todas las letras de A a Z están disponibles como colgante de strass."
+    },
+    {
+      "question": "¿Cuánto mide el collar?",
+      "answer": "35 cm más un alargador de 6 cm, hasta 41 cm."
+    }
+  ],
+  "metaTitle": "Collar doble con inicial de strass | Bodystrands",
+  "metaDescription": "Collar doble dorado con inicial de strass A–Z y cadenas de eslabones espejo y finos. Acero inoxidable resistente al agua, 35–41 cm.",
+  "altText": "Collar doble dorado de acero inoxidable con cadena de eslabones espejo e inicial de strass",
+  "primaryKeyword": "collar doble inicial strass",
+  "groupLabels": {
+    "Letter": "Letra"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "a493080256a75730"
+}

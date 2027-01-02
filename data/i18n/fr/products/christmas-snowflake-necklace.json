@@ -1,0 +1,41 @@
+{
+  "locale": "fr",
+  "name": "Collier fin avec flocon de neige",
+  "description": "Un petit flocon de neige doré suspendu à une fine chaîne à maillons miroir. Un bijou épuré, hivernal, à porter même après les fêtes.",
+  "fullDescription": "Une fine chaîne à maillons miroir en acier inoxydable, réalisée à la main, avec un petit pendentif flocon de neige en laiton plaqué or 18 carats orné de strass. Un motif hivernal délicat à porter au quotidien même après les fêtes, avec une chaîne qui conserve son éclat.\n\nChaîne de 35 cm + rallonge de 6 cm.\n\nBesoin d’une autre longueur ? Écrivez-nous après la commande ; nous l’ajusterons gratuitement.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Collier en acier inoxydable ; pendentif flocon en laiton plaqué or 18 carats"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Pendentif flocon de neige en strass"
+    },
+    {
+      "label": "Longueur",
+      "value": "Chaîne de 35 cm + rallonge de 6 cm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dans quelle matière est le pendentif ?",
+      "answer": "Le flocon en strass est en laiton plaqué or 18 carats ; la chaîne est en acier inoxydable."
+    },
+    {
+      "question": "Peut-on ajuster la longueur ?",
+      "answer": "Oui, 35 cm plus 6 cm de rallonge. Contactez-nous après la commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Collier fin flocon de neige et strass | Bodystrands",
+  "metaDescription": "Fine chaîne dorée avec flocon de neige en strass, laiton plaqué or 18 carats et acier inoxydable. 35 cm + rallonge 6 cm.",
+  "altText": "Collier fin doré à maillons miroir en acier inoxydable et pendentif flocon en laiton plaqué or",
+  "primaryKeyword": "collier flocon de neige doré",
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "ea7ff57ee6df47a5"
+}

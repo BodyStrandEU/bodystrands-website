@@ -1,0 +1,63 @@
+{
+  "locale": "de",
+  "name": "Filigranes Münzglieder-Armband",
+  "description": "Goldfarbenes Armband mit flachen, münzförmigen Scheibengliedern. Leichter wasserfester und anlaufbeständiger Edelstahl.",
+  "fullDescription": "Ein feines, handgefertigtes Armband aus kleinen, flachen goldfarbenen Scheibengliedern. Die leichte Kette fängt das Licht ein und lässt sich allein oder mit anderen Armbändern tragen. Edelstahl, wasserfest, anlaufbeständig und hypoallergen, für Sonne und Alltag. Der Karabinerverschluss hat drei verstellbare Schlaufenpositionen; wähle 15,5 cm, 16,5 cm oder 18 cm bei der Bestellung.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbener Edelstahl"
+    },
+    {
+      "label": "Stil",
+      "value": "Feine Münzgliederkette"
+    },
+    {
+      "label": "Armbandlänge",
+      "value": "15,5 cm / 16,5 cm / 18 cm (3 verstellbare Größen)"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Sicherer Karabinerverschluss"
+    },
+    {
+      "label": "Wasserfest",
+      "value": "Ja"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größen gibt es?",
+      "answer": "15,5 cm, 16,5 cm oder 18 cm."
+    },
+    {
+      "question": "Wie wird das Armband geschlossen?",
+      "answer": "Mit einem Karabinerverschluss und drei verstellbaren Schlaufenpositionen."
+    }
+  ],
+  "metaTitle": "Filigranes Münzglieder Armband Edelstahl | Bodystrands",
+  "metaDescription": "Leichtes goldfarbenes Edelstahl-Armband mit flachen Münzgliedern. Wasserfest, 15,5 cm, 16,5 cm oder 18 cm.",
+  "altText": "Filigranes goldfarbenes Edelstahl-Armband aus flachen Münzgliedern",
+  "primaryKeyword": "Münzglieder Armband Edelstahl",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "15.5 CM (6.1\")": "15,5 cm (6,1″)",
+    "16.5 CM (6.5\")": "16,5 cm (6,5″)",
+    "18 CM (7.1\")": "18 cm (7,1″)"
+  },
+  "sourceHash": "53d4177300f37814"
+}

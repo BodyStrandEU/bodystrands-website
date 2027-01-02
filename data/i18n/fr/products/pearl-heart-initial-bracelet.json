@@ -1,0 +1,90 @@
+{
+  "locale": "fr",
+  "name": "Bracelet double perles et cœur gravé initiale",
+  "description": "Une chaîne de perles délicate sur une chaîne forçat dorée, ornée d’un cœur gravé de votre initiale. Bracelet personnalisé en acier inoxydable.",
+  "fullDescription": "Deux chaînes fines au sein d’un bracelet fait main : une chaîne de perles au-dessus d’une chaîne forçat dorée, avec un cœur gravé de votre initiale. L’effet superposé est intégré ; les perles apportent une touche classique et le cœur rend le bijou personnel. Choisissez votre initiale de A à Z. Une idée de cadeau pour une demoiselle d’honneur, une amie ou une occasion spéciale.\n\nContactez-nous après l’achat ; nous ajusterons le bracelet à vos mesures.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés depuis l’Europe.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré"
+    },
+    {
+      "label": "Style",
+      "value": "Deux rangs : chaîne de perles et chaîne forçat avec cœur gravé, en un seul bijou"
+    },
+    {
+      "label": "Finition",
+      "value": "Résiste à l’eau et au ternissement"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton avec rallonge réglable"
+    },
+    {
+      "label": "Personnalisation",
+      "value": "Cœur gravé avec l’initiale au choix"
+    },
+    {
+      "label": "Longueur",
+      "value": "14 cm (5,5″) à 23 cm (9,1″), rallonge de 4 cm (1,6″) comprise"
+    },
+    {
+      "label": "Taille sur mesure",
+      "value": "Contactez-nous après l’achat ; nous ajusterons le bracelet à vos mesures"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés depuis l’Europe"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment personnaliser le bracelet ?",
+      "answer": "Choisissez la lettre A à Z qui sera gravée sur le cœur."
+    },
+    {
+      "question": "La longueur est-elle réglable ?",
+      "answer": "Oui, de 14 à 23 cm avec rallonge de 4 cm comprise selon les mesures indiquées. Contactez-nous après l’achat pour une autre taille."
+    }
+  ],
+  "metaTitle": "Bracelet perles et cœur gravé initiale | Bodystrands",
+  "metaDescription": "Bracelet double personnalisé de perles et acier inoxydable doré, cœur gravé A–Z. Rallonge réglable de 4 cm.",
+  "altText": "Bracelet double de perles et chaîne forçat dorée avec cœur gravé d’une initiale",
+  "primaryKeyword": "bracelet perles cœur initiale",
+  "groupLabels": {
+    "Choose your Initial": "Choisissez votre initiale"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "45ddbe5c4dcfe9c7"
+}

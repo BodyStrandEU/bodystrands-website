@@ -1,0 +1,60 @@
+{
+  "locale": "nl",
+  "name": "Kettingriem met muntschakels",
+  "description": "Handgemaakte goudkleurige kettingriem van roestvrij staal met platte muntschakels. Verstelbare tailleriem bij jurk, jeans of bikini.",
+  "fullDescription": "Een veelzijdige kettingriem van waterbestendig roestvrij staal dat bestand is tegen aanslag. Platte geschakelde muntjes vangen het licht en passen bij een slipdress, jeans, gebreide trui, pantalon of bikini. Elke maat heeft een verlenging van 10 cm met open schakels, zodat je de pasvorm kunt aanpassen. Maten: 81, 91 of 110 cm. Neem na bestelling contact op voor een andere maat; aanpassen is gratis.\n\nNa het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Hoogwaardig roestvrij staal, waterbestendig en bestand tegen aanslag"
+    },
+    {
+      "label": "Stijl",
+      "value": "Strakke ketting met platte muntschakels"
+    },
+    {
+      "label": "Kleur",
+      "value": "Goudkleurig"
+    },
+    {
+      "label": "Maat",
+      "value": "Elke maat heeft een basis van verbonden muntschakels met 10 cm (4″) verlenging van open schakels"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Waterbestendig en bestand tegen aanslag"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maten zijn er?",
+      "answer": "Klein 81 cm, middel 91 cm of groot 110 cm. Elke maat heeft 10 cm verlenging."
+    },
+    {
+      "question": "Kan ik een andere maat aanvragen?",
+      "answer": "Ja, neem na bestelling contact op voor gratis aanpassing."
+    }
+  ],
+  "metaTitle": "Kettingriem met muntschakels RVS | Bodystrands",
+  "metaDescription": "Handgemaakte goudkleurige RVS-kettingriem met platte muntschakels, verstelbare verlenging en drie maten.",
+  "altText": "Goudkleurige roestvrijstalen kettingriem met platte muntschakels en verstelbare verlenging",
+  "primaryKeyword": "kettingriem muntschakels goudkleurig",
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Small — 81 cm (31.9\")": "Klein — 81 cm (31,9″)",
+    "Medium — 91 cm (35.8\")": "Middel — 91 cm (35,8″)",
+    "Large — 110 cm (43.3\")": "Groot — 110 cm (43,3″)",
+    "Gold Tone": "Goudkleurig"
+  },
+  "sourceHash": "f4cb802d0632a839"
+}

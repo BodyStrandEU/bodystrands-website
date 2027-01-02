@@ -1,0 +1,60 @@
+{
+  "locale": "fr",
+  "name": "Ceinture chaîne à maillons pièces",
+  "description": "Ceinture chaîne dorée faite main en acier inoxydable, avec des maillons disques plats. Bijou de taille réglable pour robes, jeans ou plage.",
+  "fullDescription": "Une ceinture chaîne polyvalente en acier inoxydable qui résiste à l’eau et au ternissement. Les maillons disques plats captent la lumière et s’associent à une robe nuisette, un jean, une maille, un pantalon de bureau ou un bikini. Chaque taille possède une rallonge de 10 cm à maillons ouverts pour ajuster la ceinture. Tailles proposées : 81, 91 ou 110 cm. Besoin d’une autre taille ? Écrivez-nous après la commande ; l’ajustement est gratuit.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable de haute qualité, résiste à l’eau et au ternissement"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne épurée à maillons disques"
+    },
+    {
+      "label": "Couleur",
+      "value": "Doré"
+    },
+    {
+      "label": "Taille",
+      "value": "Chaque taille comporte une chaîne de base à disques reliés et une rallonge de 10 cm (4″) à maillons ouverts"
+    },
+    {
+      "label": "Finition",
+      "value": "Résiste à l’eau et au ternissement"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles tailles sont disponibles ?",
+      "answer": "Petit 81 cm, moyen 91 cm ou grand 110 cm. Chaque taille comporte une rallonge de 10 cm."
+    },
+    {
+      "question": "Peut-on demander une taille différente ?",
+      "answer": "Oui. Écrivez-nous après la commande pour un ajustement gratuit."
+    }
+  ],
+  "metaTitle": "Ceinture chaîne pièces acier inoxydable | Bodystrands",
+  "metaDescription": "Ceinture chaîne dorée faite main en acier inoxydable, maillons disques plats, rallonge réglable et trois tailles.",
+  "altText": "Ceinture chaîne dorée en acier inoxydable à maillons disques avec rallonge réglable",
+  "primaryKeyword": "ceinture chaîne pièces dorée",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "Small — 81 cm (31.9\")": "Petit — 81 cm (31,9″)",
+    "Medium — 91 cm (35.8\")": "Moyen — 91 cm (35,8″)",
+    "Large — 110 cm (43.3\")": "Grand — 110 cm (43,3″)",
+    "Gold Tone": "Doré"
+  },
+  "sourceHash": "f4cb802d0632a839"
+}

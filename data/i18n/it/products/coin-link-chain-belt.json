@@ -1,0 +1,60 @@
+{
+  "locale": "it",
+  "name": "Cintura a catena con maglie a moneta",
+  "description": "Cintura a catena dorata in acciaio inox fatta a mano con maglie a disco piatto. Regolabile, per abiti, jeans o spiaggia.",
+  "fullDescription": "Una cintura a catena versatile in acciaio inox resistente all’acqua e all’annerimento. Le maglie a disco piatto catturano la luce e si abbinano a un abito sottoveste, jeans, maglia, pantaloni da ufficio o bikini. Ogni misura comprende una prolunga di 10 cm a maglie aperte. Misure disponibili: 81, 91 o 110 cm. Per un’altra misura scrivici dopo l’ordine; l’adattamento è gratuito.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox di alta qualità, resistente all’acqua e all’annerimento"
+    },
+    {
+      "label": "Stile",
+      "value": "Catena elegante a maglie a disco"
+    },
+    {
+      "label": "Colore",
+      "value": "Color oro"
+    },
+    {
+      "label": "Misura",
+      "value": "Ogni misura ha una catena base con dischi collegati e prolunga da 10 cm (4″) a maglie aperte"
+    },
+    {
+      "label": "Finitura",
+      "value": "Resistente all’acqua e all’annerimento"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali misure sono disponibili?",
+      "answer": "Piccola 81 cm, media 91 cm o grande 110 cm. Ogni misura ha una prolunga da 10 cm."
+    },
+    {
+      "question": "Posso richiedere un’altra misura?",
+      "answer": "Sì, scrivici dopo l’ordine per l’adattamento gratuito."
+    }
+  ],
+  "metaTitle": "Cintura catena a monete acciaio inox | Bodystrands",
+  "metaDescription": "Cintura a catena dorata fatta a mano in acciaio inox, maglie a disco piatto, prolunga regolabile e tre misure.",
+  "altText": "Cintura a catena dorata in acciaio inox con dischi piatti e prolunga regolabile",
+  "primaryKeyword": "cintura catena monete dorata",
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Small — 81 cm (31.9\")": "Piccola — 81 cm (31,9″)",
+    "Medium — 91 cm (35.8\")": "Media — 91 cm (35,8″)",
+    "Large — 110 cm (43.3\")": "Grande — 110 cm (43,3″)",
+    "Gold Tone": "Color oro"
+  },
+  "sourceHash": "f4cb802d0632a839"
+}

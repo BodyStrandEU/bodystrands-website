@@ -1,0 +1,90 @@
+{
+  "locale": "it",
+  "name": "Bracciale doppio di perle con cuore inciso",
+  "description": "Perle delicate sopra una catena dorata, con cuore inciso con la tua iniziale. Bracciale personalizzato in acciaio inox.",
+  "fullDescription": "Due catenine in un bracciale fatto a mano: una fila di perle sopra una catenina dorata, completata da un cuore inciso con la tua iniziale. L’effetto a strati è già incorporato; le perle aggiungono un tocco classico e il cuore rende il gioiello personale. Scegli una lettera da A a Z. Una premurosa idea regalo per damigelle, amiche e occasioni speciali.\n\nScrivici dopo l’acquisto e adatteremo il bracciale alle tue misure.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione dall’Europa entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox dorato"
+    },
+    {
+      "label": "Stile",
+      "value": "Doppio strato: perle e catenina con cuore inciso, in un solo gioiello"
+    },
+    {
+      "label": "Finitura",
+      "value": "Resistente all’acqua e all’annerimento"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Moschettone con prolunga regolabile"
+    },
+    {
+      "label": "Personalizzazione",
+      "value": "Ciondolo a cuore inciso con l’iniziale scelta"
+    },
+    {
+      "label": "Lunghezza",
+      "value": "Da 14 cm (5,5″) a 23 cm (9,1″), inclusa prolunga regolabile da 4 cm (1,6″)"
+    },
+    {
+      "label": "Misura su richiesta",
+      "value": "Scrivici dopo l’acquisto e adatteremo il bracciale alle tue misure"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione dall’Europa entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Come si personalizza il bracciale?",
+      "answer": "Scegli una lettera da A a Z da incidere sul cuore."
+    },
+    {
+      "question": "Posso adattare la misura?",
+      "answer": "Sì, da 14 a 23 cm inclusa prolunga da 4 cm come da scheda. Scrivici dopo l’acquisto per una misura personalizzata."
+    }
+  ],
+  "metaTitle": "Bracciale perle cuore con iniziale incisa | Bodystrands",
+  "metaDescription": "Bracciale doppio personalizzato con perle, acciaio inox dorato e cuore inciso A–Z. Prolunga regolabile da 4 cm.",
+  "altText": "Bracciale doppio di perle con catenina dorata e cuore inciso con iniziale",
+  "primaryKeyword": "bracciale perle cuore iniziale",
+  "groupLabels": {
+    "Choose your Initial": "Scegli la tua iniziale"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "45ddbe5c4dcfe9c7"
+}

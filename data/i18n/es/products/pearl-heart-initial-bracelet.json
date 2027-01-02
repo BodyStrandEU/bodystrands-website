@@ -1,0 +1,90 @@
+{
+  "locale": "es",
+  "name": "Pulsera doble de perlas con corazón grabado",
+  "description": "Fina cadena de perlas sobre una cadena dorada de eslabones con corazón grabado con tu inicial. Joya personalizada de acero inoxidable.",
+  "fullDescription": "Dos cadenas finas en una pulsera hecha a mano: una cadena de perlas sobre otra dorada de eslabones, rematada con un corazón grabado con tu inicial. El efecto de dos capas está integrado; las perlas aportan un toque clásico y el corazón hace la joya personal. Elige tu letra de A a Z. Un regalo especial para damas de honor, amigas o cualquier ocasión.\n\nEscríbenos después de la compra y adaptaremos la pulsera a tus medidas.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío desde Europa en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Dos capas: cadena de perlas y cadena de eslabones con corazón grabado, en una sola joya"
+    },
+    {
+      "label": "Acabado",
+      "value": "Resistente al agua y al deslustre"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón con alargador ajustable"
+    },
+    {
+      "label": "Personalización",
+      "value": "Corazón grabado con tu inicial elegida"
+    },
+    {
+      "label": "Longitud",
+      "value": "14 cm (5,5″) a 23 cm (9,1″), incluye alargador ajustable de 4 cm (1,6″)"
+    },
+    {
+      "label": "Talla a medida",
+      "value": "Escríbenos después de la compra y adaptaremos la pulsera a tus medidas"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío desde Europa en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cómo personalizo la pulsera?",
+      "answer": "Elige la letra de A a Z que grabaremos en el corazón."
+    },
+    {
+      "question": "¿Puedo ajustar la talla?",
+      "answer": "Sí, de 14 a 23 cm incluyendo alargador de 4 cm según las medidas indicadas. Escríbenos después de comprar para una talla a medida."
+    }
+  ],
+  "metaTitle": "Pulsera perlas corazón con inicial grabada | Bodystrands",
+  "metaDescription": "Pulsera doble personalizada de perlas y acero inoxidable dorado con corazón grabado A–Z. Alargador ajustable de 4 cm.",
+  "altText": "Pulsera doble de perlas y cadena dorada con corazón grabado con una inicial",
+  "primaryKeyword": "pulsera perlas corazón inicial",
+  "groupLabels": {
+    "Choose your Initial": "Elige tu inicial"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "45ddbe5c4dcfe9c7"
+}

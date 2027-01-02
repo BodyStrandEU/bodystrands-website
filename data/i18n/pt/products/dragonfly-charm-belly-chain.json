@@ -1,0 +1,61 @@
+{
+  "locale": "pt",
+  "name": "Corrente de cintura com libélula deslizante",
+  "description": "Corrente serpente fina de aço inoxidável com pendente libélula que podes deslizar para a frente, anca ou costas.",
+  "fullDescription": "Uma corrente serpente fina para usar baixa na cintura. Desliza a libélula detalhada para a frente, para a anca ou para as costas. Combina com ganga e top curto, sob um casaco aberto ou por cima do fato de banho. Aço inoxidável dourado ou prateado, resistente à água e ao escurecimento. A corrente base mede 71 cm; o extensor de elos abertos permite fechar o mosquetão no ponto pretendido.\n\nEscreve-nos após a encomenda se precisares de outro comprimento; fazemos o ajuste.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável (dourado ou prateado)"
+    },
+    {
+      "label": "Pendente libélula",
+      "value": "35 mm de altura × 50 mm de largura (envergadura), 4,5 g"
+    },
+    {
+      "label": "Corrente base",
+      "value": "Corrente serpente contínua de 71 cm (28″)"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho de mosquetão com extensor de elos abertos"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Resistente à água e ao escurecimento"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso deslocar a libélula?",
+      "answer": "Sim, desliza-a na corrente para a frente, anca ou costas."
+    },
+    {
+      "question": "Que tamanhos existem?",
+      "answer": "Pequeno 71–81 cm, médio 71–91 cm e grande 71–100 cm. Escreve-nos após a encomenda para outra medida."
+    }
+  ],
+  "metaTitle": "Corrente cintura libélula aço inoxidável | Bodystrands",
+  "metaDescription": "Corrente serpente de cintura ajustável em aço inoxidável dourado ou prateado, libélula deslizante e base de 71 cm.",
+  "altText": "Corrente serpente de cintura dourada e prateada de aço inoxidável com libélula",
+  "primaryKeyword": "corrente cintura libélula",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Small — 71-81 cm (28\"-32\")": "Pequeno — 71–81 cm (28–32″)",
+    "Medium — 71-91 cm (28\"-36\")": "Médio — 71–91 cm (28–36″)",
+    "Large — 71-100 cm (28\"-39.5\")": "Grande — 71–100 cm (28–39,5″)",
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "efbb32d31c958c24"
+}

@@ -1,0 +1,63 @@
+{
+  "locale": "pt",
+  "name": "Pulseira fina de elos de moeda",
+  "description": "Pulseira dourada com elos planos em forma de moeda. Aço inoxidável leve, resistente à água e ao escurecimento.",
+  "fullDescription": "Uma pulseira feita à mão com pequenos discos planos dourados. Leve e minimalista, reflete a luz e pode ser usada sozinha ou com outras pulseiras. Aço inoxidável hipoalergénico, resistente à água e ao escurecimento, para o sol e o dia a dia. O mosquetão tem três posições de ajuste; escolhe 15,5 cm, 16,5 cm ou 18 cm.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente fina de elos de moeda"
+    },
+    {
+      "label": "Comprimento da pulseira",
+      "value": "15,5 cm / 16,5 cm / 18 cm (3 tamanhos ajustáveis)"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho seguro de mosquetão"
+    },
+    {
+      "label": "Resistente à água",
+      "value": "Sim"
+    },
+    {
+      "label": "Resistente ao escurecimento",
+      "value": "Sim"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanhos existem?",
+      "answer": "15,5 cm, 16,5 cm ou 18 cm."
+    },
+    {
+      "question": "Como se fecha a pulseira?",
+      "answer": "Fecho de mosquetão com três posições ajustáveis."
+    }
+  ],
+  "metaTitle": "Pulseira fina moedas aço inoxidável | Bodystrands",
+  "metaDescription": "Pulseira dourada de aço inoxidável com elos planos de moeda. Resistente à água, 15,5 cm, 16,5 cm ou 18 cm.",
+  "altText": "Pulseira fina dourada de aço inoxidável com pequenos discos planos",
+  "primaryKeyword": "pulseira moedas aço inoxidável",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "15.5 CM (6.1\")": "15,5 cm (6,1″)",
+    "16.5 CM (6.5\")": "16,5 cm (6,5″)",
+    "18 CM (7.1\")": "18 cm (7,1″)"
+  },
+  "sourceHash": "53d4177300f37814"
+}

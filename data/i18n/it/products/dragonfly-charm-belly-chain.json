@@ -1,0 +1,61 @@
+{
+  "locale": "it",
+  "name": "Catena vita con libellula scorrevole",
+  "description": "Sottile catena a serpente in acciaio inox con libellula che puoi spostare sul davanti, sul fianco o sulla schiena.",
+  "fullDescription": "Una sottile catena a serpente da portare bassa in vita. Fai scorrere la libellula dettagliata sul davanti, sul fianco o sulla schiena. Indossala con jeans e top corto, sotto una giacca aperta o sul costume da bagno. Acciaio inox color oro o argento, resistente all’acqua e all’annerimento. La catena base misura 71 cm; con la prolunga a maglie aperte puoi fissare il moschettone nel punto desiderato.\n\nScrivici dopo l’ordine se desideri un’altra lunghezza; adatteremo il gioiello.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox (color oro o argento)"
+    },
+    {
+      "label": "Ciondolo libellula",
+      "value": "35 mm di altezza × 50 mm di larghezza (apertura alare), 4,5 g"
+    },
+    {
+      "label": "Catena base",
+      "value": "Catena a serpente continua da 71 cm (28″)"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Moschettone con prolunga a maglie aperte"
+    },
+    {
+      "label": "Finitura",
+      "value": "Resistente all’acqua e all’annerimento"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso spostare la libellula?",
+      "answer": "Sì, falla scorrere sulla catena sul davanti, sul fianco o sulla schiena."
+    },
+    {
+      "question": "Quali misure sono disponibili?",
+      "answer": "Piccola 71–81 cm, media 71–91 cm, grande 71–100 cm. Scrivici dopo l’ordine per un’altra misura."
+    }
+  ],
+  "metaTitle": "Catena vita libellula acciaio inox | Bodystrands",
+  "metaDescription": "Catena a serpente regolabile per la vita in acciaio inox color oro o argento, libellula scorrevole e base da 71 cm.",
+  "altText": "Catena vita a serpente in acciaio inox color oro e argento con libellula",
+  "primaryKeyword": "catena vita libellula",
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "Small — 71-81 cm (28\"-32\")": "Piccola — 71–81 cm (28–32″)",
+    "Medium — 71-91 cm (28\"-36\")": "Media — 71–91 cm (28–36″)",
+    "Large — 71-100 cm (28\"-39.5\")": "Grande — 71–100 cm (28–39,5″)",
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "efbb32d31c958c24"
+}

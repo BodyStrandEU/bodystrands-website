@@ -1,0 +1,60 @@
+{
+  "locale": "de",
+  "name": "Kettengürtel mit Münzgliedern",
+  "description": "Handgefertigter goldfarbener Kettengürtel aus Edelstahl mit flachen Scheibengliedern. Verstellbarer Schmuckgürtel für Kleider, Jeans oder den Strand.",
+  "fullDescription": "Ein vielseitiger Kettengürtel aus wasserfestem, anlaufbeständigem Edelstahl. Die flachen, verbundenen Scheibenglieder fangen das Licht ein und passen zu einem Slipdress, Jeans, einem Strickpullover, Bürohosen oder einem Bikini. Jede Größe hat zudem eine 10 cm lange Verlängerung mit offenen Gliedern für einen individuell einstellbaren Sitz. Die Größenauswahl lautet 81 cm, 91 cm oder 110 cm. Für ein anderes Maß schreib uns nach der Bestellung; die Anpassung ist kostenlos.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Hochwertiger Edelstahl, wasserfest und anlaufbeständig"
+    },
+    {
+      "label": "Stil",
+      "value": "Schlichte Kette mit Scheibengliedern"
+    },
+    {
+      "label": "Farbe",
+      "value": "Goldfarben"
+    },
+    {
+      "label": "Größe",
+      "value": "Verbundenes Scheibengliederband mit 10 cm (4″) Verlängerung aus offenen Kettengliedern bei jeder Größe"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Wasserfest und anlaufbeständig"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Größen stehen zur Auswahl?",
+      "answer": "Klein 81 cm, mittel 91 cm oder groß 110 cm. Jede Größe hat eine 10 cm Verlängerung."
+    },
+    {
+      "question": "Kann ich ein anderes Maß bestellen?",
+      "answer": "Ja, schreib uns nach der Bestellung; wir passen den Gürtel kostenlos an."
+    }
+  ],
+  "metaTitle": "Kettengürtel Münzglieder Edelstahl Gold | Bodystrands",
+  "metaDescription": "Handgefertigter goldfarbener Edelstahl-Kettengürtel mit flachen Münzgliedern, verstellbarer Verlängerung und drei Größen.",
+  "altText": "Goldfarbener Edelstahl-Kettengürtel mit flachen Münzgliedern und verstellbarer Verlängerung",
+  "primaryKeyword": "Kettengürtel Münzglieder Gold",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Small — 81 cm (31.9\")": "Klein — 81 cm (31,9″)",
+    "Medium — 91 cm (35.8\")": "Mittel — 91 cm (35,8″)",
+    "Large — 110 cm (43.3\")": "Groß — 110 cm (43,3″)",
+    "Gold Tone": "Goldfarben"
+  },
+  "sourceHash": "f4cb802d0632a839"
+}

@@ -1,0 +1,90 @@
+{
+  "locale": "pt",
+  "name": "Pulseira dupla de pérolas com coração gravado",
+  "description": "Corrente fina de pérolas sobre corrente dourada de elos com coração gravado com a tua inicial. Joia personalizada de aço inoxidável.",
+  "fullDescription": "Duas correntes delicadas numa pulseira feita à mão: uma corrente de pérolas sobre uma corrente dourada de elos, com um coração gravado com a tua inicial. O efeito de duas camadas já está incorporado; as pérolas dão um toque clássico e o coração torna a peça pessoal. Escolhe uma letra de A a Z. Um presente especial para damas de honor, amigas e outras ocasiões.\n\nEscreve-nos após a compra; ajustamos a pulseira às tuas medidas.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio da Europa em 1–2 dias úteis.\n\nComo cada peça é feita à mão, podem ocorrer pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável dourado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Duas camadas: corrente de pérolas e de elos com coração gravado, numa só joia"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Resistente à água e ao escurecimento"
+    },
+    {
+      "label": "Fecho",
+      "value": "Fecho de mosquetão com extensor ajustável"
+    },
+    {
+      "label": "Personalização",
+      "value": "Coração gravado com a inicial à escolha"
+    },
+    {
+      "label": "Comprimento",
+      "value": "14 cm (5,5″) a 23 cm (9,1″), inclui extensor ajustável de 4 cm (1,6″)"
+    },
+    {
+      "label": "Tamanho à medida",
+      "value": "Escreve-nos após a compra; ajustamos a pulseira às tuas medidas"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio da Europa em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como posso personalizar a pulseira?",
+      "answer": "Escolhe uma letra de A a Z para gravar no coração."
+    },
+    {
+      "question": "Posso ajustar o tamanho?",
+      "answer": "Sim, de 14 a 23 cm incluindo extensor de 4 cm segundo a ficha. Escreve-nos após a compra para uma medida personalizada."
+    }
+  ],
+  "metaTitle": "Pulseira pérolas coração inicial gravada | Bodystrands",
+  "metaDescription": "Pulseira dupla personalizada com pérolas e aço inoxidável dourado, coração gravado A–Z. Extensor ajustável de 4 cm.",
+  "altText": "Pulseira dupla de pérolas com corrente dourada de elos e coração gravado com inicial",
+  "primaryKeyword": "pulseira pérolas coração inicial",
+  "groupLabels": {
+    "Choose your Initial": "Escolhe a tua inicial"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "45ddbe5c4dcfe9c7"
+}

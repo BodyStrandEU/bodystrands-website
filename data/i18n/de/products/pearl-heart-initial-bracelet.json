@@ -1,0 +1,90 @@
+{
+  "locale": "de",
+  "name": "Doppellagiges Perlenarmband mit Initialen-Herz",
+  "description": "Feine Perlenkette über einer goldfarbenen Ankerkette und Herzanhänger mit deiner eingravierten Initiale. Personalisiertes Armband aus Edelstahl.",
+  "fullDescription": "Zwei feine Ketten in einem handgefertigten Armband: eine Perlenkette liegt über einer goldfarbenen Ankerkette, ergänzt durch ein Herz mit deiner eingravierten Initiale. Ein persönlicher Lagenlook ohne mehrere einzelne Armbänder. Die Perlen setzen einen klassischen Akzent, das Herz macht das Schmuckstück individuell. Wähle deine Initiale von A bis Z; eine liebevolle Geschenkidee für Brautjungfern, Freundinnen oder besondere Anlässe.\n\nNach dem Kauf Nachricht senden; wir passen das Armband an deine Maße an.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen aus Europa.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Goldfarbener Edelstahl"
+    },
+    {
+      "label": "Stil",
+      "value": "Doppellagig: Perlen- und Ankerkette mit graviertem Initialen-Herz als ein Schmuckstück"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Wasser- und anlaufbeständig"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss mit verstellbarer Verlängerung"
+    },
+    {
+      "label": "Personalisierung",
+      "value": "Herzanhänger mit eingravierter Initiale nach Wahl"
+    },
+    {
+      "label": "Länge",
+      "value": "14 cm (5,5″) bis 23 cm (9,1″), inklusive 4 cm (1,6″) verstellbarer Verlängerung"
+    },
+    {
+      "label": "Sondermaß",
+      "value": "Nach dem Kauf Nachricht senden; wir passen das Armband an deine Maße an"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen aus Europa"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie wird das Armband personalisiert?",
+      "answer": "Wähle deine Initiale von A bis Z; sie wird auf den Herzanhänger graviert."
+    },
+    {
+      "question": "Kann die Länge angepasst werden?",
+      "answer": "Ja, 14 bis 23 cm einschließlich 4 cm Verlängerung laut Maßangabe. Für ein Sondermaß schreib uns nach dem Kauf."
+    }
+  ],
+  "metaTitle": "Perlenarmband mit graviertem Initialen Herz | Bodystrands",
+  "metaDescription": "Personalisiertes doppellagiges Perlenarmband mit goldfarbenem Edelstahl und Herzgravur A–Z. Verstellbar mit 4 cm Verlängerung.",
+  "altText": "Doppellagiges Perlenarmband mit goldfarbener Ankerkette und graviertem Initialen-Herz",
+  "primaryKeyword": "Perlenarmband Initiale Herz",
+  "groupLabels": {
+    "Choose your Initial": "Initiale wählen"
+  },
+  "optionLabels": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H",
+    "I": "I",
+    "J": "J",
+    "K": "K",
+    "L": "L",
+    "M": "M",
+    "N": "N",
+    "O": "O",
+    "P": "P",
+    "Q": "Q",
+    "R": "R",
+    "S": "S",
+    "T": "T",
+    "U": "U",
+    "V": "V",
+    "W": "W",
+    "X": "X",
+    "Y": "Y",
+    "Z": "Z"
+  },
+  "sourceHash": "45ddbe5c4dcfe9c7"
+}

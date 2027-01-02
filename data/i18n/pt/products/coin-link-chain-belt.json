@@ -1,0 +1,60 @@
+{
+  "locale": "pt",
+  "name": "Cinto de corrente com elos de moeda",
+  "description": "Cinto de corrente dourado de aço inoxidável, feito à mão com elos de disco plano. Ajustável, para vestidos, calças de ganga ou praia.",
+  "fullDescription": "Um cinto de corrente versátil em aço inoxidável resistente à água e ao escurecimento. Os elos de disco plano refletem a luz e combinam com um vestido leve, ganga, malhas, calças de escritório ou biquíni. Cada tamanho inclui um extensor de 10 cm de elos abertos para ajustar o cinto. Tamanhos disponíveis: 81, 91 ou 110 cm. Para outra medida, escreve-nos após a encomenda; o ajuste é gratuito.\n\nLimpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético.\n\nEnvio em 1–2 dias úteis.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável de alta qualidade, resistente à água e ao escurecimento"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente elegante com elos de disco"
+    },
+    {
+      "label": "Cor",
+      "value": "Dourado"
+    },
+    {
+      "label": "Tamanho",
+      "value": "Cada tamanho tem corrente base de discos ligados e extensor de elos abertos de 10 cm (4″)"
+    },
+    {
+      "label": "Acabamento",
+      "value": "Resistente à água e ao escurecimento"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização. Guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que tamanhos estão disponíveis?",
+      "answer": "Pequeno 81 cm, médio 91 cm ou grande 110 cm. Todos incluem extensor de 10 cm."
+    },
+    {
+      "question": "Posso pedir outra medida?",
+      "answer": "Sim, escreve-nos após a encomenda para um ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Cinto corrente moedas aço inoxidável | Bodystrands",
+  "metaDescription": "Cinto de corrente dourado em aço inoxidável feito à mão, elos de disco plano, extensor ajustável e três tamanhos.",
+  "altText": "Cinto de corrente dourado de aço inoxidável com discos planos e extensor ajustável",
+  "primaryKeyword": "cinto corrente moedas dourado",
+  "groupLabels": {
+    "Size": "Tamanho"
+  },
+  "optionLabels": {
+    "Small — 81 cm (31.9\")": "Pequeno — 81 cm (31,9″)",
+    "Medium — 91 cm (35.8\")": "Médio — 91 cm (35,8″)",
+    "Large — 110 cm (43.3\")": "Grande — 110 cm (43,3″)",
+    "Gold Tone": "Dourado"
+  },
+  "sourceHash": "f4cb802d0632a839"
+}

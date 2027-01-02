@@ -1,0 +1,63 @@
+{
+  "locale": "fr",
+  "name": "Bracelet fin chaîne à disques dorée",
+  "description": "Bracelet doré aux maillons plats en forme de pièces. Acier inoxydable léger, résistant à l’eau et au ternissement.",
+  "fullDescription": "Un bracelet fait main composé de petits disques dorés plats. Léger et minimaliste, il capte la lumière et se porte seul ou avec d’autres bracelets. Acier inoxydable hypoallergénique, résistant à l’eau et au ternissement, adapté au soleil et au quotidien. Le fermoir mousqueton comporte trois positions de réglage ; choisissez 15,5 cm, 16,5 cm ou 18 cm.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable doré"
+    },
+    {
+      "label": "Style",
+      "value": "Chaîne fine à maillons disques"
+    },
+    {
+      "label": "Longueur du bracelet",
+      "value": "15,5 cm / 16,5 cm / 18 cm (3 tailles réglables)"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir mousqueton sécurisé"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles tailles sont disponibles ?",
+      "answer": "15,5 cm, 16,5 cm ou 18 cm."
+    },
+    {
+      "question": "Comment se ferme le bracelet ?",
+      "answer": "Un fermoir mousqueton avec trois positions de réglage."
+    }
+  ],
+  "metaTitle": "Bracelet fin chaîne disques acier inoxydable | Bodystrands",
+  "metaDescription": "Bracelet doré en acier inoxydable avec maillons disques plats. Résiste à l’eau, 15,5 cm, 16,5 cm ou 18 cm.",
+  "altText": "Bracelet fin doré en acier inoxydable à petits disques plats",
+  "primaryKeyword": "bracelet chaîne disques doré",
+  "groupLabels": {
+    "Size": "Taille"
+  },
+  "optionLabels": {
+    "15.5 CM (6.1\")": "15,5 cm (6,1″)",
+    "16.5 CM (6.5\")": "16,5 cm (6,5″)",
+    "18 CM (7.1\")": "18 cm (7,1″)"
+  },
+  "sourceHash": "53d4177300f37814"
+}

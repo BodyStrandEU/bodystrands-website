@@ -1,0 +1,60 @@
+{
+  "locale": "es",
+  "name": "Cinturón de cadena con eslabones de moneda",
+  "description": "Cinturón dorado de acero inoxidable hecho a mano, con eslabones en forma de discos planos. Ajustable, para vestidos, vaqueros o la playa.",
+  "fullDescription": "Un cinturón de cadena versátil de acero inoxidable resistente al agua y al deslustre. Los eslabones de discos planos reflejan la luz y complementan vestidos lenceros, vaqueros, punto, pantalones de oficina o bikinis. Cada talla incorpora un alargador de eslabones abiertos de 10 cm para ajustar el cinturón. Tallas disponibles: 81, 91 o 110 cm. ¿Necesitas otra talla? Escríbenos después del pedido y la ajustaremos gratis.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable de alta calidad, resistente al agua y al deslustre"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena elegante de eslabones de disco"
+    },
+    {
+      "label": "Color",
+      "value": "Dorado"
+    },
+    {
+      "label": "Talla",
+      "value": "Cada talla tiene una base de discos unidos y alargador de eslabones abiertos de 10 cm (4″)"
+    },
+    {
+      "label": "Acabado",
+      "value": "Resistente al agua y al deslustre"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué tallas hay?",
+      "answer": "Pequeña 81 cm, mediana 91 cm o grande 110 cm. Todas tienen un alargador de 10 cm."
+    },
+    {
+      "question": "¿Puedo pedir otra talla?",
+      "answer": "Sí, escríbenos después del pedido para un ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Cinturón cadena monedas acero inoxidable | Bodystrands",
+  "metaDescription": "Cinturón de cadena dorado hecho a mano en acero inoxidable, eslabones de disco planos, alargador ajustable y tres tallas.",
+  "altText": "Cinturón de cadena dorado de acero inoxidable con eslabones de disco planos y alargador",
+  "primaryKeyword": "cinturón cadena monedas dorado",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small — 81 cm (31.9\")": "Pequeña — 81 cm (31,9″)",
+    "Medium — 91 cm (35.8\")": "Mediana — 91 cm (35,8″)",
+    "Large — 110 cm (43.3\")": "Grande — 110 cm (43,3″)",
+    "Gold Tone": "Dorado"
+  },
+  "sourceHash": "f4cb802d0632a839"
+}

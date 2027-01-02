@@ -1,0 +1,61 @@
+{
+  "locale": "de",
+  "name": "Bauchkette mit verschiebbarer Libelle",
+  "description": "Feine Schlangenkette aus Edelstahl mit Libellenanhänger, der sich an die Vorderseite, Hüfte oder den Rücken verschieben lässt.",
+  "fullDescription": "Eine feine Schlangenkette, die tief an der Taille sitzt. Den detailreichen Libellenanhänger kannst du entlang der Kette nach vorn, hinten oder an die Hüfte verschieben. Kombiniere sie mit Jeans und kurzem Top, unter einer offenen Jacke oder über dem Badeanzug. Edelstahl in Gold- oder Silberton, wasser- und anlaufbeständig. Die feste Grundkette ist 71 cm lang. Die Verlängerung aus offenen Gliedern erlaubt es, den Karabinerverschluss an jeder gewünschten Stelle zu schließen.\n\nSchreib uns nach der Bestellung, wenn du eine andere Länge benötigst; wir passen das Schmuckstück an.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl (Gold- oder Silberton)"
+    },
+    {
+      "label": "Libellenanhänger",
+      "value": "35 mm hoch × 50 mm breit (Flügelspannweite), 4,5 g"
+    },
+    {
+      "label": "Grundkette",
+      "value": "71 cm (28″) durchgehende Schlangenkette"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Karabinerverschluss mit Verlängerung aus offenen Gliedern"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Wasser- und anlaufbeständig"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Lässt sich die Libelle verschieben?",
+      "answer": "Ja, du kannst den Anhänger entlang der Kette nach vorn, hinten oder an die Hüfte bewegen."
+    },
+    {
+      "question": "Welche Taillenumfänge sind verfügbar?",
+      "answer": "Klein 71–81 cm, mittel 71–91 cm und groß 71–100 cm. Für ein Sondermaß schreib uns nach der Bestellung."
+    }
+  ],
+  "metaTitle": "Libellen Bauchkette Schlangenkette Edelstahl | Bodystrands",
+  "metaDescription": "Verstellbare gold- oder silberfarbene Edelstahl-Bauchkette mit verschiebbarem Libellenanhänger und 71 cm Grundkette.",
+  "altText": "Gold- und silberfarbene Edelstahl-Schlangenkette für die Taille mit Libellenanhänger",
+  "primaryKeyword": "Libellen Bauchkette",
+  "groupLabels": {
+    "Size": "Größe"
+  },
+  "optionLabels": {
+    "Small — 71-81 cm (28\"-32\")": "Klein — 71–81 cm (28–32″)",
+    "Medium — 71-91 cm (28\"-36\")": "Mittel — 71–91 cm (28–36″)",
+    "Large — 71-100 cm (28\"-39.5\")": "Groß — 71–100 cm (28–39,5″)",
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "efbb32d31c958c24"
+}

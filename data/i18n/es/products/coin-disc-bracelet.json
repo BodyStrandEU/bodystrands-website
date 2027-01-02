@@ -1,0 +1,63 @@
+{
+  "locale": "es",
+  "name": "Pulsera fina de eslabones de moneda",
+  "description": "Pulsera dorada con eslabones planos de monedas. Acero inoxidable ligero, resistente al agua y al deslustre.",
+  "fullDescription": "Una pulsera hecha a mano con pequeños eslabones dorados de disco plano. Ligera y minimalista, refleja la luz y se puede llevar sola o con otras pulseras. Acero inoxidable hipoalergénico, resistente al agua y al deslustre, para el sol y el uso diario. El mosquetón dispone de tres posiciones de ajuste; elige 15,5 cm, 16,5 cm o 18 cm.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable dorado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Fina cadena de eslabones de monedas"
+    },
+    {
+      "label": "Longitud de la pulsera",
+      "value": "15,5 cm / 16,5 cm / 18 cm (3 tallas ajustables)"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre seguro de mosquetón"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué tallas hay?",
+      "answer": "15,5 cm, 16,5 cm o 18 cm."
+    },
+    {
+      "question": "¿Cómo se cierra?",
+      "answer": "Con un mosquetón y tres posiciones de ajuste."
+    }
+  ],
+  "metaTitle": "Pulsera fina monedas acero inoxidable | Bodystrands",
+  "metaDescription": "Pulsera dorada de acero inoxidable con eslabones planos de monedas. Resistente al agua, 15,5 cm, 16,5 cm o 18 cm.",
+  "altText": "Pulsera fina dorada de acero inoxidable con eslabones de monedas planos",
+  "primaryKeyword": "pulsera monedas acero inoxidable",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "15.5 CM (6.1\")": "15,5 cm (6,1″)",
+    "16.5 CM (6.5\")": "16,5 cm (6,5″)",
+    "18 CM (7.1\")": "18 cm (7,1″)"
+  },
+  "sourceHash": "53d4177300f37814"
+}

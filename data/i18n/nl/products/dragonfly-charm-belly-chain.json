@@ -1,0 +1,61 @@
+{
+  "locale": "nl",
+  "name": "Buikketting met verschuifbare libelle",
+  "description": "Fijne slangenketting van roestvrij staal met libellehanger die je naar de voorkant, heup of rug kunt verschuiven.",
+  "fullDescription": "Een fijne slangenketting die laag om de taille valt. Schuif de gedetailleerde libelle naar voren, op de heup of achteren. Mooi bij jeans en een korte top, een open jasje of een badpak. Goud- of zilverkleurig roestvrij staal, waterbestendig en bestand tegen aanslag. De basisketting is 71 cm lang; dankzij de verlenging met open schakels kun je de karabijnsluiting op de gewenste plek vastmaken.\n\nNeem na de bestelling contact op als je een andere lengte wilt; we passen het sieraad aan.\n\nNa het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal (goud- of zilverkleurig)"
+    },
+    {
+      "label": "Libellehanger",
+      "value": "35 mm hoog × 50 mm breed (spanwijdte), 4,5 g"
+    },
+    {
+      "label": "Basisketting",
+      "value": "Doorlopende slangenketting van 71 cm (28″)"
+    },
+    {
+      "label": "Sluiting",
+      "value": "Karabijnsluiting met verlenging van open schakels"
+    },
+    {
+      "label": "Afwerking",
+      "value": "Waterbestendig en bestand tegen aanslag"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik de libelle verschuiven?",
+      "answer": "Ja, schuif hem op de ketting naar de voorkant, de heup of de rug."
+    },
+    {
+      "question": "Welke maten zijn er?",
+      "answer": "Klein 71–81 cm, middel 71–91 cm, groot 71–100 cm. Neem na bestelling contact op voor een andere maat."
+    }
+  ],
+  "metaTitle": "Buikketting libelle slangenketting RVS | Bodystrands",
+  "metaDescription": "Verstelbare goud- of zilverkleurige RVS-buikketting met verschuifbare libellehanger en 71 cm basisketting.",
+  "altText": "Goudkleurige en zilverkleurige RVS-slangenketting voor de taille met libellehanger",
+  "primaryKeyword": "buikketting libelle",
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "Small — 71-81 cm (28\"-32\")": "Klein — 71–81 cm (28–32″)",
+    "Medium — 71-91 cm (28\"-36\")": "Middel — 71–91 cm (28–36″)",
+    "Large — 71-100 cm (28\"-39.5\")": "Groot — 71–100 cm (28–39,5″)",
+    "Gold Tone": "Goudkleurig",
+    "Silver Tone": "Zilverkleurig"
+  },
+  "sourceHash": "efbb32d31c958c24"
+}

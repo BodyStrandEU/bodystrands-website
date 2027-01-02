@@ -1,0 +1,63 @@
+{
+  "locale": "nl",
+  "name": "Fijne armband met muntschakels",
+  "description": "Goudkleurige armband met platte muntschakels. Licht, waterbestendig roestvrij staal dat bestand is tegen aanslag.",
+  "fullDescription": "Een handgemaakte armband van kleine platte goudkleurige muntschakels. Licht en minimalistisch, hij vangt het licht en is mooi alleen of met andere armbanden. Hypoallergeen roestvrij staal, waterbestendig en bestand tegen aanslag, voor zon en dagelijks gebruik. De karabijnsluiting heeft drie verstelbare lusposities; kies 15,5 cm, 16,5 cm of 18 cm.\n\nNa het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren.\n\nVerzending binnen 1–2 werkdagen.\n\nDoordat elk sieraad met de hand wordt gemaakt, kunnen er kleine verschillen zijn.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Goudkleurig roestvrij staal"
+    },
+    {
+      "label": "Stijl",
+      "value": "Fijne ketting van muntschakels"
+    },
+    {
+      "label": "Armbandlengte",
+      "value": "15,5 cm / 16,5 cm / 18 cm (3 verstelbare maten)"
+    },
+    {
+      "label": "Sluiting",
+      "value": "Veilige karabijnsluiting"
+    },
+    {
+      "label": "Waterbestendig",
+      "value": "Ja"
+    },
+    {
+      "label": "Bestand tegen aanslag",
+      "value": "Ja"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen zacht afnemen met een zachte doek. Luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welke maten zijn er?",
+      "answer": "15,5 cm, 16,5 cm of 18 cm."
+    },
+    {
+      "question": "Hoe sluit ik de armband?",
+      "answer": "Met een karabijnsluiting en drie verstelbare lusposities."
+    }
+  ],
+  "metaTitle": "Fijne armband met muntschakels RVS | Bodystrands",
+  "metaDescription": "Goudkleurige RVS-armband met platte muntschakels. Waterbestendig, 15,5 cm, 16,5 cm of 18 cm.",
+  "altText": "Fijne goudkleurige RVS-armband van platte muntschakels",
+  "primaryKeyword": "armband muntschakels RVS",
+  "groupLabels": {
+    "Size": "Maat"
+  },
+  "optionLabels": {
+    "15.5 CM (6.1\")": "15,5 cm (6,1″)",
+    "16.5 CM (6.5\")": "16,5 cm (6,5″)",
+    "18 CM (7.1\")": "18 cm (7,1″)"
+  },
+  "sourceHash": "53d4177300f37814"
+}

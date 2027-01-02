@@ -1,0 +1,61 @@
+{
+  "locale": "es",
+  "name": "Cadena de cintura con libélula deslizante",
+  "description": "Fina cadena serpiente de acero inoxidable con colgante de libélula que puedes deslizar hacia delante, la cadera o la espalda.",
+  "fullDescription": "Una fina cadena serpiente que se lleva baja en la cintura. Desliza la libélula detallada a la parte delantera, la cadera o la espalda. Combínala con vaqueros y un top corto, bajo una chaqueta abierta o sobre un bañador. Acero inoxidable dorado o plateado, resistente al agua y al deslustre. La cadena base mide 71 cm; su alargador de eslabones abiertos permite fijar el mosquetón en el punto deseado.\n\nEscríbenos después de hacer el pedido si necesitas otra longitud y ajustaremos la joya.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable (dorado o plateado)"
+    },
+    {
+      "label": "Colgante de libélula",
+      "value": "35 mm de alto × 50 mm de ancho (envergadura), 4,5 g"
+    },
+    {
+      "label": "Cadena base",
+      "value": "Cadena serpiente continua de 71 cm (28″)"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre de mosquetón con alargador de eslabones abiertos"
+    },
+    {
+      "label": "Acabado",
+      "value": "Resistente al agua y al deslustre"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo mover la libélula?",
+      "answer": "Sí, deslízala por la cadena hacia delante, la cadera o la espalda."
+    },
+    {
+      "question": "¿Qué tallas hay?",
+      "answer": "Pequeña 71–81 cm, mediana 71–91 cm y grande 71–100 cm. Escríbenos después del pedido para otra talla."
+    }
+  ],
+  "metaTitle": "Cadena cintura libélula acero inoxidable | Bodystrands",
+  "metaDescription": "Cadena serpiente de cintura ajustable de acero inoxidable dorado o plateado, libélula deslizante y base de 71 cm.",
+  "altText": "Cadena serpiente de cintura dorada y plateada de acero inoxidable con libélula",
+  "primaryKeyword": "cadena cintura libélula",
+  "groupLabels": {
+    "Size": "Talla"
+  },
+  "optionLabels": {
+    "Small — 71-81 cm (28\"-32\")": "Pequeña — 71–81 cm (28–32″)",
+    "Medium — 71-91 cm (28\"-36\")": "Mediana — 71–91 cm (28–36″)",
+    "Large — 71-100 cm (28\"-39.5\")": "Grande — 71–100 cm (28–39,5″)",
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "efbb32d31c958c24"
+}

@@ -1,0 +1,63 @@
+{
+  "locale": "it",
+  "name": "Bracciale sottile a maglie a moneta",
+  "description": "Bracciale dorato con maglie piatte a moneta. Acciaio inox leggero, resistente all’acqua e all’annerimento.",
+  "fullDescription": "Un bracciale fatto a mano con piccoli dischi piatti color oro. Leggero e minimalista, cattura la luce e si indossa da solo o con altri bracciali. Acciaio inox ipoallergenico, resistente all’acqua e all’annerimento, adatto al sole e all’uso quotidiano. Il moschettone ha tre posizioni regolabili; scegli 15,5 cm, 16,5 cm o 18 cm.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox dorato"
+    },
+    {
+      "label": "Stile",
+      "value": "Catenina sottile a maglie a moneta"
+    },
+    {
+      "label": "Lunghezza bracciale",
+      "value": "15,5 cm / 16,5 cm / 18 cm (3 misure regolabili)"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura sicura a moschettone"
+    },
+    {
+      "label": "Resistente all’acqua",
+      "value": "Sì"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali misure sono disponibili?",
+      "answer": "15,5 cm, 16,5 cm o 18 cm."
+    },
+    {
+      "question": "Come si chiude il bracciale?",
+      "answer": "Con moschettone e tre posizioni regolabili."
+    }
+  ],
+  "metaTitle": "Bracciale sottile monete acciaio inox | Bodystrands",
+  "metaDescription": "Bracciale dorato in acciaio inox con maglie piatte a moneta. Resistente all’acqua, 15,5 cm, 16,5 cm o 18 cm.",
+  "altText": "Bracciale sottile dorato in acciaio inox con piccoli dischi piatti",
+  "primaryKeyword": "bracciale monete acciaio inox",
+  "groupLabels": {
+    "Size": "Misura"
+  },
+  "optionLabels": {
+    "15.5 CM (6.1\")": "15,5 cm (6,1″)",
+    "16.5 CM (6.5\")": "16,5 cm (6,5″)",
+    "18 CM (7.1\")": "18 cm (7,1″)"
+  },
+  "sourceHash": "53d4177300f37814"
+}

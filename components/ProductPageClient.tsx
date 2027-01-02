@@ -9,7 +9,6 @@ import { getSalePrice } from "@/lib/pricing";
 import { effectiveSalePercent } from "@/lib/sale";
 import { useCart } from "@/lib/cart";
 import { COUNTRY_GROUPS, getShippingRate } from "@/lib/shipping";
-import ChristmasArrivalBadge from "@/components/ChristmasArrivalBadge";
 import WishlistButton from "@/components/WishlistButton";
 import { trackRecentlyViewed } from "@/lib/recentlyViewed";
 import SizeGuideButton from "@/components/SizeGuideButton";
@@ -522,7 +521,6 @@ export default function ProductPageClient({ product, setSlot, i18n, initialVaria
               </p>
             );
           })()}
-          {shippingCountry && <ChristmasArrivalBadge country={shippingCountry} className="mt-2" />}
           {!shippingCountry && (
             <p className="mt-1.5 text-[0.55rem] tracking-[0.1em] uppercase text-[#8C7B6E]/60">
               {t("selectCountryHint")}

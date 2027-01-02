@@ -1,6 +1,7 @@
 // Holiday processing time. One switch for everything that depends on it:
 //  - top banner (components/Navbar.tsx) and cart note (components/HolidayShippingNote.tsx)
-//  - "Arrives before Christmas" calculation (components/ChristmasArrivalBadge.tsx)
+// Christmas-arrival badges are retired after the 2026 season; do not infer a new
+// seasonal deadline from the calendar year without an explicitly approved window.
 //  - Google Customer Reviews delivery estimate (app/(site)/api/session/route.ts)
 //
 // Dec 14 2026 (user): for the rest of the holidays orders are processed in 1 business day

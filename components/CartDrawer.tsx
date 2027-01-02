@@ -8,7 +8,6 @@ import { products } from "@/lib/products";
 import { getSalePrice } from "@/lib/pricing";
 import { useCurrency } from "@/lib/currency-context";
 import { COUNTRY_GROUPS, getShippingRate, cartShipsFastNA } from "@/lib/shipping";
-import ChristmasArrivalBadge from "@/components/ChristmasArrivalBadge";
 import HolidayShippingNote from "@/components/HolidayShippingNote";
 import { TrustBadgesInline } from "@/components/TrustBadges";
 
@@ -531,7 +530,6 @@ export default function CartDrawer() {
               )}
 
               <HolidayShippingNote />
-              {shippingCountry && <ChristmasArrivalBadge country={shippingCountry} />}
 
               {shippingCountry && shippingRate && shippingRate.amount > 0 && shippingRate.freeThreshold != null && remaining > 0 && (
                 <p className="text-[0.52rem] tracking-[0.08em] uppercase text-[#8C7B6E] leading-relaxed">

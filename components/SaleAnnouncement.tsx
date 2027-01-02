@@ -7,12 +7,12 @@ import { activeSale, boxingWeekCountdown, BOXING_WEEK_END_MS, type SalePhase } f
 import { holidayShippingActive } from "@/lib/holiday-shipping";
 
 const COPY: Record<Locale, { boxing: string; limited: string; off: string; storewide: string; endsIn: string; endsAt: string; shop: string }> = {
-  en: { boxing: "Boxing Week Sale", limited: "Limited Sale", off: "{percent}% off", storewide: "storewide", endsIn: "Ends in", endsAt: "Ends at midnight (CET)", shop: "Shop the sale" },
-  fr: { boxing: "Offre Boxing Week", limited: "Offre limitée", off: "-{percent} %", storewide: "sur tout le site", endsIn: "Se termine dans", endsAt: "Se termine à minuit (CET)", shop: "Voir les offres" },
+  en: { boxing: "Boxing Week Sale", limited: "Limited Time Sale", off: "{percent}% off", storewide: "storewide", endsIn: "Ends in", endsAt: "Ends at midnight (CET)", shop: "Shop the sale" },
+  fr: { boxing: "Offre Boxing Week", limited: "Offre à durée limitée", off: "-{percent} %", storewide: "sur tout le site", endsIn: "Se termine dans", endsAt: "Se termine à minuit (CET)", shop: "Voir les offres" },
   de: { boxing: "Boxing Week Sale", limited: "Zeitlich begrenztes Angebot", off: "{percent} % Rabatt", storewide: "auf alles", endsIn: "Endet in", endsAt: "Endet um Mitternacht (MEZ)", shop: "Jetzt shoppen" },
-  es: { boxing: "Ofertas Boxing Week", limited: "Oferta limitada", off: "{percent}% de descuento", storewide: "en toda la tienda", endsIn: "Termina en", endsAt: "Termina a medianoche (CET)", shop: "Ver ofertas" },
-  it: { boxing: "Saldi Boxing Week", limited: "Offerta limitata", off: "{percent}% di sconto", storewide: "su tutto il sito", endsIn: "Termina tra", endsAt: "Termina a mezzanotte (CET)", shop: "Scopri le offerte" },
-  pt: { boxing: "Promoção Boxing Week", limited: "Promoção limitada", off: "{percent}% de desconto", storewide: "em toda a loja", endsIn: "Termina em", endsAt: "Termina à meia-noite (CET)", shop: "Ver ofertas" },
+  es: { boxing: "Ofertas Boxing Week", limited: "Oferta por tiempo limitado", off: "{percent}% de descuento", storewide: "en toda la tienda", endsIn: "Termina en", endsAt: "Termina a medianoche (CET)", shop: "Ver ofertas" },
+  it: { boxing: "Saldi Boxing Week", limited: "Offerta a tempo limitato", off: "{percent}% di sconto", storewide: "su tutto il sito", endsIn: "Termina tra", endsAt: "Termina a mezzanotte (CET)", shop: "Scopri le offerte" },
+  pt: { boxing: "Promoção Boxing Week", limited: "Promoção por tempo limitado", off: "{percent}% de desconto", storewide: "em toda a loja", endsIn: "Termina em", endsAt: "Termina à meia-noite (CET)", shop: "Ver ofertas" },
   nl: { boxing: "Boxing Week Sale", limited: "Tijdelijke aanbieding", off: "{percent}% korting", storewide: "op alles", endsIn: "Eindigt over", endsAt: "Eindigt om middernacht (CET)", shop: "Bekijk de sale" },
 };
 
@@ -54,7 +54,7 @@ export default function SaleAnnouncement({ initialSale, initialHolidayShipping, 
   const copy = COPY[locale] ?? COPY.en;
   const isBoxing = sale?.name === "Boxing Week Sale";
   const countdown = isBoxing && now !== null ? boxingWeekCountdown(now) : null;
-  const saleName = isBoxing ? copy.boxing : sale?.name === "Limited Sale" ? copy.limited : sale?.name;
+  const saleName = isBoxing ? copy.boxing : sale?.name === "Limited Time Sale" ? copy.limited : sale?.name;
 
   return (
     <div className={`overflow-hidden transition-all duration-300 ${sale ? "bg-[#A0622A]" : "bg-[#2C2220]"} ${

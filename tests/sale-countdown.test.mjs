@@ -12,7 +12,7 @@ test("the site's real promotion changes at midnight Germany, not UTC midnight", 
   assert.equal(BOXING_WEEK_END, "2027-01-01T23:00:00.000Z");
   assert.equal(activeSale(midnightGermany - 1).name, "Boxing Week Sale");
   assert.equal(sitewideSalePercent(midnightGermany - 1), 25);
-  assert.equal(activeSale(midnightGermany).name, "Limited Sale");
+  assert.equal(activeSale(midnightGermany).name, "Limited Time Sale");
   assert.equal(sitewideSalePercent(midnightGermany), 20);
   assert.equal(sitewideSalePercent(midnightGermany + 1), 20);
 });

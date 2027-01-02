@@ -1,0 +1,56 @@
+{
+  "locale": "de",
+  "name": "Fußkette mit flachen Spiegelgliedern",
+  "description": "Zarte verstellbare Barfußsandale aus Edelstahl, die Knöchel und Zeh verbindet, in Gold- oder Silberoptik.",
+  "fullDescription": "Handgefertigter, leichter Fußschmuck im minimalistischen Boho-Stil. Ideal am Strand, zur Hochzeit oder zu Sandalen.\n\nMaterial: Edelstahl in Gold- oder Silberoptik\nStil: Fußkette mit flachen Spiegelgliedern\nFußkettchenlänge: 21 cm + 6 cm (verstellbar)\nZehkette: 8 cm\nPflege: Nach dem Tragen sanft mit einem weichen Tuch abwischen und luftdicht aufbewahren.\nVersand: Versand innerhalb von 1–2 Werktagen\nKettenbreite: 2 mm\n\nJedes Stück ist handgefertigt; leichte Abweichungen sind möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl in Gold- oder Silberoptik"
+    },
+    {
+      "label": "Stil",
+      "value": "Fußkette mit flachen Spiegelgliedern"
+    },
+    {
+      "label": "Fußkettchenlänge",
+      "value": "21 cm + 6 cm (verstellbar)"
+    },
+    {
+      "label": "Zehkette",
+      "value": "8 cm"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach dem Tragen sanft mit einem weichen Tuch abwischen und luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    },
+    {
+      "label": "Kettenbreite",
+      "value": "2 mm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Aus welchem Material besteht der Schmuck?",
+      "answer": "Edelstahl in Gold- oder Silberoptik."
+    },
+    {
+      "question": "Wie lang ist die Fußkette?",
+      "answer": "Fußkettchenlänge: 21 cm + 6 cm (verstellbar); Zehkette: 8 cm."
+    }
+  ],
+  "metaTitle": "Fußkette mit flachen Spiegelgliedern | Bodystrands",
+  "metaDescription": "Zarte verstellbare Barfußsandale aus Edelstahl, die Knöchel und Zeh verbindet, in Gold- oder Silberoptik.",
+  "altText": "Fußkette mit flachen Spiegelgliedern – Goldoptik / Silberoptik",
+  "primaryKeyword": "Barfußsandale",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldoptik",
+    "Silver Tone": "Silberoptik"
+  },
+  "sourceHash": "4b620630641f22d2"
+}

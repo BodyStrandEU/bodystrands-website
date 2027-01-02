@@ -1,0 +1,56 @@
+{
+  "locale": "nl",
+  "name": "Voetketting met platte spiegelschakels",
+  "description": "Fijne verstelbare voetketting van roestvrij staal, van enkel naar teen, in goud- of zilverkleur.",
+  "fullDescription": "Handgemaakt, licht en comfortabel voetsieraad in minimalistische bohostijl. Ideaal op het strand, tijdens een bruiloft of met sandalen.\n\nMateriaal: Roestvrij staal in goud- of zilverkleur\nStijl: Voetketting met platte spiegelschakels\nEnkelkettinglengte: 21 cm + 6 cm (verstelbaar)\nTeenketting: 8 cm\nOnderhoud: Na het dragen voorzichtig afnemen met een zachte doek en luchtdicht bewaren.\nVerzending: Verzending binnen 1–2 werkdagen\nKettingbreedte: 2 mm\n\nElk sieraad is handgemaakt; kleine verschillen zijn mogelijk.",
+  "specs": [
+    {
+      "label": "Materiaal",
+      "value": "Roestvrij staal in goud- of zilverkleur"
+    },
+    {
+      "label": "Stijl",
+      "value": "Voetketting met platte spiegelschakels"
+    },
+    {
+      "label": "Enkelkettinglengte",
+      "value": "21 cm + 6 cm (verstelbaar)"
+    },
+    {
+      "label": "Teenketting",
+      "value": "8 cm"
+    },
+    {
+      "label": "Onderhoud",
+      "value": "Na het dragen voorzichtig afnemen met een zachte doek en luchtdicht bewaren."
+    },
+    {
+      "label": "Verzending",
+      "value": "Verzending binnen 1–2 werkdagen"
+    },
+    {
+      "label": "Kettingbreedte",
+      "value": "2 mm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Van welk materiaal is het sieraad gemaakt?",
+      "answer": "Roestvrij staal in goud- of zilverkleur."
+    },
+    {
+      "question": "Hoe lang is de voetketting?",
+      "answer": "Enkelkettinglengte: 21 cm + 6 cm (verstelbaar); Teenketting: 8 cm."
+    }
+  ],
+  "metaTitle": "Voetketting met platte spiegelschakels | Bodystrands",
+  "metaDescription": "Fijne verstelbare voetketting van roestvrij staal, van enkel naar teen, in goud- of zilverkleur.",
+  "altText": "Voetketting met platte spiegelschakels – Goudkleur / Zilverkleur",
+  "primaryKeyword": "Blotevoetensandaal",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goudkleur",
+    "Silver Tone": "Zilverkleur"
+  },
+  "sourceHash": "4b620630641f22d2"
+}

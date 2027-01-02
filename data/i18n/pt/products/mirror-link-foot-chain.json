@@ -1,0 +1,56 @@
+{
+  "locale": "pt",
+  "name": "Corrente de pé de elos planos espelhados",
+  "description": "Sandália descalça delicada e ajustável em aço inoxidável, do tornozelo ao dedo do pé, em tom dourado ou prateado.",
+  "fullDescription": "Joia de pé feita à mão, leve e confortável, de estilo boémio minimalista. Ideal na praia, em casamentos ou com sandálias.\n\nMaterial: Aço inoxidável em tom dourado ou prateado\nEstilo: Corrente de pé de elos planos espelhados\nComprimento da tornozeleira: 21 cm + 6 cm (ajustável)\nCorrente do dedo: 8 cm\nCuidados: Limpar suavemente com um pano macio após cada utilização e guardar num recipiente hermético.\nEnvio: Envio em 1–2 dias úteis\nLargura da corrente: 2 mm\n\nCada peça é feita à mão; podem existir pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável em tom dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Corrente de pé de elos planos espelhados"
+    },
+    {
+      "label": "Comprimento da tornozeleira",
+      "value": "21 cm + 6 cm (ajustável)"
+    },
+    {
+      "label": "Corrente do dedo",
+      "value": "8 cm"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização e guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    },
+    {
+      "label": "Largura da corrente",
+      "value": "2 mm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De que material é feita a joia?",
+      "answer": "Aço inoxidável em tom dourado ou prateado."
+    },
+    {
+      "question": "Qual é o comprimento da corrente de pé?",
+      "answer": "Comprimento da tornozeleira: 21 cm + 6 cm (ajustável); Corrente do dedo: 8 cm."
+    }
+  ],
+  "metaTitle": "Corrente de pé de elos planos espelhados | Bodystrands",
+  "metaDescription": "Sandália descalça delicada e ajustável em aço inoxidável, do tornozelo ao dedo do pé, em tom dourado ou prateado.",
+  "altText": "Corrente de pé de elos planos espelhados – Dourado / Prateado",
+  "primaryKeyword": "Sandália descalça",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado"
+  },
+  "sourceHash": "4b620630641f22d2"
+}

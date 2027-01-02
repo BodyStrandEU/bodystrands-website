@@ -1,0 +1,77 @@
+{
+  "locale": "pt",
+  "name": "Pulseira de mão de elos planos espelhados",
+  "description": "Pulseira de mão delicada e ajustável em aço inoxidável, do dedo ao pulso, em tom dourado ou prateado.",
+  "fullDescription": "Joia de mão feita à mão, leve e confortável, de estilo boémio minimalista. Combine com anéis ou use-a sozinha, no dia a dia ou em ocasiões especiais.\n\nMaterial: Aço inoxidável em tom dourado ou prateado\nEstilo: Pulseira de mão de elos planos espelhados\nLargura da corrente: 2 mm\nPerímetro do anel: 6 cm (2.4″)\nCorrente central: 9 cm (3.5″) (sobre o dorso da mão)\nTamanho do pulso: Pequeno 15 cm (5.9″) · Médio 17 cm (6.7″) · Grande 19 cm (7.5″) + 4 cm (1.6″)\nExtensão: +4 cm (1.6″), ajustável\nPersonalização do tamanho: Envie-nos as medidas do pulso e do dedo anelar para um ajuste gratuito.\nCuidados: Limpar suavemente com um pano macio após cada utilização e guardar num recipiente hermético.\nEnvio: Envio em 1–2 dias úteis\n\nPerímetros de pulso adequados: Pequeno 13–17 cm · Médio 15–19 cm · Grande 17–21 cm\n\nEnvie-nos as medidas do pulso e do dedo anelar para um ajuste gratuito.\n\nCada peça é feita à mão; podem existir pequenas variações.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aço inoxidável em tom dourado ou prateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Pulseira de mão de elos planos espelhados"
+    },
+    {
+      "label": "Largura da corrente",
+      "value": "2 mm"
+    },
+    {
+      "label": "Perímetro do anel",
+      "value": "6 cm (2.4″)"
+    },
+    {
+      "label": "Corrente central",
+      "value": "9 cm (3.5″) (sobre o dorso da mão)"
+    },
+    {
+      "label": "Tamanho do pulso",
+      "value": "Pequeno 15 cm (5.9″) · Médio 17 cm (6.7″) · Grande 19 cm (7.5″) + 4 cm (1.6″)"
+    },
+    {
+      "label": "Extensão",
+      "value": "+4 cm (1.6″), ajustável"
+    },
+    {
+      "label": "Personalização do tamanho",
+      "value": "Envie-nos as medidas do pulso e do dedo anelar para um ajuste gratuito."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpar suavemente com um pano macio após cada utilização e guardar num recipiente hermético."
+    },
+    {
+      "label": "Envio",
+      "value": "Envio em 1–2 dias úteis"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De que material é feita a joia?",
+      "answer": "Aço inoxidável em tom dourado ou prateado."
+    },
+    {
+      "question": "Que tamanho escolher?",
+      "answer": "Pequeno 13–17 cm · Médio 15–19 cm · Grande 17–21 cm."
+    },
+    {
+      "question": "É possível pedir um tamanho personalizado?",
+      "answer": "Envie-nos as medidas do pulso e do dedo anelar para um ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Pulseira de mão de elos planos espelhados | Bodystrands",
+  "metaDescription": "Pulseira de mão delicada e ajustável em aço inoxidável, do dedo ao pulso, em tom dourado ou prateado.",
+  "altText": "Pulseira de mão de elos planos espelhados – Dourado / Prateado",
+  "primaryKeyword": "Pulseira de mão",
+  "groupLabels": {
+    "Wrist Size": "Tamanho do pulso"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dourado",
+    "Silver Tone": "Prateado",
+    "Small · 15 cm + 4 cm (wrist 13–17 cm)": "Pequeno · 15 cm + 4 cm (13–17 cm)",
+    "Medium · 17 cm + 4 cm (wrist 15–19 cm)": "Médio · 17 cm + 4 cm (15–19 cm)",
+    "Large · 19 cm + 4 cm (wrist 17–21 cm)": "Grande · 19 cm + 4 cm (17–21 cm)"
+  },
+  "sourceHash": "cb374579f5a2ddd9"
+}

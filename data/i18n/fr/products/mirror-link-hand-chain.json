@@ -1,0 +1,77 @@
+{
+  "locale": "fr",
+  "name": "Bijou de main à maillons plats miroir",
+  "description": "Chaîne de main fine en acier inoxydable, reliant le doigt au poignet. Réglable, de couleur dorée ou argentée.",
+  "fullDescription": "Bijou de main fait à la main, léger et confortable, d'inspiration bohème minimaliste. Portez-le avec vos bagues ou seul, au quotidien comme en soirée.\n\nMatière: Acier inoxydable de couleur dorée ou argentée\nStyle: Bijou de main à maillons plats miroir\nLargeur de chaîne: 2 mm\nTour de doigt: 6 cm (2.4″)\nChaîne centrale: 9 cm (3.5″) (sur le dos de la main)\nTaille du poignet: Petit 15 cm (5.9″) · Moyen 17 cm (6.7″) · Grand 19 cm (7.5″) + 4 cm (1.6″)\nExtension: +4 cm (1.6″), réglable\nSur mesure: Envoyez-nous les mesures de votre poignet et de votre annulaire pour une adaptation gratuite.\nEntretien: Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique.\nExpédition: Expédition sous 1 à 2 jours ouvrés\n\nTours de poignet adaptés: Petit 13–17 cm · Moyen 15–19 cm · Grand 17–21 cm\n\nEnvoyez-nous les mesures de votre poignet et de votre annulaire pour une adaptation gratuite.\n\nChaque pièce est faite à la main ; de légères variations sont possibles.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable de couleur dorée ou argentée"
+    },
+    {
+      "label": "Style",
+      "value": "Bijou de main à maillons plats miroir"
+    },
+    {
+      "label": "Largeur de chaîne",
+      "value": "2 mm"
+    },
+    {
+      "label": "Tour de doigt",
+      "value": "6 cm (2.4″)"
+    },
+    {
+      "label": "Chaîne centrale",
+      "value": "9 cm (3.5″) (sur le dos de la main)"
+    },
+    {
+      "label": "Taille du poignet",
+      "value": "Petit 15 cm (5.9″) · Moyen 17 cm (6.7″) · Grand 19 cm (7.5″) + 4 cm (1.6″)"
+    },
+    {
+      "label": "Extension",
+      "value": "+4 cm (1.6″), réglable"
+    },
+    {
+      "label": "Sur mesure",
+      "value": "Envoyez-nous les mesures de votre poignet et de votre annulaire pour une adaptation gratuite."
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De quelle matière est fait le bijou ?",
+      "answer": "Acier inoxydable de couleur dorée ou argentée."
+    },
+    {
+      "question": "Quelle taille choisir ?",
+      "answer": "Petit 13–17 cm · Moyen 15–19 cm · Grand 17–21 cm."
+    },
+    {
+      "question": "Puis-je demander une taille sur mesure ?",
+      "answer": "Envoyez-nous les mesures de votre poignet et de votre annulaire pour une adaptation gratuite."
+    }
+  ],
+  "metaTitle": "Bijou de main à maillons plats miroir | Bodystrands",
+  "metaDescription": "Chaîne de main fine en acier inoxydable, reliant le doigt au poignet. Réglable, de couleur dorée ou argentée.",
+  "altText": "Bijou de main à maillons plats miroir – Doré / Argenté",
+  "primaryKeyword": "Bijou de main",
+  "groupLabels": {
+    "Wrist Size": "Taille du poignet"
+  },
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté",
+    "Small · 15 cm + 4 cm (wrist 13–17 cm)": "Petit · 15 cm + 4 cm (13–17 cm)",
+    "Medium · 17 cm + 4 cm (wrist 15–19 cm)": "Moyen · 17 cm + 4 cm (15–19 cm)",
+    "Large · 19 cm + 4 cm (wrist 17–21 cm)": "Grand · 19 cm + 4 cm (17–21 cm)"
+  },
+  "sourceHash": "cb374579f5a2ddd9"
+}

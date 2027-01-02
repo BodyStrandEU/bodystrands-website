@@ -1,0 +1,56 @@
+{
+  "locale": "it",
+  "name": "Catenina da piede a maglie piatte specchio",
+  "description": "Sandalo a piede nudo sottile e regolabile in acciaio inox, dalla caviglia al dito, color oro o argento.",
+  "fullDescription": "Gioiello da piede fatto a mano, leggero e comodo, in stile boho minimalista. Ideale in spiaggia, ai matrimoni o con sandali.\n\nMateriale: Acciaio inox color oro o argento\nStile: Catenina da piede a maglie piatte specchio\nLunghezza cavigliera: 21 cm + 6 cm (regolabile)\nCatenina del dito: 8 cm\nCura: Pulire delicatamente con un panno morbido dopo ogni utilizzo e conservare in un contenitore ermetico.\nSpedizione: Spedizione entro 1–2 giorni lavorativi\nLarghezza catena: 2 mm\n\nOgni pezzo è fatto a mano; sono possibili lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox color oro o argento"
+    },
+    {
+      "label": "Stile",
+      "value": "Catenina da piede a maglie piatte specchio"
+    },
+    {
+      "label": "Lunghezza cavigliera",
+      "value": "21 cm + 6 cm (regolabile)"
+    },
+    {
+      "label": "Catenina del dito",
+      "value": "8 cm"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    },
+    {
+      "label": "Larghezza catena",
+      "value": "2 mm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Di quale materiale è fatto il gioiello?",
+      "answer": "Acciaio inox color oro o argento."
+    },
+    {
+      "question": "Quanto misura la catenina da piede?",
+      "answer": "Lunghezza cavigliera: 21 cm + 6 cm (regolabile); Catenina del dito: 8 cm."
+    }
+  ],
+  "metaTitle": "Catenina da piede a maglie piatte specchio | Bodystrands",
+  "metaDescription": "Sandalo a piede nudo sottile e regolabile in acciaio inox, dalla caviglia al dito, color oro o argento.",
+  "altText": "Catenina da piede a maglie piatte specchio – Color oro / Color argento",
+  "primaryKeyword": "Sandalo a piede nudo",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "4b620630641f22d2"
+}

@@ -1,0 +1,77 @@
+{
+  "locale": "it",
+  "name": "Catenina da mano a maglie piatte specchio",
+  "description": "Catenina da mano sottile e regolabile in acciaio inox, dal dito al polso, color oro o argento.",
+  "fullDescription": "Gioiello da mano fatto a mano, leggero e comodo, in stile boho minimalista. Abbinalo agli anelli o indossalo da solo, ogni giorno o nelle occasioni speciali.\n\nMateriale: Acciaio inox color oro o argento\nStile: Catenina da mano a maglie piatte specchio\nLarghezza catena: 2 mm\nCirconferenza anello: 6 cm (2.4″)\nCatena centrale: 9 cm (3.5″) (sul dorso della mano)\nMisura del polso: Piccola 15 cm (5.9″) · Media 17 cm (6.7″) · Grande 19 cm (7.5″) + 4 cm (1.6″)\nEstensione: +4 cm (1.6″), regolabile\nSu misura: Inviaci le misure del polso e dell'anulare per un adattamento gratuito.\nCura: Pulire delicatamente con un panno morbido dopo ogni utilizzo e conservare in un contenitore ermetico.\nSpedizione: Spedizione entro 1–2 giorni lavorativi\n\nCirconferenze del polso adatte: Piccola 13–17 cm · Media 15–19 cm · Grande 17–21 cm\n\nInviaci le misure del polso e dell'anulare per un adattamento gratuito.\n\nOgni pezzo è fatto a mano; sono possibili lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox color oro o argento"
+    },
+    {
+      "label": "Stile",
+      "value": "Catenina da mano a maglie piatte specchio"
+    },
+    {
+      "label": "Larghezza catena",
+      "value": "2 mm"
+    },
+    {
+      "label": "Circonferenza anello",
+      "value": "6 cm (2.4″)"
+    },
+    {
+      "label": "Catena centrale",
+      "value": "9 cm (3.5″) (sul dorso della mano)"
+    },
+    {
+      "label": "Misura del polso",
+      "value": "Piccola 15 cm (5.9″) · Media 17 cm (6.7″) · Grande 19 cm (7.5″) + 4 cm (1.6″)"
+    },
+    {
+      "label": "Estensione",
+      "value": "+4 cm (1.6″), regolabile"
+    },
+    {
+      "label": "Su misura",
+      "value": "Inviaci le misure del polso e dell'anulare per un adattamento gratuito."
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo e conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Di quale materiale è fatto il gioiello?",
+      "answer": "Acciaio inox color oro o argento."
+    },
+    {
+      "question": "Quale misura scegliere?",
+      "answer": "Piccola 13–17 cm · Media 15–19 cm · Grande 17–21 cm."
+    },
+    {
+      "question": "È possibile richiedere una misura su misura?",
+      "answer": "Inviaci le misure del polso e dell'anulare per un adattamento gratuito."
+    }
+  ],
+  "metaTitle": "Catenina da mano a maglie piatte specchio | Bodystrands",
+  "metaDescription": "Catenina da mano sottile e regolabile in acciaio inox, dal dito al polso, color oro o argento.",
+  "altText": "Catenina da mano a maglie piatte specchio – Color oro / Color argento",
+  "primaryKeyword": "Catenina da mano",
+  "groupLabels": {
+    "Wrist Size": "Misura del polso"
+  },
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento",
+    "Small · 15 cm + 4 cm (wrist 13–17 cm)": "Piccola · 15 cm + 4 cm (13–17 cm)",
+    "Medium · 17 cm + 4 cm (wrist 15–19 cm)": "Media · 17 cm + 4 cm (15–19 cm)",
+    "Large · 19 cm + 4 cm (wrist 17–21 cm)": "Grande · 19 cm + 4 cm (17–21 cm)"
+  },
+  "sourceHash": "cb374579f5a2ddd9"
+}

@@ -1,0 +1,56 @@
+{
+  "locale": "es",
+  "name": "Cadena de pie de eslabones planos espejo",
+  "description": "Sandalia descalza fina y ajustable de acero inoxidable, del tobillo al dedo del pie, en tono dorado o plateado.",
+  "fullDescription": "Joya de pie hecha a mano, ligera y cómoda, de estilo bohemio minimalista. Ideal para la playa, bodas o con sandalias.\n\nMaterial: Acero inoxidable en tono dorado o plateado\nEstilo: Cadena de pie de eslabones planos espejo\nLongitud de tobillera: 21 cm + 6 cm (ajustable)\nCadena del dedo: 8 cm\nCuidados: Limpiar suavemente con un paño suave tras cada uso y guardar en un recipiente hermético.\nEnvío: Envío en 1–2 días laborables\nAncho de cadena: 2 mm\n\nCada pieza está hecha a mano; puede presentar pequeñas variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable en tono dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena de pie de eslabones planos espejo"
+    },
+    {
+      "label": "Longitud de tobillera",
+      "value": "21 cm + 6 cm (ajustable)"
+    },
+    {
+      "label": "Cadena del dedo",
+      "value": "8 cm"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave tras cada uso y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    },
+    {
+      "label": "Ancho de cadena",
+      "value": "2 mm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿De qué material está hecha la joya?",
+      "answer": "Acero inoxidable en tono dorado o plateado."
+    },
+    {
+      "question": "¿Cuánto mide la cadena de pie?",
+      "answer": "Longitud de tobillera: 21 cm + 6 cm (ajustable); Cadena del dedo: 8 cm."
+    }
+  ],
+  "metaTitle": "Cadena de pie de eslabones planos espejo | Bodystrands",
+  "metaDescription": "Sandalia descalza fina y ajustable de acero inoxidable, del tobillo al dedo del pie, en tono dorado o plateado.",
+  "altText": "Cadena de pie de eslabones planos espejo – Dorado / Plateado",
+  "primaryKeyword": "Sandalia descalza",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "4b620630641f22d2"
+}

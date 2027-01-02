@@ -1,0 +1,56 @@
+{
+  "locale": "fr",
+  "name": "Bijou de pied à maillons plats miroir",
+  "description": "Sandale pieds nus fine et réglable en acier inoxydable, reliant la cheville à l'orteil, de couleur dorée ou argentée.",
+  "fullDescription": "Bijou de pied fait à la main, léger et confortable, au style bohème minimaliste. Idéal à la plage, pour un mariage ou avec des sandales.\n\nMatière: Acier inoxydable de couleur dorée ou argentée\nStyle: Bijou de pied à maillons plats miroir\nLongueur de cheville: 21 cm + 6 cm (réglable)\nChaîne d'orteil: 8 cm\nEntretien: Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique.\nExpédition: Expédition sous 1 à 2 jours ouvrés\nLargeur de chaîne: 2 mm\n\nChaque pièce est faite à la main ; de légères variations sont possibles.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable de couleur dorée ou argentée"
+    },
+    {
+      "label": "Style",
+      "value": "Bijou de pied à maillons plats miroir"
+    },
+    {
+      "label": "Longueur de cheville",
+      "value": "21 cm + 6 cm (réglable)"
+    },
+    {
+      "label": "Chaîne d'orteil",
+      "value": "8 cm"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque port et conserver dans un contenant hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    },
+    {
+      "label": "Largeur de chaîne",
+      "value": "2 mm"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De quelle matière est fait le bijou ?",
+      "answer": "Acier inoxydable de couleur dorée ou argentée."
+    },
+    {
+      "question": "Quelle est la longueur du bijou de pied ?",
+      "answer": "Longueur de cheville: 21 cm + 6 cm (réglable); Chaîne d'orteil: 8 cm."
+    }
+  ],
+  "metaTitle": "Bijou de pied à maillons plats miroir | Bodystrands",
+  "metaDescription": "Sandale pieds nus fine et réglable en acier inoxydable, reliant la cheville à l'orteil, de couleur dorée ou argentée.",
+  "altText": "Bijou de pied à maillons plats miroir – Doré / Argenté",
+  "primaryKeyword": "Sandale pieds nus",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "4b620630641f22d2"
+}

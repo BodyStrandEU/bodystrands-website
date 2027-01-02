@@ -1,0 +1,77 @@
+{
+  "locale": "es",
+  "name": "Cadena de mano de eslabones planos espejo",
+  "description": "Cadena de mano fina y ajustable de acero inoxidable, del dedo a la muñeca, en tono dorado o plateado.",
+  "fullDescription": "Joya de mano hecha a mano, ligera y cómoda, de estilo bohemio minimalista. Combínala con anillos o llévala sola a diario o en ocasiones especiales.\n\nMaterial: Acero inoxidable en tono dorado o plateado\nEstilo: Cadena de mano de eslabones planos espejo\nAncho de cadena: 2 mm\nContorno del anillo: 6 cm (2.4″)\nCadena central: 9 cm (3.5″) (sobre el dorso de la mano)\nTalla de muñeca: Pequeña 15 cm (5.9″) · Mediana 17 cm (6.7″) · Grande 19 cm (7.5″) + 4 cm (1.6″)\nExtensión: +4 cm (1.6″), ajustable\nA medida: Envíanos las medidas de muñeca y dedo anular para un ajuste gratuito.\nCuidados: Limpiar suavemente con un paño suave tras cada uso y guardar en un recipiente hermético.\nEnvío: Envío en 1–2 días laborables\n\nContornos de muñeca adecuados: Pequeña 13–17 cm · Mediana 15–19 cm · Grande 17–21 cm\n\nEnvíanos las medidas de muñeca y dedo anular para un ajuste gratuito.\n\nCada pieza está hecha a mano; puede presentar pequeñas variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable en tono dorado o plateado"
+    },
+    {
+      "label": "Estilo",
+      "value": "Cadena de mano de eslabones planos espejo"
+    },
+    {
+      "label": "Ancho de cadena",
+      "value": "2 mm"
+    },
+    {
+      "label": "Contorno del anillo",
+      "value": "6 cm (2.4″)"
+    },
+    {
+      "label": "Cadena central",
+      "value": "9 cm (3.5″) (sobre el dorso de la mano)"
+    },
+    {
+      "label": "Talla de muñeca",
+      "value": "Pequeña 15 cm (5.9″) · Mediana 17 cm (6.7″) · Grande 19 cm (7.5″) + 4 cm (1.6″)"
+    },
+    {
+      "label": "Extensión",
+      "value": "+4 cm (1.6″), ajustable"
+    },
+    {
+      "label": "A medida",
+      "value": "Envíanos las medidas de muñeca y dedo anular para un ajuste gratuito."
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave tras cada uso y guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿De qué material está hecha la joya?",
+      "answer": "Acero inoxidable en tono dorado o plateado."
+    },
+    {
+      "question": "¿Qué talla elegir?",
+      "answer": "Pequeña 13–17 cm · Mediana 15–19 cm · Grande 17–21 cm."
+    },
+    {
+      "question": "¿Se puede hacer a medida?",
+      "answer": "Envíanos las medidas de muñeca y dedo anular para un ajuste gratuito."
+    }
+  ],
+  "metaTitle": "Cadena de mano de eslabones planos espejo | Bodystrands",
+  "metaDescription": "Cadena de mano fina y ajustable de acero inoxidable, del dedo a la muñeca, en tono dorado o plateado.",
+  "altText": "Cadena de mano de eslabones planos espejo – Dorado / Plateado",
+  "primaryKeyword": "Cadena de mano",
+  "groupLabels": {
+    "Wrist Size": "Talla de muñeca"
+  },
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado",
+    "Small · 15 cm + 4 cm (wrist 13–17 cm)": "Pequeña · 15 cm + 4 cm (13–17 cm)",
+    "Medium · 17 cm + 4 cm (wrist 15–19 cm)": "Mediana · 17 cm + 4 cm (15–19 cm)",
+    "Large · 19 cm + 4 cm (wrist 17–21 cm)": "Grande · 19 cm + 4 cm (17–21 cm)"
+  },
+  "sourceHash": "cb374579f5a2ddd9"
+}

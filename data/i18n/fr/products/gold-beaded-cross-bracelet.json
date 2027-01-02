@@ -1,0 +1,61 @@
+{
+  "locale": "fr",
+  "name": "Bracelet de perles dorées avec croix",
+  "description": "Bracelet de perles dorées avec croix incurvée et petite médaille. Acier inoxydable résistant à l’eau et au ternissement.",
+  "fullDescription": "Un bracelet de perles dorées avec une croix incurvée et une petite médaille. Simple à porter seul ou avec d’autres bracelets, avec une symbolique discrète. Fabriqué en acier inoxydable résistant à l’eau et au ternissement, il conserve son éclat au quotidien.\n\nLa croix incurvée mesure 4,87 cm. Le bracelet est réglable de 18,5 à 21,5 cm grâce à son fermoir mousqueton et sa rallonge. Poids 21 g.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Croix incurvée (4,87 cm) avec médaille"
+    },
+    {
+      "label": "Taille",
+      "value": "18,5–21,5 cm, réglable avec fermoir mousqueton et rallonge"
+    },
+    {
+      "label": "Poids",
+      "value": "21 g"
+    },
+    {
+      "label": "Résiste à l’eau",
+      "value": "Oui"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le bracelet est-il réglable ?",
+      "answer": "Oui, de 18,5 à 21,5 cm grâce au fermoir mousqueton et à la rallonge."
+    },
+    {
+      "question": "Quelle est la dimension de la croix ?",
+      "answer": "La croix incurvée mesure 4,87 cm."
+    }
+  ],
+  "metaTitle": "Bracelet perles dorées avec croix | Bodystrands",
+  "metaDescription": "Bracelet de perles dorées en acier inoxydable avec croix incurvée de 4,87 cm et médaille. Résiste à l’eau, réglable 18,5–21,5 cm.",
+  "altText": "Bracelet de perles dorées en acier inoxydable avec croix incurvée et petite médaille",
+  "primaryKeyword": "bracelet perles dorées croix",
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "01b8f996b4c76144"
+}

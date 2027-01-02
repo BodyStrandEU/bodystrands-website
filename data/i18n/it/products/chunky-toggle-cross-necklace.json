@@ -1,0 +1,64 @@
+{
+  "locale": "it",
+  "name": "Collana rolo vistosa con croce e chiusura a T",
+  "description": "Catena rolo marcata con croce appesa direttamente alla chiusura a T frontale. Gioiello unisex leggero in acciaio inox resistente all’annerimento.",
+  "fullDescription": "Una catena rolo marcata con una croce appesa direttamente alla chiusura a T sul davanti: un dettaglio che la distingue dalle classiche collane con croce. Unisex, leggera e realizzata in acciaio inox che resiste all’annerimento e mantiene il colore anche con l’uso quotidiano.\n\nLa catena misura 40 cm e la croce 3,5 × 2 cm. Scegli color oro o color argento; peso circa 10 g.\n\nPulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico.\n\nSpedizione entro 1–2 giorni lavorativi.\n\nOgni pezzo è realizzato a mano, quindi possono verificarsi lievi variazioni.",
+  "specs": [
+    {
+      "label": "Materiale",
+      "value": "Acciaio inox"
+    },
+    {
+      "label": "Finitura",
+      "value": "Color oro / Color argento"
+    },
+    {
+      "label": "Ciondolo",
+      "value": "Ciondolo a croce, 3,5 × 2 cm"
+    },
+    {
+      "label": "Catena",
+      "value": "Catena rolo a maglie marcate, 40 cm"
+    },
+    {
+      "label": "Chiusura",
+      "value": "Chiusura frontale a T (OT)"
+    },
+    {
+      "label": "Peso",
+      "value": "~10 g"
+    },
+    {
+      "label": "Resistente all’annerimento",
+      "value": "Sì"
+    },
+    {
+      "label": "Cura",
+      "value": "Pulire delicatamente con un panno morbido dopo ogni utilizzo. Conservare in un contenitore ermetico."
+    },
+    {
+      "label": "Spedizione",
+      "value": "Spedizione entro 1–2 giorni lavorativi"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quali finiture posso scegliere?",
+      "answer": "Color oro o color argento."
+    },
+    {
+      "question": "Quanto misura la croce?",
+      "answer": "La croce è 3,5 × 2 cm; la catena misura 40 cm."
+    }
+  ],
+  "metaTitle": "Collana croce catena rolo chiusura a T | Bodystrands",
+  "metaDescription": "Collana unisex in acciaio inox, catena rolo da 40 cm e croce 3,5 × 2 cm sulla chiusura a T. Color oro o argento.",
+  "altText": "Collana rolo dorata in acciaio inox con croce sulla chiusura a T frontale",
+  "primaryKeyword": "collana croce chiusura T",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Color oro",
+    "Silver Tone": "Color argento"
+  },
+  "sourceHash": "3ed5c0d25c8b11ac"
+}

@@ -1,0 +1,64 @@
+{
+  "locale": "de",
+  "name": "Markante Kreuz-Halskette mit Knebelverschluss",
+  "description": "Kräftige Rolo-Gliederkette mit Kreuzanhänger direkt am vorderen Knebelverschluss. Leichter Unisex-Schmuck aus anlaufbeständigem Edelstahl.",
+  "fullDescription": "Eine markante Gliederkette mit einem Kreuz, das direkt vom vorderen Knebelverschluss herabhängt. Dieses Detail unterscheidet sie von klassischen Kreuzketten. Leicht, unisex und aus Edelstahl gefertigt, hält sie ihre Farbe und ist anlaufbeständig – ideal für den Alltag.\n\nDie Rolo-Gliederkette misst 40 cm, das Kreuz 3,5 × 2 cm. Wähle Gold- oder Silberton; das Gewicht beträgt etwa 10 g.\n\nNach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren.\n\nVersand innerhalb von 1–2 Werktagen.\n\nDa jedes Stück handgefertigt wird, sind leichte Abweichungen möglich.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Edelstahl"
+    },
+    {
+      "label": "Oberfläche",
+      "value": "Goldfarben / Silberfarben"
+    },
+    {
+      "label": "Anhänger",
+      "value": "Kreuzanhänger, 3,5 × 2 cm"
+    },
+    {
+      "label": "Kette",
+      "value": "Markante Rolo-Gliederkette, 40 cm"
+    },
+    {
+      "label": "Verschluss",
+      "value": "Vorderer Knebelverschluss (OT)"
+    },
+    {
+      "label": "Gewicht",
+      "value": "~10 g"
+    },
+    {
+      "label": "Anlaufbeständig",
+      "value": "Ja"
+    },
+    {
+      "label": "Pflege",
+      "value": "Nach jedem Tragen sanft mit einem weichen Tuch abwischen. Luftdicht aufbewahren."
+    },
+    {
+      "label": "Versand",
+      "value": "Versand innerhalb von 1–2 Werktagen"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Welche Farben stehen zur Auswahl?",
+      "answer": "Du kannst zwischen Gold- und Silberton wählen."
+    },
+    {
+      "question": "Wie groß ist das Kreuz?",
+      "answer": "Das Kreuz misst 3,5 × 2 cm; die Rolo-Kette ist 40 cm lang."
+    }
+  ],
+  "metaTitle": "Kreuz Halskette Rolo Kette Knebelverschluss | Bodystrands",
+  "metaDescription": "Unisex Kreuz-Halskette aus Edelstahl, 40 cm Rolo-Gliederkette mit vorderem Knebelverschluss. Kreuz 3,5 × 2 cm, Gold- oder Silberton.",
+  "altText": "Goldfarbene markante Rolo-Gliederkette aus Edelstahl mit Kreuz am vorderen Knebelverschluss",
+  "primaryKeyword": "Kreuz Halskette Knebelverschluss",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Goldfarben",
+    "Silver Tone": "Silberfarben"
+  },
+  "sourceHash": "3ed5c0d25c8b11ac"
+}

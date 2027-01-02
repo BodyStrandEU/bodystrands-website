@@ -1,0 +1,61 @@
+{
+  "locale": "es",
+  "name": "Pulsera dorada de cuentas con cruz",
+  "description": "Pulsera de cuentas doradas con cruz curva y pequeña medalla. Acero inoxidable resistente al agua y al deslustre.",
+  "fullDescription": "Una pulsera de cuentas doradas con cruz curva y una pequeña medalla. Sencilla para llevar sola o combinar con otras pulseras y con un detalle simbólico discreto. Fabricada en acero inoxidable resistente al agua y al deslustre, mantiene su brillo durante el uso cotidiano.\n\nLa cruz curva mide 4,87 cm. La pulsera se ajusta de 18,5 a 21,5 cm mediante el mosquetón y alargador. Peso 21 g.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado"
+    },
+    {
+      "label": "Colgante",
+      "value": "Cruz de barra curva (4,87 cm) con medalla"
+    },
+    {
+      "label": "Talla",
+      "value": "18,5–21,5 cm, ajustable con mosquetón y alargador"
+    },
+    {
+      "label": "Peso",
+      "value": "21 g"
+    },
+    {
+      "label": "Resistente al agua",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es ajustable la pulsera?",
+      "answer": "Sí, de 18,5 a 21,5 cm con cierre de mosquetón y alargador."
+    },
+    {
+      "question": "¿Cuánto mide la cruz?",
+      "answer": "La cruz curva mide 4,87 cm."
+    }
+  ],
+  "metaTitle": "Pulsera de cuentas doradas con cruz | Bodystrands",
+  "metaDescription": "Pulsera de cuentas doradas de acero inoxidable con cruz curva de 4,87 cm y medalla. Resistente al agua y ajustable 18,5–21,5 cm.",
+  "altText": "Pulsera de cuentas doradas de acero inoxidable con cruz curva y pequeña medalla",
+  "primaryKeyword": "pulsera cuentas doradas cruz",
+  "groupLabels": {},
+  "optionLabels": {},
+  "sourceHash": "01b8f996b4c76144"
+}

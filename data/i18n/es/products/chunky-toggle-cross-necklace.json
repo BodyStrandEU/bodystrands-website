@@ -1,0 +1,64 @@
+{
+  "locale": "es",
+  "name": "Collar de eslabones rolo con cruz y cierre frontal",
+  "description": "Cadena rolo llamativa con cruz suspendida del cierre delantero de barra y anilla. Joya unisex ligera de acero inoxidable resistente al deslustre.",
+  "fullDescription": "Una cadena rolo llamativa con una cruz que cuelga directamente del cierre de barra y anilla situado delante. Este detalle la distingue de los collares de cruz habituales. Unisex, ligera y hecha de acero inoxidable que resiste el deslustre y mantiene el color con el uso diario.\n\nLa cadena mide 40 cm y la cruz 3,5 × 2 cm. Elige acabado dorado o plateado; peso aproximado de 10 g.\n\nLimpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético.\n\nEnvío en 1–2 días laborables.\n\nCada pieza está hecha a mano, por lo que pueden producirse ligeras variaciones.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Acero inoxidable"
+    },
+    {
+      "label": "Acabado",
+      "value": "Dorado / Plateado"
+    },
+    {
+      "label": "Colgante",
+      "value": "Colgante de cruz, 3,5 × 2 cm"
+    },
+    {
+      "label": "Cadena",
+      "value": "Cadena rolo de eslabones gruesos, 40 cm"
+    },
+    {
+      "label": "Cierre",
+      "value": "Cierre delantero de barra y anilla (OT)"
+    },
+    {
+      "label": "Peso",
+      "value": "~10 g"
+    },
+    {
+      "label": "Resistente al deslustre",
+      "value": "Sí"
+    },
+    {
+      "label": "Cuidados",
+      "value": "Limpiar suavemente con un paño suave después de cada uso. Guardar en un recipiente hermético."
+    },
+    {
+      "label": "Envío",
+      "value": "Envío en 1–2 días laborables"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Qué acabados están disponibles?",
+      "answer": "Dorado o plateado."
+    },
+    {
+      "question": "¿Cuánto mide la cruz?",
+      "answer": "3,5 × 2 cm. La cadena mide 40 cm."
+    }
+  ],
+  "metaTitle": "Collar cruz cadena rolo cierre frontal | Bodystrands",
+  "metaDescription": "Collar unisex de acero inoxidable, cadena rolo de 40 cm y cruz 3,5 × 2 cm en el cierre delantero. Dorado o plateado.",
+  "altText": "Collar de eslabones rolo dorado de acero inoxidable con cruz en el cierre frontal",
+  "primaryKeyword": "collar cruz cierre frontal",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Dorado",
+    "Silver Tone": "Plateado"
+  },
+  "sourceHash": "3ed5c0d25c8b11ac"
+}

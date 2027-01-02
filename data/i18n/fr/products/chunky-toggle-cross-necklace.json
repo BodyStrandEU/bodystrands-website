@@ -1,0 +1,64 @@
+{
+  "locale": "fr",
+  "name": "Collier chaîne imposante avec croix et fermoir en T",
+  "description": "Une chaîne à maille rolo avec une croix suspendue au fermoir en T à l’avant. Bijou unisexe léger en acier inoxydable résistant au ternissement.",
+  "fullDescription": "Une chaîne imposante avec une croix suspendue directement au fermoir en T à l'avant : un détail qui la distingue des colliers à croix classiques. Unisexe, légère et réalisée en acier inoxydable qui résiste au ternissement et conserve sa couleur jour après jour.\n\nLa chaîne rolo mesure 40 cm et la croix 3,5 × 2 cm. Choisissez la finition dorée ou argentée ; poids d’environ 10 g.\n\nEssuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique.\n\nExpédition sous 1 à 2 jours ouvrés.\n\nChaque pièce étant fabriquée à la main, de légères variations peuvent se produire.",
+  "specs": [
+    {
+      "label": "Matière",
+      "value": "Acier inoxydable"
+    },
+    {
+      "label": "Finition",
+      "value": "Doré / Argenté"
+    },
+    {
+      "label": "Pendentif",
+      "value": "Pendentif croix, 3,5 × 2 cm"
+    },
+    {
+      "label": "Chaîne",
+      "value": "Chaîne à maille rolo imposante, 40 cm"
+    },
+    {
+      "label": "Fermoir",
+      "value": "Fermoir en T (OT) sur le devant"
+    },
+    {
+      "label": "Poids",
+      "value": "~10 g"
+    },
+    {
+      "label": "Résiste au ternissement",
+      "value": "Oui"
+    },
+    {
+      "label": "Entretien",
+      "value": "Essuyer délicatement avec un chiffon doux après chaque utilisation. Ranger dans un récipient hermétique."
+    },
+    {
+      "label": "Expédition",
+      "value": "Expédition sous 1 à 2 jours ouvrés"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles finitions sont disponibles ?",
+      "answer": "Dorée ou argentée."
+    },
+    {
+      "question": "Quelles sont les dimensions de la croix ?",
+      "answer": "La croix mesure 3,5 × 2 cm ; la chaîne 40 cm."
+    }
+  ],
+  "metaTitle": "Collier croix chaîne rolo fermoir en T | Bodystrands",
+  "metaDescription": "Collier unisexe acier inoxydable, chaîne rolo 40 cm et croix 3,5 × 2 cm au fermoir en T. Finition dorée ou argentée.",
+  "altText": "Collier croix doré en acier inoxydable avec chaîne rolo et fermoir en T sur le devant",
+  "primaryKeyword": "collier croix fermoir T",
+  "groupLabels": {},
+  "optionLabels": {
+    "Gold Tone": "Doré",
+    "Silver Tone": "Argenté"
+  },
+  "sourceHash": "3ed5c0d25c8b11ac"
+}
